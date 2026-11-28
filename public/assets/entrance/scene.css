@@ -1,0 +1,19 @@
+.entrance { background: #151b1b; color: #fff7e9; font-family: Georgia, serif; }
+.entrance-rooms { display: grid; grid-template-columns: 1fr 1fr; }
+.entrance-room { position: relative; height: clamp(400px, 70svh, 790px); overflow: hidden; display: grid; place-items: center; background-size: cover; background-position: center; }
+.entrance-room:focus-visible { outline: 3px solid #ffd06b; outline-offset: -4px; }
+.entrance .prison { background-image: url(gate.webp); }
+.entrance .gallery { background-image: url(gallery.webp); }
+.entrance-scroll { box-sizing: border-box; width: min(74%, 300px); padding: 1.3em 1.5em; color: #372c20; background: linear-gradient(176deg,#bea678,#f9edce 15%,#e8d8ac 85%,#a99062); box-shadow: 0 10px 24px #14100ca8; border-radius: 3% 1%; transform-origin: top; }
+.entrance-scroll small { font: 600 .75rem/1.4 system-ui,sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+.entrance-scroll p { margin: .5em 0 0; line-height: 1.45; font-size: clamp(.95rem,1.7vw,1.4rem); }
+.entrance-stage { width: 59%; height: 49%; display: grid; place-items: center; }
+.entrance-work { grid-area: 1/1; width: auto; max-width: 100%; height: auto; max-height: 100%; box-sizing: border-box; border: .35rem ridge #b19458; box-shadow: 5px 10px 18px #31230e70; background: #f6eed7; }
+.entrance [hidden] { display: none; }
+.entrance .entrance-link { position: absolute; bottom: 1.1rem; left: 50%; transform: translateX(-50%); white-space: nowrap; color: white; background: #151917ea; padding: .55em .9em; border: 1px solid #b9a98c; text-decoration: none; }
+.entrance-controls { padding: .65em 3%; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .5em; font: 500 .86rem/1.4 system-ui,sans-serif; }
+.entrance-controls button,.entrance-controls label { position: relative; background: #252b29; color: white; border: 1px solid #766d5d; padding: .65em .9em; border-radius: 4px; cursor: pointer; }
+.entrance-controls input { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; }
+.entrance-controls label:focus-within { outline: 2px solid gold; }
+.entrance-controls audio { max-width: 100%; }
+@media(max-width:600px){.entrance-room {height: clamp(310px,53svh,460px);} .entrance-scroll {width:84%;padding:.75em;} .entrance-stage {width:77%;} .entrance .entrance-link {font-size:.82rem;} }
