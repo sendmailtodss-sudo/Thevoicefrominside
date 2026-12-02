@@ -29,6 +29,8 @@ Open the contributor checkout at its repository root. Use `git status --short --
 
 Invoke `$contributor-seo` for local page metadata and indexing reviews. Run `npm run check`, `npm test` and `npm run build` before handing off relevant code changes. Include the checked revision, routes and any unverified behavior in the handoff.
 
+Use `$frontend-design` to develop the visual direction of a contributor page or component. Use `$responsive-design` to work on layouts, navigation or media across screen sizes. Both skills use the existing HTML, CSS and browser JavaScript. Review the affected language routes, keyboard controls and reduced-motion behavior in the local preview.
+
 ## What the preview contains
 
 The developer distribution originated with version 34's browser and Worker code and received later contributor-source updates recorded in [source provenance](source-provenance.json). Selected editorial pages and artwork use explicitly labeled example material. Original manuscripts, case-document downloads, artwork binaries, contact logs and production credentials are not part of this distribution. Missing images display an SVG marked as an example; missing PDFs return 404.
