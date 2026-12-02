@@ -2,7 +2,8 @@
 
 This is the public developer distribution of Stemmen fra innsiden / The Voice from Inside. Read `README.md` and `docs/development.md` before changing behavior.
 
-- Use Node 24 and the existing dependency-free structure. Run `npm test` and `npm run build` for relevant code changes.
+- Use Node 24 and the existing dependency-free structure. Run `npm run check`, `npm test` and `npm run build` for relevant code changes.
+- Work in `public/` for browser code, `worker/` for backend modules and `drizzle/` for schema migrations. Read `worker/AGENTS.md` for backend changes.
 - Preserve Norwegian and English navigation, accessible non-3D alternatives, keyboard controls, mobile layouts and reduced-motion behavior.
 - Use synthetic data in tests and examples. Do not add credentials, production service bindings, private manuscripts, case files, contact logs or private personal information.
 - Public project identity is Innsatt 2601-46. Do not infer or add personal social accounts.

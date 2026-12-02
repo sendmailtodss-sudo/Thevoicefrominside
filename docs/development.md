@@ -23,6 +23,12 @@ Open <http://localhost:8080>. Set `PORT` if that port is occupied. Stop the proc
 
 The repository provides this configuration. Creating a hosted Codespace still depends on the contributor's GitHub access and available quota; no running Codespace or paid plan is provisioned by this repository.
 
+## Codex
+
+Open the contributor checkout at its repository root. Use `git status --short --branch` and `git rev-parse --short HEAD` to confirm the branch and revision for your review. Start with the [shared repository guidance](../AGENTS.md). For backend changes, also read the [Worker guidance](../worker/AGENTS.md).
+
+Invoke `$contributor-seo` for local page metadata and indexing reviews. Run `npm run check`, `npm test` and `npm run build` before handing off relevant code changes. Include the checked revision, routes and any unverified behavior in the handoff.
+
 ## What the preview contains
 
 The developer distribution originated with version 34's browser and Worker code and received later contributor-source updates recorded in [source provenance](source-provenance.json). Selected editorial pages and artwork use explicitly labeled example material. Original manuscripts, case-document downloads, artwork binaries, contact logs and production credentials are not part of this distribution. Missing images display an SVG marked as an example; missing PDFs return 404.
