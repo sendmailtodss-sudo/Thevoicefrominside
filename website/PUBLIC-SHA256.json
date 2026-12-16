@@ -200,8 +200,8 @@
     "sha256": "f987a07fbef192329d9dc8d1c897ea6447042af8bda75371071b5acde2d15ccd"
   },
   "assets/home-experience/audio.mjs": {
-    "bytes": 20672,
-    "sha256": "a6a7ff897e7037140581fcdd57fc94e34576dab195b2f9932dd4e66cc80a71cc"
+    "bytes": 20654,
+    "sha256": "791c404556c907f101c9dfc3289e7bc99508b8d1d73f2288181af6ab28d9d87f"
   },
   "assets/home-experience/debussy/drums-00.m4a": {
     "bytes": 221068,
@@ -376,20 +376,20 @@
     "sha256": "a3a6ee596d1bf871308d79f0a8144644aae430cf6ebec8f750a7cedcd7789a66"
   },
   "assets/home-experience/gallery-catalog.json": {
-    "bytes": 3651,
-    "sha256": "440b0ce51de506165de4c4690e4fd14cdf8908706f5a45eb34a1a8f419eb72ca"
+    "bytes": 4139,
+    "sha256": "5cc6927d1b9f8e4860f01744912364bf0512e4d885b83af31a8593c8acb4cbc4"
   },
   "assets/home-experience/gallery-model.mjs": {
     "bytes": 2563,
     "sha256": "17cd284b0aec745c2600d1a61c958c42f52f51470eb1c91fa841fe99f02c06ea"
   },
   "assets/home-experience/gallery.css": {
-    "bytes": 9934,
-    "sha256": "bf82421a4772c75cb658068c57acf036c4f8237bcb44e56b124b8c151160422d"
+    "bytes": 14574,
+    "sha256": "eed3ee05672a4af9fbd365c80ba797c08fb1210dfdb7a9ce546bb398e715f068"
   },
   "assets/home-experience/gallery.mjs": {
-    "bytes": 24010,
-    "sha256": "400292ed0182bb8d2261f7ad6b2081e4be032f6245754c11f2f1b0d50403c2be"
+    "bytes": 28568,
+    "sha256": "d9f22d26f5884c104d5d9baa82acee5dcf54353a555a9c7d7a30c461e6be3f32"
   },
   "assets/home-experience/gate.css": {
     "bytes": 19454,
@@ -1506,6 +1506,10 @@
   "assets/romlyd/melody.flac": {
     "bytes": 3831361,
     "sha256": "0e97be4c7fd19919d4adf99daccf6c25a9f437010671c9b1ad2e9223ecf540e0"
+  },
+  "assets/romlyd/rico.mp3": {
+    "bytes": 5721513,
+    "sha256": "93b94e8009cbdd8169150c7f3811de81e70e42bb51d4b7bee5f58aa8a8dd2095"
   },
   "assets/romlyd/tro.wav": {
     "bytes": 6879702,

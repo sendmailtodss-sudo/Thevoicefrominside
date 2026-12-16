@@ -438,11 +438,11 @@ export function mountHomeRoomAudio(root) {
     const gallery = stage?.querySelector('[data-room-audio-zone="gallery"]')?.getBoundingClientRect();
     if (gate && gallery && Math.min(gate.bottom, gallery.bottom) - Math.max(gate.top, gallery.top) > 40 &&
       Math.min(gate.right, gallery.right) - Math.max(gate.left, gallery.left) < 20) {
-      const middle = bounds => bounds.left + bounds.width / 2;
+      const seam = (gate.right + gallery.left) / 2;
       const x = event.clientX;
-      const width = middle(gallery) - middle(gate);
-      if (Math.abs(width) > 20) {
-        changePosition((x - middle(gate)) / width * 200 - 100);
+      const span = x < seam ? seam - gate.left : gallery.right - seam;
+      if (span > 20) {
+        changePosition((x - seam) / span * 100);
         return;
       }
     }
