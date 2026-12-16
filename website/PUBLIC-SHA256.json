@@ -2024,8 +2024,8 @@
     "sha256": "b8b0d2ccb0941a349c04c221ade6501da23fe4d21b72e0ea64242da410ee005f"
   },
   "bergen-port/entries.js": {
-    "bytes": 124279,
-    "sha256": "b2fef7de5523bc4ebd6a5d77b40ba73be099f7faa473972e9a94b1e2415a1813"
+    "bytes": 124620,
+    "sha256": "15a9569d1527ee23c808443ff962f024f35a437d3c4e47dc46794a8d75af90b9"
   },
   "bergen-port/gate.css": {
     "bytes": 7899,
@@ -2140,8 +2140,8 @@
     "sha256": "4e1c5c05d4a3b12891adf632cb9a06271ffb57db70ecefb11b862611b4346522"
   },
   "dagbok/hit-men-ikke-lenger/index.html": {
-    "bytes": 2364101,
-    "sha256": "2a93267835883ae36beee976d485facbf2632e9e70435ce8fb9d540a9eb80bc4"
+    "bytes": 2364119,
+    "sha256": "0dec4ff6c941828621763145b47802f1c0d4d8b7610b12e2bf2712483a0703f1"
   },
   "dagbok/index.html": {
     "bytes": 26440,
@@ -3068,8 +3068,8 @@
     "sha256": "f2a51309ce6cc7943221ac154f84e172d7dab2ad45eb90b9a721645142d9afbd"
   },
   "en/index.html": {
-    "bytes": 11507,
-    "sha256": "44617161deb893735eb11faf182ca6bc258971409eb31d1ded828acd96d32c36"
+    "bytes": 13587,
+    "sha256": "0620c7716ae1147af9da92b286a44f180df10db0b62e2014dec7d8e758a336d6"
   },
   "en/inmaite/index.html": {
     "bytes": 41401,
@@ -3356,8 +3356,8 @@
     "sha256": "eb5c85b64002d005c4d57befd3f56f39039eb9e60884deb111250a705baa734c"
   },
   "index.html": {
-    "bytes": 11461,
-    "sha256": "2df7733cd723d8272342985e6e024550525d790a7a3d37d4c215f650effab8d2"
+    "bytes": 13497,
+    "sha256": "d3e219edde8cc57eff0cb47a6d01052f65a9ceb8d820f8ed6f45aeebde49c17e"
   },
   "inmaite/index.html": {
     "bytes": 40483,
