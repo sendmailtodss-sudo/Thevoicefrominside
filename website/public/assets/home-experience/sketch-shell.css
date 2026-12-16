@@ -73,3 +73,12 @@
  }
  .sketch-stage .sketch-gallery:not([data-engaged=true]):not([data-pinned=true]) .home-gallery__orbit-card[data-framed-photo] { --max-frame-width:84cqw }
 }
+.sill-narrow { display:none }
+@media(max-width:760px){
+ .sketch-stage .room-sills { display:grid;grid-template-columns:1fr 1fr;grid-column:1/-1;grid-row:4 }
+ .sketch-stage .room-sills nav {grid-row:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));min-width:0}
+ .sketch-stage .room-sills .sill-dark {grid-column:1}
+ .sketch-stage .room-sills .sill-light {grid-column:2}
+ .sketch-stage .room-sills a {font-size:clamp(.64rem,2.5vw,.84rem);min-width:0;padding:.3rem .05rem;overflow-wrap:anywhere;min-height:44px}
+ .sill-narrow{display:inline}.sill-wide{display:none}
+}

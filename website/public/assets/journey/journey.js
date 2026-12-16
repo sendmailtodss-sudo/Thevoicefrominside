@@ -227,8 +227,11 @@
       slot.frameCallback=slot.element.requestVideoFrameCallback((now,metadata)=>{
         slot.frameCallback=null;
         if(disposed||slot.decode!==decode||slot.version!==decode.version||slot.seekSerial!==decode.serial)return;
+        // A presentation inside the requested frame identifies its picture. Some
+        // engines return the quarter-frame seek position rather than its source PTS.
         const matched=frames.matchesFrame(decode.request,metadata.mediaTime);
-        if(matched)decode.reportedTime=metadata.mediaTime;
+        const verified=matched&&decode.request.exact&&Math.abs(metadata.mediaTime-decode.request.time)<.001;
+        if(verified)decode.reportedTime=metadata.mediaTime;
         // A completed seek alone can precede the decoded picture in WebKit.
         // Require an actual frame callback. Linux WPE may report shifted PTS;
         // retain honest estimated timing only after seeked and presentation.
@@ -239,7 +242,7 @@
           decode.presentedAtTarget = true;
         }
         const presentedEstimate = decode.presentedAtTarget && decode.seeked && !slot.element.seeking;
-        const captured=matched?capture(slot,decode,metadata.mediaTime,'video-frame-callback'):presentedEstimate?capture(slot,decode,null,'presented-frame+seeked-estimate'):false;
+        const captured=verified?capture(slot,decode,metadata.mediaTime,'video-frame-callback'):presentedEstimate?capture(slot,decode,null,'presented-frame+seeked-estimate'):false;
         if(!captured)awaitFrame(slot,decode);
       });
     }

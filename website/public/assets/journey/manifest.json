@@ -4,969 +4,168 @@
       "id": "origin",
       "enabled": true,
       "type": "point",
-      "poster": "/assets/journey/origin.svg",
-      "scrollWeight": 0.3,
+      "mode": "scrub",
+      "poster": "/assets/journey/cuts/gate-hero-0464eb2fe0a5.webp",
+      "scrollWeight": 0.2,
       "title": {
-        "no": "Før begynnelsen",
-        "en": "Before the beginning",
-        "zh": "开始之前"
-      },
-      "mode": "scrub"
+        "no": "Ved porten",
+        "en": "At the gate",
+        "zh": "在大门前"
+      }
     },
     {
-      "id": "big-bang",
+      "id": "gate-hero",
       "enabled": true,
-      "video": "/assets/journey/finished/opening-filmreisen-731674d415de.mp4",
-      "poster": "/assets/journey/finished/opening-filmreisen-27d8a6a7c090.webp",
       "mode": "scrub",
-      "fit": "cover",
-      "title": {
-        "no": "Fra universet gjennom skyene",
-        "en": "From the universe through the clouds",
-        "zh": "从宇宙穿越云层"
-      },
-      "description": {
-        "no": "En ny åpning som fortsetter gjennom skyene mot Bergen fengsel.",
-        "en": "A new opening continuing through the clouds towards Bergen prison.",
-        "zh": "新的开场穿过云层，前往卑尔根监狱。"
-      },
-      "reviewStatus": "draft",
-      "provenance": {
-        "videoSha256": "731674d415de48d53477615af8df2c370f8f42d087a49bfe634835e640b4c06a",
-        "lowVideoSha256": "172b739458e093e960ec98a4cedb5f0bc192fba55338fe21880e547a9d096273",
-        "posterSha256": "27d8a6a7c090a3dba14b6f2b6b014d8036a77e6bca131412f358f99c157ece77",
-        "masterSha256": "269f309b7b6897d5425d5ec3e6d8e4a57d0eb7fd34538fb0630259049c35b074",
-        "masterStartFrame": 0,
-        "masterEndFrameExclusive": 1556,
-        "sourceMode": "First chapter transcoded to muted H.264 at 24 fps for reversible scroll."
-      },
+      "poster": "/assets/journey/cuts/gate-hero-0464eb2fe0a5.webp",
+      "video": "/assets/journey/cuts/gate-hero-0464eb2fe0a5.mp4",
       "width": 1280,
       "height": 720,
+      "frameCount": 192,
       "frameRate": 24,
-      "frameCount": 1556,
-      "duration": 64.83333333333333,
-      "scrollWeight": 4,
-      "focusX": 50,
-      "focusY": 50,
-      "transitionOut": {
-        "treatment": "cut"
-      },
-      "portraitFocusX": 50,
-      "portraitFocusY": 50,
-      "videoLow": "/assets/journey/low/big-bang-172b739458e0.mp4"
-    },
-    {
-      "id": "galaxy-descent",
-      "enabled": false,
-      "mode": "scrub",
-      "scrollWeight": 1.2,
-      "title": {
-        "no": "Inn i et univers av muligheter",
-        "en": "Into a universe of possibilities",
-        "zh": "进入充满可能的宇宙"
-      },
-      "description": {
-        "no": "En visuell tolkning av felles skaperkraft.",
-        "en": "A visual interpretation of collective creativity.",
-        "zh": "共同创造力的视觉表达。"
-      },
-      "width": 1280,
-      "height": 720,
-      "frameCount": 193,
-      "frameRate": 24.0,
-      "duration": 8.041666666666666,
-      "video": "/assets/journey/finished/galaxy-descent-composite-9e1181145627807a.mp4",
-      "poster": "/assets/journey/finished/galaxy-descent-be3b0b370f702ef6.webp",
-      "provenance": {
-        "sourceSha256": "be3b0b370f702ef61ea34d6b4c9142cd83fd28bc61b438f607af788f990dc28f",
-        "videoSha256": "9e1181145627807ac4bbe96623ff6356aa8df8b3fce7a1afc7722e8e671e641e",
-        "posterSha256": "83dc0c4c67cc0436c5c652b26a179274254ea6405252cb506cd17887c2251852",
-        "localImportCostCredits": 0,
-        "upstreamGenerationCost": "not_inferred",
-        "importMethod": "Local scroll-indexed spiral deformation around the photographed moving galaxy core; original colors.",
-        "compositeInputSha256": "be3b0b370f702ef61ea34d6b4c9142cd83fd28bc61b438f607af788f990dc28f",
-        "keyframeIntervalFrames": 12,
-        "localGenerationCost": 0
-      },
-      "transitionOut": {
-        "treatment": "aperture",
-        "span": 0.115
-      }
-    },
-    {
-      "id": "brains",
-      "enabled": false,
-      "video": "/assets/journey/ui-20261112/legacy-brains-1280-g15.mp4",
-      "poster": "/assets/journey/ui-20261112/legacy-brains-1280-g15.webp",
-      "mode": "scrub",
-      "fit": "cover",
-      "width": 1280,
-      "height": 720,
-      "frameRate": 30,
-      "frameCount": 301,
-      "duration": 10.033333333333333,
-      "scrollWeight": 1,
-      "focusX": 50,
-      "focusY": 50,
-      "reviewStatus": "draft",
-      "transitionOut": {
-        "treatment": "blend",
-        "span": 0.045
-      },
-      "provenance": {
-        "sourceSha256": "5318d27ba74ea814b86e3e4ecf94d7510f12f0adb081c15dacd7954c07cd07b1",
-        "videoSha256": "7aeff6b9f5de28e1d325961f3badb33db4ddf5d9fcd7668197adf4708ff7039b",
-        "sourceTrimInFrame": 0,
-        "sourceTrimOutFrameExclusive": 301,
-        "keyframeIntervalFrames": 15,
-        "localGenerationCost": 0
-      },
-      "portraitFocusX": 50,
-      "portraitFocusY": 50,
-      "portraitCropLimit": "A portrait cover crop shows only part of the dense collective field."
-    },
-    {
-      "id": "impulses",
-      "enabled": false,
-      "video": "/assets/journey/finished/impulses-composite-dbd602bf3d225911.mp4",
-      "poster": "/assets/journey/ui-20261112/legacy-impulses-1280-g15.webp",
-      "mode": "scrub",
-      "fit": "cover",
-      "width": 1280,
-      "height": 720,
-      "frameRate": 30,
-      "frameCount": 301,
-      "duration": 10.033333333333333,
-      "scrollWeight": 4,
-      "focusX": 50,
-      "focusY": 50,
-      "narrowPortraitFocusX": 47,
-      "narrowPortraitMaxAspect": 0.42,
-      "reviewStatus": "draft",
-      "transitionOut": {
-        "treatment": "cut"
-      },
-      "provenance": {
-        "sourceSha256": "74bee4fc8345bd89f75ad13602065367ff879c86544348c13602fd6d928e32e5",
-        "videoSha256": "dbd602bf3d2259112228da8315250beead5ad8bb0bf9bc3c431290363827b68c",
-        "sourceTrimInFrame": 0,
-        "sourceTrimOutFrameExclusive": 301,
-        "keyframeIntervalFrames": 12,
-        "localGenerationCost": 0,
-        "compositeInputSha256": "c15ee91d42492140594925d176eae2b102c86ba138167e026f47c5740c0452cd",
-        "importMethod": "Two miniature helical signals following the time-sampled lower neural filament in the existing plate."
-      },
-      "portraitFocusX": 50,
-      "portraitFocusY": 50,
-      "portraitCropLimit": "A portrait cover crop shows only part of the dense collective field."
-    },
-    {
-      "id": "vortex",
-      "enabled": false,
-      "video": "/assets/journey/ui-20261112/legacy-vortex-1280-g15.mp4",
-      "poster": "/assets/journey/ui-20261112/legacy-vortex-1280-g15.webp",
-      "mode": "scrub",
-      "fit": "cover",
-      "width": 1280,
-      "height": 720,
-      "frameRate": 30,
-      "frameCount": 301,
-      "duration": 10.033333333333333,
-      "scrollWeight": 3,
-      "focusX": 50,
-      "focusY": 50,
-      "reviewStatus": "draft",
-      "transitionOut": {
-        "treatment": "aperture",
-        "span": 0.07
-      },
-      "provenance": {
-        "sourceSha256": "fbe1deb62597bf1986bea962a1af264a17c18f1d5ac8f5c806095f24ab75aaaa",
-        "videoSha256": "4569e5c4be108f7b9200c71795ceacd7179b2a3ddefc5915e3741a772d7f636d",
-        "sourceTrimInFrame": 0,
-        "sourceTrimOutFrameExclusive": 301,
-        "keyframeIntervalFrames": 15,
-        "localGenerationCost": 0
-      },
-      "portraitFocusX": 50,
-      "portraitFocusY": 50,
-      "portraitCropLimit": "Outer brains and threads leave the portrait crop as the field becomes a whirl."
-    },
-    {
-      "id": "supernova",
-      "enabled": false,
-      "video": "/assets/journey/finished/supernova-aa82b3674df0b241.mp4",
-      "poster": "/assets/journey/finished/supernova-aa82b3674df0b241.webp",
-      "mode": "scrub",
-      "width": 1280,
-      "height": 720,
-      "frameCount": 193,
-      "frameRate": 24.0,
-      "duration": 8.041666666666666,
-      "provenance": {
-        "sourceSha256": "aa82b3674df0b24145e8401ea0628afea10186d7c9bae81fd6fc55deb961aec3",
-        "videoSha256": "aa82b3674df0b24145e8401ea0628afea10186d7c9bae81fd6fc55deb961aec3",
-        "posterSha256": "d41de96bc345e461c188ae35359d88a8f0e29e0056ddf094b82b2415a5916a69",
-        "localImportCostCredits": 0,
-        "upstreamGenerationCost": "not_inferred",
-        "importMethod": "Reviewed local video, full decode and measured frame timestamps; no transcoding"
-      },
-      "title": {
-        "no": "Når alle bidrar",
-        "en": "When everyone contributes",
-        "zh": "当每个人都参与"
-      },
-      "description": {
-        "no": "Felles impulser åpner veien videre.",
-        "en": "Shared impulses open the way ahead.",
-        "zh": "共同的脉动开启前行之路。"
-      },
-      "transitionOut": {
-        "treatment": "aperture",
-        "span": 0.14
-      }
-    },
-    {
-      "id": "dna",
-      "enabled": false,
-      "video": "/assets/journey/dna-before-arrival-gop1s-726caffae9c01f9e.mp4",
-      "poster": "/assets/journey/dna.webp",
-      "mode": "scrub",
-      "provenance": {
-        "edit": "First5secondsbeforeembeddedcell",
-        "sourceSha256": "b5cb5f5928c4f957468dfb5b4c4c639f53a2b9f91880074b8ef98f4f871382c9",
-        "sha256": "fe9591bab212cfe1ec4e93712723c09dda456fa75cdaee4673553a0d2bccdfaf",
-        "durationSeconds": 5,
-        "generationCost": 0,
-        "videoSha256": "726caffae9c01f9e04d73c82005faee6b9770d0d0a3b9728cae52307adf2d0b5",
-        "priorEncodedSha256": "fe9591bab212cfe1ec4e93712723c09dda456fa75cdaee4673553a0d2bccdfaf",
-        "keyframeIntervalSeconds": 1
-      },
-      "width": 1280,
-      "height": 720,
-      "frameRate": 30,
-      "frameCount": 150,
-      "duration": 5
-    },
-    {
-      "id": "earth-gate",
-      "enabled": false,
-      "video": "/assets/journey/finished/earth-gate-9119c30e8da69db4.mp4",
-      "poster": "/assets/journey/finished/earth-gate-9119c30e8da69db4.webp",
-      "mode": "scrub",
-      "fit": "cover",
-      "title": {
-        "no": "Ned mot Bergen fengsel",
-        "en": "Down to Bergen prison",
-        "zh": "降落至卑尔根监狱"
-      },
-      "description": {
-        "no": "Fra jorden, gjennom skyene og frem til porten. Midlertidig utkast. Bygget og antrekket er ikke riktige ennå og byttes ut senere.",
-        "en": "From Earth, through the clouds and up to the gate. Temporary draft. The building and the outfit are not correct yet and will be replaced.",
-        "zh": "从地球穿过云层，来到大门前。 临时草稿。建筑和服装尚不正确，之后会替换。"
-      },
-      "reviewStatus": "draft",
-      "provenance": {
-        "sourceSha256": "9119c30e8da69db446c0695ccacca376aa0945b228f102976a1b1ea260767264",
-        "videoSha256": "9119c30e8da69db446c0695ccacca376aa0945b228f102976a1b1ea260767264",
-        "posterSha256": "92370e26d3bb65998ce7dd070696b653a9ead435ce9372bf4ad6741e0543ce6a",
-        "localImportCostCredits": 0,
-        "upstreamGenerationCost": "not_inferred",
-        "importMethod": "Reviewed local video, full decode and measured frame timestamps; no transcoding"
-      },
-      "width": 1280,
-      "height": 720,
-      "frameCount": 181,
-      "frameRate": 24.0,
-      "duration": 7.541666666666667,
-      "transitionOut": {
-        "treatment": "cut"
-      }
-    },
-    {
-      "id": "c7-arrival",
-      "enabled": false,
-      "video": "/assets/journey/ui-20261112/s05-c7-arrival-1280-g12.mp4",
-      "poster": "/assets/journey/ui-20261112/s05-c7-arrival-1280-g12.webp",
-      "mode": "scrub",
-      "fit": "cover",
+      "duration": 8.0,
+      "portraitFit": "contain",
       "title": {
         "no": "Gjennom porten",
-        "en": "Through the gate",
+        "en": "Breaking through the gate",
         "zh": "穿过大门"
       },
-      "description": {
-        "no": "Gjennom porten og opp mot vinduet i C-bygget. Midlertidig utkast. Bygget og antrekket er ikke riktige ennå og byttes ut senere.",
-        "en": "Through the gate and up to the window in the C building. Temporary draft. The building and the outfit are not correct yet and will be replaced.",
-        "zh": "穿过大门，飞向C楼的窗户。 临时草稿。建筑和服装尚不正确，之后会替换。"
-      },
-      "reviewStatus": "draft",
-      "provenance": {
-        "provider": "Higgsfield",
-        "model": "kling4_0",
-        "jobId": "9e6d9abe-5e04-4dda-9d93-307e56f98c27",
-        "generatedBy": "Codex 2026-11-12",
-        "resolution": "1080p source, 1280x720 scrub encode",
-        "keyframeIntervalSeconds": 0.5,
-        "videoSha256": "559510a96600743c68031a2bfd41b4026f61bdbc1e9873887a88cd58b88bccd5",
-        "geography": "user_rejected_temporarily_published",
-        "publishedOnUserInstruction": "2026-11-12: wrong C building and wrong outfit stay in until replaced"
-      },
-      "width": 1280,
-      "height": 720,
-      "frameRate": 24,
-      "frameCount": 241,
-      "duration": 10.041666666666666,
-      "disabledReason": "Replaced 2026-11-12 by the corrected C7 route (building 9, window 3) and the restyled man; kept for rollback."
+      "scrollWeight": 1.1294117647058823,
+      "transitionIn": {
+        "treatment": "cut"
+      }
     },
     {
-      "id": "man-wink",
-      "enabled": false,
-      "video": "/assets/journey/ui-20261112/s06a-man-wink-1280-g12.mp4",
-      "poster": "/assets/journey/ui-20261112/s06a-man-wink-1280-g12.webp",
+      "id": "clouds",
+      "enabled": true,
       "mode": "scrub",
-      "fit": "cover",
-      "title": {
-        "no": "Et smil på vei inn",
-        "en": "A smile on the way in",
-        "zh": "进门时的微笑"
-      },
-      "description": {
-        "no": "En fiktiv mann smiler mens kameraet passerer og fortsetter gjennom døren og gangen. Midlertidig utkast. Bygget og antrekket er ikke riktige ennå og byttes ut senere.",
-        "en": "A fictional man smiles as the camera passes and continues through the door and corridor. Temporary draft. The building and the outfit are not correct yet and will be replaced.",
-        "zh": "镜头经过时，一位虚构男子微笑，随后穿过门和走廊。 临时草稿。建筑和服装尚不正确，之后会替换。"
-      },
-      "reviewStatus": "draft",
-      "provenance": {
-        "provider": "Higgsfield",
-        "model": "kling4_0",
-        "jobId": "7f9c2f0c-e82c-4c00-8b07-82bc7221bc1b",
-        "generatedBy": "Codex 2026-11-12",
-        "resolution": "1080p source, 1280x720 scrub encode",
-        "keyframeIntervalSeconds": 0.5,
-        "videoSha256": "3643bfbfbfa0315d031b359546efa2593f2c5634720d3c445eb05c11a0c2e5ca",
-        "geography": "user_rejected_temporarily_published",
-        "publishedOnUserInstruction": "2026-11-12: wrong C building and wrong outfit stay in until replaced"
-      },
+      "poster": "/assets/journey/cuts/clouds-7488da06c352.webp",
+      "video": "/assets/journey/cuts/clouds-7488da06c352.mp4",
       "width": 1280,
       "height": 720,
+      "frameCount": 200,
       "frameRate": 24,
-      "frameCount": 193,
-      "duration": 8.041666666666666,
-      "disabledReason": "Replaced 2026-11-12 by the corrected C7 route (building 9, window 3) and the restyled man; kept for rollback."
+      "duration": 8.333333333333334,
+      "portraitFit": "contain",
+      "title": {
+        "no": "Over Bergen",
+        "en": "Above Bergen",
+        "zh": "卑尔根上空"
+      },
+      "scrollWeight": 1.1764705882352942,
+      "transitionIn": {
+        "treatment": "cut"
+      }
     },
     {
       "id": "c7-route",
       "enabled": true,
-      "video": "/assets/journey/ui-20261112/c7-route-real-c7-v2-1280-g12.mp4",
-      "poster": "/assets/journey/ui-20261112/c7-route-real-c7-v2-1280-g12.webp",
       "mode": "scrub",
-      "fit": "cover",
-      "title": {
-        "no": "Gjennom porten",
-        "en": "Through the gate",
-        "zh": "穿过大门"
-      },
-      "description": {
-        "no": "Dronekamera inn porten, over anlegget og frem til C7-bygget ved muren, slik det ser ut i virkeligheten. Utkast laget med KI.",
-        "en": "Drone camera in through the gate, over the grounds and up to the real C7 building by the wall. AI-generated draft.",
-        "zh": "无人机镜头穿过大门，掠过场区，抵达围墙旁真实的C7楼。AI草稿。"
-      },
-      "reviewStatus": "draft",
-      "provenance": {
-        "provider": "Higgsfield",
-        "model": "kling4_0",
-        "jobId": "b4c9c049-19f5-4e5d-b539-8dfb7d1fb9d0",
-        "generatedBy": "Claude 2026-11-12",
-        "resolution": "1080p source, 1280x720 scrub encode",
-        "keyframeIntervalSeconds": 0.5,
-        "videoSha256": "efcc58ecbc00b63cdace2d69ec9a34236b9e6d977e19148f0cfe5c94363ecd71",
-        "location": "C7 = building 9 identified by the user on the official aerial; window 3 from left, upper floor"
-      },
+      "poster": "/assets/journey/cuts/c7-route-a84adfa1167f.webp",
+      "video": "/assets/journey/cuts/c7-route-a84adfa1167f.mp4",
       "width": 1280,
       "height": 720,
+      "frameCount": 239,
       "frameRate": 24,
-      "frameCount": 241,
-      "duration": 10.041666666666666,
-      "transitionOut": {
-        "treatment": "cut"
+      "duration": 9.958333333333334,
+      "portraitFit": "contain",
+      "title": {
+        "no": "Bergen fengsel",
+        "en": "Bergen Prison",
+        "zh": "卑尔根监狱"
       },
-      "videoLow": "/assets/journey/low/c7-route-dd3c4afb6e12.mp4"
+      "scrollWeight": 1.4058823529411764,
+      "transitionIn": {
+        "treatment": "cut"
+      }
     },
     {
       "id": "c7-window",
       "enabled": true,
-      "video": "/assets/journey/finished/c7-gjennom-doeren-372d5714df88e4a1.mp4",
-      "poster": "/assets/journey/finished/c7-gjennom-doeren-372d5714df88e4a1.webp",
       "mode": "scrub",
-      "fit": "cover",
-      "title": {
-        "no": "Gjennom døren",
-        "en": "Through the door",
-        "zh": "穿过房门"
-      },
-      "description": {
-        "no": "En lukket dør åpner bildet mot mannen med gullgliset. Digitalt komponert scene med en fiktiv person.",
-        "en": "A closed door gives way to the man with the gold smile. A digitally composited scene with a fictional character.",
-        "zh": "紧闭的房门后，露出一位咧嘴而笑、满口金牙的男子。这是以虚构人物制作的数字合成镜头。"
-      },
-      "reviewStatus": "draft",
-      "provenance": {
-        "videoSha256": "372d5714df88e4a124a8f8807e129d35c8ad14c3bcd39df59ddb60e5b74b2c44",
-        "posterSha256": "09932ff1e51faecd82fbd7d28491070eecb0d6e2d354b564e91c90dc08f96078",
-        "localImportCostCredits": 0,
-        "previousEncodingSha256": "6dc6c21ac12cc4d4cd7520be63ff6568156b3214fbe49cd4934e53d01c20f1d0"
-      },
+      "poster": "/assets/journey/cuts/c7-window-566dc59bc271.webp",
+      "video": "/assets/journey/cuts/c7-window-566dc59bc271.mp4",
       "width": 1280,
       "height": 720,
+      "frameCount": 385,
       "frameRate": 24,
-      "frameCount": 229,
-      "duration": 9.541666666666666,
-      "portraitFocusX": 30,
-      "transitionOut": {
-        "treatment": "cut",
-        "span": 0.045,
-        "color": "#dfddd7",
-        "centerX": 0.52,
-        "centerY": 0.46
-      },
-      "videoLow": "/assets/journey/low/c7-window-c80578319c38.mp4"
-    },
-    {
-      "id": "man-luxe",
-      "enabled": false,
-      "video": "/assets/journey/ui-20261112/man-luxe-gold-v2-1280-g12.mp4",
-      "poster": "/assets/journey/ui-20261112/man-luxe-gold-v2-1280-g12.webp",
-      "mode": "scrub",
-      "fit": "cover",
+      "duration": 16.041666666666668,
+      "portraitFit": "contain",
       "title": {
-        "no": "Et smil på vei inn",
-        "en": "A smile on the way in",
-        "zh": "进门时的微笑"
+        "no": "Inn gjennom vinduet",
+        "en": "Through the window",
+        "zh": "穿窗而入"
       },
-      "description": {
-        "no": "En fiktiv mann i overdådige gullkjeder og fargerik luksusjakke gliser og blunker. Han er så pyntet at han tydelig ikke hører hjemme her. Utkast laget med KI.",
-        "en": "A fictional man in lavish gold chains and a colourful luxury jacket grins and winks. He is so decked out he clearly does not belong here. AI-generated draft.",
-        "zh": "一名虚构男子戴着浮夸金链、穿着彩色奢华夹克，咧嘴眨眼。他盛装打扮，显然格格不入。AI草稿。"
-      },
-      "reviewStatus": "draft",
-      "provenance": {
-        "provider": "Higgsfield",
-        "model": "kling4_0",
-        "jobId": "70a34b33-e011-4228-9c83-d3c240a442c7",
-        "generatedBy": "Claude 2026-11-12",
-        "resolution": "1080p source, 1280x720 scrub encode",
-        "keyframeIntervalSeconds": 0.5,
-        "videoSha256": "6984a1d8f49db489747ae133afbe431779e082221e5e5d348efa4fa634b90f11",
-        "keyframes": {
-          "outfitStill": "3dd40b1b-5705-4a57-9652-f3caf605e827"
-        },
-        "knownLimit": "one-eye wink not clearly visible; both eyes squint"
-      },
-      "width": 1280,
-      "height": 720,
-      "frameRate": 24,
-      "frameCount": 193,
-      "duration": 8.041666666666666,
-      "portraitFocusX": 36,
-      "transitionOut": {
-        "treatment": "cut",
-        "span": 0.045,
-        "color": "#d0cec8",
-        "centerX": 0.52,
-        "centerY": 0.46
+      "scrollWeight": 2.1,
+      "transitionIn": {
+        "treatment": "cut"
       }
     },
     {
       "id": "corridor-to-painter",
       "enabled": true,
-      "video": "/assets/journey/finished/corridor-to-painter-passage-a5a7480428085c4f.mp4",
-      "poster": "/assets/journey/ui-20261112/s07-corridor-closed-door-v2-1280-g12.webp",
       "mode": "scrub",
-      "fit": "cover",
-      "title": {
-        "no": "Gangen",
-        "en": "The corridor",
-        "zh": "走廊"
-      },
-      "description": {
-        "no": "Videre gjennom gangen til en lignende celle der en maler arbeider. Utkast laget med KI; rom og personer er fiktive rekonstruksjoner.",
-        "en": "On through the corridor to a similar cell where a painter is working. AI-generated draft; rooms and people are fictional reconstructions.",
-        "zh": "穿过走廊，来到一间相似的牢房，一位画家正在作画。 AI生成的草稿；房间和人物均为虚构重建。"
-      },
-      "reviewStatus": "draft",
-      "provenance": {
-        "provider": "Higgsfield",
-        "model": "kling4_0",
-        "jobId": "54b9a56c-c73e-4b3d-8512-0a2e12b75477",
-        "generatedBy": "Codex 2026-11-12",
-        "resolution": "1080p source, 1280x720 scrub encode",
-        "keyframeIntervalSeconds": 0.5,
-        "videoSha256": "a5a7480428085c4fa474b89c5a20a2652b7db78a4e4e2ffe1214783289ff0518",
-        "location": "C7 = building 9 identified by the user on the official aerial; window 3 from left, upper floor",
-        "passageSourceVideoSha256": "e79da74791c88c7a1a6221dda96bd810473873d299d85f0ade750384b8187c3c",
-        "passageJobId": "4abe1baf-6b57-4641-a507-aa38fb3319f8",
-        "passageModel": "Higgsfield Kling 3.0 Pro",
-        "passageCredits": 8.75,
-        "compatibility": {
-          "sourceSha256": "91a39873174ce62d1662ce3b96d63bed47a22e7c2ada60aed97fabf69a05e487",
-          "operation": "H264 SPS/avcC level6.2 to3.1; no picture re-encode",
-          "allDecodedRGB24FramesIdentical": true,
-          "frameCount": 174,
-          "frameRate": 24,
-          "keyframeIntervalFrames": 12
-        }
-      },
+      "poster": "/assets/journey/cuts/corridor-to-painter-33ce54cb38da.webp",
+      "video": "/assets/journey/cuts/corridor-to-painter-33ce54cb38da.mp4",
       "width": 1280,
       "height": 720,
-      "frameRate": 24,
       "frameCount": 174,
+      "frameRate": 24,
       "duration": 7.25,
-      "transitionOut": {
-        "treatment": "cut",
-        "span": 0.045,
-        "color": "#e8e4dc",
-        "centerX": 0.52,
-        "centerY": 0.46
+      "portraitFit": "contain",
+      "title": {
+        "no": "Den låste døren",
+        "en": "The locked door",
+        "zh": "紧锁的房门"
+      },
+      "scrollWeight": 1.0235294117647058,
+      "transitionIn": {
+        "treatment": "cut"
       }
     },
     {
       "id": "lar-painter-transfer",
       "enabled": true,
-      "video": "/assets/journey/finished/painter-workshop-30f5d3b560212d5a.mp4",
-      "poster": "/assets/journey/ui-20261112/s08-painter-flash-v2-1280-g12.webp",
       "mode": "scrub",
-      "fit": "cover",
-      "title": {
-        "no": "Maleren",
-        "en": "The painter",
-        "zh": "画家"
-      },
-      "description": {
-        "no": "Maleren legger fra seg penselen og fotograferer LAR-verket. Blitsen gjør bildet om til tegn som forlater cellen, og staffeliet står tomt igjen. Utkast laget med KI; rom og personer er fiktive rekonstruksjoner. Verket på staffeliet er gjengitt av videomodellen og er ikke en eksakt kopi av originalen.",
-        "en": "The painter puts down the brush and photographs the LAR work. The flash turns the image into characters that leave the cell, and the easel is left empty. AI-generated draft; rooms and people are fictional reconstructions. The work on the easel is rendered by the video model and is not an exact copy of the original.",
-        "zh": "画家放下画笔，为LAR作品拍照。闪光将画面化为字符离开牢房，画架上只剩空白。 AI生成的草稿；房间和人物均为虚构重建。 画架上的作品由视频模型生成，并非原作的精确复制。"
-      },
-      "reviewStatus": "draft",
-      "provenance": {
-        "provider": "Higgsfield",
-        "model": "kling4_0",
-        "jobId": "5a0e29ed-9211-44b6-ab48-f7f924dde8d8",
-        "generatedBy": "Codex 2026-11-12",
-        "resolution": "1080p source, 1280x720 scrub encode",
-        "keyframeIntervalSeconds": 0.5,
-        "videoSha256": "30f5d3b560212d5ad58cca325fe6a75c543b15bc855dd83569335114aa94b60c",
-        "publishedOnUserInstruction": "2026-11-12: publish all available Bergen prison sequence media",
-        "sourcePlateSha256": "247373f7edd409cd1f3ffacb9e4d1076e08e32c2348c1c12cd122fd5046f4935",
-        "bridge": {
-          "provider": "Higgsfield",
-          "model": "Kling 3.0 Pro",
-          "jobId": "849025d7-921b-4079-85fc-b0ab3df0755c",
-          "originalPlateFrames": 193,
-          "connectionFrames": 119,
-          "originalFramesVerifiedIdentical": true
-        }
-      },
+      "poster": "/assets/journey/cuts/lar-painter-transfer-a49f2e9aa2da.webp",
+      "video": "/assets/journey/cuts/lar-painter-transfer-a49f2e9aa2da.mp4",
       "width": 1280,
       "height": 720,
+      "frameCount": 230,
       "frameRate": 24,
-      "frameCount": 312,
-      "duration": 13.0,
-      "transitionOut": {
+      "duration": 9.583333333333334,
+      "portraitFit": "contain",
+      "title": {
+        "no": "Fangen som maler",
+        "en": "The prisoner painting",
+        "zh": "正在作画的囚犯"
+      },
+      "scrollWeight": 1.3529411764705883,
+      "transitionIn": {
         "treatment": "cut"
-      },
-      "scrollWeight": 1.617,
-      "videoLow": "/assets/journey/low/lar-painter-transfer-ab1c3b538392.mp4"
-    },
-    {
-      "id": "metal-workshop",
-      "enabled": true,
-      "video": "/assets/journey/finished/workshop-poet-be9b6dba14f7c359.mp4",
-      "poster": "/assets/journey/ui-20261112/s09-metal-workshop-1280-g12.webp",
-      "mode": "scrub",
-      "fit": "cover",
-      "title": {
-        "no": "Skrapmetall blir kunst",
-        "en": "Scrap metal becomes art",
-        "zh": "废金属化为艺术"
-      },
-      "description": {
-        "no": "En kvinne fullfører en skulptur i verkstedet, fotograferer den og sender den videre. Utkast laget med KI; rom og personer er fiktive rekonstruksjoner.",
-        "en": "A woman finishes a sculpture in the workshop, photographs it and sends it on. AI-generated draft; rooms and people are fictional reconstructions.",
-        "zh": "一位女性在工坊完成雕塑，拍照后将其传送出去。 AI生成的草稿；房间和人物均为虚构重建。"
-      },
-      "reviewStatus": "draft",
-      "provenance": {
-        "provider": "Higgsfield",
-        "model": "kling4_0",
-        "jobId": "554372e3-9348-4cb8-b2bd-479b3574cc1e",
-        "generatedBy": "Codex 2026-11-12",
-        "resolution": "1080p source, 1280x720 scrub encode",
-        "keyframeIntervalSeconds": 0.5,
-        "videoSha256": "be9b6dba14f7c359f5123202626f6f6d66e2ede6f60e606297387a15bbcea046",
-        "publishedOnUserInstruction": "2026-11-12: publish all available Bergen prison sequence media",
-        "sourcePlateSha256": "9691d26ab8561ca4da0959cfe2dfb7d5d8ceee0cd5787cec10cc61fb7e5ccaa3",
-        "bridge": {
-          "provider": "Higgsfield",
-          "model": "Kling 3.0 Pro",
-          "jobId": "f5ee520c-1f53-46f0-b61e-23ef5b4214f8",
-          "originalPlateFrames": 193,
-          "connectionFrames": 119,
-          "originalFramesVerifiedIdentical": true
-        }
-      },
-      "width": 1280,
-      "height": 720,
-      "frameRate": 24,
-      "frameCount": 312,
-      "duration": 13.0,
-      "transitionOut": {
-        "treatment": "cut"
-      },
-      "scrollWeight": 1.617,
-      "videoLow": "/assets/journey/low/metal-workshop-8b282a067d6a.mp4"
-    },
-    {
-      "id": "literature",
-      "enabled": true,
-      "video": "/assets/journey/finished/literature-a312d8c1fbe282b6.mp4",
-      "poster": "/assets/journey/ui-20261112/s11-literature-1280-g12.webp",
-      "mode": "scrub",
-      "fit": "cover",
-      "title": {
-        "no": "Ord som får reise",
-        "en": "Words that travel",
-        "zh": "远行的文字"
-      },
-      "description": {
-        "no": "En forfatter leser fra cellen. Ordene blir tegn som går gjennom telefonen og ut. Utkast laget med KI; rom og personer er fiktive rekonstruksjoner.",
-        "en": "A writer reads from the cell. The words become characters that travel through the phone and out. AI-generated draft; rooms and people are fictional reconstructions.",
-        "zh": "一位作者在牢房里朗读。文字化为字符，经由手机传向外界。 AI生成的草稿；房间和人物均为虚构重建。"
-      },
-      "reviewStatus": "draft",
-      "provenance": {
-        "provider": "Higgsfield",
-        "model": "kling4_0",
-        "jobId": "11b88f18-b974-4b72-a176-bbe1b0393473",
-        "generatedBy": "Codex 2026-11-12",
-        "resolution": "1080p source, 1280x720 scrub encode",
-        "keyframeIntervalSeconds": 0.5,
-        "videoSha256": "a312d8c1fbe282b64ef33197636a32414d769f6f55681d4ffc58a29890666159",
-        "publishedOnUserInstruction": "2026-11-12: publish all available Bergen prison sequence media",
-        "sourceVideoSha256": "dcfe89ed85e8ae21ffad16bd9fb59967f00817e9c29a23fe4f2a341657189bfc",
-        "finishing": "Source-matted color grade of the existing illuminated characters from phone to window. No new geometry or subject animation."
-      },
-      "width": 1280,
-      "height": 720,
-      "frameRate": 24,
-      "frameCount": 193,
-      "duration": 8.041666666666666,
-      "transitionOut": {
-        "treatment": "luminous-veil",
-        "span": 0.045,
-        "color": "#e6e1d8",
-        "centerX": 0.52,
-        "centerY": 0.46
-      },
-      "videoLow": "/assets/journey/low/literature-f9fbbf5ed8f5.mp4"
-    },
-    {
-      "id": "music-send",
-      "enabled": true,
-      "video": "/assets/journey/finished/music-send-keys-ece802c057c8ad9c.mp4",
-      "poster": "/assets/journey/finished/music-send-keys-ece802c057c8ad9c.webp",
-      "mode": "scrub",
-      "fit": "cover",
-      "title": {
-        "no": "Musikkrommet",
-        "en": "The music room",
-        "zh": "音乐室"
-      },
-      "description": {
-        "no": "Opptaket i musikkrommet sendes, og scenen løses opp i det felles nettverket. Utkast laget med KI; rom og personer er fiktive rekonstruksjoner.",
-        "en": "The recording in the music room is sent, and the scene dissolves into the shared network. AI-generated draft; rooms and people are fictional reconstructions.",
-        "zh": "音乐室里的录音被发送出去，场景随之融入共同的网络。 AI生成的草稿；房间和人物均为虚构重建。"
-      },
-      "reviewStatus": "draft",
-      "provenance": {
-        "sourceSha256": "521ce423fe482771d693175d3c0bf02a8a91bb9419b7df4cc7a19137ab98311a",
-        "videoSha256": "ece802c057c8ad9ca2ff252a36ad33bb72ad9fc6d67b3008af709b2c32b81ca6",
-        "posterSha256": "e376345e3703abcaaa59eea2c34526d7c77855ce9ce7d22fd65a3900ad1f3a17",
-        "localImportCostCredits": 0,
-        "upstreamGenerationCost": "not_inferred",
-        "importMethod": "Original AI-reconstructed music room shot preceded by a three-second keyboard and workstation reveal; original shot retained in full.",
-        "openingSourceSha256": "3ba4064d699d3b4f9f72e4ec0893b9cae7efd68fd6081560a5a03377b4bb40ea"
-      },
-      "width": 1280,
-      "height": 720,
-      "frameCount": 216,
-      "frameRate": 24.0,
-      "duration": 9.0,
-      "transitionOut": {
-        "treatment": "luminous-veil",
-        "span": 0.055,
-        "color": "#dbe9e4",
-        "centerX": 0.52,
-        "centerY": 0.46
-      },
-      "videoLow": "/assets/journey/low/music-send-cf201aa75706.mp4"
-    },
-    {
-      "id": "courtyard-graffiti",
-      "enabled": true,
-      "video": "/assets/journey/finished/courtyard-graffiti-passage-4fb4eb0bc31f3acb.mp4",
-      "poster": "/assets/journey/finished/courtyard-graffiti-7d97e2f232c5fb6d.webp",
-      "mode": "scrub",
-      "fit": "cover",
-      "title": {
-        "no": "Et uttrykk innenfor murene",
-        "en": "Expression within the walls",
-        "zh": "高墙内的表达"
-      },
-      "description": {
-        "no": "Graffiti i luftegården, med høye murer, himmel og overvåkningskamera. Utkast laget med KI; rom og personer er fiktive rekonstruksjoner.",
-        "en": "Graffiti in the exercise yard, with high walls, sky and a surveillance camera. AI-generated draft; rooms and people are fictional reconstructions.",
-        "zh": "放风庭院里的涂鸦，四周是高墙、天空和监控摄像头。 AI生成的草稿；房间和人物均为虚构重建。"
-      },
-      "reviewStatus": "draft",
-      "provenance": {
-        "sourceSha256": "7d97e2f232c5fb6d9874f9913a1021b5b3efdaa1e30b36829ab90eb7650ee4b9",
-        "posterSha256": "45e012effc048ae35b1b45cc34a7f63b5adaf001e2d77f4c8ef4d46b87a84b1f",
-        "keyframeIntervalFrames": 12,
-        "importMethod": "Original six-second courtyard footage followed by a source-matched Higgsfield passage; off-axis reframing through the outer edge of the generated pigment cloud.",
-        "passageSourceVideoSha256": "7d97e2f232c5fb6d9874f9913a1021b5b3efdaa1e30b36829ab90eb7650ee4b9",
-        "passageJobId": "c9adfc83-0bfd-4de6-8d9d-6503669cac7c",
-        "passageModel": "Higgsfield Kling 3.0 Pro",
-        "passageCredits": 8.75,
-        "videoSha256": "4fb4eb0bc31f3acbe9ebe271860a8716880575b0e7dc059951fb8d0a6e80a730",
-        "compatibility": {
-          "sourceSha256": "2e28f1f81379c4c4497dd75a0651754805ab62e57867df3a821997a927369675",
-          "operation": "H264 SPS/avcC level6.2 to3.1; no picture re-encode",
-          "allDecodedRGB24FramesIdentical": true,
-          "frameCount": 264,
-          "frameRate": 24,
-          "keyframeIntervalFrames": 12
-        }
-      },
-      "width": 1280,
-      "height": 720,
-      "frameCount": 264,
-      "frameRate": 24.0,
-      "duration": 11.0,
-      "transitionOut": {
-        "treatment": "cut",
-        "span": 0.06,
-        "color": "#f8f6eb",
-        "centerX": 0.52,
-        "centerY": 0.46
       }
-    },
-    {
-      "id": "prison-arrival",
-      "enabled": false,
-      "video": "/assets/journey/prison-arrival.mp4",
-      "poster": "/assets/journey/prison-arrival.webp",
-      "mode": "scrub",
-      "fit": "cover",
-      "title": {
-        "no": "Innenfor murene",
-        "en": "Inside the walls",
-        "zh": "高墙之内"
-      },
-      "description": {
-        "no": "En fiktiv reise fra verden utenfor til en fengselskorridor.",
-        "en": "A fictional journey from the world outside into a prison corridor.",
-        "zh": "从外界走入监狱走廊的虚构旅程。"
-      },
-      "reviewStatus": "draft",
-      "provenance": {
-        "provider": "Higgsfield",
-        "model": "seedance_2_5",
-        "jobId": "8abd0c17-e8b4-4d85-b375-992073795c03",
-        "durationSeconds": 12,
-        "resolution": "720p",
-        "geography": "fictional_unverified"
-      },
-      "width": 1280,
-      "height": 720,
-      "frameRate": 24,
-      "frameCount": 289,
-      "duration": 12.041666666666666,
-      "disabledReason": "Replaced 2026-11-12 by earth-gate, c7-arrival and man-wink on user instruction; kept for rollback."
-    },
-    {
-      "id": "painter",
-      "enabled": false,
-      "video": "/assets/journey/painter.mp4",
-      "poster": "/assets/journey/painter.webp",
-      "mode": "scrub",
-      "reviewStatus": "draft",
-      "description": {
-        "no": "En illustrativ cellescene. Ny C7-ankomst og LAR-originalen på staffeliet er ikke ferdigstilt.",
-        "en": "An illustrative cell scene. The new C7 arrival and original LAR artwork on the easel are not finished.",
-        "zh": "这是示意性的牢房场景。新的C7入场片段及画架上的LAR原作尚未完成。"
-      },
-      "width": 1280,
-      "height": 720,
-      "frameRate": 30,
-      "frameCount": 234,
-      "duration": 7.8,
-      "disabledReason": "Replaced 2026-11-12 by Codex S08–S12 media on user instruction; kept for rollback."
-    },
-    {
-      "id": "rapper",
-      "enabled": false,
-      "video": "/assets/journey/rapper.mp4",
-      "poster": "/assets/journey/rapper.webp",
-      "mode": "scrub",
-      "reviewStatus": "superseded"
-    },
-    {
-      "id": "metal",
-      "enabled": false,
-      "video": "/assets/journey/metal.mp4",
-      "poster": "/assets/journey/metal.webp",
-      "mode": "scrub",
-      "width": 1280,
-      "height": 720,
-      "frameRate": 30,
-      "frameCount": 150,
-      "duration": 5,
-      "disabledReason": "Replaced 2026-11-12 by Codex S08–S12 media on user instruction; kept for rollback."
-    },
-    {
-      "id": "ai",
-      "enabled": false,
-      "video": "/assets/journey/ai.mp4",
-      "poster": "/assets/journey/ai.webp",
-      "mode": "scrub",
-      "reviewStatus": "superseded"
-    },
-    {
-      "id": "streetart",
-      "enabled": false,
-      "video": "/assets/journey/prison-courtyard.mp4",
-      "poster": "/assets/journey/prison-courtyard.webp",
-      "mode": "scrub",
-      "title": {
-        "no": "Et uttrykk innenfor murene",
-        "en": "Expression within the walls",
-        "zh": "高墙内的表达"
-      },
-      "description": {
-        "no": "En fiktiv luftegård. Kunstmotivet legges inn i en senere kompositt.",
-        "en": "A fictional exercise yard. The artwork will be added in a later composite.",
-        "zh": "虚构的放风庭院。作品将在后续合成中加入。"
-      },
-      "reviewStatus": "draft",
-      "provenance": {
-        "provider": "Higgsfield",
-        "model": "seedance_2_5",
-        "jobId": "bdeb85ec-c535-4d50-a405-8bd0fd69987d",
-        "durationSeconds": 10,
-        "resolution": "720p"
-      },
-      "width": 1280,
-      "height": 720,
-      "frameRate": 24,
-      "frameCount": 241,
-      "duration": 10.041666666666666,
-      "disabledReason": "Replaced 2026-11-12 by Codex S08–S12 media on user instruction; kept for rollback."
-    },
-    {
-      "id": "poet",
-      "enabled": false,
-      "video": "/assets/journey/poet.mp4",
-      "poster": "/assets/journey/poet.webp",
-      "mode": "scrub",
-      "reviewStatus": "draft",
-      "description": {
-        "no": "En illustrativ leseprøve. Opptak og sending av diktet er ikke ferdigstilt.",
-        "en": "An illustrative reading draft. Recording and sending the poem remain unfinished.",
-        "zh": "朗读场景草稿。诗歌的录制与发送尚未完成。"
-      },
-      "width": 1280,
-      "height": 720,
-      "frameRate": 30,
-      "frameCount": 150,
-      "duration": 5,
-      "disabledReason": "Replaced 2026-11-12 by Codex S08–S12 media on user instruction; kept for rollback."
-    },
-    {
-      "id": "filmmaker",
-      "enabled": false,
-      "video": "/assets/journey/filmmaker.mp4",
-      "poster": "/assets/journey/filmmaker.webp",
-      "mode": "scrub",
-      "reviewStatus": "superseded"
-    },
-    {
-      "id": "music-room",
-      "enabled": false,
-      "video": "/assets/journey/prison-music.mp4",
-      "poster": "/assets/journey/prison-music.webp",
-      "mode": "scrub",
-      "reviewStatus": "draft",
-      "title": {
-        "no": "Musikkrommet",
-        "en": "The music room",
-        "zh": "音乐室"
-      },
-      "description": {
-        "no": "Et fiktivt musikkrom. Opptaks- og sendehandlingen bearbeides videre.",
-        "en": "A fictional music room. The recording and sending sequence is being refined.",
-        "zh": "虚构的音乐室。录制和发送的动作仍在完善中。"
-      },
-      "provenance": {
-        "provider": "Higgsfield",
-        "model": "seedance_2_5",
-        "jobId": "5934c943-ca83-4003-80e3-5571c2b3d70c",
-        "durationSeconds": 12,
-        "resolution": "720p"
-      },
-      "width": 1280,
-      "height": 720,
-      "frameRate": 24,
-      "frameCount": 289,
-      "duration": 12.041666666666666,
-      "disabledReason": "Replaced 2026-11-12 by Codex S08–S12 media on user instruction; kept for rollback."
-    },
-    {
-      "id": "collective-portal",
-      "enabled": false,
-      "video": "/assets/journey/collective-portal.mp4",
-      "poster": "/assets/journey/collective-portal.webp",
-      "mode": "scrub",
-      "reviewStatus": "draft",
-      "title": {
-        "no": "Mange uttrykk. Ett møte.",
-        "en": "Many expressions. One meeting.",
-        "zh": "多种表达，在此相遇。"
-      },
-      "description": {
-        "no": "En visuell overgang fra tanker og tråder til kunsten.",
-        "en": "A visual transition from thoughts and threads to the art.",
-        "zh": "从思想与丝线走向艺术的视觉过渡。"
-      },
-      "provenance": {
-        "provider": "Higgsfield",
-        "model": "seedance_2_5",
-        "jobId": "e1a359b1-68d3-442c-ad61-8a668324934c",
-        "durationSeconds": 8,
-        "resolution": "720p"
-      },
-      "width": 1280,
-      "height": 720,
-      "frameRate": 24,
-      "frameCount": 193,
-      "duration": 8.041666666666666
     },
     {
       "id": "gallery",
       "enabled": true,
-      "poster": "/assets/journey/finished/gallery-e4628a5769149a8a.webp",
-      "video": "/assets/journey/finished/gallery-studio-d7ce2e96c6500411.mp4",
       "mode": "scrub",
+      "poster": "/assets/journey/cuts/gallery-e59b79b01abe.webp",
+      "video": "/assets/journey/cuts/gallery-e59b79b01abe.mp4",
+      "width": 1280,
+      "height": 720,
+      "frameCount": 289,
+      "frameRate": 24,
+      "duration": 12.041666666666666,
+      "portraitFit": "contain",
+      "title": {
+        "no": "Galleriet",
+        "en": "The gallery",
+        "zh": "画廊"
+      },
+      "scrollWeight": 1.7,
+      "transitionIn": {
+        "treatment": "cut"
+      },
       "artworks": [
         {
           "id": "fri-presse",
@@ -1010,576 +209,354 @@
           "src": "/design-assets/approved-illustrations/lar-bak-murene-80643262351fb9d6e4de954d72707ed2fb72610c7d8a3e6296027439d3b07136.webp",
           "artistName": "Innsatt 260146"
         }
-      ],
-      "transitionOut": {
-        "treatment": "cut"
-      },
-      "width": 1920,
-      "height": 1080,
-      "frameCount": 528,
-      "frameRate": 24.0,
-      "duration": 22.0,
-      "provenance": {
-        "sourceSha256": "e4628a5769149a8aeed759cfe02216e41db5b5c4082179df87e3946653105e8c",
-        "videoSha256": "d7ce2e96c650041170290dd638d7d208154a4bafcc48c6e030acba7b5f6a27ae",
-        "posterSha256": "ffc54c0f78e40c41f56469f27d87bf4c3a6c36c80b0989941ec6d4eeae3e9f2b",
-        "localImportCostCredits": 0,
-        "upstreamGenerationCost": "not_inferred",
-        "importMethod": "Reviewed local video, full decode and measured frame timestamps; no transcoding",
-        "sourcePlateSha256": "e4628a5769149a8aeed759cfe02216e41db5b5c4082179df87e3946653105e8c",
-        "bridge": {
-          "provider": "Higgsfield",
-          "model": "Kling 3.0 Pro",
-          "jobId": "e6df5f32-443c-4e0a-9aa6-396a7ddf84ee",
-          "originalPlateFrames": 289,
-          "connectionFrames": 239,
-          "originalFramesVerifiedIdentical": true,
-          "monitorContent": "Tracked original gallery reference capture"
-        }
-      },
-      "scrollWeight": 4.385,
-      "videoLow": "/assets/journey/low/gallery-2e21b78ec0aa.mp4"
+      ]
     },
     {
       "id": "bergen",
       "enabled": true,
-      "video": "/assets/journey/finished/bergen-runway-3d886faf51376fb0.mp4",
-      "poster": "/assets/journey/ui-20261112/bergen-woman-v2-1280-g12.webp",
       "mode": "scrub",
-      "title": {
-        "no": "Motestudie i Bergen",
-        "en": "Bergen fashion study",
-        "zh": "卑尔根服装设计研究"
-      },
-      "description": {
-        "no": "Fiktiv kvinne på Bryggen i Bergen; vinkelen ender på ryggen med LAR-verket printet inn i T-skjorten og webadressen over. KI-scene; verket bevart.",
-        "en": "Fictional woman at Bryggen in Bergen; the angle ends on her back with the LAR artwork printed into the t-shirt and the web address above. AI scene; artwork preserved.",
-        "zh": "卑尔根Bryggen的虚构女子，镜头结束于背面，T恤印有LAR作品及网址。AI场景；作品保留。"
-      },
-      "reviewStatus": "draft",
-      "provenance": {
-        "videoSha256": "3d886faf51376fb0a7bd8bbe4ae02155557484298a9409234197c2b42e40718a",
-        "videoBytes": 4379972,
-        "source": "preserved_production_web_asset",
-        "upstreamGenerationVerified": false,
-        "productionProof": false,
-        "verification": "Active web asset verified by exact file hash and current production download. Upstream generation and exact-artwork tracking are not established for this asset.",
-        "sourcePlateSha256": "4c47796b6ce5162f4fcb303d306bac0d5d02c53ec3ba21a0c7356b5b85db23c8",
-        "bridge": {
-          "provider": "Higgsfield",
-          "model": "Kling 3.0 Pro",
-          "jobId": "f2b167bb-c8c6-43b2-a0bf-d4b11e3cef9a",
-          "originalPlateFrames": 193,
-          "connectionFrames": 167,
-          "originalFramesVerifiedIdentical": true,
-          "printSource": "Tracked photographic print from original Paris source plate"
-        }
-      },
+      "poster": "/assets/journey/cuts/bergen-2632f68d9d80.webp",
+      "video": "/assets/journey/cuts/bergen-2632f68d9d80.mp4",
       "width": 1280,
       "height": 720,
+      "frameCount": 389,
       "frameRate": 24,
-      "frameCount": 360,
-      "duration": 15.0,
-      "transitionOut": {
-        "treatment": "cut"
+      "duration": 16.208333333333332,
+      "portraitFit": "contain",
+      "title": {
+        "no": "Mote i Bergen",
+        "en": "Fashion in Bergen",
+        "zh": "卑尔根时装"
       },
-      "scrollWeight": 1.865,
-      "videoLow": "/assets/journey/low/bergen-9202145952aa.mp4"
+      "scrollWeight": 2.1,
+      "transitionIn": {
+        "treatment": "cut"
+      }
     },
     {
       "id": "paris",
       "enabled": true,
-      "video": "/assets/journey/finished/paris-los-angeles-07776c4d6bcc4ea3.mp4",
-      "poster": "/assets/journey/ui-20261112/paris-one-man-v2-1280-g12.webp",
       "mode": "scrub",
-      "title": {
-        "no": "Paris · prøve",
-        "en": "Paris · preview",
-        "zh": "巴黎 · 预览"
-      },
-      "description": {
-        "no": "Fiktiv mann i Paris, sett bakfra, med kunstverket Gjenbruk printet inn i den hvite T-skjorten og webadressen over. KI-scene; verket bevart.",
-        "en": "Fictional man in Paris from behind, the artwork Gjenbruk printed into his white t-shirt with the web address above. AI scene; artwork preserved.",
-        "zh": "巴黎虚构男子背影，白色T恤上印有作品《Gjenbruk》及网址。AI场景；作品保留。"
-      },
-      "reviewStatus": "draft",
+      "poster": "/assets/journey/cuts/paris-5304f0a6e3a4.webp",
+      "video": "/assets/journey/cuts/paris-5304f0a6e3a4.mp4",
       "width": 1280,
       "height": 720,
       "frameCount": 288,
-      "duration": 12.0,
-      "frameTimingNote": "Measured V7 presentation timestamps; this video is variable cadence and is not treated as constant 24 fps.",
       "frameRate": 24,
-      "transitionOut": {
-        "treatment": "cut"
-      },
-      "scrollWeight": 1.492,
-      "provenance": {
-        "videoSha256": "07776c4d6bcc4ea3528bb99e71158abd4b659b6e5af4e700e67d60cbf84a7a99",
-        "sourcePlateSha256": "3cc4a8b5aa3787d3062235c53a69a4c9ad35f185eb656767e8b6b11ed613fdb1",
-        "bridge": {
-          "provider": "Higgsfield",
-          "model": "Kling 3.0 Pro",
-          "jobId": "94f96ca3-f3aa-460d-b06d-87ea12226f46",
-          "originalPlateFrames": 193,
-          "connectionFrames": 95,
-          "originalFramesVerifiedIdentical": true
-        }
-      },
-      "videoLow": "/assets/journey/low/paris-b067c6adca38.mp4"
-    },
-    {
-      "id": "new-york",
-      "enabled": false,
-      "video": "/assets/journey/new-york.mp4",
-      "poster": "/assets/journey/new-york.webp",
-      "mode": "scrub",
-      "title": {
-        "no": "New York · prøve",
-        "en": "New York · preview",
-        "zh": "纽约 · 预览"
-      },
-      "description": {
-        "no": "Midlertidig KI-illustrasjon. Kunsttrykkene bearbeides videre.",
-        "en": "Temporary AI illustration. The artwork prints are being refined.",
-        "zh": "临时 AI 插图。衣服上的艺术图案仍在完善中。"
-      },
-      "reviewStatus": "superseded"
-    },
-    {
-      "id": "la-arrival",
-      "enabled": true,
-      "mode": "scrub",
-      "scrollWeight": 1.8,
-      "title": {
-        "no": "Et nytt utsyn",
-        "en": "A new outlook",
-        "zh": "新的视野"
-      },
-      "description": {
-        "no": "KI-skapt arkitektur- og livsstilsstudie med Los Angeles som bakgrunn.",
-        "en": "AI-generated architecture and lifestyle study against Los Angeles.",
-        "zh": "以洛杉矶为背景的人工智能建筑与生活方式研究。"
-      },
-      "reviewStatus": "illustrative",
-      "width": 1280,
-      "height": 720,
-      "frameCount": 289,
-      "frameRate": 24.0,
-      "duration": 12.041666666666666,
-      "video": "/assets/journey/finished/la-arrival-2372949f1f11f872.mp4",
-      "poster": "/assets/journey/finished/la-arrival-2372949f1f11f872.webp",
-      "provenance": {
-        "sourceSha256": "2372949f1f11f872fe718d3fb064080a1198c73ff21ad17d1740aab37d9e5a51",
-        "videoSha256": "2372949f1f11f872fe718d3fb064080a1198c73ff21ad17d1740aab37d9e5a51",
-        "posterSha256": "d72304cedc4aca6527ffde67af3a8e1025478fb1c202b1c628e9d112cf4f9baa",
-        "localImportCostCredits": 0,
-        "upstreamGenerationCost": "not_inferred",
-        "importMethod": "Reviewed local video, full decode and measured frame timestamps; no transcoding"
-      },
-      "transitionOut": {
-        "treatment": "cut",
-        "span": 0.08,
-        "color": "#fff6e2",
-        "centerX": 0.52,
-        "centerY": 0.46
-      },
-      "videoLow": "/assets/journey/low/la-arrival-557f7aed1c7e.mp4"
-    },
-    {
-      "id": "interior",
-      "enabled": true,
-      "video": "/assets/journey/finished/interior-gatekunst-4f09c5fb725d0ea0.mp4",
-      "poster": "/assets/journey/finished/interior-5383d5d8959c4ab3.webp",
-      "mode": "scrub",
-      "artworks": [
-        {
-          "id": "lar-bak-murene",
-          "no": "LAR bak murene",
-          "en": "LAR behind the walls",
-          "src": "/design-assets/approved-illustrations/lar-bak-murene-80643262351fb9d6e4de954d72707ed2fb72610c7d8a3e6296027439d3b07136.webp",
-          "artistName": "Innsatt 260146"
-        }
-      ],
-      "title": {
-        "no": "Fra interiør til gatekunst",
-        "en": "From the interior to the street",
-        "zh": "从室内走向街头"
-      },
-      "description": {
-        "no": "Fra det fiktive interiøret med «LAR bak murene» til gatekunstnerne som avdekker «Rødhette».",
-        "en": "From the fictional interior displaying “LAR behind the walls” to the street artists revealing “Little Red Riding Hood”.",
-        "zh": "从展示《高墙后的药物辅助康复》的虚构室内场景，转到街头艺术家揭开《小红帽》的画面。"
-      },
-      "reviewStatus": "draft",
-      "provenance": {
-        "videoSha256": "4f09c5fb725d0ea04edd2ca446857676e017619d8ca0ce23eb32654b9d73d931",
-        "posterSha256": "464ce48b4f4c393429d450ee3904e83617a69646ba8bbc93c63ef6462c32ab7a",
-        "sourceSha256": "30389feac957e89c355cac59fe013356ef2b2bb7d37f05b1cc33c47366c3025f",
-        "sourceArtSha256": "c53b213e3768de3dbe85be9ce27b077177428d468ec2446d9516a91502ca9955",
-        "retainedFrames": [
-          [
-            0,
-            98
-          ],
-          [
-            264,
-            624
-          ]
-        ],
-        "frameRate": 24,
-        "localImportCostCredits": 0,
-        "previousEncodingSha256": "155e62fb4c169cb34262ccd9d32606a39b9ff9e8cc811d6dd0ac2a8cb9e10b6a"
-      },
-      "transitionOut": {
-        "treatment": "cut"
-      },
-      "width": 1920,
-      "height": 1080,
-      "frameCount": 460,
-      "frameRate": 24.0,
-      "duration": 19.166666666666668,
+      "duration": 12.0,
       "portraitFit": "contain",
-      "scrollWeight": 2.8
-    },
-    {
-      "id": "stencil",
-      "enabled": false,
-      "video": "/assets/journey/stencil.mp4",
-      "poster": "/assets/journey/stencil.webp",
-      "mode": "scrub",
-      "artworks": [
-        {
-          "id": "redhood",
-          "no": "Rødhette i gangen",
-          "en": "Little Red Riding Hood in the corridor",
-          "src": "/design-assets/merch/redhood.jpeg",
-          "artistName": "Innsatt 260146",
-          "details": {
-            "no": "/butikk/?art=redhood",
-            "en": "/en/shop/?art=redhood"
-          }
-        }
-      ],
-      "reviewStatus": "draft",
-      "width": 1280,
-      "height": 720,
-      "frameRate": 30,
-      "frameCount": 518,
-      "duration": 17.266666666666666
-    },
-    {
-      "id": "gallery-return",
-      "enabled": false,
-      "poster": "/assets/journey/gallery.webp",
-      "video": "/assets/journey/gallery.mp4",
-      "mode": "scrub",
-      "artworks": [
-        {
-          "id": "fri-presse",
-          "no": "Fri presse",
-          "en": "Free press",
-          "src": "/design-assets/approved-illustrations/fri-presse-c2082aa9b1401973757fc9f9520dada4c4e36ac98651a99a03fe2059e0c37a58.webp",
-          "artistName": "Innsatt 260146"
-        },
-        {
-          "id": "gjenbruk",
-          "no": "Gjenbruk",
-          "en": "Reuse",
-          "src": "/design-assets/approved-illustrations/gjenbruk-16872400f1db5e2c943824b4540506faf285e00bbc1e056b30cc09573a1b36e9.png",
-          "artistName": "Innsatt 260146"
-        },
-        {
-          "id": "book-page-256",
-          "no": "Samme rett til å bli hørt",
-          "en": "The same right to be heard",
-          "src": "/design-assets/approved-illustrations/book-page-256-833c62843bc2418bd1283e402d6bfd8b390899e46fd43a3eeb1a1495f423730c.webp",
-          "artistName": "Innsatt 260146"
-        },
-        {
-          "id": "book-page-22",
-          "no": "Pappa … pappa",
-          "en": "Dad … dad",
-          "src": "/design-assets/approved-illustrations/book-page-22-9a9eaf8c27821b9709d200f3bd9e1050ace73944bb9b7ce00a58ba5d69e61829.webp",
-          "artistName": "Innsatt 260146"
-        },
-        {
-          "id": "book-page-34",
-          "no": "Årsaken blir borte",
-          "en": "The cause disappears",
-          "src": "/design-assets/approved-illustrations/book-page-34-b8e7de61b34475404b4fe2ba72352c8e500428dfafee03f201ec377daf36ab9f.webp",
-          "artistName": "Innsatt 260146"
-        },
-        {
-          "id": "lar-bak-murene",
-          "no": "LAR bak murene",
-          "en": "LAR behind the walls",
-          "src": "/design-assets/approved-illustrations/lar-bak-murene-80643262351fb9d6e4de954d72707ed2fb72610c7d8a3e6296027439d3b07136.webp",
-          "artistName": "Innsatt 260146"
-        }
-      ],
-      "width": 1280,
-      "height": 720,
-      "frameRate": 30,
-      "frameCount": 300,
-      "duration": 10,
-      "sceneRole": "gallery",
       "title": {
-        "no": "Tilbake i galleriet",
-        "en": "Back in the gallery",
-        "zh": "回到画廊"
+        "no": "Paris",
+        "en": "Paris",
+        "zh": "巴黎"
       },
-      "description": {
-        "no": "Reisen ender der den samlet seg: i galleriet, som også kan åpnes med VR-briller.",
-        "en": "The journey ends where it gathered: in the gallery, which can also be opened with VR headsets.",
-        "zh": "旅程在汇聚之处结束：画廊，也可以用VR头显进入。"
+      "scrollWeight": 1.6941176470588235,
+      "transitionIn": {
+        "treatment": "cut"
       }
     },
     {
-      "video": "/assets/journey/finished/interior-5383d5d8959c4ab3.mp4",
-      "poster": "/assets/journey/finished/interior-5383d5d8959c4ab3.webp",
-      "width": 1920,
-      "height": 1080,
-      "frameCount": 193,
-      "frameRate": 24.0,
-      "duration": 8.041666666666666,
-      "portraitFit": "contain",
-      "id": "final-point",
-      "sceneRole": "finale",
+      "id": "penthouse",
       "enabled": true,
       "mode": "scrub",
-      "holdLastFrame": true,
-      "scrollWeight": 1.1,
-      "finale": true,
+      "poster": "/assets/journey/cuts/penthouse-e77151ee1523.webp",
+      "video": "/assets/journey/cuts/penthouse-e77151ee1523.mp4",
+      "width": 1280,
+      "height": 720,
+      "frameCount": 388,
+      "frameRate": 24,
+      "duration": 16.166666666666668,
+      "portraitFit": "contain",
+      "title": {
+        "no": "LAR bak murene",
+        "en": "LAR behind the walls",
+        "zh": "高墙里的药物辅助康复"
+      },
+      "scrollWeight": 2.1,
       "transitionIn": {
         "treatment": "cut"
       },
+      "artworks": [
+        {
+          "id": "lar-bak-murene",
+          "no": "LAR bak murene",
+          "en": "LAR behind the walls",
+          "src": "/design-assets/approved-illustrations/lar-bak-murene-80643262351fb9d6e4de954d72707ed2fb72610c7d8a3e6296027439d3b07136.webp",
+          "artistName": "Innsatt 260146"
+        }
+      ]
+    },
+    {
+      "id": "pool-flight",
+      "enabled": true,
+      "mode": "scrub",
+      "poster": "/assets/journey/cuts/pool-flight-bb0c8819e041.webp",
+      "video": "/assets/journey/cuts/pool-flight-bb0c8819e041.mp4",
+      "width": 1280,
+      "height": 720,
+      "frameCount": 289,
+      "frameRate": 24,
+      "duration": 12.041666666666666,
+      "portraitFit": "contain",
       "title": {
-        "no": "En ny begynnelse",
-        "en": "A new beginning",
-        "zh": "新的开始"
+        "no": "Ut over bassenget",
+        "en": "Over the pool",
+        "zh": "飞越泳池"
       },
-      "description": {
-        "no": "",
-        "en": "",
-        "zh": ""
+      "scrollWeight": 1.7,
+      "transitionIn": {
+        "treatment": "cut"
+      }
+    },
+    {
+      "id": "hollywood",
+      "enabled": true,
+      "mode": "scrub",
+      "poster": "/assets/journey/cuts/hollywood-a4c96472f33c.webp",
+      "video": "/assets/journey/cuts/hollywood-a4c96472f33c.mp4",
+      "width": 1280,
+      "height": 720,
+      "frameCount": 144,
+      "frameRate": 24,
+      "duration": 6.0,
+      "portraitFit": "contain",
+      "title": {
+        "no": "Forbi Hollywood",
+        "en": "Past Hollywood",
+        "zh": "飞过好莱坞"
       },
+      "scrollWeight": 0.8470588235294118,
+      "transitionIn": {
+        "treatment": "cut"
+      }
+    },
+    {
+      "id": "studio-party",
+      "enabled": true,
+      "mode": "scrub",
+      "poster": "/assets/journey/cuts/studio-party-2d74ebe859ff.webp",
+      "video": "/assets/journey/cuts/studio-party-2d74ebe859ff.mp4",
+      "width": 1280,
+      "height": 720,
+      "frameCount": 192,
+      "frameRate": 24,
+      "duration": 8.0,
+      "portraitFit": "contain",
+      "title": {
+        "no": "R.I.C.O. i studioet",
+        "en": "R.I.C.O. at the studio",
+        "zh": "录音室里的 R.I.C.O."
+      },
+      "scrollWeight": 1.1294117647058823,
+      "transitionIn": {
+        "treatment": "cut"
+      }
+    },
+    {
+      "id": "red-carpet",
+      "enabled": true,
+      "mode": "scrub",
+      "poster": "/assets/journey/cuts/red-carpet-38298325bb7d.webp",
+      "video": "/assets/journey/cuts/red-carpet-38298325bb7d.mp4",
+      "width": 1280,
+      "height": 720,
+      "frameCount": 53,
+      "frameRate": 24,
+      "duration": 2.2083333333333335,
+      "portraitFit": "contain",
+      "title": {
+        "no": "Ut på den røde løperen",
+        "en": "Onto the red carpet",
+        "zh": "走上红毯"
+      },
+      "scrollWeight": 0.6,
+      "transitionIn": {
+        "treatment": "cut"
+      }
+    },
+    {
+      "id": "limousine",
+      "enabled": true,
+      "mode": "scrub",
+      "poster": "/assets/journey/cuts/limousine-33525b5f3a6f.webp",
+      "video": "/assets/journey/cuts/limousine-33525b5f3a6f.mp4",
+      "width": 1280,
+      "height": 720,
+      "frameCount": 108,
+      "frameRate": 24,
+      "duration": 4.5,
+      "portraitFit": "contain",
+      "title": {
+        "no": "Limousinen",
+        "en": "The limousine",
+        "zh": "豪华轿车"
+      },
+      "scrollWeight": 0.6352941176470588,
+      "transitionIn": {
+        "treatment": "cut"
+      },
+      "finale": true,
+      "sceneRole": "finale",
+      "holdLastFrame": true,
       "sourceFrameImage": {
-        "src": "/assets/journey/finished/interior-final-frame192-ead93f747fcac555.png",
-        "frameIndex": 192,
-        "pts": 8.0,
-        "sha256": "ead93f747fcac555d799621cb19eb06bf2f1091f912cda3274e816efb323dd2f",
-        "sourceVideoSha256": "5383d5d8959c4ab321f8a4ee403938b6b6a8cf35c43752c44d62bbf3344dee42",
-        "decodedRGB24Sha256": "f868daecbe54085614ca0d0c1cb8ceca4510ee748faa0ea295671278b7791df0",
-        "method": "Exact decoded source frame already held by this scene; no new image content"
+        "src": "/assets/journey/cuts/limousine-final.png",
+        "frameIndex": 107,
+        "pts": 4.458333333333333,
+        "sha256": "27f948e15588ca96a23a3ffdfe3d7736a3989b968b9a36e0b3d98a5383913b56",
+        "sourceVideoSha256": "33525b5f3a6f0adfcfe70dbfafe0cb60f7656bcdddaf51846d691cfebbeb24c9"
       }
     }
   ],
-  "requestedMediaReplacements": {
-    "status": "temporary_drafts_published_on_user_instruction",
-    "sequence": [
-      "earth-clouds",
-      "bergen-prison-gate",
-      "c7-closed-door",
-      "fictional-confident-adult-introduction",
-      "lar-painter-cell"
-    ],
-    "note": {
-      "no": "Ny port-/C7-/rollefigursekvens og LAR på staffeliet krever nye kontrollerte medier. Eksisterende fiktive klipp dokumenterer ikke disse stedene eller handlingene.",
-      "en": "The new gate/C7/fictional-character sequence and LAR on the easel require reviewed new media. Existing fictional clips do not verify these locations or actions.",
-      "zh": "新的大门、C7、虚构人物片段及画架上的LAR作品仍需经过核验的新素材。现有虚构片段并不能证实这些地点或动作。"
-    },
-    "higherDetailGalaxy": "native_higher_detail_asset_pending",
-    "firstPainterArtwork": {
-      "id": "lar-bak-murene",
-      "status": "original_selected_not_composited_on_easel"
-    },
-    "userDecision20261112": "Wrong C building (S05) and wrong outfit (S06A) are included until corrected replacements exist."
-  },
-  "releaseScope": {
-    "state": "neural_update_with_temporary_arrival_drafts",
-    "opening": "The revised opening moves from a point in the galaxy through a creative room and clouds.",
-    "locationReconstruction": "In this private working cut, the exterior approach cuts to a closed door and the fictional man. The corridor and artist sequence follows.",
-    "transitions": "Native-scroll presentation is reversible. The opening and retained chapters use editorial cuts.",
-    "creators": "S08 painter, S09 metal, S10 graffiti, S11 literature and S12 music/send published as AI drafts on user instruction (12 Nov 2026). V7 creator clips are disabled but kept.",
-    "audio": "The opt-in film uses The Beach, original opening sound design and R.I.C.O. The reversible scroll edition remains muted."
-  },
+  "releaseScope": "Filmreisen og skrollreisen",
   "filmEdition": {
-    "video": "/assets/journey/filmreisen-269f309b.mp4",
-    "sha256": "269f309b7b6897d5425d5ec3e6d8e4a57d0eb7fd34538fb0630259049c35b074",
-    "archivedVideo": "/assets/journey/filmreisen-470d29b1bce285c4.mp4",
-    "frames": 5615,
+    "video": "/assets/journey/filmreisen-281082b28800544a.mp4",
+    "sha256": "281082b28800544a29c32517439668b0b284db407f49e11684ed508de5c34e73",
+    "frames": 3560,
     "frameRate": 24,
-    "pictureDuration": 233.95833333333334,
-    "duration": 233.962,
+    "pictureDuration": 148.33333333333334,
+    "duration": 148.33333333333334,
     "chapters": [
       {
-        "scene": "big-bang",
+        "scene": "gate-hero",
         "startFrame": 0,
-        "endFrameExclusive": 1556
+        "endFrameExclusive": 192
+      },
+      {
+        "scene": "clouds",
+        "startFrame": 192,
+        "endFrameExclusive": 392
       },
       {
         "scene": "c7-route",
-        "startFrame": 1556,
-        "endFrameExclusive": 1797
+        "startFrame": 392,
+        "endFrameExclusive": 631
       },
       {
         "scene": "c7-window",
-        "startFrame": 1797,
-        "endFrameExclusive": 2026
+        "startFrame": 631,
+        "endFrameExclusive": 1016
       },
       {
         "scene": "corridor-to-painter",
-        "startFrame": 2026,
-        "endFrameExclusive": 2200
+        "startFrame": 1016,
+        "endFrameExclusive": 1190
       },
       {
         "scene": "lar-painter-transfer",
-        "startFrame": 2200,
-        "endFrameExclusive": 2512
-      },
-      {
-        "scene": "metal-workshop",
-        "startFrame": 2512,
-        "endFrameExclusive": 2824
-      },
-      {
-        "scene": "literature",
-        "startFrame": 2824,
-        "endFrameExclusive": 3017
-      },
-      {
-        "scene": "music-send",
-        "startFrame": 3017,
-        "endFrameExclusive": 3233
-      },
-      {
-        "scene": "courtyard-graffiti",
-        "startFrame": 3233,
-        "endFrameExclusive": 3497
+        "startFrame": 1190,
+        "endFrameExclusive": 1420
       },
       {
         "scene": "gallery",
-        "startFrame": 3497,
-        "endFrameExclusive": 4025
+        "startFrame": 1420,
+        "endFrameExclusive": 1709
       },
       {
         "scene": "bergen",
-        "startFrame": 4025,
-        "endFrameExclusive": 4385
+        "startFrame": 1709,
+        "endFrameExclusive": 2098
       },
       {
         "scene": "paris",
-        "startFrame": 4385,
-        "endFrameExclusive": 4673
+        "startFrame": 2098,
+        "endFrameExclusive": 2386
       },
       {
-        "scene": "la-arrival",
-        "startFrame": 4673,
-        "endFrameExclusive": 4962
+        "scene": "penthouse",
+        "startFrame": 2386,
+        "endFrameExclusive": 2774
       },
       {
-        "scene": "interior",
-        "startFrame": 4962,
-        "endFrameExclusive": 5422
+        "scene": "pool-flight",
+        "startFrame": 2774,
+        "endFrameExclusive": 3063
       },
       {
-        "scene": "final-point",
-        "startFrame": 5422,
-        "endFrameExclusive": 5615
+        "scene": "hollywood",
+        "startFrame": 3063,
+        "endFrameExclusive": 3207
+      },
+      {
+        "scene": "studio-party",
+        "startFrame": 3207,
+        "endFrameExclusive": 3399
+      },
+      {
+        "scene": "red-carpet",
+        "startFrame": 3399,
+        "endFrameExclusive": 3452
+      },
+      {
+        "scene": "limousine",
+        "startFrame": 3452,
+        "endFrameExclusive": 3560
       }
     ]
   },
   "filmEditions": {
     "film": {
-      "id": "27f6da27ae9388d9",
-      "src": "/assets/journey/filmreisen-27f6da27ae9388d9.mp4",
-      "duration": 226.04166666666666,
+      "id": "film-281082b28800544a",
+      "src": "/assets/journey/filmreisen-281082b28800544a.mp4",
+      "duration": 148.333333,
       "status": "workprint",
       "chapters": [
         {
           "start": 0.0,
-          "end": 64.833,
-          "title": {
-            "no": "Fra universet gjennom skyene",
-            "en": "From the universe through the clouds",
-            "zh": "从宇宙穿越云层"
-          }
-        },
-        {
-          "start": 64.833,
-          "end": 74.792,
+          "end": 8.0,
           "title": {
             "no": "Gjennom porten",
-            "en": "Through the gate",
+            "en": "Breaking through the gate",
             "zh": "穿过大门"
           }
         },
         {
-          "start": 74.792,
-          "end": 90.833,
+          "start": 8.0,
+          "end": 16.333333,
           "title": {
-            "no": "Gjennom vinduet",
+            "no": "Over Bergen",
+            "en": "Above Bergen",
+            "zh": "卑尔根上空"
+          }
+        },
+        {
+          "start": 16.333333,
+          "end": 26.291667,
+          "title": {
+            "no": "Bergen fengsel",
+            "en": "Bergen Prison",
+            "zh": "卑尔根监狱"
+          }
+        },
+        {
+          "start": 26.291667,
+          "end": 42.333333,
+          "title": {
+            "no": "Inn gjennom vinduet",
             "en": "Through the window",
-            "zh": "穿过窗户"
+            "zh": "穿窗而入"
           }
         },
         {
-          "start": 90.833,
-          "end": 98.083,
+          "start": 42.333333,
+          "end": 49.583333,
           "title": {
-            "no": "Gangen",
-            "en": "The corridor",
-            "zh": "走廊"
+            "no": "Den låste døren",
+            "en": "The locked door",
+            "zh": "紧锁的房门"
           }
         },
         {
-          "start": 98.083,
-          "end": 111.083,
+          "start": 49.583333,
+          "end": 59.166667,
           "title": {
-            "no": "Maleren",
-            "en": "The painter",
-            "zh": "画家"
+            "no": "Fangen som maler",
+            "en": "The prisoner painting",
+            "zh": "正在作画的囚犯"
           }
         },
         {
-          "start": 111.083,
-          "end": 124.083,
-          "title": {
-            "no": "Skrapmetall blir kunst",
-            "en": "Scrap metal becomes art",
-            "zh": "废金属化为艺术"
-          }
-        },
-        {
-          "start": 124.083,
-          "end": 132.125,
-          "title": {
-            "no": "Ord som får reise",
-            "en": "Words that travel",
-            "zh": "远行的文字"
-          }
-        },
-        {
-          "start": 132.125,
-          "end": 141.125,
-          "title": {
-            "no": "Musikkrommet",
-            "en": "The music room",
-            "zh": "音乐室"
-          }
-        },
-        {
-          "start": 141.125,
-          "end": 152.125,
-          "title": {
-            "no": "Et uttrykk innenfor murene",
-            "en": "Expression within the walls",
-            "zh": "高墙内的表达"
-          }
-        },
-        {
-          "start": 152.125,
-          "end": 165.458,
+          "start": 59.166667,
+          "end": 71.208333,
           "title": {
             "no": "Galleriet",
             "en": "The gallery",
@@ -1587,65 +564,92 @@
           }
         },
         {
-          "start": 165.458,
-          "end": 181.667,
+          "start": 71.208333,
+          "end": 87.416667,
           "title": {
-            "no": "Motestudie i Bergen",
-            "en": "Bergen fashion study",
-            "zh": "卑尔根服装设计研究"
+            "no": "Mote i Bergen",
+            "en": "Fashion in Bergen",
+            "zh": "卑尔根时装"
           }
         },
         {
-          "start": 181.667,
-          "end": 193.667,
+          "start": 87.416667,
+          "end": 99.416667,
           "title": {
-            "no": "Paris · prøve",
-            "en": "Paris · preview",
-            "zh": "巴黎 · 预览"
+            "no": "Paris",
+            "en": "Paris",
+            "zh": "巴黎"
           }
         },
         {
-          "start": 193.667,
-          "end": 209.833,
+          "start": 99.416667,
+          "end": 115.583333,
           "title": {
-            "no": "Penthouse og veggkunsten",
-            "en": "The penthouse and the artwork",
-            "zh": "顶层公寓和墙上的艺术品"
+            "no": "LAR bak murene",
+            "en": "LAR behind the walls",
+            "zh": "高墙里的药物辅助康复"
           }
         },
         {
-          "start": 209.833,
-          "end": 214.083,
+          "start": 115.583333,
+          "end": 127.625,
           "title": {
-            "no": "Studio og rød løper",
-            "en": "The studio and red carpet",
-            "zh": "录音室与红毯"
+            "no": "Ut over bassenget",
+            "en": "Over the pool",
+            "zh": "飞越泳池"
           }
         },
         {
-          "start": 214.083,
-          "end": 226.042,
+          "start": 127.625,
+          "end": 133.625,
           "title": {
-            "no": "En ny begynnelse",
-            "en": "A new beginning",
-            "zh": "新的开始"
+            "no": "Forbi Hollywood",
+            "en": "Past Hollywood",
+            "zh": "飞过好莱坞"
+          }
+        },
+        {
+          "start": 133.625,
+          "end": 141.625,
+          "title": {
+            "no": "R.I.C.O. i studioet",
+            "en": "R.I.C.O. at the studio",
+            "zh": "录音室里的 R.I.C.O."
+          }
+        },
+        {
+          "start": 141.625,
+          "end": 143.833333,
+          "title": {
+            "no": "Ut på den røde løperen",
+            "en": "Onto the red carpet",
+            "zh": "走上红毯"
+          }
+        },
+        {
+          "start": 143.833333,
+          "end": 148.333333,
+          "title": {
+            "no": "Limousinen",
+            "en": "The limousine",
+            "zh": "豪华轿车"
           }
         }
       ],
       "captions": {
-        "no": "/assets/journey/filmreisen-27f6da27ae9388d9.nb.vtt",
-        "en": "/assets/journey/filmreisen-27f6da27ae9388d9.en.vtt",
-        "zh": "/assets/journey/filmreisen-27f6da27ae9388d9.zh-Hans.vtt"
+        "no": "/assets/journey/filmreisen-281082b28800544a.nb.vtt",
+        "en": "/assets/journey/filmreisen-281082b28800544a.en.vtt",
+        "zh": "/assets/journey/filmreisen-281082b28800544a.zh-Hans.vtt"
       }
     },
     "scroll": {
-      "id": "reversible-20261202",
+      "id": "scroll-281082b28800544a",
       "timelineSource": "scenes",
-      "usesFilmChapters": false,
+      "usesFilmChapters": true,
       "title": {
-        "no": "Skrollreisen · tidligere utgave",
-        "en": "Scroll journey · earlier edit",
-        "zh": "滚动影片之旅 · 早期版本"
+        "no": "Skrollreisen",
+        "en": "Scroll journey",
+        "zh": "滚动影片之旅"
       }
     }
   }

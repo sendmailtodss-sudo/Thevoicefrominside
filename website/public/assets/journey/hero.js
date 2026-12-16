@@ -106,7 +106,7 @@
   const readVision=el('a','sj-hero-read');readVision.href='#home-vision';
   const enterFilm=el('button','sj-gateway-film');enterFilm.type='button';enterFilm.disabled=true;
   const playFilm=el('a','sj-gateway-play');
-  playFilm.href='/assets/journey/filmreisen-27f6da27ae9388d9.mp4';
+  playFilm.href='/assets/journey/filmreisen-281082b28800544a.mp4';
   playFilm.setAttribute('aria-haspopup','dialog');
   const filmChoices=el('div','sj-film-actions');
   filmChoices.setAttribute('role','group');
@@ -114,9 +114,9 @@
   filmChoices.append(enterFilm,playFilm);
   const choices=[['scroll',enterFilm],['automatic',playFilm],['still',stillFilm]];
   const choiceLabels={
-    no:{choose:'Filmopplevelse',scroll:'Skrollreisen · tidligere utgave',automatic:'Spill av hele filmen',still:'Rolig visning'},
-    en:{choose:'Film experience',scroll:'Scroll journey · earlier edit',automatic:'Play the whole film',still:'Still images'},
-    zh:{choose:'观影方式',scroll:'滚动影片之旅 · 早期版本',automatic:'播放完整影片',still:'静态观看'}
+    no:{choose:'Filmopplevelse',scroll:'Skrollreisen',automatic:'Spill av hele filmen',still:'Rolig visning'},
+    en:{choose:'Film experience',scroll:'Scroll journey',automatic:'Play the whole film',still:'Still images'},
+    zh:{choose:'观影方式',scroll:'滚动影片之旅',automatic:'播放完整影片',still:'静态观看'}
   };
   const choiceKey='sfi:film-experience';
   let preference;

@@ -456,8 +456,8 @@
     "sha256": "3e6b9948a7c01a7275491f05706a625ed99fb26ed1740ee614276ce60c512d2c"
   },
   "assets/home-experience/sketch-shell.css": {
-    "bytes": 6536,
-    "sha256": "19bc1244d69a812a66c2adf0b02f5a53d13a571d7c82912571582b2373ea5f68"
+    "bytes": 7113,
+    "sha256": "f734f6eece9906fcefa70db374e02c8bbdfc4057665fa54347333be8a16788a0"
   },
   "assets/home-experience/sketch-vinyl.mjs": {
     "bytes": 2847,
@@ -695,6 +695,130 @@
     "bytes": 27578,
     "sha256": "dfd73efa0f08105f884468abe0df73503c3f28deee1d720edaffd678963549a8"
   },
+  "assets/journey/cuts/bergen-2632f68d9d80.mp4": {
+    "bytes": 12862960,
+    "sha256": "2632f68d9d80683da0d11aae77a8c2744c1eddf628540ea80b048ca5cdc63a06"
+  },
+  "assets/journey/cuts/bergen-2632f68d9d80.webp": {
+    "bytes": 84404,
+    "sha256": "0ade5c6f2c617ba0402e36b12ab8be81a71fc033f04e5de9f5a9595ce99436e2"
+  },
+  "assets/journey/cuts/c7-route-a84adfa1167f.mp4": {
+    "bytes": 5866835,
+    "sha256": "a84adfa1167fce80975916e6878105445dc85490b59ff5bd11a4d16cb17e7787"
+  },
+  "assets/journey/cuts/c7-route-a84adfa1167f.webp": {
+    "bytes": 53114,
+    "sha256": "117e5d14877bc8af0bb5c648a36c10823d25e8cbef9e51c1ce36c387b344b678"
+  },
+  "assets/journey/cuts/c7-window-566dc59bc271.mp4": {
+    "bytes": 8925377,
+    "sha256": "566dc59bc27154af4701a5144b685622607526ebaa5939c604349286ef1f7985"
+  },
+  "assets/journey/cuts/c7-window-566dc59bc271.webp": {
+    "bytes": 63052,
+    "sha256": "5b3546412402a51ecceca7363c5199ff904f259a570ed542715c2e1225d1dafd"
+  },
+  "assets/journey/cuts/clouds-7488da06c352.mp4": {
+    "bytes": 4414722,
+    "sha256": "7488da06c352bc9387a1349ff17385021943be5f21286feb5435b5e089407b85"
+  },
+  "assets/journey/cuts/clouds-7488da06c352.webp": {
+    "bytes": 14124,
+    "sha256": "bf791a0f57280715774daa0ec6e2dc84c0d6fb2e0e83c7b637e33688e316291b"
+  },
+  "assets/journey/cuts/corridor-to-painter-33ce54cb38da.mp4": {
+    "bytes": 3518623,
+    "sha256": "33ce54cb38dac1091f23457b9bbc5a9fb8ede000f1fe746378def566b01486d7"
+  },
+  "assets/journey/cuts/corridor-to-painter-33ce54cb38da.webp": {
+    "bytes": 31486,
+    "sha256": "3708432f96ad7c34c3ed17de7e428efe45bef6de2f6241567020931092d844bc"
+  },
+  "assets/journey/cuts/gallery-e59b79b01abe.mp4": {
+    "bytes": 7829185,
+    "sha256": "e59b79b01abe9986cd889b6cdc06c8c63acd79e184e3cb3897ee0212800c3c35"
+  },
+  "assets/journey/cuts/gallery-e59b79b01abe.webp": {
+    "bytes": 44014,
+    "sha256": "463514877b60e34da7430e9247267c19f8da1f0d240ebe971e7233cf5f7e62c0"
+  },
+  "assets/journey/cuts/gate-hero-0464eb2fe0a5.mp4": {
+    "bytes": 3642511,
+    "sha256": "0464eb2fe0a564759ad5c7d5804dfa8810b31131692b4025e10dc15accf612fa"
+  },
+  "assets/journey/cuts/gate-hero-0464eb2fe0a5.webp": {
+    "bytes": 45516,
+    "sha256": "6d5f9059317c0c834eb829414a25493de069fce499915b7d7778bbfa7ad4c78e"
+  },
+  "assets/journey/cuts/hollywood-a4c96472f33c.mp4": {
+    "bytes": 2525368,
+    "sha256": "a4c96472f33cfa1bacb453a988c25564d4cc27b52ff0070f200a0926226924d8"
+  },
+  "assets/journey/cuts/hollywood-a4c96472f33c.webp": {
+    "bytes": 19200,
+    "sha256": "0aad3aa365165b43d53b99abc9b601350b02ac823e0f90abcdb3c2d057ed06d2"
+  },
+  "assets/journey/cuts/lar-painter-transfer-a49f2e9aa2da.mp4": {
+    "bytes": 3568294,
+    "sha256": "a49f2e9aa2da5dc6d4f792b3a1a9b7e428594109913ec519c084e0935e3a8d11"
+  },
+  "assets/journey/cuts/lar-painter-transfer-a49f2e9aa2da.webp": {
+    "bytes": 47558,
+    "sha256": "9949a6a9d3bd6e63b72cf60581c31e851885511afdda79477aa66aa33e178914"
+  },
+  "assets/journey/cuts/limousine-33525b5f3a6f.mp4": {
+    "bytes": 1864992,
+    "sha256": "33525b5f3a6f0adfcfe70dbfafe0cb60f7656bcdddaf51846d691cfebbeb24c9"
+  },
+  "assets/journey/cuts/limousine-33525b5f3a6f.webp": {
+    "bytes": 25802,
+    "sha256": "17ead1769a414fbdcf3d398ca6b99a35b37902ca780fb5ca0c4252d69a6fe369"
+  },
+  "assets/journey/cuts/limousine-final.png": {
+    "bytes": 2780,
+    "sha256": "27f948e15588ca96a23a3ffdfe3d7736a3989b968b9a36e0b3d98a5383913b56"
+  },
+  "assets/journey/cuts/paris-5304f0a6e3a4.mp4": {
+    "bytes": 6695420,
+    "sha256": "5304f0a6e3a4ca7adab5ae5c40235646e93da5df10744db066b3a1adba57c809"
+  },
+  "assets/journey/cuts/paris-5304f0a6e3a4.webp": {
+    "bytes": 54440,
+    "sha256": "24fdc4ce160c059faeb57e5f363d986e09e1c984d62166c159f2e88202b3c007"
+  },
+  "assets/journey/cuts/penthouse-e77151ee1523.mp4": {
+    "bytes": 13689035,
+    "sha256": "e77151ee15234ee5b84123aa7335b9588b83750b51d3a1aaf607b5247197f7b8"
+  },
+  "assets/journey/cuts/penthouse-e77151ee1523.webp": {
+    "bytes": 9596,
+    "sha256": "320d9fdbd23e1820b28a86bc4c4fc5e2b9d211c03cee56063e3ccfa79825a232"
+  },
+  "assets/journey/cuts/pool-flight-bb0c8819e041.mp4": {
+    "bytes": 11601101,
+    "sha256": "bb0c8819e04156aba46710b54dbd432463770942eef40c3b3683a17a8e81979a"
+  },
+  "assets/journey/cuts/pool-flight-bb0c8819e041.webp": {
+    "bytes": 88498,
+    "sha256": "19a324cfb7af28af430281ac38f1d1a3d9c6f61762278d500cef40d31f69ec47"
+  },
+  "assets/journey/cuts/red-carpet-38298325bb7d.mp4": {
+    "bytes": 944571,
+    "sha256": "38298325bb7dfc283df861de668cc6390e56fe9157231276d430af91ab248e5f"
+  },
+  "assets/journey/cuts/red-carpet-38298325bb7d.webp": {
+    "bytes": 15340,
+    "sha256": "ce02edaf269d41274c9ffbab2a1fb91cabfa66ec59b720b2fe0995c0210a274e"
+  },
+  "assets/journey/cuts/studio-party-2d74ebe859ff.mp4": {
+    "bytes": 4571340,
+    "sha256": "2d74ebe859ff49daee7b56ae12dcf93bd095f5d4795d6446d0870c815fd98a0a"
+  },
+  "assets/journey/cuts/studio-party-2d74ebe859ff.webp": {
+    "bytes": 11752,
+    "sha256": "90fe142495f82ff9668016e446437a70c5bd8b884f996b7460b1c1055824e99c"
+  },
   "assets/journey/diamant-med-gullstjerne.webp": {
     "bytes": 137904,
     "sha256": "1ad83b2cbed604033ea3d0b0952bbdaa4d3307781d92e158f687772acfb30f4c"
@@ -712,12 +836,12 @@
     "sha256": "9212b45bdf4ee4f46d8995b52ee742134cfa814d2e5470b9a840b83bbc8d4502"
   },
   "assets/journey/film-player.css": {
-    "bytes": 5445,
-    "sha256": "8fb5303529d3070736d7499fd708444efd80feb7d9e56be90d399acd64675365"
+    "bytes": 5991,
+    "sha256": "34db9e3be5cd6d5c70924c8bce873f756d95899b69275b6a2900eb2488736c64"
   },
   "assets/journey/film-player.js": {
-    "bytes": 18142,
-    "sha256": "c7e8528d6fd7a365a1184af395688abd9840d04bc71c077826495f16dbef1eff"
+    "bytes": 19122,
+    "sha256": "d0aa9bf96b4e21099ed25ed1ba998cd899b9ba50d2f00cb41869964d28ed537e"
   },
   "assets/journey/filmmaker.mp4": {
     "bytes": 466130,
@@ -746,6 +870,22 @@
   "assets/journey/filmreisen-27f6da27ae9388d9.zh-Hans.vtt": {
     "bytes": 453,
     "sha256": "8761c7948a37dc76c5a8061da44dda7810831664856f03936e1b1436b934c55c"
+  },
+  "assets/journey/filmreisen-281082b28800544a.en.vtt": {
+    "bytes": 1251,
+    "sha256": "4e9b1c451b3f9c767788783d0c97c4269cba0b4c45a0d081eeb73d93402f2825"
+  },
+  "assets/journey/filmreisen-281082b28800544a.mp4": {
+    "bytes": 97414292,
+    "sha256": "281082b28800544a29c32517439668b0b284db407f49e11684ed508de5c34e73"
+  },
+  "assets/journey/filmreisen-281082b28800544a.nb.vtt": {
+    "bytes": 1234,
+    "sha256": "6054424dc04d4624939d928a6feb864c41bc896daa2542a0d95e7408a4de160f"
+  },
+  "assets/journey/filmreisen-281082b28800544a.zh-Hans.vtt": {
+    "bytes": 1195,
+    "sha256": "6e21c6cfc0e7ad518276ad259bd3148623f5ce05cc4fbc771de60bd2b759cdaa"
   },
   "assets/journey/filmreisen-470d29b1bce285c4.mp4": {
     "bytes": 84421979,
@@ -964,8 +1104,8 @@
     "sha256": "d9819f72db6cfb5b2368bc84a2a86e012bfd43f3728a57d65102170721fcc9f6"
   },
   "assets/journey/hero.js": {
-    "bytes": 26982,
-    "sha256": "70a71ca91a4bc1b7bd3206906438f3fc6743c5072269246f19c916ff6a037c34"
+    "bytes": 26930,
+    "sha256": "55fbe5f0f45dfc01eef28a7f3f916d9f47bbf15ad539616561b47a671a667f69"
   },
   "assets/journey/hero/granite-1280.webp": {
     "bytes": 175278,
@@ -1004,8 +1144,8 @@
     "sha256": "66d7981ba90861605cd89dbe59d66201f9ba5ce1e1abb5bcecde413a64d0e839"
   },
   "assets/journey/journey.js": {
-    "bytes": 75810,
-    "sha256": "489b0b5cf2895f63d2c72ca05dfb800ca724b9458596c93bdf7eaef6b09b9d44"
+    "bytes": 76089,
+    "sha256": "01ecbca4434a5378f3cd1f5a344902ad2cb8de3768ed3702f7e5eef3c467f53a"
   },
   "assets/journey/la-interior-study-gjenbruk-df689cc1545ebcc0-poster.webp": {
     "bytes": 100342,
@@ -1064,8 +1204,8 @@
     "sha256": "b067c6adca381c4eab3d5536a2805b15309c175641b40da38f61123a2e5036fc"
   },
   "assets/journey/manifest.json": {
-    "bytes": 63812,
-    "sha256": "5a61f2e652d06ec9bcee8a6f6ede1dead2c65ed5970d725e16a636765a571750"
+    "bytes": 17883,
+    "sha256": "d2b6edb1f5b4509444d90cc81efeb625033ac0e76d0cc917f08c99cda8e04ff0"
   },
   "assets/journey/metal.mp4": {
     "bytes": 598257,
@@ -1082,6 +1222,10 @@
   "assets/journey/new-york.webp": {
     "bytes": 28876,
     "sha256": "adb3e51c453884cdb9f285ea2f162392527e3c6c1883226958d70d5d72fb6b04"
+  },
+  "assets/journey/opening-add064f1f111.mp4": {
+    "bytes": 1320722,
+    "sha256": "add064f1f1116512fee86a914c3e5128364ad80d62347876dde48b3f949776e4"
   },
   "assets/journey/origin.svg": {
     "bytes": 192,
@@ -1102,6 +1246,10 @@
   "assets/journey/paris.webp": {
     "bytes": 30972,
     "sha256": "2f269ba03e3cf84e60661e437bd2421cc1a12662847fb2733bf9d016bd8e4e4b"
+  },
+  "assets/journey/penthouse-61c3ad20a235.mp4": {
+    "bytes": 1467248,
+    "sha256": "61c3ad20a235ff16e882752e996695486daae86fbbce4284e0b95d2d7035dfd1"
   },
   "assets/journey/penthouse-lydskisse.mp4": {
     "bytes": 9628577,
@@ -3124,8 +3272,8 @@
     "sha256": "f2a51309ce6cc7943221ac154f84e172d7dab2ad45eb90b9a721645142d9afbd"
   },
   "en/index.html": {
-    "bytes": 14824,
-    "sha256": "044bc0790dfb01439528f540670b7bbac0ee276875e466b0fcd782e578215e12"
+    "bytes": 14891,
+    "sha256": "cc9adc7b8111eb4d64bfc105864e3673d9a103652f216b299e17410737b77283"
   },
   "en/inmaite/index.html": {
     "bytes": 41401,
@@ -3412,8 +3560,8 @@
     "sha256": "eb5c85b64002d005c4d57befd3f56f39039eb9e60884deb111250a705baa734c"
   },
   "index.html": {
-    "bytes": 14720,
-    "sha256": "fe5ad469a3fc5ba3e739916501c6bba33b5e6d26c429c093faa82085625cd8ae"
+    "bytes": 14789,
+    "sha256": "03cb97c41fbc7bc2ee5695c879c9eeef77d86aa568ebbf4ee635dcc1d3303075"
   },
   "inmaite/index.html": {
     "bytes": 40483,
@@ -3460,32 +3608,36 @@
     "sha256": "49677e34a6803bf45781ad4140be2372b9f98011a79b75be159787c93ae2c3f5"
   },
   "inngang/_next/static/chunks/3ob5mpnw0uuv_.js": {
-    "bytes": 23116,
-    "sha256": "b3bb4f7010e8e58f4059b97cfffe7c14d84ec4c8b8b1f1e93dbd6b64ad2bd9b2"
+    "bytes": 23156,
+    "sha256": "318718a74c3c11727d484e185bbc24ad6265228f855406f8c9092080678f1aab"
+  },
+  "inngang/_next/static/chunks/film-318718a74c3c117.js": {
+    "bytes": 23156,
+    "sha256": "318718a74c3c11727d484e185bbc24ad6265228f855406f8c9092080678f1aab"
   },
   "inngang/_next/static/chunks/film-47b4ddda13387b.js": {
-    "bytes": 23124,
-    "sha256": "47b4ddda13387bc8decacf001be5752c16ae8cb0967e1b9cf9b6d78589be16a9"
+    "bytes": 23156,
+    "sha256": "318718a74c3c11727d484e185bbc24ad6265228f855406f8c9092080678f1aab"
   },
   "inngang/_next/static/chunks/film-5884722b6e0665.js": {
-    "bytes": 23127,
-    "sha256": "5884722b6e0665cf7842c8e5cc0e33774a03da0e7dff47bf12c2a38faecaac21"
+    "bytes": 23156,
+    "sha256": "318718a74c3c11727d484e185bbc24ad6265228f855406f8c9092080678f1aab"
   },
   "inngang/_next/static/chunks/turbopack-10er6d3mh3609.js": {
     "bytes": 10556,
     "sha256": "2c9711428bdf4e5adae90da7daa9320cc4c9d26c9b2e42f80f7efea3141e8348"
   },
   "inngang/en/index.html": {
-    "bytes": 20506,
-    "sha256": "894ed495deb8ef2433bc6a47048f41a3a0c7b578daeb918ad87b08d7c3dd4586"
+    "bytes": 20480,
+    "sha256": "d70a80e84faae33fcfcd1419657c3ce55c19bf6455fa27111f9910df6e1a5fbf"
   },
   "inngang/home-link.css": {
     "bytes": 617,
     "sha256": "b0725c91213e1c55fbe9ba1125ce29e3485f2e3ec848c94358107d09137dbd90"
   },
   "inngang/index.html": {
-    "bytes": 19754,
-    "sha256": "3761efda615d68f50485b79acaed5d00d808e356a2b245c367171e2b6b4fc65b"
+    "bytes": 19728,
+    "sha256": "fe77872f211270955794b2a9949729a91ee2f57bfc23b8310999402a8be00bf1"
   },
   "inngang/media/gallery-room.webp": {
     "bytes": 170766,
