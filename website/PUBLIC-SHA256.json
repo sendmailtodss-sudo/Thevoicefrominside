@@ -407,6 +407,22 @@
     "bytes": 5174,
     "sha256": "ecb95e54fe2ca9ab0fc0430102dc2104faed633b4fb5eb9e6c88145c163fbbfc"
   },
+  "assets/home-experience/kimberlite-sepp.jpg": {
+    "bytes": 87799,
+    "sha256": "3081435d56f7add2172a160370afb80b8c86df37ddd3447057d2a18864477db6"
+  },
+  "assets/home-experience/portal-gem.mjs": {
+    "bytes": 4032,
+    "sha256": "ec5b9c31727a94a3bd5f18ad1b3be0d9c2f7e2e51f4598910f0ec2cfd0fbcc11"
+  },
+  "assets/home-experience/portal.css": {
+    "bytes": 5146,
+    "sha256": "d8de1b091959a2de426dc5c5aab6dda96e9f19b665ae1105f61f398b8135358f"
+  },
+  "assets/home-experience/portal.mjs": {
+    "bytes": 6812,
+    "sha256": "35b37ec3965397a9e25bb3b93f3fb6527de101cc769c5e18c96119409afb419e"
+  },
   "assets/home-reader-path.css": {
     "bytes": 1068,
     "sha256": "d2e44b5e8bd96d5ba80238230281e16142330b189828e7710d7f8d8422c41458"
@@ -2908,8 +2924,8 @@
     "sha256": "4566c4612ed368d40d7f74b21b8ba67a7700f71c24db5d4f4270233f5d223afe"
   },
   "en/index.html": {
-    "bytes": 9627,
-    "sha256": "cf66cef7ee4171f9cc70e64dfdada039be4a9cc968b913600417cae608279fc8"
+    "bytes": 11612,
+    "sha256": "01730573f5efea1447df694dd3ad32724113b740ea0304554a5bf7759318f938"
   },
   "en/inmaite/index.html": {
     "bytes": 41776,
@@ -3196,8 +3212,8 @@
     "sha256": "1408ecf8524601e046c24264957877344e6452b636d085551a67647666ebda31"
   },
   "index.html": {
-    "bytes": 9611,
-    "sha256": "49c176a9ffb93e53121b30aeffa5a9ba75366be33ff8eeaa623919859b69c6d0"
+    "bytes": 11552,
+    "sha256": "2e32869de73a3cff46d0d6ce7a425c60272c1f3ec0883e35c28b45331ae22043"
   },
   "inmaite/index.html": {
     "bytes": 40786,

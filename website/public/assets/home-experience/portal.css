@@ -1,0 +1,45 @@
+/* The material is an unmodified photograph of Finnish kimberlite by Siim
+   Sepp, CC BY-SA 3.0. The attribution and licence appear in the footer. */
+.portal-wall {
+ --rock: url("kimberlite-sepp.jpg");
+ position: relative; isolation: isolate; z-index: 7;
+ display: grid; grid-template-columns: minmax(0, 1fr) clamp(4.25rem, 7vw, 7.5rem) minmax(0, 1fr);
+ align-items: stretch; min-height: 5.6rem;
+ border-block: 1px solid #4a4235; background: #212725;
+}
+.portal-wing-nav { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); align-items:stretch; }
+.portal-wing-nav a,.portal-wing-nav button {
+ display:grid; align-content:center; min-height:46px; padding:.45rem .35rem;
+ text-align:center; line-height:1.18; font:500 clamp(.74rem,1.1vw,1.02rem)/1.2 var(--sans);
+ overflow-wrap:anywhere; border:0; border-inline-end:1px solid #af97574a; text-decoration:none;
+ background:transparent; color:inherit;
+}
+.portal-wing-nav a:hover,.portal-wing-nav a:focus-visible{background:#c5a86d32;text-decoration:underline;text-underline-offset:.27em}
+.portal-wing-nav button:disabled{opacity:.77;cursor:default}
+.gate-nav{color:#f3e9d2;background:linear-gradient(98deg,#0e161bea,#202621eb 68%,#151b1df5),var(--rock) 50% 53%/200%}
+.gallery-nav{color:#3f3023;background:linear-gradient(95deg,#d9c9a9ed,#f4ead9f4 58%,#ece3d1f4),var(--rock) 50% 45%/180%}
+.diamond-seat{position:relative;display:grid;place-items:center;min-height:100%;background:linear-gradient(95deg,#101617bb,transparent 48%,#dec49c38 70%,#31291ce8),var(--rock) 48% 48%/480%;box-shadow:inset 4px 0 8px #0009,inset -2px 0 1px #f1d69d75}
+.diamond-seat:after{content:"";inset:0;position:absolute;pointer-events:none;background:repeating-conic-gradient(from 33deg at 49% 50%,transparent 0 60deg,#130d07 61deg,transparent 63deg 72deg);opacity:var(--crack,0);mix-blend-mode:multiply;z-index:0;filter:drop-shadow(1px 1px 0 #cfcec7)}
+#portal-diamond{position:relative;z-index:1;display:grid;place-items:center;touch-action:none;user-select:none;cursor:grab;border:0;background:transparent;color:white;width:100%;height:100%;min-height:56px;padding:5px}
+#portal-diamond:active{cursor:grabbing}
+#portal-diamond canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.diamond-shape{width:84%;max-width:79px;aspect-ratio:1.15;pointer-events:none;clip-path:polygon(0 30%,22% 4%,73% 3%,100% 27%,57% 97%,46% 100%);background:conic-gradient(from 20deg at 47% 32%,#fbf6e4,#71868b 24deg,#f7faff 25deg,#b9cddd 61deg,#4a565b 62deg,#fff1d8 90deg,#b1c7c9 115deg,#45515c 117deg,#e4f1f2 148deg,#94aebe 181deg,#384247 204deg,#fffaf2 233deg,#727875 253deg,#f4f8ff 280deg,#b3c8cf 308deg,#fff 332deg);transform:rotate(var(--gem-turn,-4deg));filter:brightness(var(--gem-light,1));}
+.portal-wall[data-diamond-state=free] .diamond-shape,.portal-wall[data-diamond-state=open] .diamond-shape{animation:gem-free 2.4s ease-in-out infinite alternate}
+@keyframes gem-free{to{transform:translateY(-3px) rotateY(29deg) rotate(-6deg);filter:brightness(1.2)}}
+#portal-choices{position:absolute;z-index:4;left:50%;top:100%;transform:translateX(-50%);display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2px;width:max-content;max-width:calc(100vw - 1rem);padding:.32rem;border:1px solid #c3ad78;background:#222824;color:#faf1d9;box-shadow:0 12px 28px #1016126e}
+#portal-choices a,#portal-choices button,.portal-skip{border:0;background:transparent;color:inherit;text-decoration:none;min-height:44px;display:inline-grid;place-items:center;padding:.42rem .72rem;font-size:.87rem}
+#portal-choices a:hover,#portal-choices button:hover{background:#c5a86d32}
+.portal-enhanced:not(.portal-legacy-film) :is(.film-section,.header-film){display:none}
+.portal-sr,.portal-skip:not(:focus-visible){position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.portal-skip:focus-visible{position:absolute;top:100%;left:50%;transform:translateX(-50%);width:max-content;background:#fff7e3;color:#242720;z-index:6}
+.rock-credit{font:400 .72rem/1.5 var(--sans);color:#555747}
+@media(min-width:761px){.rooms:before{content:"";position:absolute;z-index:3;inset:0 auto 0 50%;width:clamp(.5rem,.82vw,.95rem);transform:translateX(-50%);pointer-events:none;background:linear-gradient(90deg,#121a1cc4,transparent 48%,#ccba9255 76%,#74684988),url("kimberlite-sepp.jpg") center 45%/auto 350%;box-shadow:-2px 0 4px #13191882,1px 0 3px #6b5e4650}}
+@media(max-width:900px){.portal-wing-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.portal-wing-nav>:nth-child(-n+2){border-bottom:1px solid #af97573d}}
+@media(max-width:460px){.portal-wall{grid-template-columns:minmax(0,1fr) 3.25rem minmax(0,1fr)}.portal-wing-nav a,.portal-wing-nav button{font-size:.7rem;padding:.35rem .13rem}.rock-credit{font-size:.68rem}}
+@media(prefers-reduced-motion:reduce){.diamond-shape{animation:none!important}.diamond-seat:after{transition:none}}
+
+@media (max-width: 360px) {
+  .gate-nav { grid-template-columns: minmax(0,.78fr) minmax(0,1.22fr); }
+  .prison-tools a { padding-inline: .24rem; }
+  .prison-tools a:after { display: none; }
+}
