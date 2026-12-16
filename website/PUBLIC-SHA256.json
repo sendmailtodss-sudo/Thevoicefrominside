@@ -200,8 +200,8 @@
     "sha256": "f987a07fbef192329d9dc8d1c897ea6447042af8bda75371071b5acde2d15ccd"
   },
   "assets/home-experience/audio.mjs": {
-    "bytes": 25135,
-    "sha256": "c0e20108d517eee041680a4f1d68c37bf37a02efbccaf4e07920910eff047648"
+    "bytes": 25324,
+    "sha256": "da810624ee9a56ba5c6e1e6daf614666193da9b249286487a7abb8c1cb390fda"
   },
   "assets/home-experience/debussy/drums-00.m4a": {
     "bytes": 221068,
@@ -459,6 +459,10 @@
     "bytes": 7113,
     "sha256": "f734f6eece9906fcefa70db374e02c8bbdfc4057665fa54347333be8a16788a0"
   },
+  "assets/home-experience/sketch-speaker.css": {
+    "bytes": 471,
+    "sha256": "1e293142e5b49ae118bed52385b7955a57c2bf6d7400d8e533a9ba6d3b847303"
+  },
   "assets/home-experience/sketch-vinyl.mjs": {
     "bytes": 2847,
     "sha256": "e618812b10fe844b23000a6517a956fcf6dbc96a06e8b946be860f67551512ca"
@@ -478,6 +482,10 @@
   "assets/home-experience/spine-kimberlite.webp": {
     "bytes": 48708,
     "sha256": "f6ad1ded82dce6b2553edbe5da56353c34335eb16861dce035539b1ae6c217ba"
+  },
+  "assets/home-experience/studio-monitor.webp": {
+    "bytes": 100394,
+    "sha256": "1fd0f0d3a7d0114aca29f10ea2a696c4e3b550f882255ac37f99b63aab558d7d"
   },
   "assets/home-reader-path.css": {
     "bytes": 1068,
@@ -3272,8 +3280,8 @@
     "sha256": "f2a51309ce6cc7943221ac154f84e172d7dab2ad45eb90b9a721645142d9afbd"
   },
   "en/index.html": {
-    "bytes": 14891,
-    "sha256": "cc9adc7b8111eb4d64bfc105864e3673d9a103652f216b299e17410737b77283"
+    "bytes": 14979,
+    "sha256": "0a53487ddc00eb5ef919e21f853b87e0b13d6551a98fec5781f4e16256869586"
   },
   "en/inmaite/index.html": {
     "bytes": 41401,
@@ -3560,8 +3568,8 @@
     "sha256": "eb5c85b64002d005c4d57befd3f56f39039eb9e60884deb111250a705baa734c"
   },
   "index.html": {
-    "bytes": 14789,
-    "sha256": "03cb97c41fbc7bc2ee5695c879c9eeef77d86aa568ebbf4ee635dcc1d3303075"
+    "bytes": 14877,
+    "sha256": "4a48d0f7d84b2b8e34c3ac0a400c233ec65cb4107613d68e4b752dc135365c1f"
   },
   "inmaite/index.html": {
     "bytes": 40483,

@@ -495,8 +495,9 @@ export function mountHomeRoomAudio(root) {
     const marked = zone(target);
     const wall = target.closest('.portal-wall');
     if (wall) {
-      const bounds = wall.getBoundingClientRect();
-      changePosition(200*(event.clientX-bounds.left)/bounds.width-100);
+      const elementBounds = wall.getBoundingClientRect();
+      const bounds = elementBounds.width ? elementBounds : (document.querySelector('[data-room-audio-stage]') || document.documentElement).getBoundingClientRect();
+      if (bounds.width) changePosition(200*(event.clientX-bounds.left)/bounds.width-100);
       return;
     }
     const stage = target.closest('[data-room-audio-stage]');
