@@ -1,3 +1,4 @@
+import { makeTurntable } from './sketch-vinyl.mjs';
 const mediaRoot = new URL('./debussy/', import.meta.url);
 const samplingTolerance = 0.03;
 const bufferAhead = 16;
@@ -109,7 +110,7 @@ export function mountHomeRoomAudio(root) {
   let loading = false;
   let competingWork = false;
   let noise;
-  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let lastPosition = null;
   let lastGateCue = [null, -Infinity];
   let gesture;
   let pointerFrame;
@@ -129,6 +130,10 @@ export function mountHomeRoomAudio(root) {
     balance.value = String(position);
     const description = position === 0 ? copy.center : Math.abs(position) + '% ' + (position < 0 ? copy.drums : copy.melody);
     balance.setAttribute('aria-valuetext', description);
+    if (position !== lastPosition) {
+      lastPosition = position;
+      window.dispatchEvent(new CustomEvent('stemmen:room-position', {detail:{position}}));
+    }
     if (running && run) {
       updateGains(run);
       updateWeather(run);
@@ -143,7 +148,10 @@ export function mountHomeRoomAudio(root) {
     const weights = active.sideAvailable ? roomWeights(position) : roomWeights(0);
     active.gains.forEach((node, index) => {
       if (instant) node.gain.value = weights[index];
-      else node.gain.setTargetAtTime(weights[index], context.currentTime, 0.018);
+      else {
+        node.gain.cancelScheduledValues(context.currentTime);
+        node.gain.setTargetAtTime(weights[index], context.currentTime, 0.018);
+      }
     });
   }
 
@@ -163,6 +171,7 @@ export function mountHomeRoomAudio(root) {
   function stop(message = '', restart = false) {
     if (!run) return;
     const active = run;
+    active.turntable?.release();
     run = null;
     if (running || restart) offset = restart ? 0 : clock(active);
     running = false;
@@ -292,13 +301,26 @@ export function mountHomeRoomAudio(root) {
       const moment = context.currentTime + 0.06;
       active.anchor = moment - start;
       active.start = start;
+      active.musicBus = context.createGain();
+      active.musicBus.gain.value = 1;
+      active.musicBus.connect(context.destination);
+      active.effects.add(active.musicBus);
       active.gains = [0, 1, 2].map(() => {
         const gain = context.createGain();
-        gain.connect(context.destination);
+        gain.connect(active.musicBus);
         return gain;
       });
       active.sideAvailable = Boolean(initialPair);
       updateGains(active, true);
+      if (start < .01 && initialPair) {
+        // Start on the recorded piano attack. The clock and the unity-gain
+        // output do not move when the requested room blend opens underneath it.
+        const target = roomWeights(position);
+        active.gains.forEach((node,i) => {
+          node.gain.setValueAtTime(i===2 ? 1 : 0,moment);
+          node.gain.linearRampToValueAtTime(target[i],moment+.78);
+        });
+      }
       const duration = Math.min(original.duration, manifest.frames / manifest.rate) - start;
       const master = startSource(active, original, active.gains[1], moment, start, duration);
       const cleanup = master.onended;
@@ -336,8 +358,15 @@ export function mountHomeRoomAudio(root) {
     const lead = now + 0.012;
     const earliest = (lead - active.anchor) * 1000;
     const onset = manifest.onsetsMs.find(milliseconds => milliseconds >= earliest);
-    if (onset === undefined || onset - earliest > 195) return lead;
-    return active.anchor + onset / 1000;
+    if (onset !== undefined && onset - earliest <= 300) return active.anchor + onset / 1000;
+    // During a sparse passage use the local subdivision between two real score
+    // attacks. Keep controls responsive even before the drum pattern arrives.
+    const nextIndex = manifest.onsetsMs.indexOf(onset);
+    const prior = manifest.onsetsMs[nextIndex-1];
+    if (prior === undefined || onset === undefined) return lead;
+    const span = onset - prior;
+    const part = span / 2 ** Math.max(0,Math.ceil(Math.log2(span / 260)));
+    return active.anchor + (prior + Math.ceil((earliest-prior)/part)*part)/1000;
   }
 
   function soundEffect(kind, thunderTime, intensity = 1) {
@@ -345,6 +374,8 @@ export function mountHomeRoomAudio(root) {
     const active = run;
     const thunder = kind === 'thunder';
     const carousel = kind === 'carousel';
+    if (carousel) intensity *= Math.max(0, position/100);
+    if (intensity <= .001) return;
     const sound = context.createBufferSource();
     sound.buffer = noiseBuffer();
     const filter = context.createBiquadFilter();
@@ -353,7 +384,13 @@ export function mountHomeRoomAudio(root) {
     filter.Q.value = thunder ? 0.7 : carousel ? 1.4 : 2.1;
     const gain = context.createGain();
     const moment = thunderTime ?? cueTime(active);
-    const duration = thunder ? 1.7 : carousel ? 0.085 : 0.18;
+    const duration = thunder ? 1.7 : carousel ? .37 : kind === 'close' ? .22 : .3;
+    if (carousel) {
+      filter.frequency.setValueAtTime(680,moment);
+      filter.frequency.exponentialRampToValueAtTime(2120,moment+.12);
+      filter.frequency.exponentialRampToValueAtTime(800,moment+duration);
+    }
+    window.dispatchEvent(new CustomEvent('stemmen:room-cue',{detail:{kind,position,delayMs:Math.round((moment-context.currentTime)*1000)}}));
     const level = (thunder ? 0.09 : carousel ? 0.018 : 0.037) * intensity;
     gain.gain.setValueAtTime(0.0001, moment);
     gain.gain.exponentialRampToValueAtTime(Math.max(0.0002, level), moment + (thunder ? 0.19 : 0.011));
@@ -398,8 +435,24 @@ export function mountHomeRoomAudio(root) {
   }
 
   function updateWeather(active) {
+    const airDepth = Math.max(0, position / 100);
+    if (airDepth && !active.galleryAir) {
+      const bed = context.createBufferSource();
+      bed.buffer = noiseBuffer();
+      bed.loop = true;
+      const filter = context.createBiquadFilter();
+      filter.type = 'lowpass'; filter.frequency.value = 1250; filter.Q.value = .2;
+      const gain = context.createGain(); gain.gain.value = 0;
+      bed.connect(filter).connect(gain).connect(context.destination);
+      active.effects.add(gain);active.effects.add(filter);active.sources.add(bed);
+      bed.start();active.galleryAir = {gain:gain.gain,level:-1};
+    }
+    if (active.galleryAir && active.galleryAir.level !== airDepth) {
+      active.galleryAir.level = airDepth;
+      active.galleryAir.gain.setTargetAtTime(airDepth*.013,context.currentTime,.12);
+    }
     const rain = document.querySelector('.prison-weather[data-rain="true"]');
-    const depth = rain && !reducedMotion.matches ? Math.max(0, -position / 100) : 0;
+    const depth = rain ? Math.max(0, -position / 100) : 0;
     if (!active.weather && !depth) return;
     active.weather ??= startWeather(active);
     const weather = active.weather;
@@ -411,7 +464,14 @@ export function mountHomeRoomAudio(root) {
     const sky = rain.parentElement.querySelector('.prison-sky[data-weather="true"]');
     const light = sky?.getAnimations?.().find(animation => animation.animationName === 'prison-sky-glow');
     const duration = light?.effect?.getComputedTiming().duration;
-    if (!Number.isFinite(light?.currentTime) || !Number.isFinite(duration) || duration <= 0) return;
+    if (!Number.isFinite(light?.currentTime) || !Number.isFinite(duration) || duration <= 0) {
+      // Reduced motion suppresses lightning. Distant thunder can still be heard.
+      const cycle = Math.floor(clock(active)/18);
+      if (cycle>0 && cycle!==weather.flash) {
+        weather.flash=cycle; soundEffect('thunder',context.currentTime+.04,depth);
+      }
+      return;
+    }
     const cycle = Math.floor(light.currentTime / duration);
     const untilGlow = duration * (cycle + 0.89) - light.currentTime;
     if (weather.flash !== cycle && untilGlow >= -190 && untilGlow <= 240) {
@@ -433,6 +493,12 @@ export function mountHomeRoomAudio(root) {
     const target = event.target;
     if (!(target instanceof Element) || root.contains(target)) return;
     const marked = zone(target);
+    const wall = target.closest('.portal-wall');
+    if (wall) {
+      const bounds = wall.getBoundingClientRect();
+      changePosition(200*(event.clientX-bounds.left)/bounds.width-100);
+      return;
+    }
     const stage = target.closest('[data-room-audio-stage]');
     const gate = stage?.querySelector('[data-room-audio-zone="gate"]')?.getBoundingClientRect();
     const gallery = stage?.querySelector('[data-room-audio-zone="gallery"]')?.getBoundingClientRect();
@@ -455,9 +521,17 @@ export function mountHomeRoomAudio(root) {
   });
   balance.addEventListener('input', () => changePosition(Number(balance.value)));
   center.addEventListener('click', () => changePosition(0));
-  document.addEventListener('focusin', event => selectZone(zone(event.target)));
+  document.addEventListener('focusin', event => {
+    if (event.target.closest?.('.diamond-seat')) changePosition(0);
+    else if (event.target.closest?.('.gate-nav')) changePosition(-100);
+    else if (event.target.closest?.('.gallery-nav')) changePosition(100);
+    else selectZone(zone(event.target));
+  });
+  document.addEventListener('pointerdown', event => {
+    if (event.isPrimary && event.target.closest?.('.portal-wall')) pointerPosition(event);
+  },{passive:true});
   document.addEventListener('pointermove', event => {
-    if (event.pointerType === 'touch' || (!zone(event.target) && !event.target.closest?.('[data-room-audio-stage]'))) return;
+    if (event.pointerType === 'touch' || (!zone(event.target) && !event.target.closest?.('[data-room-audio-stage],.portal-wall'))) return;
     cancelAnimationFrame(pointerFrame);
     pointerFrame = requestAnimationFrame(() => pointerPosition(event));
   }, { passive: true });
@@ -480,6 +554,25 @@ export function mountHomeRoomAudio(root) {
     }
     gesture = undefined;
   }, { passive: true });
+  const viewport = document.querySelector('.rooms');
+  if (viewport) viewport.addEventListener('scroll', () => {
+    if (!matchMedia('(max-width:760px)').matches || !viewport.clientWidth) return;
+    const span = viewport.scrollWidth-viewport.clientWidth;
+    if (span>0) changePosition(200*viewport.scrollLeft/span-100);
+  },{passive:true});
+  window.addEventListener('stemmen:turntable', event => {
+    if (!running || !run) return;
+    const {phase,direction,speed} = event.detail || {};
+    if (phase==='release') {
+      run.turntable?.release(); run.turntable=null; return;
+    }
+    if (phase!=='contact' && phase!=='move') return;
+    if (!run.turntable) {
+      run.turntable = makeTurntable(context,original,clock(run),run.musicBus);
+      window.dispatchEvent(new CustomEvent('stemmen:room-cue',{detail:{kind:'brake',position,delayMs:0}}));
+    }
+    if (phase==='move') run.turntable.move(direction,speed);
+  });
   window.addEventListener('stemmen:art-audio', event => {
     competingWork = event.detail?.playing === true;
     if (competingWork && run) stop(copy.other);

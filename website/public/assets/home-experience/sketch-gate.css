@@ -1,0 +1,671 @@
+/* The real gate photograph supplies the doors, lintel, lamps and wet ground.
+   These coordinates follow its open doorway rather than laying a card across it. */
+#prison {
+  --stage-height: clamp(28rem, calc(100svh - 10rem), 54rem);
+  --aperture-left: 26%;
+  --aperture-right: 26%;
+  --aperture-top: 36%;
+  --aperture-bottom: 18%;
+  --latest-height: 2.65rem;
+  --photo-width: 158%;
+  --photo-left: -29%;
+  --metal-ink: #f4ece0;
+  min-width: 0;
+}
+#prison > .wing-heading {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+  padding: 0;
+  margin: 0;
+}
+#prison [data-home-prison], #prison .prison-wing {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: #141719;
+  container-type: inline-size;
+}
+#prison .prison-wing { height: var(--stage-height); isolation: isolate; }
+#prison .prison-wing .prison-archive,
+#prison .prison-wing .prison-archive[data-open=true] {
+  position: absolute;
+  display: block;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: #16191b;
+  box-shadow: none;
+  overflow: hidden;
+  perspective: none;
+}
+#prison .prison-archive .prison-photo {
+  position: absolute;
+  inset: -17% auto auto var(--photo-left);
+  width: var(--photo-width);
+  max-width: none;
+  height: 126%;
+  object-fit: fill;
+  filter: brightness(.97) saturate(.84);
+  pointer-events: none;
+}
+#prison .prison-archive:before {
+  inset: 0;
+  height: 100%;
+  background: linear-gradient(0deg, #0a0d0fea, transparent 17% 93%, #0a0d0f4d);
+}
+#prison .prison-archive .prison-depth { display: none; }
+#prison .prison-archive .prison-weather,
+#prison .prison-archive .prison-sky { inset: 0; height: 100%; }
+#prison .prison-archive .prison-weather { opacity: .13; }
+#prison .prison-archive .prison-ground-mist { inset: 78% 0 6%; height: auto; }
+#prison .prison-archive .prison-shutter {
+  inset: var(--aperture-top) var(--aperture-right) var(--aperture-bottom) var(--aperture-left);
+  height: auto;
+  z-index: 7;
+}
+#prison .prison-tools, #prison .fallback-wall {
+  position: absolute;
+  top: 4%;
+  left: 5%;
+  right: 5%;
+  z-index: 4;
+  display: flex;
+  gap: .7rem;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+#prison .prison-tools a, #prison .fallback-wall a {
+  flex: 0 1 13rem;
+  min-height: 2.7rem;
+  padding: .48rem .5rem;
+  border: 1px solid #7b7770;
+  border-color: #8e8b7c #4c4a41 #35362e #615e51;
+  border-radius: .08rem;
+  box-shadow: inset 0 0 0 2px #171b1aad, 0 2px 8px #0008;
+  background: linear-gradient(165deg, #525652e6, #2d3130ed 45%, #1c211fde);
+  color: #fff5da;
+  text-align: center;
+  text-decoration: none;
+  text-shadow: 0 1px 2px #000;
+  font: 690 clamp(.82rem, 2.6cqw, 1.09rem)/1.14 system-ui, sans-serif;
+}
+#prison .prison-tools a:after { display: none; }
+#prison .prison-tools a:hover, #prison .fallback-wall a:hover { background: #444a45; color: #fff7de; }
+#prison .prison-latest {
+  position: absolute;
+  z-index: 6;
+  top: var(--aperture-top);
+  left: var(--aperture-left);
+  right: var(--aperture-right);
+  padding: 0;
+  border: 0;
+  background: linear-gradient(90deg, transparent, #111414bc 12% 88%, transparent);
+}
+#prison .prison-latest button {
+  display: flex;
+  flex-flow: row wrap;
+  align-content: center;
+  align-items: center;
+  justify-content: center;
+  column-gap: .26rem;
+  row-gap: .08rem;
+  min-height: var(--latest-height);
+  padding: .22rem;
+  border: 0;
+  color: #e0d7c6;
+  text-align: center;
+  font: 550 clamp(.66rem, 1.83cqw, .87rem)/1.15 system-ui, sans-serif;
+}
+#prison .prison-latest button:hover { background: #121818b0; }
+#prison .prison-latest time {
+  color: #ffe9bb;
+  text-decoration: underline;
+  text-decoration-color: #c5a6797a;
+  text-underline-offset: .2em;
+  font-weight: 750;
+}
+#prison .prison-daybook, #prison .prison-archive .prison-interior {
+  position: absolute;
+  z-index: 2;
+  inset: calc(var(--aperture-top) + var(--latest-height)) var(--aperture-right) var(--aperture-bottom) var(--aperture-left);
+  width: auto;
+  margin: 0;
+  padding: .06rem clamp(.15rem, 1.4cqw, .6rem) .25rem;
+  border: 0;
+  border-radius: 0;
+  color: #fff7e4;
+  background: linear-gradient(180deg, #0a1111b5, #080d0de6 55%, #090e10b0);
+  box-shadow: 0 .45rem 1.2rem #05080970;
+  font: .88rem/1.35 system-ui, sans-serif;
+  text-align: start;
+}
+#prison .prison-daybook {
+  display: flex;
+  flex-flow: column nowrap;
+  gap: .22rem;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #91816a #191e1d;
+}
+#prison .prison-daybook > h3 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+}
+#prison .prison-datebar {
+  flex: none;
+  align-items: end;
+  grid-template-columns: 2.4rem minmax(0,1fr) 2.4rem;
+  gap: .18rem;
+  padding: 0 0 .2rem;
+  border: 0;
+  border-bottom: 1px solid #baae8f60;
+}
+#prison .prison-datebar label {
+  gap: .1rem;
+  color: #cfc8b8;
+  font: 600 .67rem/1.1 system-ui, sans-serif;
+}
+#prison .prison-datebar input[type=date], #prison .prison-datebar button {
+  width: 100%;
+  min-width: 0;
+  min-height: 2.35rem;
+  height: 2.35rem;
+  border: 1px solid #88837470;
+  border-radius: 2px;
+  color: #fff8e5;
+  background: #171d1c;
+  color-scheme: dark;
+  padding: .15rem .2rem;
+  font: 620 clamp(.78rem, 2.25cqw, 1rem)/1.1 system-ui, sans-serif;
+}
+#prison .prison-datebar button { font-size: 1.05rem; }
+#prison .prison-datebar button:hover:not(:disabled) { background: #414640; }
+#prison .prison-datebar button:disabled { opacity: .5; }
+#prison .prison-daybook [role=status] {
+  color: #d7cfbf;
+  font: 500 clamp(.66rem, 1.8cqw, .81rem)/1.2 system-ui, sans-serif;
+  padding-top: .16rem;
+}
+#prison .prison-entry-list {
+  flex: 1 1 auto;
+  align-content: start;
+  min-height: 3.2rem;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #93816a transparent;
+}
+#prison .prison-entry-list li {
+  display: grid;
+  gap: .1rem;
+  padding: .45rem 0;
+  border-color: #b0a48b55;
+}
+#prison .prison-entry-list .prison-entry-meta {
+  color: #dbc6a0;
+  font: 650 clamp(.67rem, 1.94cqw, .85rem)/1.3 system-ui, sans-serif;
+}
+#prison .prison-entry-list .prison-action {
+  display: block;
+  align-content: center;
+  min-height: 2.1rem;
+  margin: 0;
+  color: #fffaf0;
+  font: 520 clamp(1rem, 2.8cqw, 1.32rem)/1.18 Georgia, serif;
+  text-decoration: underline;
+  text-decoration-color: #c3af8774;
+  text-underline-offset: .15em;
+}
+#prison .prison-entry-list small, #prison .prison-entry-list time {
+  color: #d1cabb;
+  font: 480 clamp(.61rem, 1.6cqw, .74rem)/1.3 system-ui, sans-serif;
+}
+#prison .prison-day-link, #prison .prison-daybook > a, #prison .prison-back-date {
+  display: inline;
+  width: fit-content;
+  flex: none;
+  min-height: 1.5rem;
+  padding: .18rem 0;
+  color: #e9d5ad;
+  font: 600 clamp(.68rem, 1.88cqw, .81rem)/1.15 system-ui, sans-serif;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+#prison .prison-daybook a:hover, #prison .prison-back-date:hover { color: white; }
+#prison .prison-wall-directory {
+  position: absolute;
+  z-index: 3;
+  top: 39%;
+  left: 1.6%;
+  bottom: var(--aperture-bottom);
+  width: calc(var(--aperture-left) - 3.3%);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: .22rem;
+  padding: .35rem 0;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #93816a transparent;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--metal-ink);
+}
+#prison .prison-wall-directory h3 {
+  margin: 0 0 .2rem;
+  padding: .17rem;
+  color: #fff4df;
+  text-shadow: 0 1px 3px #000;
+  font: bold clamp(.64rem, 1.86cqw, .86rem)/1.1 system-ui,sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+}
+#prison .prison-wall-directory button {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 2.25rem;
+  padding: .32rem .34rem;
+  color: #fcf1db;
+  border: 1px solid #81807370;
+  border-radius: .05rem;
+  box-shadow: 0 1px 3px #0507069c;
+  background: linear-gradient(165deg, #353c37e8, #1a201ee3);
+  font: 650 clamp(.67rem, 1.99cqw, .87rem)/1.14 system-ui, sans-serif;
+  text-shadow: 0 1px 1px #000;
+}
+#prison .prison-wall-directory button:hover { background: #3e463f; }
+#prison .prison-wall-directory button:is([aria-pressed=true], [aria-current=true]) {
+  color: #ffebbf;
+  border-color: #c7a871;
+  background: #31392f;
+}
+#prison .prison-wall-directory > div {
+  display: grid;
+  grid-template-columns: minmax(0,1fr);
+  gap: .22rem;
+  padding-top: .3rem;
+  border-color: #c6b18861;
+}
+#prison .prison-wall-directory h4 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+}
+#prison .prison-wall-directory .prison-back-date { padding: .25rem; min-height: 2rem; }
+#prison .sketch-tally {
+  position: absolute;
+  top: 52%;
+  right: 6%;
+  pointer-events: none;
+  user-select: none;
+  color: #c0bbaa9c;
+  font: italic 650 clamp(1.15rem, 4.2cqw, 2.4rem)/1 Georgia,serif;
+  letter-spacing: .02em;
+  transform: rotate(-12deg) skewY(8deg);
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+  mix-blend-mode: screen;
+}
+#prison .prison-archive .prison-interior {
+  align-content: start;
+  gap: .6rem;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+#prison .prison-interior h3 { font: 530 clamp(1.2rem, 3.3cqw, 1.75rem)/1.13 Georgia,serif; }
+#prison .prison-interior a, #prison .prison-interior button { color: #ffebbb; }
+#prison .prison-archive .prison-doors, #prison .fallback-links {
+  position: absolute;
+  z-index: 4;
+  left: 2%;
+  right: 2%;
+  bottom: 2.25rem;
+  display: grid;
+  width: auto;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  grid-template-rows: auto;
+  grid-auto-rows: auto;
+  gap: 1px .35rem;
+  padding: 0;
+}
+#prison .prison-archive .prison-door, #prison .fallback-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 1.85rem;
+  padding: .15rem .12rem;
+  color: #eee9dc;
+  border: 0;
+  border-bottom: 1px solid #b5a48170;
+  border-radius: 0;
+  box-shadow: none;
+  background: #0a0f10aa;
+  text-shadow: 0 1px 2px #080c0c;
+}
+#prison .prison-archive .prison-door span, #prison .fallback-links a {
+  font: 620 clamp(.62rem, 1.74cqw, .79rem)/1.14 system-ui,sans-serif;
+}
+#prison .prison-archive .prison-door:hover { color: #fff3d4; background: #29302af2; }
+#prison .prison-foot {
+  position: absolute;
+  z-index: 5;
+  left: 2%;
+  right: 2%;
+  bottom: 0;
+  display: flex;
+  gap: .22rem;
+  min-height: 1.75rem;
+  padding: .16rem 0;
+  color: #bbbdb3;
+  background: none;
+  text-shadow: 0 1px 2px #000;
+  font: .64rem/1.15 system-ui,sans-serif;
+}
+#prison .prison-foot a, #prison .prison-foot button {
+  color: #dddcd2;
+  min-height: 1.75rem;
+  padding: .1rem .15rem;
+  font: inherit;
+}
+#prison .prison-wing :focus-visible { outline: 2px solid #ffd882; outline-offset: -2px; }
+#prison .prison-wing [hidden] { display: none !important; }
+
+@container (min-width: 43rem) {
+  #prison .prison-archive .prison-doors { grid-template-columns: repeat(6, minmax(0,1fr)); }
+  #prison .prison-archive .prison-door { min-height: 2.65rem; }
+}
+@container (max-width: 29rem) {
+  #prison .prison-wing {
+    --aperture-left: 18.4%;
+    --aperture-right: 18.4%;
+    --photo-width: 210%;
+    --photo-left: -55%;
+    --aperture-top: 38%;
+  }
+  #prison .prison-wall-directory {
+    top: 17%;
+    left: 5%;
+    right: 5%;
+    bottom: auto;
+    width: auto;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: .15rem .4rem;
+    align-items: center;
+    padding: 0;
+    overflow: visible;
+  }
+  #prison .prison-wall-directory h3 { margin: 0; }
+  #prison .prison-wall-directory > button { width: auto; min-height: 2.25rem; }
+  #prison .prison-wall-directory > div {
+    width: 100%;
+    display: flex;
+    flex-flow: row wrap;
+    gap: .15rem .25rem;
+    padding: 0;
+    border: none;
+    background: #131b19bf;
+  }
+  #prison .prison-wall-directory > div button {
+    flex: 1 1 auto;
+    width: auto;
+    min-height: 1.95rem;
+    justify-content: center;
+    overflow-wrap: normal;
+    font-size: .65rem;
+  }
+  #prison .prison-wall-directory > div p { flex: 1; margin: .3rem; }
+  #prison .sketch-tally { right: 1%; }
+}
+@media (max-width: 47.99rem) {
+  #prison { --stage-height: clamp(32.5rem, 80svh, 46rem); }
+}
+@media (prefers-reduced-motion: reduce) {
+  #prison .prison-sky, #prison .prison-ground-mist { animation: none; }
+}
+#prison [data-home-prison]:has(.fallback-gate) {
+  background: #181c1b;
+}
+#prison .fallback-gate {
+  display: grid;
+  place-items: center;
+  min-height: var(--stage-height);
+  padding: 0;
+  background: #17201f url("/assets/journey/prison-night-ai.webp") 50% 50% / auto 126% no-repeat;
+}
+#prison .fallback-gate > div {
+  display: grid;
+  gap: .3rem;
+  width: 53%;
+  margin: 16% 0 0;
+  padding: .35rem;
+  color: #f3e5c8;
+  background: #101612da;
+  text-align: start;
+}
+#prison .fallback-gate a { color: #fff7e7; text-align: start; }
+#prison .fallback-links { position: static; width: auto; padding: .2rem; }
+/* Frame the archive at the same scale as the foreground work in the gallery. */
+#prison {
+  --aperture-left: 18.4%;
+  --aperture-right: 18.4%;
+  --photo-width: 206%;
+  --photo-left: -53%;
+  --aperture-top: 26%;
+  --aperture-bottom: max(17%, 6.8rem);
+}
+#prison .prison-archive .prison-photo { top: -37%; height: 145%; }
+#prison .prison-wall-directory { top: 34%; }
+#prison .prison-datebar { order: 0; align-items: center; }
+#prison .prison-datebar label { display: block; font-size: 0; }
+#prison .prison-daybook [role=status] { order: 1; }
+#prison .prison-entry-list {
+  order: 2;
+  flex: 0 0 auto;
+  min-height: 0;
+  max-height: 30%;
+}
+#prison .prison-daybook:not([data-sketch-multiple]) .prison-entry-list { max-height: none; }
+#prison .prison-entry-list li { padding: .3rem 0 .18rem; }
+#prison .prison-entry-list li > small { display: none; }
+#prison .prison-entry-list .prison-action {
+  min-height: 0;
+  font: 520 clamp(1.17rem, 4.6cqw, 2.35rem)/1.02 Georgia,serif;
+  text-decoration: none;
+}
+#prison .prison-daybook[data-sketch-multiple] .prison-entry-list .prison-action {
+  font-size: clamp(.94rem, 2.5cqw, 1.26rem);
+}
+#prison .prison-daybook[data-sketch-multiple] .prison-entry-list li[data-sketch-selected] {
+  padding-left: .42rem;
+  border-left: 2px solid #d0b984;
+}
+#prison .prison-daybook > a, #prison .prison-daybook > .prison-back-date { order: 4; }
+#prison .prison-daybook > a, #prison .prison-daybook > .prison-back-date {
+  flex: none;
+  min-height: 1.15rem;
+  padding: .06rem 0;
+}
+#prison .prison-daybook .sketch-letter {
+  order: 3;
+  flex: 1 1 auto;
+  min-height: 2.2rem;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #9b8c71 #171c1c;
+  color: #f4f1e7;
+}
+#prison .prison-daybook .sketch-letter-text p {
+  margin: .3rem 0 .65rem;
+  color: #f7f4e9;
+  font: 400 clamp(.9rem, 2.4cqw, 1.16rem)/1.46 Georgia,serif;
+}
+#prison .prison-daybook .sketch-letter-full { color: #f9dfaf; font: 650 .78rem/1.3 system-ui,sans-serif; }
+#prison .prison-daybook .sketch-letter-choice {
+  display: block;
+  width: 100%;
+  min-height: 2.1rem;
+  padding-inline: .3rem;
+  color: #fff8e7;
+  border: 1px solid #8e8877;
+  background: #212722;
+  color-scheme: dark;
+}
+#prison .prison-daybook .sketch-letter-choice[hidden] { display: none; }
+@container (max-width: 29rem) {
+  #prison .prison-wing { --aperture-top: 27%; --aperture-left: 13%; --aperture-right: 13%; --photo-width: 245%; --photo-left: -72.5%; }
+  #prison .prison-wall-directory { top: 12%; }
+  #prison .prison-wall-directory > div { position: relative; z-index: 1; }
+}
+
+/* Photographic registration: opening x=35.0–65.0%, y=46.4–83.7% in the
+   source. At this crop the open space is 76.8% × 78.7% of the entire wing. */
+#prison .prison-wing {
+  --aperture-left: 11.6%;
+  --aperture-right: 11.6%;
+  --aperture-top: 10.7%;
+  --aperture-bottom: 10.6%;
+  --photo-width: 256%;
+  --photo-left: -78%;
+  --control-height: 2.6rem;
+}
+#prison .prison-archive .prison-photo { top: -87.2%; height: 211%; }
+#prison .prison-tools { top: 1.3%; left: 13%; right: 13%; gap: .5rem; }
+#prison .prison-tools a { min-height: 2.35rem; padding: .35rem; }
+#prison .prison-latest {
+  left: calc(var(--aperture-left) + .26rem);
+  right: auto;
+  width: 31%;
+  background: none;
+}
+#prison .prison-latest button {
+  min-height: var(--control-height);
+  padding: .15rem .1rem;
+  justify-content: start;
+  align-content: center;
+  text-align: left;
+}
+#prison .prison-daybook, #prison .prison-archive .prison-interior {
+  inset: var(--aperture-top) var(--aperture-right) var(--aperture-bottom) var(--aperture-left);
+  padding: calc(var(--control-height) + .16rem) clamp(.27rem, 1.38cqw, .78rem) .22rem;
+  background: linear-gradient(180deg, #0c1412c9, #090f10c9 24% 80%, #0b1312ac);
+  box-shadow: none;
+}
+#prison .prison-datebar {
+  position: absolute;
+  top: 0;
+  right: .26rem;
+  width: 54%;
+  height: var(--control-height);
+  grid-template-columns: minmax(1.45rem, .3fr) minmax(0,1.4fr) minmax(1.45rem, .3fr);
+  gap: .13rem;
+  border: 0;
+  padding: 0;
+}
+#prison .prison-datebar input[type=date], #prison .prison-datebar button {
+  min-height: 2.15rem;
+  height: 2.15rem;
+  border-color: #a69d853d;
+  background: #161c1bda;
+}
+#prison .prison-daybook [role=status] { padding-top: .04rem; border-top: 1px solid #c3b49355; }
+#prison .prison-daybook .prison-entry-list { margin: 0; }
+#prison .prison-entry-list .prison-action {
+  font-size: clamp(1.45rem, 5.3cqw, 2.85rem);
+}
+#prison .prison-daybook .sketch-letter-text p {
+  font-size: clamp(1rem, 2.58cqw, 1.22rem);
+  line-height: 1.48;
+}
+#prison .prison-daybook > .prison-day-link, #prison .prison-daybook > a {
+  display: inline;
+  position: absolute;
+  bottom: 0;
+  left: 1.4cqw;
+  min-height: 1.4rem;
+  background: #151c19ed;
+  padding: .17rem .25rem;
+}
+#prison .prison-daybook > a:last-of-type { right: 1.4cqw; left: auto; }
+#prison .prison-daybook .sketch-letter { margin-bottom: 1.48rem; }
+#prison .prison-wall-directory {
+  top: 21%;
+  bottom: 13%;
+  left: .45%;
+  right: auto;
+  width: 10.6%;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  flex-wrap: nowrap;
+  gap: .2rem;
+  overflow: auto;
+  padding: 0;
+}
+#prison .prison-wall-directory h3 {
+  padding: .12rem;
+  margin: 0;
+  letter-spacing: .04em;
+  font-size: clamp(.54rem, 1.6cqw, .73rem);
+}
+#prison .prison-wall-directory button {
+  justify-content: center;
+  text-align: center;
+  padding: .18rem .06rem;
+  min-height: 2.4rem;
+  font-size: clamp(.59rem, 1.65cqw, .77rem);
+}
+#prison .prison-wall-directory > div {
+  display: grid;
+  grid-template-columns: 1fr;
+  width: 100%;
+  gap: .15rem;
+  padding: .1rem 0;
+}
+#prison .prison-wall-directory > div button { width: 100%; font-size: clamp(.58rem, 1.55cqw, .72rem); }
+#prison .prison-wall-directory > div p { margin: .13rem; color: #fff4dc; font-size: .7rem; background: #111914c9; }
+#prison .sketch-tally { top: 43%; right: .7%; font-size: clamp(.95rem, 3cqw, 1.6rem); }
+#prison .prison-archive .prison-doors {
+  bottom: .95rem;
+  grid-template-columns: repeat(6,minmax(0,1fr));
+  gap: 1px .12rem;
+}
+#prison .prison-archive .prison-door { min-height: 2.1rem; padding: .1rem .06rem; }
+#prison .prison-archive .prison-door span { font-size: clamp(.56rem, 1.52cqw, .75rem); }
+#prison .prison-foot { min-height: .95rem; padding: 0; font-size: .57rem; }
+#prison .prison-foot a, #prison .prison-foot button { min-height: .95rem; padding: 0; }
+#prison .prison-archive .prison-interior { background: #101714df; }
+@container (max-width: 29rem) {
+  #prison .prison-wing { --aperture-left: 11.6%; --aperture-right: 11.6%; }
+  #prison .prison-tools { top: .65%; }
+  #prison .prison-tools a { min-height: 2.05rem; font-size: .76rem; }
+  #prison .prison-latest button { font-size: .63rem; }
+  #prison .prison-wall-directory > div button { overflow-wrap: anywhere; }
+  #prison .prison-wall-directory h3 { letter-spacing: 0; }
+  #prison .prison-archive .prison-door { min-height: 1.8rem; }
+  #prison .prison-archive .prison-doors { bottom: 1.25rem; }
+  #prison .prison-foot, #prison .prison-foot :is(a, button) { min-height: 1.2rem; }
+  #prison .prison-daybook .sketch-letter-text p { line-height: 1.4; }
+}

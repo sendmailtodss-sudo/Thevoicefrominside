@@ -438,6 +438,7 @@ function mount(root, id, works = editorial, audit = null) {
       const depth = (1 + Math.cos(angle)) / 2;
       const scale = .23 + .77 * Math.pow(depth, 2.6);
       const card = cards[slot];
+      card.style.setProperty('--sketch-depth', depth.toFixed(3));
       card.style.transform = 'translate(-50%, -50%) translate(' +
         (side * stageWidth * .40).toFixed(2) + 'px,' + ((1 - depth) * -32).toFixed(2) +
         'px) perspective(780px) rotateY(' + (-side * 68).toFixed(2) +

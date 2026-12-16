@@ -1,0 +1,43 @@
+/* The stone has two fixed light sources. A moving pointer controls the mix,
+   while the warm gallery reflection and the cold gate shadow stay in place. */
+.diamond-seat { box-shadow:inset 6px 0 11px #01070cd9,inset -5px 0 12px #fae1a66e; }
+.portal-mineral-light { position:absolute;inset:0;pointer-events:none;z-index:1;
+  background:linear-gradient(103deg,#03070d80,transparent 47%,#fff1be38 82%,#fff8d769);mix-blend-mode:soft-light; }
+#portal-diamond {z-index:2;}
+#portal-diamond::after {content:"";position:absolute;inset:9% 3%;pointer-events:none;border-radius:45%;
+  background:radial-gradient(ellipse,color-mix(in srgb,var(--mineral-glow,transparent) 52%,transparent),transparent 69%);
+  filter:blur(.2rem);mix-blend-mode:screen;opacity:0; }
+.portal-wall[data-diamond-state=free] #portal-diamond::after,
+.portal-wall[data-diamond-state=open] #portal-diamond::after {opacity:.83;animation:mineral-breath 2.1s ease-in-out infinite alternate;}
+.portal-wall[data-diamond-state=free] #portal-diamond :is(canvas,.diamond-shape),
+.portal-wall[data-diamond-state=open] #portal-diamond :is(canvas,.diamond-shape) {filter:drop-shadow(0 0 3px var(--mineral-glow));}
+@keyframes mineral-breath {to{opacity:.34;scale:.9;}}
+.portal-stone-chip,.portal-light-particle { position:absolute;pointer-events:none;z-index:4;top:50%;left:50%;
+  width:.42rem;height:.32rem;background:linear-gradient(125deg,#b9b6a0,#474638 64%,#21292a);clip-path:polygon(0 36%,37% 0,100% 23%,69% 100%,39% 83%);}
+.portal-light-particle {width:.24rem;height:.24rem;border-radius:50%;clip-path:none;background:#fffbde;box-shadow:0 0 .42rem #ddbcff;}
+.wing-gallery .home-gallery__orbit-card {filter:brightness(calc(.78 + .22 * var(--sketch-depth,1)));}
+.wing-gallery .home-gallery__orbit-card :is(.home-gallery__frame,.home-gallery__print)::after {
+  content:"";position:absolute;inset:0;pointer-events:none;border:1px solid rgb(255 242 188 / calc(.67 * var(--sketch-depth,1)));
+  box-shadow:inset 0 0 4px rgb(255 225 155 / calc(.64 * var(--sketch-depth,1)));}
+.wing-gallery .home-gallery__frame-actions > :is(a,button),
+.wing-gallery .home-gallery__frame-actions > details > summary {position:relative;isolation:isolate;}
+.gallery-light-ring { position:absolute;pointer-events:none;top:50%;left:50%;width:98%;aspect-ratio:2/1;
+  border:1px solid #cda549;border-radius:50%;box-shadow:0 0 4px #e2c77980;z-index:2;}
+@media (prefers-reduced-motion:no-preference) {
+  .wing-gallery .home-gallery[data-engaged=true] .home-gallery__frame-actions > :is(a,button,details),
+  .wing-gallery .home-gallery[data-pinned=true] .home-gallery__frame-actions > :is(a,button,details) {
+    animation:gallery-arrive .35s cubic-bezier(.14,.62,.26,1) both;
+  }
+  .wing-gallery .home-gallery[data-engaged=true] .home-gallery__frame-actions > :nth-child(2n),
+  .wing-gallery .home-gallery[data-pinned=true] .home-gallery__frame-actions > :nth-child(2n) {animation-delay:35ms;}
+  .wing-gallery .home-gallery__frame-actions > :is(a,button):not([hidden]),
+  .wing-gallery .home-gallery__frame-actions > details > summary {
+    animation:marble-breath 3.8s ease-in-out infinite alternate;
+  }
+  @keyframes gallery-arrive {from{opacity:0;transform:perspective(450px) translateZ(-160px) translateY(-4px);}to{opacity:1;transform:none;}}
+  @keyframes marble-breath {from{outline:1px solid #bc994728;outline-offset:0;}to{outline:1px solid #d5ad4f9c;outline-offset:2px;}}
+}
+@media (prefers-reduced-motion:reduce) {
+  .portal-wall #portal-diamond::after {animation:none!important;}
+  .gallery-light-ring,.portal-stone-chip,.portal-light-particle {display:none;}
+}

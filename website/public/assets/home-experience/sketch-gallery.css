@@ -1,0 +1,144 @@
+/* The stage contains the original foreground, a frame-side menu and its own floor. */
+.wing-gallery .home-gallery.sketch-gallery {
+  --gallery-gold: #a47a30;
+  --gallery-ink: #342819;
+  --gallery-center: 43%;
+  color:var(--gallery-ink);
+  background:#eee5d4;
+}
+.wing-gallery .sketch-gallery .home-gallery__stage {
+  position:relative;
+  padding:0;
+  height:clamp(24rem, 35.8vw, 42rem);
+  min-height:0;
+  isolation:isolate;
+  background:#ede6d8 url('/assets/journey/finished/gallery-e4628a5769149a8a.webp') 51% center/cover no-repeat;
+}
+.wing-gallery .sketch-gallery .home-gallery__stage::before {
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,#fff8e75c 0,transparent 19%,transparent 81%,#d3c4aa70 100%);
+}
+.wing-gallery .sketch-gallery .home-gallery__title {
+  position:absolute;z-index:115;top:3.4%;left:var(--gallery-center);
+  transform:translateX(-50%);width:max-content;max-width:78%;
+  margin:0;padding:.4rem .95rem .48rem;
+  background:linear-gradient(105deg,#fffefaec,#f5ecd7f5 58%,#fff9e7ee);
+  border:1px solid #ad9465;box-shadow:inset 0 0 0 2px #fff9ea89,0 2px 6px #53402435;
+  color:#332715;text-align:center;text-wrap:balance;
+  font:500 clamp(1.08rem,1.8vw,1.85rem)/1.12 var(--display,Georgia,serif);
+}
+.wing-gallery .sketch-gallery__distance { position:absolute;inset:0;pointer-events:none; }
+.wing-gallery .sketch-gallery__distance span {
+  position:absolute;top:41%;display:grid;place-items:center;
+  width:5.3%;height:11%;border:2px ridge #c3a161;
+  background:#f9f3e4;color:#bc964e;text-shadow:0 1px #fff;
+  border-style:solid;
+  border-image: url('./sketch-gilt-frame.webp') 91 94 86 93 / 1 / 0 round;
+  font:italic 500 clamp(.6rem,2vw,2rem)/1 Georgia,serif;
+  box-shadow:1px 2px 3px #4c371e55;
+}
+.sketch-gallery__distance [data-side=left]{left:15%;transform:perspective(120px) rotateY(40deg)}
+.sketch-gallery__distance [data-side=right]{right:18%;transform:perspective(120px) rotateY(-42deg)}
+.wing-gallery .sketch-gallery__distance [data-side^=far] { top:45%;height:6%;width:2.5%;font-size:clamp(.5rem,1vw,1rem);border-width:1px; }
+.sketch-gallery__distance [data-side=far-left]{left:32%}
+.sketch-gallery__distance [data-side=far-right]{right:32%}
+.wing-gallery .sketch-gallery .home-gallery__orbit-card {
+  top:49%;left:var(--gallery-center);width:71%;height:67%;max-width:none;
+}
+.wing-gallery .sketch-gallery .home-gallery__orbit-card :is(.home-gallery__frame,.home-gallery__print) {
+  max-width:none;max-height:none;width:100%;height:100%;
+  /* Photographic relief, sourced from the Met's open-access Louis XIV style frame,
+     accession 1975.1.2350, CC0. The monochrome record was toned for the gallery.
+     https://commons.wikimedia.org/wiki/File:Louis_XIV_style_frame_MET_SF-1975-1-2350.jpg */
+  border:clamp(12px,1.32vw,24px) solid #b48a49;
+  border-image:url('./sketch-gilt-frame.webp') 91 94 86 93 / 1 / 0 round;
+  background:linear-gradient(118deg,#fcf9f0 2%,#f2ede3 53%,#e9e4d9);
+  background-clip:padding-box;
+  outline:1px solid #765b35;
+  box-shadow:inset 1px 2px 3px #66573c85,inset 0 0 0 1px #a59678,
+    1px 2px 0 #624f34,2px 4px 0 #947c57,3px 5px 1px #594b35aa,
+    4px 9px 11px -5px #392b1c83,8px 25px 24px -14px #50402991;
+
+}
+.wing-gallery .sketch-gallery .home-gallery__frame .home-gallery__art {
+  inset:clamp(.3rem,.48vw,.7rem);
+  overflow:hidden;
+}
+.wing-gallery .sketch-gallery .home-gallery__art img,
+.wing-gallery .sketch-gallery .home-gallery__print > img {
+  display:block;width:100%;height:100%;object-fit:contain;object-position:center;box-shadow:none;
+}
+.wing-gallery .sketch-gallery .home-gallery__frame-actions {
+  z-index:120;left:auto;right:1.9%;top:48%;bottom:auto;transform:translateY(-50%);
+  width:clamp(4.65rem,8.1vw,8.9rem);display:flex;flex-direction:column;align-items:stretch;
+  justify-content:center;gap:clamp(.22rem,.44vw,.55rem);
+}
+.wing-gallery .sketch-gallery .home-gallery__frame-actions > :is(a,details):not([hidden]) {width:100%;}
+.wing-gallery .sketch-gallery .home-gallery__frame-actions :is(a,summary) {
+  min-height:44px;width:100%;padding:.3rem .2rem;
+  color:#493821;text-align:center;text-decoration:none;letter-spacing:.03em;
+  text-transform:uppercase;font:650 clamp(.58rem,.76vw,.84rem)/1.14 var(--sans,system-ui,sans-serif);
+  border:1px solid #97783c;border-radius:1px;
+  background:linear-gradient(119deg,#fffefa 0 27%,#e2dfd5 28%,#fdfbf2 30% 70%,#eeebde 74%,#fff2ce);
+  box-shadow:inset 0 0 0 2px #fff8df,inset 0 0 0 3px #ccaf6b,0 2px 3px #3f301f40;
+}
+.wing-gallery .sketch-gallery .home-gallery__frame-actions :is(a,summary):hover,
+.wing-gallery .sketch-gallery .home-gallery__frame-actions :is(a,summary):focus-visible {
+  color:#342516;box-shadow:inset 0 0 0 2px #fff8df,inset 0 0 0 3px #ae883c,0 0 .8rem #e6ca84;
+}
+.wing-gallery .sketch-gallery .home-gallery__frame-actions .home-gallery__artist-info,
+.wing-gallery .sketch-gallery .home-gallery__share .home-gallery__related {
+  position:absolute;transform:none;bottom:auto;top:0;right:calc(100% + .55rem);left:auto;
+  max-width:min(16rem,58vw);color:#302515;background:#fffaf0f7;
+}
+.wing-gallery .sketch-gallery .home-gallery__share .home-gallery__platforms a {width:44px;color:#443216;}
+.wing-gallery .sketch-gallery__social {
+  z-index:103;position:absolute;bottom:3.6%;left:var(--gallery-center);transform:translateX(-50%);
+  display:flex;align-items:center;gap:.4rem;
+}
+.wing-gallery .sketch-gallery__social a {
+  display:grid;place-items:center;min-height:44px;width:44px;padding:0;border-radius:50%;
+  color:#382d20;border:1px solid #b79b68;background:#fffcf1f0;box-shadow:0 3px 5px #3e2c1f32;
+}
+.wing-gallery .sketch-gallery__social a:is(:hover,:focus-visible) {background:white;color:#805915;}
+.wing-gallery .sketch-gallery__social svg {width:1.05rem;height:1.05rem;fill:currentColor;}
+.wing-gallery .sketch-gallery .home-gallery__caption {
+  display:flex;align-items:center;justify-content:center;flex-wrap:wrap;
+  padding:.25rem .7rem;min-height:0;margin:0;background:#eee5d4;
+}
+.wing-gallery .sketch-gallery .home-gallery__credit { position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%); }
+.wing-gallery .sketch-gallery .home-gallery__controls {
+  display:flex;justify-content:center;align-items:center;gap:.45rem;
+  border:0;padding:.35rem .5rem;background:#eee5d4;
+}
+.wing-gallery .sketch-gallery .home-gallery__controls > button { min-width:44px; }
+.wing-gallery .sketch-gallery .home-gallery__hold {margin-inline-start:0;}
+.wing-gallery .sketch-gallery .home-gallery__intro {
+  position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);
+}
+.wing-gallery .sketch-gallery .home-gallery__intro:focus-within {
+  position:relative;width:auto;height:auto;overflow:visible;clip-path:none;
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+ .wing-gallery .sketch-gallery .home-gallery__frame-actions{transition:opacity .2s ease, translate .28s ease;translate:0 0;}
+ .wing-gallery .sketch-gallery:not([data-engaged=true]):not([data-pinned=true]) .home-gallery__stage:not(:focus-within) .home-gallery__frame-actions:not(:has(details[open])){translate:8px 0;}
+}
+@media(max-width:760px){
+ .wing-gallery .home-gallery.sketch-gallery{--gallery-center:50%;}
+ .wing-gallery .sketch-gallery .home-gallery__stage{height:clamp(23.5rem,96vw,29rem);}
+ .wing-gallery .sketch-gallery .home-gallery__title{top:4%;max-width:90%;}
+ .wing-gallery .sketch-gallery .home-gallery__orbit-card{top:43%;width:78%;height:clamp(10.6rem,54vw,18rem);}
+ .wing-gallery .sketch-gallery .home-gallery__frame-actions{
+   left:1.5%;right:1.5%;top:auto;bottom:13.7%;transform:none;width:auto;display:flex;flex-direction:row;flex-wrap:wrap;gap:.24rem;
+ }
+ .wing-gallery .sketch-gallery .home-gallery__frame-actions > :is(a,details):not([hidden]){width:auto;}
+ .wing-gallery .sketch-gallery .home-gallery__frame-actions :is(a,summary){width:auto;padding:.32rem .53rem;font-size:.65rem;}
+ .wing-gallery .sketch-gallery .home-gallery__frame-actions .home-gallery__artist-info,
+ .wing-gallery .sketch-gallery .home-gallery__share .home-gallery__related{
+    right:auto;top:auto;bottom:calc(100% + .35rem);left:50%;transform:translateX(-50%);
+ }
+ .wing-gallery .sketch-gallery__social {bottom:1.3%;}
+}
+@media(prefers-reduced-motion:reduce){
+ .wing-gallery .sketch-gallery *{animation:none!important;transition:none!important;}
+}

@@ -1,0 +1,66 @@
+/* The shaft uses Siim Sepp's credited kimberlite photograph. The registered
+   macro cutouts show the same brilliant first in its matrix, then freed. */
+.sketch-stage .diamond-seat {
+  background-color: #292b27;
+  background-image:
+    linear-gradient(90deg, #091219bf 0%, #18252a40 28%, transparent 53%, #e5ca9d30 80%, #493e2d72 100%),
+    radial-gradient(ellipse 78% 3.8rem at 51% calc(50% + .7rem), #111411ab, transparent 100%),
+    var(--rock);
+  background-position: center, center, 52% 49%;
+  background-size: cover, cover, auto 155%;
+  background-repeat: no-repeat;
+}
+.diamond-seat #portal-diamond {
+  --has-photographic-diamond: 1;
+  --diamond-photo: url("spine-diamond.webp");
+  --diamond-turn: var(--gem-turn, 0deg);
+  --diamond-exposure: clamp(1, var(--gem-light, 1), 1.12);
+}
+.sketch-stage .diamond-seat #portal-diamond {
+  display: grid;
+  place-items: center;
+  align-self: center;
+  justify-self: center;
+  width: clamp(46px, 106%, 9rem);
+  height: auto;
+  min-height: 48px;
+  max-height: none;
+  aspect-ratio: 768 / 678;
+  padding: 0;
+  overflow: visible;
+  border: 0;
+  background: transparent;
+  outline-offset: 3px;
+}
+.diamond-seat #portal-diamond > :is(canvas, .diamond-shape) {
+  display: none;
+}
+.diamond-seat #portal-diamond::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: var(--diamond-photo) center / contain no-repeat;
+  transform-origin: 51% 72%;
+  transform: perspective(19rem) rotateY(var(--diamond-turn)) rotate(calc(var(--diamond-turn) * .18));
+  filter: brightness(var(--diamond-exposure)) drop-shadow(-1px 2px 1px #080b0a94);
+}
+.portal-wall:is([data-diamond-state="free"], [data-diamond-state="open"]) #portal-diamond {
+  --diamond-photo: url("spine-diamond-free.webp");
+}
+@media (prefers-reduced-motion: no-preference) {
+  .portal-wall[data-diamond-state="loosening"] #portal-diamond::before {
+    transition: transform 85ms ease-out, filter 85ms linear;
+  }
+  .portal-wall:is([data-diamond-state="free"], [data-diamond-state="open"]) #portal-diamond::before {
+    animation: freed-brilliant 2.9s ease-in-out infinite alternate;
+    transform-origin: 51% 46%;
+  }
+  @keyframes freed-brilliant {
+    from { transform: perspective(19rem) translateY(-1px) rotateY(calc(var(--diamond-turn) - 14deg)) rotate(-3deg); }
+    to { transform: perspective(19rem) translateY(-5px) rotateY(calc(var(--diamond-turn) + 19deg)) rotate(4deg); }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .diamond-seat #portal-diamond::before { transform: none; }
+}

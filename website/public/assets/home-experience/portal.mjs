@@ -1,3 +1,4 @@
+import { mountSensoryLighting, shedStone } from './sketch-sensory.mjs';
 const wall = document.querySelector('.portal-wall');
 if (wall) installPortal(wall);
 
@@ -12,14 +13,17 @@ function installPortal(wall) {
   let gesture = null;
   let renderGem;
   let angle = -0.16;
-  let lastTick = 0;
-  let audio;
+  const seat=diamond.closest('.diamond-seat');
+  mountSensoryLighting(wall);
   let unlocked = false;
-  let soundOn = false;
+  const record = (phase, direction=1, speed=1) => window.dispatchEvent(new CustomEvent('stemmen:turntable',{detail:{phase,direction,speed}}));
   const down = () => wall.dataset.diamondState === 'embedded' && count === 0;
 
   function update() {
     wall.dataset.diamondState = unlocked ? 'open' : count >= 7 ? 'free' : count ? 'loosening' : 'embedded';
+    wall.dataset.scratchCount = String(count);
+    const glow = count>=9 ? '#a282ff' : count===8 ? '#75b9ff' : '#88e3b0';
+    wall.style.setProperty('--mineral-glow',glow);
     wall.style.setProperty('--crack', Math.min(.9, count * .1));
     wall.style.setProperty('--gem-turn', angle * 16 + 'deg');
     wall.style.setProperty('--gem-light', String(1 + .03 * count));
@@ -37,6 +41,7 @@ function installPortal(wall) {
 
   function close() {
     choices.hidden = true;
+    record('release');
     diamond.setAttribute('aria-expanded', 'false');
     diamond.focus({preventScroll:true});
   }
@@ -44,56 +49,32 @@ function installPortal(wall) {
   function tick(direction) {
     if (unlocked) return;
     count += 1;
+    shedStone(seat,count,direction,reduced);
     angle += direction * .37;
     if (count === 10) return reveal(false);
     update();
     if (count === 7) status.textContent = text('Diamanten er løs. Tre strøk til.', 'The diamond is loose. Three more strokes.');
   }
 
-  function scratchSound(direction, intensity, brake = false) {
-    if (!soundOn || !audio || audio.state !== 'running' || performance.now() - lastTick < 65) return;
-    lastTick = performance.now();
-    const now = audio.currentTime;
-    const osc = audio.createOscillator();
-    const gain = audio.createGain();
-    const filter = audio.createBiquadFilter();
-    const length = brake ? .24 : .095;
-    osc.type = 'sawtooth';
-    const start = brake ? 430 : direction > 0 ? 110 : 350;
-    osc.frequency.setValueAtTime(start + 65 * intensity, now);
-    osc.frequency.exponentialRampToValueAtTime(brake ? 30 : direction > 0 ? 390 : 77, now + length);
-    filter.type = 'bandpass';
-    filter.frequency.value = brake ? 650 : 1350;
-    filter.Q.value = .8;
-    gain.gain.setValueAtTime(.0001, now);
-    gain.gain.exponentialRampToValueAtTime(.075, now + .012);
-    gain.gain.exponentialRampToValueAtTime(.0001, now + length);
-    osc.connect(filter).connect(gain).connect(audio.destination);
-    osc.onended = () => {osc.disconnect(); filter.disconnect(); gain.disconnect();};
-    osc.start(now);
-    osc.stop(now + length);
-  }
-
-  window.addEventListener('stemmen:home-audio', ({detail}) => {soundOn = Boolean(detail?.playing);});
-  diamond.addEventListener('pointerenter', () => scratchSound(-1, .8, true));
+  diamond.addEventListener('pointerenter', () => record('contact'));
+  diamond.addEventListener('pointerleave', () => { if (!gesture) record('release'); });
+  diamond.addEventListener('blur', () => record('release'));
   diamond.addEventListener('pointerdown', event => {
     if (!event.isPrimary || event.button !== 0) return;
-    if (soundOn && !audio) {
-      const Context = window.AudioContext || window.webkitAudioContext;
-      if (Context) {
-        try {audio = new Context(); audio.resume().then(() => scratchSound(-1,.6,true)).catch(()=>{});} catch {}
-      }
-    }
-    if (unlocked) return;
-    gesture = {id:event.pointerId, x:event.clientX, y:event.clientY, axis:null, end:0, direction:0};
+    record('contact');
+    gesture = {id:event.pointerId, x:event.clientX, y:event.clientY, axis:null, end:0, direction:0, lastX:event.clientX,lastY:event.clientY,lastTime:event.timeStamp};
     diamond.setPointerCapture(event.pointerId);
   });
   diamond.addEventListener('pointermove', event => {
     const g = gesture;
-    if (!g || event.pointerId !== g.id || unlocked) return;
+    if (!g || event.pointerId !== g.id) return;
     const dx = event.clientX - g.x;
     const dy = event.clientY - g.y;
     const threshold = Math.max(10, Math.min(18, diamond.clientWidth * .19));
+    const stepX=event.clientX-g.lastX,stepY=event.clientY-g.lastY;
+    const sample=g.axis==='x' || (g.axis===null && Math.abs(stepX)>=Math.abs(stepY)) ? stepX : stepY;
+    if (sample) record('move',Math.sign(sample),Math.min(4,Math.abs(sample)/Math.max(1,event.timeStamp-g.lastTime)*1.7));
+    g.lastX=event.clientX;g.lastY=event.clientY;g.lastTime=event.timeStamp;
     if (g.axis === null) {
       if (Math.max(Math.abs(dx), Math.abs(dy)) < threshold) return;
       g.axis = Math.abs(dx) >= Math.abs(dy) ? 'x' : 'y';
@@ -103,7 +84,6 @@ function installPortal(wall) {
     if (!direction) return;
     if (g.direction === direction) {g.end = pos; return;}
     if (Math.abs(pos - g.end) < threshold) return;
-    scratchSound(direction, Math.min(2, Math.abs(pos - g.end)/threshold));
     g.direction = direction;
     g.end = pos;
     tick(direction);
@@ -112,6 +92,7 @@ function installPortal(wall) {
   function endGesture(event) {
     if (!gesture || gesture.id !== event.pointerId) return;
     gesture = null;
+    if (event.pointerType==='touch' || event.type==='pointercancel' || !diamond.matches(':hover')) record('release');
     if (count < 7 && !unlocked) {
       count = 0; angle = -.16; update();
     }
@@ -150,11 +131,12 @@ function installPortal(wall) {
   const observer = new IntersectionObserver(entries => {
     if (!entries.some(e=>e.isIntersecting)) return;
     observer.disconnect();
+    if (getComputedStyle(diamond).getPropertyValue('--has-photographic-diamond').trim()==='1') return;
     import('./portal-gem.mjs').then(({mountGem}) => {
       renderGem = mountGem(diamond, reduced);
       renderGem?.(angle, count);
     }).catch(()=>{});
   });
   observer.observe(diamond);
-  window.addEventListener('pagehide', () => { if (audio) {audio.close().catch(()=>{});audio=null;} });
+  window.addEventListener('pagehide', () => record('release'));
 }
