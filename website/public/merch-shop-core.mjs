@@ -2,9 +2,9 @@ import {normalizeDesign,designExport} from './merch-designer-core.mjs';
 export {normalizeDesign,designExport,designerPrice,presetDesign,replacePrint,designSku,COLORS,LAYOUTS} from './merch-designer-core.mjs';
 export const SIZES=Object.freeze(['S','M','L','XL','XXL','XXXL']);
 export const DEFAULT_ART=Object.freeze([
- {id:'lar-bak-murene',artistId:'project-innsatt260146',artistName:'Innsatt 2601-46',nameNo:'LAR bak murene',nameEn:'LAR behind the walls',image:'/design-assets/approved-illustrations/lar-bak-murene-80643262351fb9d6e4de954d72707ed2fb72610c7d8a3e6296027439d3b07136.webp'},
+ {id:'lar-bak-murene',artistId:'project-innsatt260146',artistName:'Innsatt 260146',nameNo:'LAR bak murene',nameEn:'LAR behind the walls',image:'/design-assets/approved-illustrations/lar-bak-murene-80643262351fb9d6e4de954d72707ed2fb72610c7d8a3e6296027439d3b07136.webp'},
  {id:'redhood',nameNo:'Rødhette i gangen',nameEn:'Little Red Riding Hood in the corridor',image:'/design-assets/merch/redhood.jpeg'},
- {id:'gjenbruk',artistId:'project-innsatt260146',artistName:'Innsatt 2601-46',nameNo:'Gjenbruk',nameEn:'Reuse',image:'/design-assets/approved-illustrations/gjenbruk-16872400f1db5e2c943824b4540506faf285e00bbc1e056b30cc09573a1b36e9.png'}
+ {id:'gjenbruk',artistId:'project-innsatt260146',artistName:'Innsatt 260146',nameNo:'Gjenbruk',nameEn:'Reuse',image:'/design-assets/approved-illustrations/gjenbruk-16872400f1db5e2c943824b4540506faf285e00bbc1e056b30cc09573a1b36e9.png'}
 ]);
 export function money(minor,language='no') {
  if(!Number.isSafeInteger(minor)||minor<0)throw new Error('amount');

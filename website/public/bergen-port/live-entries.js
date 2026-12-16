@@ -20,7 +20,7 @@
     const number = row.dataset.diaryAuthor;
     const title = row.querySelector('.diary-entry-title')?.textContent.trim();
     if (!title || !number) return null;
-    return {title,number,url:canonicalOrigin+local.pathname,date:row.querySelector('time')?.getAttribute('datetime')||'',
+    return {title,number,prison:row.dataset.diaryPrison||'',url:canonicalOrigin+local.pathname,date:row.querySelector('time')?.getAttribute('datetime')||'',
       dateKind:row.querySelector('.diary-date-kind')?.textContent.trim()||'',note:row.querySelector('.diary-source-note')?.textContent.trim()||'',
       lang:'',text:'',paragraphs:[],sections:[]};
   }

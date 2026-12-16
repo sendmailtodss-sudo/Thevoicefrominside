@@ -175,7 +175,7 @@
       ['GRUNNLAGET','ARKIV · TIDSLINJE · KILDER','03 / 05'],
       ['VEIEN VIDERE','DIALOG OM MULIGE ENDRINGER','04 / 05'],
       ['UTTRYKK','ORD · FORM · PERSPEKTIV','05 / 05'],
-      ['2601–46','STEMMEN FRA INNSIDEN','EN ÅPEN INVITASJON']
+      ['260146','STEMMEN FRA INNSIDEN','EN ÅPEN INVITASJON']
     ];
     labels.forEach((lines,i)=>{let col=i%2,row=Math.floor(i/2),ox=col*512,oy=row*256;x.fillStyle='#c6b99c';x.font='500 44px Georgia,serif';x.fillText(lines[0],ox+28,oy+88);x.fillStyle='#adaba2';x.font='15px Arial,sans-serif';x.fillText(lines[1],ox+30,oy+127);x.fillStyle='#ae8e60';x.font='12px Arial,sans-serif';x.fillText(lines[2],ox+30,oy+162);x.fillRect(ox+28,oy+185,395,1);});
     let grad=x.createLinearGradient(24,780,488,1010);grad.addColorStop(0,'#62645d');grad.addColorStop(.52,'#a39276');grad.addColorStop(1,'#343d3e');x.fillStyle=grad;x.fillRect(24,780,464,228);x.strokeStyle='rgba(238,223,191,.35)';for(let i=0;i<12;i++){x.beginPath();x.moveTo(42+i*29,788);x.lineTo(87+i*30,1003);x.stroke();}return c;}

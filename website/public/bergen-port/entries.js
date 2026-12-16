@@ -3,6 +3,7 @@ window.gateDiaryEntries = [
   {
     "title": "På rastgården",
     "number": "260294",
+    "prison": "bergen",
     "url": "https://thevoicefrominside.dev/dagbok/pa-rastgarden/",
     "date": "2026-11-23",
     "dateKind": "Publisert",
@@ -19,6 +20,7 @@ window.gateDiaryEntries = [
   {
     "title": "Alarmen!",
     "number": "250418",
+    "prison": "bergen",
     "url": "https://thevoicefrominside.dev/dagbok/alarmen/",
     "date": "2026-11-16",
     "dateKind": "Publisert",
@@ -40,7 +42,8 @@ window.gateDiaryEntries = [
   },
   {
     "title": "Svaret mitt til regionen",
-    "number": "2601-46",
+    "number": "260146",
+    "prison": "bergen",
     "url": "https://thevoicefrominside.dev/dagbok/2026-11-12-svar-til-regionen/",
     "date": "2026-11-12",
     "dateKind": "Datert tekst",
@@ -53,6 +56,7 @@ window.gateDiaryEntries = [
   {
     "title": "O-Dog",
     "number": "260146",
+    "prison": "bergen",
     "url": "https://thevoicefrominside.dev/dagbok/2026-11-11-o-dog/",
     "date": "2026-11-11",
     "dateKind": "Dagbokdato",
@@ -98,6 +102,7 @@ window.gateDiaryEntries = [
   {
     "title": "Vi krever svar!",
     "number": "260146",
+    "prison": "bergen",
     "url": "https://thevoicefrominside.dev/dagbok/2026-11-09-vi-krever-svar/",
     "date": "2026-11-09",
     "dateKind": "Dagbokdato",
@@ -124,6 +129,7 @@ window.gateDiaryEntries = [
   {
     "title": "G.I. Joe",
     "number": "260146",
+    "prison": "bergen",
     "url": "https://thevoicefrominside.dev/dagbok/2026-11-07-gi-joe/",
     "date": "2026-11-07",
     "dateKind": "Dagbokdato",
@@ -162,6 +168,7 @@ window.gateDiaryEntries = [
   {
     "title": "Fem minutter i skolegangen",
     "number": "250418",
+    "prison": "bergen",
     "url": "https://thevoicefrominside.dev/dagbok/fem-minutter-i-skolegangen/",
     "date": "2026-11-04",
     "dateKind": "Dagbokdato",
@@ -222,6 +229,7 @@ window.gateDiaryEntries = [
   {
     "title": "500 fights",
     "number": "260146",
+    "prison": "bergen",
     "url": "https://thevoicefrominside.dev/dagbok/trening/",
     "date": "2026-11-01",
     "dateKind": "Innsendt",
@@ -258,6 +266,7 @@ window.gateDiaryEntries = [
   {
     "title": "Når dørene til kunnskapen stenges",
     "number": "260146",
+    "prison": "bergen",
     "url": "https://thevoicefrominside.dev/dagbok/nar-dorene-til-kunnskapen-stenges/",
     "date": "2026-10-23",
     "dateKind": "Dagbokdato",
@@ -280,6 +289,7 @@ window.gateDiaryEntries = [
   {
     "title": "22. oktober",
     "number": "260146",
+    "prison": "bergen",
     "url": "https://thevoicefrominside.dev/dagbok/skoleplassen/",
     "date": "2026-10-22",
     "dateKind": "Dagbokdato",
@@ -316,6 +326,7 @@ window.gateDiaryEntries = [
   {
     "title": "Så kraftig at det er ulovlig i norske fengsler",
     "number": "260146",
+    "prison": "bergen",
     "url": "https://thevoicefrominside.dev/dagbok/treningsbeltet/",
     "date": "2026-10-21",
     "dateKind": "Innsendt",
@@ -336,6 +347,7 @@ window.gateDiaryEntries = [
   {
     "title": "LAR bak murene – når medisinen blir valuta",
     "number": "260146",
+    "prison": "bergen",
     "url": "https://thevoicefrominside.dev/dagbok/lar-bak-murene/",
     "date": "2026-08-11",
     "dateKind": "Kildedato",
@@ -397,6 +409,7 @@ window.gateDiaryEntries = [
   {
     "title": "Frihetsberøvelsen er straffen. Hva følger med på kjøpet?",
     "number": "260146",
+    "prison": "bergen",
     "url": "https://thevoicefrominside.dev/boken/normalitetsprinsippet/",
     "date": "",
     "dateKind": "Dato ikke fastslått",
@@ -423,7 +436,8 @@ window.gateDiaryEntries = [
   },
   {
     "title": "Fanger til gjenbruk",
-    "number": "2601-46",
+    "number": "260146",
+    "prison": "bergen",
     "url": "https://thevoicefrominside.dev/dagbok/fanger-til-gjenbruk/",
     "date": "",
     "dateKind": "Dato ikke fastslått",

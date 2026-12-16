@@ -27,20 +27,20 @@
   const readDocs=['Ingen dokumenter eller innlogging nødvendig.','No documents or sign-in required.','无需文件或登录。'];
   group('story-home','story',['Stemmen — hovedside','The Voice — main page','声音——主页'],descriptions.story,[item('story-home','/fengslene-vest-for-loven/',null,worlds.story,descriptions.story,readDocs,reading)]);
   const diaryItems = [
-    [14, "/dagbok/hit-men-ikke-lenger/", "2601-46", "Hit, men ikke lenger", "Hit, men ikke lenger (Norwegian)", "Hit, men ikke lenger（挪威语）", "/dagbok/hit-men-ikke-lenger/"],
+    [14, "/dagbok/hit-men-ikke-lenger/", "260146", "Hit, men ikke lenger", "Hit, men ikke lenger (Norwegian)", "Hit, men ikke lenger（挪威语）", "/dagbok/hit-men-ikke-lenger/"],
     [12, "/dagbok/pa-rastgarden/", "260294", "På rastgården", "På rastgården", "På rastgården"],
     [2, "/dagbok/alarmen/", "250418", "Alarmen!", "Alarmen!", "警报！"],
-    [1, "/dagbok/2026-11-12-svar-til-regionen/", "2601-46", "Svaret mitt til regionen", "My response to the region", "我对地区管理部门的回应"],
+    [1, "/dagbok/2026-11-12-svar-til-regionen/", "260146", "Svaret mitt til regionen", "My response to the region", "我对地区管理部门的回应"],
     [3, "/dagbok/2026-11-11-o-dog/", "260146", "O-Dog", "O-Dog", "O-Dog"],
     [4, "/dagbok/2026-11-09-vi-krever-svar/", "260146", "Vi krever svar!", "We demand answers!", "我们要求答复！"],
     [5, "/dagbok/2026-11-07-gi-joe/", "260146", "G.I. Joe", "G.I. Joe", "G.I. Joe"],
     [6, "/dagbok/fem-minutter-i-skolegangen/", "250418", "Fem minutter i skolegangen", "Five minutes in the school corridor", "学校走廊里的五分钟"],
     [13, "/boken/normalitetsprinsippet/", "260146", "Normalitetsprinsippet", "The principle of normality", "Normalitetsprinsippet"],
     [7, "/dagbok/trening/", "260146", "Kampsportutstyr · 500 fights", "Martial arts equipment · 500 fights", "500 fights"],
-    [8, "/dagbok/nar-dorene-til-kunnskapen-stenges/", "2601-46", "Når dørene til kunnskapen stenges", "When the doors to knowledge close", "当知识之门关闭时"],
+    [8, "/dagbok/nar-dorene-til-kunnskapen-stenges/", "260146", "Når dørene til kunnskapen stenges", "When the doors to knowledge close", "当知识之门关闭时"],
     [9, "/dagbok/skoleplassen/", "260146", "Skolebenken", "The school desk", "10月22日"],
     [10, "/dagbok/treningsbeltet/", "260146", "Treningsbeltet", "The lifting belt", "强大到在挪威监狱中被禁止"],
-    [0, "/dagbok/fanger-til-gjenbruk/", "2601-46", "Fanger til gjenbruk", "Prisoners for Reuse", "被重复利用的囚犯"],
+    [0, "/dagbok/fanger-til-gjenbruk/", "260146", "Fanger til gjenbruk", "Prisoners for Reuse", "被重复利用的囚犯"],
     [11, "/dagbok/lar-bak-murene/", "260146", "LAR bak murene", "LAR behind the walls", "监狱围墙内的替代治疗——当药物成为货币"]
   ].map(([id,path,number,no,english,zh,readingPath])=>item('diary-'+id,path,readingPath,[`Innsatt ${number} · ${no}`,`Inmate ${number} · ${english}`,`囚犯 ${number} · ${zh}`],['Les den publiserte dagbokteksten.','Read the published diary entry.','阅读已发表的日记。'],readDocs,reading));
   group('diary','story',['Dagbok fra innsiden','Diary from Inside','来自内部的日记'],['Tekster og skribenter, med siste publiserte tekster.','Entries and writers, including recent publications.','文章与作者，包括近期发表的内容。'],[item('diary-index','/dagbok/',null,['Alle dagboktekster','All diary entries','全部日记'],['Finn en publisert tekst.','Find a published entry.','查找已发表的文章。'],readDocs,reading),...diaryItems]);

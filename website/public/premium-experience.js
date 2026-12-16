@@ -158,7 +158,7 @@
     label.append(filter);
     const full = el('button', 'pe-fullscreen', text('Åpne rommet i fullskjerm', 'Open the room full screen')); full.type = 'button';
     controls.append(label, full); room.querySelector('header').insertAdjacentElement('afterend', controls); cleanup.push(() => controls.remove());
-    function caption() { const art = window.BookArt[Number(selector.value)]; if (art && source) source.textContent = `${en ? art.en : art.no} · ${window.BookArtSourceLabel?.(art,en) || (en ? 'R8 · PDF page ' : 'R8 · PDF-side ') + art.page} · KI-assistert · Innsatt 2601-46`; }
+    function caption() { const art = window.BookArt[Number(selector.value)]; if (art && source) source.textContent = `${en ? art.en : art.no} · ${window.BookArtSourceLabel?.(art,en) || (en ? 'R8 · PDF page ' : 'R8 · PDF-side ') + art.page} · KI-assistert · Innsatt 260146`; }
     on(filter, 'change', () => { const ids = window.BookArt.map((a,i) => ({a,i})).filter(({a}) => !filter.value || (en ? a.tagEn : a.tagNo) === filter.value); [...selector.options].forEach(o => { o.hidden = !ids.some(x => x.i === Number(o.value)); }); selector.value = String(ids[0].i); selector.dispatchEvent(new Event('change')); const chip = [...root.querySelectorAll('.pg-chip')].find(c => c.textContent === (filter.value || text('Alle','All'))); if (chip?.getAttribute('aria-pressed') !== 'true') chip?.click(); });
     for (const chip of root.querySelectorAll('.pg-chip')) on(chip, 'click', () => { const value = chip.textContent === text('Alle','All') ? '' : chip.textContent; if (filter.value !== value) { filter.value = value; filter.dispatchEvent(new Event('change')); } });
     for (const direction of ['prev', 'next']) {

@@ -95,9 +95,9 @@ export function createCinematic({ canvas, arts, links, requestRender, onAssetErr
     shirt.position.set((placement.center-111)*unit, 1.665-(placement.top+placement.height/2)*unit, .02); printGroup.add(shirt);
     const signatureCanvas=document.createElement('canvas');signatureCanvas.width=512;signatureCanvas.height=64;
     const signatureContext=signatureCanvas.getContext('2d');
-    const artist=art.artistName || 'Innsatt 2601-46';
+    const artist=art.artistName || 'Innsatt 260146';
     signatureContext.fillStyle='#111';signatureContext.textAlign='center';signatureContext.textBaseline='middle';signatureContext.font='bold 38px Arial';
-    signatureContext.fillText(artist==='Innsatt 2601-46'?'Innsatt 260146':artist,256,32,500);
+    signatureContext.fillText(artist==='Innsatt 260146'?'Innsatt 260146':artist,256,32,500);
     const signatureTexture=new THREE.CanvasTexture(signatureCanvas);signatureTexture.colorSpace=THREE.SRGBColorSpace;textures.push(signatureTexture);
     const signature=plane(54*unit,9*unit,new THREE.MeshBasicMaterial({map:signatureTexture,transparent:true,depthWrite:false,side:THREE.DoubleSide}));
     signature.position.set((placement.center-111)*unit,1.665-(placement.top+placement.height+7)*unit,.021);printGroup.add(signature);

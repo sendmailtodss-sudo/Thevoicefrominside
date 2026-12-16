@@ -223,9 +223,9 @@
           const fit=Math.min(placement.width*scale/art.naturalWidth,placement.height*scale/art.naturalHeight);
           const aw=art.naturalWidth*fit, ah=art.naturalHeight*fit;
           c.drawImage(art,x-aw/2,targetY+placement.top*scale+(placement.height*scale-ah)/2,aw,ah);
-          const artist=arts[i].artistName || 'Innsatt 2601-46';
+          const artist=arts[i].artistName || 'Innsatt 260146';
           c.fillStyle='#111';c.textAlign='center';c.font=`bold ${Math.min(7,100/Math.max(1,artist.length))*scale}px Arial`;
-          c.fillText(artist==='Innsatt 2601-46'?'Innsatt 260146':artist,x,targetY+(placement.top+placement.height+10)*scale);
+          c.fillText(artist==='Innsatt 260146'?'Innsatt 260146':artist,x,targetY+(placement.top+placement.height+10)*scale);
         }
       }
       c.restore();

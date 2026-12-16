@@ -64,7 +64,7 @@ Object.assign(window.SFI_TRANSLATIONS['zh-Hans'] = window.SFI_TRANSLATIONS['zh-H
   'Oppdag kunsten fra boken, se detaljene og prøv et motiv som trykk. Kunstnerens navn og verk følger med hele veien.': '探索书中的艺术，细看作品，并预览图案印制效果。艺术家姓名和作品信息会始终保留。',
   'LAR bak murene': '高墙背后的 LAR',
   'Se verket': '查看作品',
-  'KI-assisterte bokillustrasjoner · Innsatt 2601-46': '人工智能辅助图书插画 · 囚犯 2601-46',
+  'KI-assisterte bokillustrasjoner · Innsatt 260146': '人工智能辅助图书插画 · 囚犯 260146',
   'Illustrasjoner, ikke dokumentarfotografier. Trykkvisninger er forhåndsvisninger; kjøp og innsending er ikke åpnet.': '这些是插画，并非纪实照片。印制效果仅供预览；购买和投稿功能尚未开放。',
   'Gå inn i 3D-galleriet': '进入 3D 画廊',
   'Mange stemmer. Én bevegelse.': '众多声音，一场共同的行动。',

@@ -39,7 +39,7 @@ const labels = {
     attribution: 'Kreditering', rotate: 'Drei skulpturen', model: 'Se skulpturen i 3D',
     modelError: '3D-visningen kunne ikke åpnes. Stillbildet vises fortsatt.',
     type: {
-      art: ['KI-assistert illustrasjon · Innsatt 2601-46', 'Se verket'],
+      art: ['KI-assistert illustrasjon · Innsatt 260146', 'Se verket'],
       film: ['Film · Stemmen fra innsiden', 'Åpne filmvisningen'],
       poem: ['Dikt', 'Les diktet'],
       sculpture: ['KI-generert skulptur · Microsoft TRELLIS.2', 'Åpne 3D-galleriet'],
@@ -55,7 +55,7 @@ const labels = {
     attribution: 'Attribution', rotate: 'Turn the sculpture', model: 'View sculpture in 3D',
     modelError: 'The 3D view could not open. The still image remains available.',
     type: {
-      art: ['AI-assisted illustration · Innsatt 2601-46', 'View the work'],
+      art: ['AI-assisted illustration · Innsatt 260146', 'View the work'],
       film: ['Film · The Voice from Inside', 'Open the film screening'],
       poem: ['Poetry', 'Read the poem'],
       sculpture: ['AI-generated sculpture · Microsoft TRELLIS.2', 'Open the 3D gallery'],

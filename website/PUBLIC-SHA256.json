@@ -1,23 +1,23 @@
 {
   "advokatkonto/index.html": {
-    "bytes": 6135,
-    "sha256": "5189cbab64c9762b09e550580a1162caae723b8e5ed0b42fa6e275b4d00dabea"
+    "bytes": 6133,
+    "sha256": "9c0ee0dac253d723ecfff8cae4f6c6ea46016b6f32d33a4b77059e688b88e410"
   },
   "advokatkonto/rapport/index.html": {
-    "bytes": 5514,
-    "sha256": "e59cfdd73b6e350c806d6f0a2c045ff27573ecb26b2491e97577aa65b0b6bc55"
+    "bytes": 5512,
+    "sha256": "6bb91be8c49588ff277ee0ae4fe7885209d92a1fdcdbf7bfbe65fd78525918ef"
   },
   "advokatvalg/index.html": {
-    "bytes": 7696,
-    "sha256": "a0cf2d9bb805c1b814e4dc40b3fe8e1c904138c89337b58d5abebb99869ab21a"
+    "bytes": 7695,
+    "sha256": "4db4c852067f9ab3d553c5e370902ec24a24ae0159648c6f4eb6420cdfef8b63"
   },
   "analyse/index.html": {
-    "bytes": 5756,
-    "sha256": "f73d8e1a744f3938a7f7220d056a255f624f36db79604823923f9a6e485df8fe"
+    "bytes": 5755,
+    "sha256": "945123d8988cb9b4ba0baea9196578c7fe9c3ed6bb0b42aff6c29f0e04041d32"
   },
   "analyseverksted/index.html": {
-    "bytes": 5548,
-    "sha256": "f431a0f598eace39f034146a1df2c39c6424f298f706e23dacf5f523fa16e121"
+    "bytes": 5547,
+    "sha256": "e324a8746761f4db141988217cd3cafef217ec4bc4455e3fd82b51b7b03e6005"
   },
   "art-depth-viewer.js": {
     "bytes": 5309,
@@ -100,8 +100,8 @@
     "sha256": "b80309877bd41b7ace785c80533d157d7574aef7314a7ebb64fb94ffd2344231"
   },
   "assets/diary-index.js": {
-    "bytes": 15409,
-    "sha256": "3554f6ccb966815b9682b501bbaa00e0e7e4d50f20b65276e5a1b5d82cbd6f92"
+    "bytes": 15487,
+    "sha256": "0349e6c6ec919a4dedf97674d9f4dbe7fe7d9bc64adc275da5829a24de77150c"
   },
   "assets/diary/2026-11-12-svar-til-regionen/page-01.webp": {
     "bytes": 94956,
@@ -372,12 +372,12 @@
     "sha256": "91f163d26d3f143cd0193b14ef827ef8c082ffa2b9bc05f1f88a01ece336f24a"
   },
   "assets/home-experience/diary-facilities.json": {
-    "bytes": 346,
-    "sha256": "251782bac63f5f113c6e9e39296644bed054118a4027e2c50a6dd39fe1fe396e"
+    "bytes": 394,
+    "sha256": "606da5bfe6c983560cf7e4e143fdfb47cc47b50b80e3eaa0cf693c1a4ee1881d"
   },
   "assets/home-experience/gallery-catalog.json": {
-    "bytes": 4139,
-    "sha256": "5cc6927d1b9f8e4860f01744912364bf0512e4d885b83af31a8593c8acb4cbc4"
+    "bytes": 4131,
+    "sha256": "a95639c7d420aa0da561a49236c494c7f24b67a1102115e332a8522a511f5e7d"
   },
   "assets/home-experience/gallery-model.mjs": {
     "bytes": 2563,
@@ -388,16 +388,16 @@
     "sha256": "eed3ee05672a4af9fbd365c80ba797c08fb1210dfdb7a9ce546bb398e715f068"
   },
   "assets/home-experience/gallery.mjs": {
-    "bytes": 28568,
-    "sha256": "d9f22d26f5884c104d5d9baa82acee5dcf54353a555a9c7d7a30c461e6be3f32"
+    "bytes": 28566,
+    "sha256": "5302bf213a8c5557c4e2a1fd39dff9cc8d3677e2ac7fb513fc3e5a7bcc1b9c11"
   },
   "assets/home-experience/gate.css": {
     "bytes": 19454,
     "sha256": "a1644f296987f539b7455472251959843e35ef85a4e09ac9af810e0264732000"
   },
   "assets/home-experience/gate.js": {
-    "bytes": 246802,
-    "sha256": "56479ae147e4cbdc4b7e5fa2f8d21b898f1f75ffa1bd67c57fa8e5a7a4c84ea0"
+    "bytes": 246863,
+    "sha256": "86ba9b82eae67f4b76166090542df5859c7ee22e0920700c9d62780581a19d44"
   },
   "assets/home-experience/home.css": {
     "bytes": 10037,
@@ -908,8 +908,8 @@
     "sha256": "d9819f72db6cfb5b2368bc84a2a86e012bfd43f3728a57d65102170721fcc9f6"
   },
   "assets/journey/hero.js": {
-    "bytes": 26985,
-    "sha256": "aa6df5d2134ba6ef669dded1350452919ca18229cb80519bd37c1c2aeff330d0"
+    "bytes": 26982,
+    "sha256": "70a71ca91a4bc1b7bd3206906438f3fc6743c5072269246f19c916ff6a037c34"
   },
   "assets/journey/hero/granite-1280.webp": {
     "bytes": 175278,
@@ -948,8 +948,8 @@
     "sha256": "66d7981ba90861605cd89dbe59d66201f9ba5ce1e1abb5bcecde413a64d0e839"
   },
   "assets/journey/journey.js": {
-    "bytes": 75815,
-    "sha256": "3b802fb52cc499b39f126b2bb0352a9bc0fb2143f4120a0728e4e54ee6b49906"
+    "bytes": 75810,
+    "sha256": "489b0b5cf2895f63d2c72ca05dfb800ca724b9458596c93bdf7eaef6b09b9d44"
   },
   "assets/journey/la-interior-study-gjenbruk-df689cc1545ebcc0-poster.webp": {
     "bytes": 100342,
@@ -1008,8 +1008,8 @@
     "sha256": "b067c6adca381c4eab3d5536a2805b15309c175641b40da38f61123a2e5036fc"
   },
   "assets/journey/manifest.json": {
-    "bytes": 63826,
-    "sha256": "11989cbf9e290aa3e573a277e8922c686e8422196f0d2eac8f3b160591bfa9e9"
+    "bytes": 63812,
+    "sha256": "5a61f2e652d06ec9bcee8a6f6ede1dead2c65ed5970d725e16a636765a571750"
   },
   "assets/journey/metal.mp4": {
     "bytes": 598257,
@@ -1400,24 +1400,24 @@
     "sha256": "3b400f4e574071b6c861438acf49eb571c082e959c16f332a939800a98ab5459"
   },
   "assets/merch-catalog-preview.json": {
-    "bytes": 2744,
-    "sha256": "21db2768288c63517478542936083e9b2475ba171172389ea003f37c59d51692"
+    "bytes": 2742,
+    "sha256": "6d64b54dd4f4f0035fd520ca656522c85d67d31bd0fce9d1594d049ba8f7fb42"
   },
   "assets/minds-cinematic-webgl.css": {
     "bytes": 135,
     "sha256": "ad2300242a52749aab4f2a148a0312c4f88798e6ec537038cebf9affbc8f3608"
   },
   "assets/minds-cinematic-webgl.mjs": {
-    "bytes": 12318,
-    "sha256": "d8b5de15e33b9890791ae23da5fb301527c16a85566198b4908a55e714570ad8"
+    "bytes": 12316,
+    "sha256": "1b709a5ece6c1e0419f5b7eb88ad8ee4f4d7549f7f968e342e82ed92a60f88cd"
   },
   "assets/minds-landing.css": {
     "bytes": 17119,
     "sha256": "c85486122d8125803c1f58c40bb09448bcebfd745c3f073c233c5ae6226da1ca"
   },
   "assets/minds-landing.js": {
-    "bytes": 20644,
-    "sha256": "049b5b8552e56f95bedb6b2f17de98ceaacfc57786e3d8ea957baf81811d8193"
+    "bytes": 20642,
+    "sha256": "21176640791a2c2b06dc280558acab38248272ca8c08140dbbe2b8e423ea6bbb"
   },
   "assets/page-report.css": {
     "bytes": 1211,
@@ -1952,8 +1952,8 @@
     "sha256": "22ef7d4c5beeae5d6aabeb00ac39495669c693beabce1c62dc4c62597b80d3a1"
   },
   "assets/split-navigation.js": {
-    "bytes": 33010,
-    "sha256": "ef357abc4a3898ae926370cb0b48c33472cc73fd86b30600a2388f53332e1225"
+    "bytes": 33006,
+    "sha256": "c854f9f66989da6bd6c50e9f69dbc6cfa5e90981d6d094582e8a9355af333840"
   },
   "assets/study-app.mjs": {
     "bytes": 41438,
@@ -2024,24 +2024,24 @@
     "sha256": "b8b0d2ccb0941a349c04c221ade6501da23fe4d21b72e0ea64242da410ee005f"
   },
   "bergen-port/entries.js": {
-    "bytes": 123945,
-    "sha256": "164134e2eb58902c6c7c25c4e4ffe8e212e8c530ec6d866be7bc5c2d0fda2d62"
+    "bytes": 124279,
+    "sha256": "b2fef7de5523bc4ebd6a5d77b40ba73be099f7faa473972e9a94b1e2415a1813"
   },
   "bergen-port/gate.css": {
     "bytes": 7899,
     "sha256": "634786fa0a2fd4353a148fe3f6568254d6706f1dfcf56392b8e6f9a22092d44c"
   },
   "bergen-port/gate.js": {
-    "bytes": 7312,
-    "sha256": "84432165c3f1632bbfc5ceaa2ba09361a0535833f820b50928b67ccc2ae82585"
+    "bytes": 7389,
+    "sha256": "12b015150c05ab23a913c14bff19737e2459563e162b704633c69f399c93c4f8"
   },
   "bergen-port/index.html": {
     "bytes": 2328,
     "sha256": "945eff3ba92d8c36540763aa7a37a81e86cfb9a0382a1ff234d26a1239f531e8"
   },
   "bergen-port/live-entries.js": {
-    "bytes": 5414,
-    "sha256": "2325027aea38d48d772a51fe565ebce6c6769327ae1100eff3803ed8068e5843"
+    "bytes": 5449,
+    "sha256": "e74632442d6f2c9954f12eb4e2a97bae63daec848341515577e0a00186075115"
   },
   "bergen-port/night.webp": {
     "bytes": 222824,
@@ -2052,32 +2052,32 @@
     "sha256": "067950505734e3a94d71080800f02d703f61aaa184631c243a9f7fb3c1ae4556"
   },
   "bidrag/index.html": {
-    "bytes": 23719,
-    "sha256": "a6b2ca254bccef3bae170cd28a1809c482411e456cd16cbaf4ec01f35eb319bb"
+    "bytes": 23718,
+    "sha256": "2359622b89cbdcc4618277d8d979694df0e0a91802ef47704e5c6250620495b1"
   },
   "boken/index.html": {
-    "bytes": 16808,
-    "sha256": "5513e19081f87b39338bb9540246e8f1389714784e5e4911e38c7721aad72424"
+    "bytes": 16807,
+    "sha256": "193e322e1ef1ce642e3fcb6c692e124d5a848459c1d6cf5988f9f8e6a3fa2a88"
   },
   "boken/normalitetsprinsippet/index.html": {
-    "bytes": 12967,
-    "sha256": "44316f6c83f580f11e1b86b18a7983fc26a6f5e48bb08e96fcd637de58c276ac"
+    "bytes": 12964,
+    "sha256": "7d8c4b5954a2434a5a43fec0d387627ccc0fef906d0f19d17cbc5956d79f54cf"
   },
   "book-art-data.js": {
     "bytes": 24306,
     "sha256": "bb6a6706adff7c481411b79126b07b0f0a1b95ccfc32b8d78400ab7b2daa6e5b"
   },
   "butikk/index.html": {
-    "bytes": 4716,
-    "sha256": "e141c59a2580d1f0a44a55abf17e6f1cefa18d62e3f97ea8bad17541e97265f2"
+    "bytes": 4715,
+    "sha256": "079ac941ba352589b8f1645be6dad85455401b5da83fb6b03690c511780b544a"
   },
   "cinema-experience.css": {
     "bytes": 6816,
     "sha256": "b158c9941af158905d86a046e932ccc015bd2c6231b6bcc9d0e7f76de4a8e6ba"
   },
   "cinema-experience.js": {
-    "bytes": 9577,
-    "sha256": "47da2514ae8d1b7c53574e8b74fe2d77cdcffa2c982d5548223b7fbc19102d85"
+    "bytes": 9571,
+    "sha256": "2123a6013c34779d347000ffdbd059b979791262bbb556ce891cb966f2c7ac5c"
   },
   "collaborate/index.html": {
     "bytes": 5595,
@@ -2108,76 +2108,76 @@
     "sha256": "86259f4b28a24b456c77a04642990d08ad84817487ba249a62bf52d431b107b8"
   },
   "dagbok/2026-11-07-gi-joe/index.html": {
-    "bytes": 19551,
-    "sha256": "7c189667c99e9b4b8207e16b42356b75e26b77c1c2796ac610b97bf9db42543d"
+    "bytes": 19548,
+    "sha256": "e5521943c3b280b7bb1e9a7bc7a02ba337556042b52bca39d53a14314c65457d"
   },
   "dagbok/2026-11-09-vi-krever-svar/index.html": {
-    "bytes": 16197,
-    "sha256": "ff3e415d872ac5bab309dabfcd21d5c065910d4a138698759e1b44f17d950edb"
+    "bytes": 16194,
+    "sha256": "cc6afb74d02dc8081d570bbe6c1ee7c2139619b71a5beb3020645216f2f675cd"
   },
   "dagbok/2026-11-11-o-dog/index.html": {
-    "bytes": 21128,
-    "sha256": "8c7fec9a55426d8986a555c18b82f54330068a06f3dae113834e55c57ca431e0"
+    "bytes": 21125,
+    "sha256": "626579553e146f66451e3928dac2ea820897e85c498a82fe6c9ec45936ddcb1a"
   },
   "dagbok/2026-11-12-svar-til-regionen/index.html": {
-    "bytes": 10093,
-    "sha256": "d7961615395ebbe1beaab9a0c6abeda1379c1b4bb38e06da253b7653adc56f3a"
+    "bytes": 10089,
+    "sha256": "9f5b6ffcadb1be97c4b91af20ec129022ac89f81e0aeaca0ed8c689e2e5c61f5"
   },
   "dagbok/alarmen/index.html": {
-    "bytes": 12197,
-    "sha256": "25200c5d46e0f8d148f83c344495b26af79306334211d59844b3169289432457"
+    "bytes": 12194,
+    "sha256": "83e887f8e10e04e909c86b75bb78a1c7ebbad23aee1654d681d461435aea5d43"
   },
   "dagbok/fanger-til-gjenbruk/index.html": {
-    "bytes": 51227,
-    "sha256": "9f0a47d50f747878e7de80af8a839d3f1e05e5b1d323e817ae5e10a2c23118ef"
+    "bytes": 51219,
+    "sha256": "2b0109cdc2f0e68492d7d89607f3bcd8cedd4a91c5a44768b38222053c35ebdc"
   },
   "dagbok/fem-minutter-i-skolegangen/index.html": {
-    "bytes": 20779,
-    "sha256": "c9ef142d5ede3fc88c9bf0bf8ab9400978830bf838b51fd0d30178a141183fe0"
+    "bytes": 20776,
+    "sha256": "4769da1810175f900d0a31573c173371d68a3d318bcc4cf26113b4c4418e386b"
   },
   "dagbok/hit-men-ikke-lenger/Mottakerstatus.html": {
     "bytes": 83131,
     "sha256": "4e1c5c05d4a3b12891adf632cb9a06271ffb57db70ecefb11b862611b4346522"
   },
   "dagbok/hit-men-ikke-lenger/index.html": {
-    "bytes": 2364103,
-    "sha256": "e2d0bd917e50cfc98b012860cae6d13940882efe5602cb88953a3cec32bf7174"
+    "bytes": 2364101,
+    "sha256": "2a93267835883ae36beee976d485facbf2632e9e70435ce8fb9d540a9eb80bc4"
   },
   "dagbok/index.html": {
-    "bytes": 25873,
-    "sha256": "20975eab0e5b00b8a81edeb634c7f2ff01480f0cb24cb946c23d3e3214e6fb21"
+    "bytes": 26440,
+    "sha256": "c4a8d313cbd63723e6404614b9d71209eeeeae27cf8786eeb0e7f136feeb0c31"
   },
   "dagbok/lar-bak-murene/index.html": {
-    "bytes": 22873,
-    "sha256": "91c00809329742e5aefdc1a0c17ebc539664275a5f5cec5b1e0f75ae82a49d26"
+    "bytes": 22870,
+    "sha256": "6fe71ef9ab1570bceed77e9c6185a8d997419609d996abadbd7bf463dcaa3a50"
   },
   "dagbok/musikkrommet/index.html": {
-    "bytes": 4508,
-    "sha256": "4a0a53eacca4714a6e2c47361c14abb547edc290edf0de249815bef7c017ecce"
+    "bytes": 4507,
+    "sha256": "18f777d0d593007b686632b035915387606ccda83695bf91f411eb66b32297a0"
   },
   "dagbok/nar-dorene-til-kunnskapen-stenges/index.html": {
-    "bytes": 11931,
-    "sha256": "941aa21b0c6eec4703d6708b896bc7122deaf6a785e49b4993e9a4e630577040"
+    "bytes": 11927,
+    "sha256": "e740ae3b1d9054277878bfda165b89146046b96a1a3ae74b65f4dcf3c2bc2654"
   },
   "dagbok/pa-rastgarden/index.html": {
-    "bytes": 9612,
-    "sha256": "a74ce14ecba1afad83cbe982ceb49e4c5a0f305a534cbf342a242decfb40368a"
+    "bytes": 9609,
+    "sha256": "c7dc9179d5e61703d1f41dad434a2e72d7e8acaf2d8c2d66c72538af7a94d4a2"
   },
   "dagbok/skoleplassen/index.html": {
-    "bytes": 19613,
-    "sha256": "2ff3a2e5253ff55a5ab83217b3a312932215ecdf35408d83aa78194d9ecdac80"
+    "bytes": 19610,
+    "sha256": "cb7faa0a9e77593191b8ea78b079a619ad21a67996601c3b931c7a580a8be7b4"
   },
   "dagbok/trening/index.html": {
-    "bytes": 17828,
-    "sha256": "373544a9b05325bc2b4773b43c862ae6ce5b07b33e511de3b8206072a5f2cc53"
+    "bytes": 17825,
+    "sha256": "da64369e5b6acd8be939060d1f369cfae54d109e5d6071c26c83806aeb67ddd0"
   },
   "dagbok/treningsbeltet/index.html": {
-    "bytes": 12273,
-    "sha256": "f8c18ade2534b2f78d6965d21bb3b38e5c791b9f73862e9884f2f47521763491"
+    "bytes": 12270,
+    "sha256": "854230dc4cd2ab832f549dc6447b7b008b1c90f7333b94664bb0067cc165eac1"
   },
   "den-trojanske-hesten/index.html": {
-    "bytes": 9050,
-    "sha256": "2849557b0395034d45dc10fdff36058f36a760a0a9f9d006afc8833872191a00"
+    "bytes": 9049,
+    "sha256": "aa8cf309d952de9909c52b8c132220d31abaaf636bc08e17c96b785a7fc499da"
   },
   "design-20261029.css": {
     "bytes": 11951,
@@ -2704,96 +2704,96 @@
     "sha256": "cd636a48da6cc72f0ebccc161356b5b2cf9924ea0a589d648a292b5320fbfc8d"
   },
   "en/analyseverksted/index.html": {
-    "bytes": 5557,
-    "sha256": "8877f61763ad248eb2002b8d1807f470a6d495a4b8571fccd396dd2622906fe9"
+    "bytes": 5556,
+    "sha256": "c4dfe6bf990eda9798cfae03fa55d3c3e39118233dc304e18713c85f83563b5f"
   },
   "en/analysis/index.html": {
-    "bytes": 5751,
-    "sha256": "084758622c11e0cb7f28be7b27366571a76a0093fc618d57d27e4495a5e6b91d"
+    "bytes": 5750,
+    "sha256": "8a8d8ad406969990cdc3fed0b1597f14739ca10d28bdc733a9de34eae39f1747"
   },
   "en/art-community/art/book-page-12/index.html": {
-    "bytes": 4677,
-    "sha256": "6d4cbea5250a92d3f2fbc3d1031f05684ff7dc0655c455d1b13b749af3df61ec"
+    "bytes": 4673,
+    "sha256": "04840c9d32b0775777c4cb95dbe7e84177a39546894043111e73e8b8c4df109c"
   },
   "en/art-community/art/book-page-122/index.html": {
-    "bytes": 4726,
-    "sha256": "be7dd46cf5217fb7bea6a45683130be75a88896511187079d9dbfdc010a2768d"
+    "bytes": 4722,
+    "sha256": "19457de716363b7894649c39a4745defb49c04d095494943e82ec32295f90e79"
   },
   "en/art-community/art/book-page-14/index.html": {
-    "bytes": 4637,
-    "sha256": "7180887458c2fab69d73b91a5e6098a8f360c58e9feeb93ca19979d3a8fb7f3e"
+    "bytes": 4633,
+    "sha256": "cde6b0f09ff09926d66609f5111d08fb8eed95e47c931829f2c0492a0a051062"
   },
   "en/art-community/art/book-page-18/index.html": {
-    "bytes": 4525,
-    "sha256": "5361a3eed1876edb4da23ddc7ff04efd9a942f1dbf841db93fad44ba234098fe"
+    "bytes": 4521,
+    "sha256": "89352e211fb6b0859b4c5caa7170c8a4356f952e0afd439612988f5f79466a02"
   },
   "en/art-community/art/book-page-184/index.html": {
-    "bytes": 4710,
-    "sha256": "f0172813f74dff90765acb7e5f6ca07cd0900651f48821d5e61af0f326029aed"
+    "bytes": 4706,
+    "sha256": "853f5f4f9373075107b00428fe96ddfe3899695d9a76fc6245a2b42b2fbe4fbe"
   },
   "en/art-community/art/book-page-218/index.html": {
-    "bytes": 4710,
-    "sha256": "2a93ba223d1d54593d6fdcb8372be93efc6bae78c88aaa4fbe1a2188e2a45e0b"
+    "bytes": 4706,
+    "sha256": "3f5cbd62d55e83679df600605e7a7691ceaf255d5b4ea438d1fa2dfcc86ed8f2"
   },
   "en/art-community/art/book-page-22/index.html": {
-    "bytes": 4525,
-    "sha256": "714e75e474eaf290938a80293e31dd03ca1941fd1f61b5303139909ac26d4e3b"
+    "bytes": 4521,
+    "sha256": "bc10c00ec2b57d3939ebfc7d37ad75e7ab26740e9b67f27862b119d67eed7343"
   },
   "en/art-community/art/book-page-224/index.html": {
-    "bytes": 4614,
-    "sha256": "944ec3a217c75693cd6ccb624adf8739dfbfa64fe3e511104958e6b14e46a2ea"
+    "bytes": 4610,
+    "sha256": "b82cf18c12e506b000b5f03a877cd68a6791d8dad24ea3963d93c8d35d2353bf"
   },
   "en/art-community/art/book-page-256/index.html": {
-    "bytes": 4654,
-    "sha256": "9bbd05a038ca47028efccd6ca47fcf2aba163d1aae07abfa184e078841dd111d"
+    "bytes": 4650,
+    "sha256": "14f618faf69cd37a34c35f2ea2d77ff8d5fb3cd95006a1e4ba2e55c3c677c2ee"
   },
   "en/art-community/art/book-page-324/index.html": {
-    "bytes": 4598,
-    "sha256": "ddb8831b6f15401ebac74cace7e8feabadacaac6b260de10ab741c920810a1f8"
+    "bytes": 4594,
+    "sha256": "cbbf3b1b2d5fd3270c4f12d469bee3b830caa079713cf56a531b82fa712bc24c"
   },
   "en/art-community/art/book-page-336/index.html": {
-    "bytes": 4654,
-    "sha256": "f57947f690cbd469f00849c365cd093baf4be2365d3b97f928e1b4b295619648"
+    "bytes": 4650,
+    "sha256": "e72a85b76b8191e53c8c0508cb34ed1cea37328167b51d5807a425a3fc912a29"
   },
   "en/art-community/art/book-page-34/index.html": {
-    "bytes": 4597,
-    "sha256": "ff97565ce427e76e2a0950983b88b6ed8be3f1d5cf1f7a70106ff008577c88e3"
+    "bytes": 4593,
+    "sha256": "a40566d837bed7b5343d9907c570b89d19e37db18a4ce97e2325591bbc576c75"
   },
   "en/art-community/art/book-page-340/index.html": {
-    "bytes": 4630,
-    "sha256": "a799b6631d61f3d16039d5c91130efd3ac516abaa83554901a58a459c1393c9d"
+    "bytes": 4626,
+    "sha256": "4010865151de58d4ad9c3c0088e9f0d422e90e0a4b661c7f54bf0cd18c394f38"
   },
   "en/art-community/art/book-page-344/index.html": {
-    "bytes": 4622,
-    "sha256": "1db58b174a44cd5ee65a8a81a3d151c10128e6c7635dc4ce5ba3c870735996ae"
+    "bytes": 4618,
+    "sha256": "7aa6c25a5c5b6fe7231d969e5d2883341ec97af88b2043e64600a41a94e82e75"
   },
   "en/art-community/art/book-page-348/index.html": {
-    "bytes": 4710,
-    "sha256": "df9ea6b8f6fe40280b3d8adb1dfddfd2d4d272a5e0838a56a0671cf05e076614"
+    "bytes": 4706,
+    "sha256": "c1ecefa2f01655b1ce44fbd3e52a25eade20f33bb19bf9689a400b13c32d1fa8"
   },
   "en/art-community/art/book-page-352/index.html": {
-    "bytes": 4598,
-    "sha256": "8fcaf2cb20247ae9bfeb54292b507c6a21e389384ee4a9dd7ffc0a6d8dabfbc5"
+    "bytes": 4594,
+    "sha256": "8f51f712b5132e25faec14310d630d6200ec3ede65dbf8345c915e915abe5d7b"
   },
   "en/art-community/art/book-page-358/index.html": {
-    "bytes": 4558,
-    "sha256": "c93b6a1afc1ba61a63eb6774f67fb0e456794cdf01dee8c1ce7c55987f6ea885"
+    "bytes": 4554,
+    "sha256": "1c8e9ab064f2b8b3f8e82304a258bcbffc899bd9b6a72cd852f1582e9c291886"
   },
   "en/art-community/art/book-page-366/index.html": {
-    "bytes": 4662,
-    "sha256": "1ff82104c0f38880d59e14a7befc47bb3ad66936763b9885e5e34ba77f8800fc"
+    "bytes": 4658,
+    "sha256": "d95a61ef0c42356e73fcd1f50864bdee3f3a9c26c8565b3f8cd6425a8d6de2e8"
   },
   "en/art-community/art/book-page-38/index.html": {
-    "bytes": 4565,
-    "sha256": "f643ec458345b3ba9aadc05bdd4134b01d695a27ce0055e661986623c57dc05a"
+    "bytes": 4561,
+    "sha256": "08317d2ea6fc1fa4538f8237b5f1fab8275c7541fa4e02ec36700d0ba7a9437a"
   },
   "en/art-community/art/book-page-384/index.html": {
-    "bytes": 4566,
-    "sha256": "985931b03052d3296fb31fc0aa7a45839139f35f8f848cc861afaa0c2ab986e5"
+    "bytes": 4562,
+    "sha256": "5216f562da6712579825e26773885b9df68dd0ac9cbc63fd320191d8cc10cd0d"
   },
   "en/art-community/art/book-page-42/index.html": {
-    "bytes": 4669,
-    "sha256": "170c41a384fca93551dce6cfa5b172c9b0ffc29f9407478aa57ace5a4d4c366b"
+    "bytes": 4665,
+    "sha256": "f7400c12fd438b7309a38d310ed7cd7e2016ef3bce36afbfa32fda2cfcde26ca"
   },
   "en/art-community/art/fem-minutter-i-skolegangen/index.html": {
     "bytes": 3208,
@@ -2804,8 +2804,8 @@
     "sha256": "74d550c5a25d88881860e8f7cee2ffc92e6e152e083acc7fc0d9733f1b98c156"
   },
   "en/art-community/art/gjenbruk/index.html": {
-    "bytes": 4439,
-    "sha256": "cc8574fec4072bf1eb9bb0defc18d55c09df6282f67bf539da3c05311845e34f"
+    "bytes": 4435,
+    "sha256": "86b6045f0e195684af6f046b4bbfa239215bf074bf22815edbc778b275d318e8"
   },
   "en/art-community/art/kampsport-diary/index.html": {
     "bytes": 3175,
@@ -2828,360 +2828,360 @@
     "sha256": "1a56a4f7af10850d972a9edb7e1662d1d2f2993c9ab1bd77de0e1bd2658fdc2e"
   },
   "en/bidrag/index.html": {
-    "bytes": 23815,
-    "sha256": "f09d4684cbc601052457c39442d222e793b4460cdebe575197ebae92b0da9cf1"
+    "bytes": 23814,
+    "sha256": "068b069713009f5792112169df15d0a9626b611667a1a768bac0b0d469a5cc61"
   },
   "en/boken/index.html": {
-    "bytes": 17250,
-    "sha256": "6f3ef432a269f47492475f9f721fee1145ebef4b2e99e6bb34ab38f836c107e8"
+    "bytes": 17249,
+    "sha256": "bf043a2a4560aa4b241415802dce8fb4fd606970b579cc4c8cc1b57548942988"
   },
   "en/boken/normalitetsprinsippet/index.html": {
-    "bytes": 13320,
-    "sha256": "2a80520c873b2ddf39bb41588b3872bcd7b8daef3056a82e8845f3fd7f87065c"
+    "bytes": 13317,
+    "sha256": "f24abb6d4f6cb9823b23c3a9727f751aae794fd1be7dc5f9b06bc09573c20480"
   },
   "en/collaborate/index.html": {
     "bytes": 5664,
     "sha256": "718ee30c86c95eed449b2df7eea08e37c602bd9da95b75ade11c90a211919648"
   },
   "en/counsel-choice/index.html": {
-    "bytes": 7684,
-    "sha256": "926a0ecdb1ab0208d51c2e95d98e46cab6bba1151c941c9f426e86e0ea8b1c1f"
+    "bytes": 7683,
+    "sha256": "797d919d1bb618532d262acf4f436225105c11dd676d7f5230014e282252dbf2"
   },
   "en/creative-community/art/book-page-12/index.html": {
-    "bytes": 8489,
-    "sha256": "e49bf4d8b4665bb5188ae15aa4a55fda5f74eb868e70f44993e462039b032957"
+    "bytes": 8485,
+    "sha256": "fff599ebf4cb305778fdbb6abe41f8e866e0026c83eaa579a1105c2994016cd7"
   },
   "en/creative-community/art/book-page-122/index.html": {
-    "bytes": 8582,
-    "sha256": "fcc178bb59a4fe9a53c7b556c7a01b50d5811140ef8dcd13e7fb6e4b3a319dc8"
+    "bytes": 8578,
+    "sha256": "b68cbd7b3d5a3e516a0ea4cdcf05d75a49e274229c2b77c627cfdc886e3c237f"
   },
   "en/creative-community/art/book-page-14/index.html": {
-    "bytes": 8464,
-    "sha256": "2da3707714636cc6a424bb31c0de0ffbf4b91974d0596d4e9565c7ee74df97ea"
+    "bytes": 8460,
+    "sha256": "a87ee392720abef1766e038e65f31780fc0c2bd62bb5ff84cff5b37fbc8592c5"
   },
   "en/creative-community/art/book-page-18/index.html": {
-    "bytes": 8347,
-    "sha256": "de0adfa4ac4c2b8ac9f61f25da00563cd7f4c4d4b49c6733bc90055a42cfd209"
+    "bytes": 8343,
+    "sha256": "d2bdddf91935bf4ba690703efb11b68bc98a97a0bda366edd82f221790859883"
   },
   "en/creative-community/art/book-page-184/index.html": {
-    "bytes": 8572,
-    "sha256": "ceae144ef00db2756c4b6e2fcb81004479b700a7643ccd4fda9d89b366f48ff7"
+    "bytes": 8568,
+    "sha256": "9361959859844faa14af0a0b22236ac470ae57bc805aa9a10de05b9507128323"
   },
   "en/creative-community/art/book-page-218/index.html": {
-    "bytes": 8558,
-    "sha256": "55b7e1d2b45ab20b33bcfd480cce7f84e09fa94ab5c72d13a808afb349696966"
+    "bytes": 8554,
+    "sha256": "7aad80262302a584f3a83a79dbc815a6b8bb7631de421448ad4f5d4fafdc421c"
   },
   "en/creative-community/art/book-page-22/index.html": {
-    "bytes": 8342,
-    "sha256": "49d991e8bd9f1a0c6d3587f45628d9d442f658b16b98031d5696b386dbd5e0f8"
+    "bytes": 8338,
+    "sha256": "9c9e4450992f37449c8deefa8498fc528f7d173dcfbdf4f22e52c9676296027b"
   },
   "en/creative-community/art/book-page-224/index.html": {
-    "bytes": 8679,
-    "sha256": "8b7a76b3ed5dd000da0099bd18ce66b610a588ce00d2ded6d385cdbc93a5aa86"
+    "bytes": 8675,
+    "sha256": "a5b140b5d677c6c874a9356afe3f45196f31b8e455bbb0bdaebf0cf201aeb5ee"
   },
   "en/creative-community/art/book-page-256/index.html": {
-    "bytes": 8488,
-    "sha256": "9d71f414d5b55c805f4f7117062685817f2ef4c778fbe872a2cdca47470bb467"
+    "bytes": 8484,
+    "sha256": "dd3e3c7abb9d4cb316216e4a5709cb0648befae22baf3ee263857cb40f7e6e7b"
   },
   "en/creative-community/art/book-page-324/index.html": {
-    "bytes": 8444,
-    "sha256": "0baf76884898c92e2e46d73a83d92b88ccab1ebc7e1912b728c6953cf5cbf81a"
+    "bytes": 8440,
+    "sha256": "ac9df97c72623c45722cb4fb4a3f0719c253be74048490b8bd2e53578b011959"
   },
   "en/creative-community/art/book-page-336/index.html": {
-    "bytes": 8491,
-    "sha256": "10173427f3e6da9abbf9543f5b821865978819528d9157e50794ee3fde663b4c"
+    "bytes": 8487,
+    "sha256": "ba99abfbc2efa28a8b2ecbd3b8a581c97b262e71fd7b8a85a1340cf1f7f06695"
   },
   "en/creative-community/art/book-page-34/index.html": {
-    "bytes": 8410,
-    "sha256": "ea3287ce1382bab82da543791d5ce5d84cc1f714999a8e2536aae563267426c9"
+    "bytes": 8406,
+    "sha256": "7d3df969c57bbd80a68873467fd8d4dd1763a89c76bed991f26936a9a66f9d7c"
   },
   "en/creative-community/art/book-page-340/index.html": {
-    "bytes": 8476,
-    "sha256": "d751a68ea9540723b1512d9a673cdc4e300bcae1b9f19c9f8c77fb5ea557bb00"
+    "bytes": 8472,
+    "sha256": "668615645a913cac9b4440a997b56d4e1fd2723b08133938bd4eefaf9df2a009"
   },
   "en/creative-community/art/book-page-344/index.html": {
-    "bytes": 8476,
-    "sha256": "d214e80a5d7879da7838b7ba1ec4065606f3a1c9e88eaa91e7586e07fc7c68bf"
+    "bytes": 8472,
+    "sha256": "356b127cdb00f6b23b150eb3d648f7048edffe28b6afefab3c49f33e33660bbb"
   },
   "en/creative-community/art/book-page-348/index.html": {
-    "bytes": 8546,
-    "sha256": "620bf0ec38feff1a3448e3cfefa21ce6083565d3b9cc62fe014f4b50e1054a1d"
+    "bytes": 8542,
+    "sha256": "1d1f88bfd14e3697ee421858dac8a41d40713eb991a86f4c0995e80787b6e67f"
   },
   "en/creative-community/art/book-page-352/index.html": {
-    "bytes": 8445,
-    "sha256": "2bed1e5f248762294404ac93a88e19d2a49becb63778236fe8771d7478ec3772"
+    "bytes": 8441,
+    "sha256": "aadbae392aaf68a3d9307185d45b224d2222c7ee223b0f291a052c5cc206776c"
   },
   "en/creative-community/art/book-page-358/index.html": {
-    "bytes": 8402,
-    "sha256": "dbea5b13174c521df4950a324bee2725d6232c5000eab7904d4eb5b2652bbef7"
+    "bytes": 8398,
+    "sha256": "5ede2753feba2fbde7580c29d8cf8df21688b88d8931c90f7f02070630e28aee"
   },
   "en/creative-community/art/book-page-366/index.html": {
-    "bytes": 8485,
-    "sha256": "29b75d4d754898192681f7848e4785da91a8902d28e8bc358550183f9b11a354"
+    "bytes": 8481,
+    "sha256": "9eeea0711cdcac0b4bcab5e6b335467e344f2c8d7c13949df0ae6c53f953779d"
   },
   "en/creative-community/art/book-page-38/index.html": {
-    "bytes": 8401,
-    "sha256": "b1df312c08768cb481be8717adfe296a298871f7bc486c33206251a95d94a34d"
+    "bytes": 8397,
+    "sha256": "4b67b2e7a1a5a2ac53593a8d3364c9299bff47c8360962705606ff8985db5f5f"
   },
   "en/creative-community/art/book-page-384/index.html": {
-    "bytes": 8424,
-    "sha256": "50eab515ec90ecaf33489a0254e0cd3607edff995c8ee8dcc63c24b28defafdf"
+    "bytes": 8420,
+    "sha256": "0e5c88b117e8a48e432e9f75c1880c2f79b09b3648ad02165e9dee966742ea89"
   },
   "en/creative-community/art/book-page-42/index.html": {
-    "bytes": 8508,
-    "sha256": "6a18560dc3c03565912cbb91f7d145e2c68d9b4d4785954cde093adff8dfc31b"
+    "bytes": 8504,
+    "sha256": "4cbaf17cf1d955a2bc247197fffed2f8e128d5fd43151fcf474d580f62608b87"
   },
   "en/creative-community/art/fem-minutter-i-skolegangen/index.html": {
-    "bytes": 8806,
-    "sha256": "d24e82e335ae5cba42bbdab335b793ccef57c15adee5cb992139022b1ac64df1"
+    "bytes": 8802,
+    "sha256": "491accf3aa30dbe6f788632ab307de3eb6552737ecfc07694d9c5838578e96b2"
   },
   "en/creative-community/art/fri-presse/index.html": {
-    "bytes": 8378,
-    "sha256": "91f59c43db33beb6fd01990340f92da8b7a446e59a56167c26c644134663bc83"
+    "bytes": 8374,
+    "sha256": "9e965cbff124f42f2b52ed94972a4379980930bf21a3b3e7e1ce69947904013b"
   },
   "en/creative-community/art/gjenbruk/index.html": {
-    "bytes": 8249,
-    "sha256": "34a81bb43dce5e608f9fb6ed80594ab1a67942c66bc67e9197191019af4124de"
+    "bytes": 8245,
+    "sha256": "8356fe965c43a929546fd8611081348d919bdb370e99f37f78acdc4a6050fc88"
   },
   "en/creative-community/art/kampsport-diary/index.html": {
-    "bytes": 8794,
-    "sha256": "d7508b77249bd540c06bda4e3ace5c4b3e6f723f9817b5e24f758d6802ee4c58"
+    "bytes": 8790,
+    "sha256": "3a189ef8c302e3319c3145ecd130d51615d21f7182a6d4fca4d5c33f063f4455"
   },
   "en/creative-community/art/lar-bak-murene/index.html": {
-    "bytes": 8548,
-    "sha256": "61b96b8a788ce7cfb0c4234128408c9d99f878e7ae44960263ba459f36d96b2a"
+    "bytes": 8544,
+    "sha256": "cf668c3f1d9f2c20bbb41dae12c86888ec56eb9030b26fc04bb6f54d16a23de1"
   },
   "en/creative-community/art/skoleplassen-diary/index.html": {
-    "bytes": 8842,
-    "sha256": "0bcd422aeb54600f97f8d8c7573e34e7be3fce75880a34dcb49171770e6f9305"
+    "bytes": 8838,
+    "sha256": "ee919f2a497559d7a4cae92e6a5b1fff46e04fdfa47715ee8e2ad0f2466d0240"
   },
   "en/creative-community/index.html": {
-    "bytes": 33665,
-    "sha256": "7442088581b48630fea8a51011775bcd65558ddc245b78af1683c063d8b21403"
+    "bytes": 33610,
+    "sha256": "34982c14666bbc4031ea611ecd92db1fa70aeb9431ddad0178a547443d4ef3e2"
   },
   "en/custody-support/index.html": {
     "bytes": 2202,
     "sha256": "497af510410916c6150ddcf9dacc3cf7d37e72042537f4b7f54a3927326b1cbf"
   },
   "en/dagbok/2026-11-07-gi-joe/index.html": {
-    "bytes": 19694,
-    "sha256": "71142a48e9d85e9dd00ee20373ad163befba98c3aed9a08732d039dc1f542b05"
+    "bytes": 19691,
+    "sha256": "fecd2f68a2615704958f4c133c4236444d1d62a92f4a17e84d8ea9f6b57e40ae"
   },
   "en/dagbok/2026-11-09-vi-krever-svar/index.html": {
-    "bytes": 16340,
-    "sha256": "3952d51563555a32ef7f22ceb9946aa35efc0cbf095e737cca026d8f1e216cf6"
+    "bytes": 16337,
+    "sha256": "54c1e0f9596532097127467fb1048ee53176db8d9aa8fe0922f9077dc3748d8c"
   },
   "en/dagbok/2026-11-11-o-dog/index.html": {
-    "bytes": 21259,
-    "sha256": "75a883752b6eef6710e7c3ad1db6b981415282bafc301a7dad3a529d06a72772"
+    "bytes": 21256,
+    "sha256": "55ad9a1ac6bf837a860117f17c987ee35ee45538102ed0005e14e20a13586177"
   },
   "en/dagbok/2026-11-12-svar-til-regionen/index.html": {
-    "bytes": 10394,
-    "sha256": "a1c8e6a7160f60093f6aad291290efc42915bd788244bf4a4324650b759ac45d"
+    "bytes": 10390,
+    "sha256": "28f8553e4466b891f29519348f8b3bad06ef4b00e811f51b4f353547bd76016c"
   },
   "en/dagbok/alarmen/index.html": {
-    "bytes": 12386,
-    "sha256": "0a501d14cf868d4c382cbf0aba947e9b1ef2ec234267a42dc8ad5853b1be1552"
+    "bytes": 12383,
+    "sha256": "ed9c3c39d2b2b4f3c4d29f5903b1632250bb78ed7eacaca52c3492cb2892625f"
   },
   "en/dagbok/fanger-til-gjenbruk/index.html": {
-    "bytes": 53470,
-    "sha256": "235d0f3ea3ac3ae56dca87b41693dbc2523a1a803d07e2bab4e18e21c2539058"
+    "bytes": 53462,
+    "sha256": "b3f9fb3737bf1b55ae8fc7a7170a5723effd44488e61666c64250285d3c16026"
   },
   "en/dagbok/fem-minutter-i-skolegangen/index.html": {
-    "bytes": 8847,
-    "sha256": "609ed232bc7c26668f12a0474dfe9109f7965dfd253e5a6654d4ef8deba2b2f0"
+    "bytes": 8844,
+    "sha256": "744dd823eef2d46c81fc380bce997250678861afa261b6f338a7065f7a6d3058"
   },
   "en/dagbok/index.html": {
-    "bytes": 25583,
-    "sha256": "23e86e197783e72b3a2f2d16c6e5a6927b828347d3b5dfa3bc78d6380aa5ead7"
+    "bytes": 26868,
+    "sha256": "13d738a329e22b4378eb87b8e504ced66967eb9dd0b780648cae16908f622e56"
   },
   "en/dagbok/lar-bak-murene/index.html": {
-    "bytes": 19919,
-    "sha256": "38a0a63a48eaf63d77c7ce5139f18b030559966a80ef8f416cc5fa9623d806e2"
+    "bytes": 19916,
+    "sha256": "d77dad7ac9c8f0a16ab832bcdab0b99aa578f2cebc2ac40190e76fc3c7bc5154"
   },
   "en/dagbok/musikkrommet/index.html": {
-    "bytes": 4535,
-    "sha256": "47f871b18e40844c08858bf941aa9a7f30102df1d19af181317306b261fb8ccb"
+    "bytes": 4534,
+    "sha256": "0897733eb7d9a8d8c73e1a65c7e54f91135745c3928efc63581d983968731152"
   },
   "en/dagbok/nar-dorene-til-kunnskapen-stenges/index.html": {
-    "bytes": 11287,
-    "sha256": "49e44525875a98a04a6d0419aec1460900e126672df7a405d02a48cd795b1cea"
+    "bytes": 11283,
+    "sha256": "0a7fe726f92477182b4aab686acde81c564ca10d80ba47aa08958d1995aa9788"
   },
   "en/dagbok/pa-rastgarden/index.html": {
-    "bytes": 9782,
-    "sha256": "d188336bd7a9a234581884fc005edce5c08970538d23c64cbc2f48e4b5a7bf5c"
+    "bytes": 9779,
+    "sha256": "b4e215dfd7fb2ba36e8b42cbd36330679f9b8856730bcc259d7d9eac55d744d6"
   },
   "en/dagbok/skoleplassen/index.html": {
-    "bytes": 20506,
-    "sha256": "38ad1461ebb7f40c7adfccfaa95e723b6bf5d5c3de061d52d3d91991c15d5a1b"
+    "bytes": 20503,
+    "sha256": "19d2a89961ead3f4b0c3482da674d6cc323d7f8faa2ada57e9087bb123d94777"
   },
   "en/dagbok/trening/index.html": {
-    "bytes": 18275,
-    "sha256": "f29bfa1d6ac8ba447d9e046f027df59c083d789b3d66e61c24742452566f4df6"
+    "bytes": 18272,
+    "sha256": "b2e6940c74adeb4de3ac8ecb5007d9e4b31257409d0540870fa125ffbb268cf6"
   },
   "en/dagbok/treningsbeltet/index.html": {
-    "bytes": 12447,
-    "sha256": "cf538a221e924b76968abf629a6fcdc8b807c15398f19bfebd19ac4d29b9845c"
+    "bytes": 12444,
+    "sha256": "016c93d73879f7e419618c206fdb7c5406b717bef3692d438a37422515823760"
   },
   "en/den-trojanske-hesten/index.html": {
-    "bytes": 9107,
-    "sha256": "d535832a64abd0420dda7dfb69504bbdceaa87b40d5029bff370b0c2f24386d5"
+    "bytes": 9106,
+    "sha256": "4e42b0ec7d39b5916c607bba5846cc55a060a7dd4e93687a6d1152f0fdf7d37e"
   },
   "en/discussion-rules/index.html": {
     "bytes": 2986,
     "sha256": "6bb39867b1a8739d04fe7758c7a317506420dc7db1f7db0e3d879a14444c5868"
   },
   "en/fengslene-vest-for-loven/index.html": {
-    "bytes": 9013,
-    "sha256": "fa5ea532824e67fa8d8cf9e97c96c24051845746419e5424ebc9c4f955c8f7b3"
+    "bytes": 9012,
+    "sha256": "8a31c81b07f4881bb3729502babd3a73632bbbe078d2dde27908922581379fad"
   },
   "en/fight-for-whats-right/index.html": {
-    "bytes": 4119,
-    "sha256": "bc87e5b46c2fb42c711c513d1f0ad2d4be422a74ff32d772e558de5a168475e9"
+    "bytes": 4118,
+    "sha256": "56c0eb73fecc6fbe8c6da38a03ceccb3a7a140542cac748609b5e3b4170bad56"
   },
   "en/filmreisen/index.html": {
-    "bytes": 15821,
-    "sha256": "e05cbd8d896af6c8bdb0906d7eba9fbb1654126fbabe3152b49013d84f021636"
+    "bytes": 15819,
+    "sha256": "3aa6c815f21fff6e9f173ebe95d919da29ec9b8cb70c32ee4c545bb28bbdfa29"
   },
   "en/forebygging-og-forum/index.html": {
     "bytes": 13756,
     "sha256": "a9b04a0c68e13d354c43301dc92a0cf6424b9293692de374c22ed8e8b8970391"
   },
   "en/galleri-3d/index.html": {
-    "bytes": 10713,
-    "sha256": "3f9c38adf506307116ab028b891f39e03db1562668b644374489d480880a22ba"
+    "bytes": 10712,
+    "sha256": "08c92914198a8711b05ac8e965e01b1da6acceee3773db6fd3bce7ce866616c6"
   },
   "en/gjennomgang/advokatkonto/index.html": {
-    "bytes": 19728,
-    "sha256": "281d8584c4d3ae00e10f05467ccfd96b480794d407b7fc013501d0b1b4b856fa"
+    "bytes": 19727,
+    "sha256": "2605edc77761ae217906e87c5a297f3a1be654bff4c22490e67d1dd0652e8a99"
   },
   "en/gjennomgang/fremdrift/index.html": {
-    "bytes": 10312,
-    "sha256": "01644338adbcc8347ee1a7fa9d74b0efb8aab5b7f9338b8885c93c859c93c5f4"
+    "bytes": 10311,
+    "sha256": "6da4034e233ba6fba392c3d1c1eb7f265dfb29cb52cc4c4e79807c743466c7a4"
   },
   "en/gjennomgang/lagmannsrett/index.html": {
-    "bytes": 14904,
-    "sha256": "2fd07bd4e005acd179ed5abfa2b03183bd0e9365b1e67f91b88c6059f22b5b2a"
+    "bytes": 14903,
+    "sha256": "1b0f9f5dac4738a3362408e5a56dd71badcac8334c31e499b84c45a7a36372fb"
   },
   "en/gjennomgang/maite/index.html": {
-    "bytes": 7966,
-    "sha256": "4566c4612ed368d40d7f74b21b8ba67a7700f71c24db5d4f4270233f5d223afe"
+    "bytes": 7965,
+    "sha256": "f2a51309ce6cc7943221ac154f84e172d7dab2ad45eb90b9a721645142d9afbd"
   },
   "en/index.html": {
-    "bytes": 11563,
-    "sha256": "e3eb96f5380b6460cb3a19b3d653cb48142eb0864d68cfd332200624b0063d21"
+    "bytes": 11507,
+    "sha256": "44617161deb893735eb11faf182ca6bc258971409eb31d1ded828acd96d32c36"
   },
   "en/inmaite/index.html": {
-    "bytes": 41402,
-    "sha256": "fccb7a01ddce1876993ca652c4c860bff9a33ccb5c4561ae97cf2c9c66c362a9"
+    "bytes": 41401,
+    "sha256": "85f9cd600fb404471cd2ea0ed3affdfabb5a922ef9cd4b153569f056fa25488c"
   },
   "en/innsyn-i-makt/index.html": {
-    "bytes": 4342,
-    "sha256": "919ca2c99d83ee4cf6725cfecb408fc73dbe2717f964aa14b97820612d6a9621"
+    "bytes": 4341,
+    "sha256": "a181ce0f4dea8205808ad65711aa56a4bae6c13f7b304da9fa5cd8791f275f17"
   },
   "en/innsyn/index.html": {
-    "bytes": 18370,
-    "sha256": "5f74ef94e2200e2bac3400878cf9fde31b87cabd876d71033891865c77c44f3b"
+    "bytes": 18368,
+    "sha256": "56182577a604b1758775ad0d64235a31e6270cf6db51a8c01a465bae23f01ee8"
   },
   "en/juridisk-motvekt/index.html": {
-    "bytes": 8065,
-    "sha256": "563e8a5275c74f8830ab997e172ec50ffe7c0385d597329ca849fc750e453d23"
+    "bytes": 8064,
+    "sha256": "146a7f84975917f6de1baf5cf6baf8eccd58090ed3589a435d53c23639fc65f5"
   },
   "en/kapitler/index.html": {
-    "bytes": 14956,
-    "sha256": "d77042b01bb4c651f70edd49776e92bf53d453cf2de6fe83bed4086d8c39c6cb"
+    "bytes": 14954,
+    "sha256": "236edafcd9289fae3d8a449af48505eb755234dca9cf757e61d3f154b7ea3511"
   },
   "en/kapittel-10/index.html": {
-    "bytes": 19518,
-    "sha256": "3955823b3ba51a913461a8f46cde1d791d04ff3cfa83837484427326c7e6d41d"
+    "bytes": 19514,
+    "sha256": "8d20a3c4dc605aa08afc146817cd076551bb82d7eb06b09151f521b6b93d682d"
   },
   "en/kapittel-11/index.html": {
-    "bytes": 39324,
-    "sha256": "ec517d7a63ff5f1bf16ba600ee58d9e64d7c275cefd48c1b8bc6f4ee31d2c6f0"
+    "bytes": 39320,
+    "sha256": "ddc5b9a0ef35a5b8c342224cddb595e4ababd4bb6b217b8e391dd7e9feaa3942"
   },
   "en/kapittel-9/index.html": {
-    "bytes": 27897,
-    "sha256": "60d0066f435216f39ddda5d73f1f7497dbc39837653bd0df01a3cac8eb688ea9"
+    "bytes": 27893,
+    "sha256": "96e8864bab371d133fca5144311c28c80ac57da1ab921cc19ab45813e1555640"
   },
   "en/klagehjelp/index.html": {
-    "bytes": 6577,
-    "sha256": "80df00b2367cb6b214499edbfe1c0786543ab924ceb583741930ac093b6a0315"
+    "bytes": 6576,
+    "sha256": "bd4297ebd65350d158acafa9be002e7bb1eaf5a545781ca114b2784ed9dd2266"
   },
   "en/lawyer-account/index.html": {
-    "bytes": 6257,
-    "sha256": "b0b798e51357a1be6c6564a20116788a40b93fad591b62c0b36b7d4c68aa1543"
+    "bytes": 6255,
+    "sha256": "4eed9af2b0dd503a93aad559c7044c97fe9cc40236a543a21b55b3550c40e1f8"
   },
   "en/lawyer-account/report/index.html": {
-    "bytes": 5548,
-    "sha256": "3791edd46f6bebbf98a59c45af3ce6e1795e87c3fb997fdb014c71af3f884b13"
+    "bytes": 5546,
+    "sha256": "880afe56d574d2421813a100a48d916eb10f8f24f1c76ba40983510708826992"
   },
   "en/literature/index.html": {
-    "bytes": 11452,
-    "sha256": "3590fcf89ded22103865752cb2d5d193be7fe0e37568ba453b88d38b7b5008d4"
+    "bytes": 11442,
+    "sha256": "ed233104239cf39e60cfb42dd9a5df498886881795c50845c9223de812e15914"
   },
   "en/maite/index.html": {
-    "bytes": 4239,
-    "sha256": "5471b9c64fd3838e18ecfd2ee2379c67174d30a56596024f38e7db5b2ec041f4"
+    "bytes": 4238,
+    "sha256": "2acdc94087a78884fd5d0c8199bfbadf5dbf52e7200661d07fc53dd3be764f63"
   },
   "en/music/index.html": {
     "bytes": 7880,
     "sha256": "baff624b6743b68cbbd67ef684d52dc28a71b7cbb8eaa05d4ffd4e84c2fae0f6"
   },
   "en/nytt/index.html": {
-    "bytes": 18281,
-    "sha256": "ef9381064ff2a1a8ccff11df2a8cb3fe50824a8551a3271039c56357190c6c34"
+    "bytes": 18278,
+    "sha256": "4a053e5a5d679d2e1587cb06113daa9753363a26c32ba870db4b7a4699caa99b"
   },
   "en/original-art/index.html": {
     "bytes": 4614,
     "sha256": "87fb0c3c8836ec53a88b5d73badabce8e9c45011acad843f47017e0fd9cdb872"
   },
   "en/presse/index.html": {
-    "bytes": 17778,
-    "sha256": "214e3c93f4bdf95a8deea29f9b645811fba1789c52622baf98c429f6446750b1"
+    "bytes": 17776,
+    "sha256": "610998297a2eb8bef4a0cf6af3c62e3ff78c7cae87e1795b0a6f80e523521a3d"
   },
   "en/report-an-error/index.html": {
     "bytes": 686,
     "sha256": "424cb76f1be3cc02da2ce3d4c2ec2540501a1579235792b72fecfdf4818ee320"
   },
   "en/rettsspeil/index.html": {
-    "bytes": 24871,
-    "sha256": "d24db7cd604d89f6a4122348f268994f764139a6dbfe4e11351a3fa0e958ce25"
+    "bytes": 24870,
+    "sha256": "0b091e4e8fd042bb6d352b09656da22ac3144d481eaf824738746c5265227559"
   },
   "en/review/index.html": {
-    "bytes": 5818,
-    "sha256": "9d4f752e0a144231887fb740c8afe8c02de786000520817b30f5efb233e8e39b"
+    "bytes": 5816,
+    "sha256": "5a3049e0015d4051fdc85845294e6dbb2737d6d9fd96d4a7e5b4c3df54072e39"
   },
   "en/sentence-planner/index.html": {
     "bytes": 4232,
     "sha256": "fc8182512bf7c0add9d7a78b339ffb552ac986c13a5d273fd3e0923bd3495527"
   },
   "en/shop/index.html": {
-    "bytes": 4755,
-    "sha256": "c49c6a2aa106adbead770d83b22587715a021819dcb15f3a6ee15a8c5b53e282"
+    "bytes": 4754,
+    "sha256": "abd6e4123f3d0e23c41993a4f7cc6627189c1537b99860caa0fe35cd39bbc65b"
   },
   "en/statistikk/index.html": {
-    "bytes": 14317,
-    "sha256": "0cb5dcc4740265b2ef9846c9d1b89c60ac18bbc4a0e69ca5f72b1a642e35d93d"
+    "bytes": 14315,
+    "sha256": "eda078b4c2653f147984fd88006e2f23a90bfebbbbc97be8212ef1d766c516d8"
   },
   "en/stemmer/index.html": {
-    "bytes": 7738,
-    "sha256": "5c98a043c161c12b34d83cecdc3a0a55c01bc04952e4d13a061369f8d16276a5"
+    "bytes": 7737,
+    "sha256": "506912ee5b203e838d85bb4299d8e8a77e30162277c27b2969db7712235358c4"
   },
   "en/verksted/community/index.html": {
-    "bytes": 4494,
-    "sha256": "1e13697473c3b51f0d006e12095fecb2443f0f4a90afb78f44ed5d4a95b9f791"
+    "bytes": 4493,
+    "sha256": "159a2ea841ae046a3dfcc2c9f555a6d5709a1bcfcbcd34f8f54d156671329e78"
   },
   "en/verksted/index.html": {
-    "bytes": 8141,
-    "sha256": "4f9f178cbecda9b0b01cde19d4f2343c78def436abe59524276f8ebe5fc17a82"
+    "bytes": 8140,
+    "sha256": "6ad232304cab6d3a46c45f812819c904680540bf86f9d79dd3af2107ab7fc9af"
   },
   "experience-collections.css": {
     "bytes": 9156,
     "sha256": "86c007137177dd2f86e761912d983795fe7615ae12d4de3c93b4c6a37f98f249"
   },
   "experience-collections.js": {
-    "bytes": 19960,
-    "sha256": "fb5c5ec1dfcf370ba33ae62c4f850774cebfac9fe429d3b3143b0aa60a3c5824"
+    "bytes": 19958,
+    "sha256": "073a21014ac1c156f6d28364d53884502fa1bfa3c513560acf0b5c1e3792e534"
   },
   "family-path.css": {
     "bytes": 4052,
@@ -3196,16 +3196,16 @@
     "sha256": "3dd6222e8f63f5adf23c98d96cea2077cc2e377d0d4e358ff6ce73fd542714f8"
   },
   "fengslene-vest-for-loven/index.html": {
-    "bytes": 8953,
-    "sha256": "6c8e885d2bf438d8b34f52f725f6ffeb3b96d901884c2563faa7907d65a9a337"
+    "bytes": 8952,
+    "sha256": "0b44d3c22172429c96bbec9e9b089a04ee29db5bd1ad46da6da273859fa1b78c"
   },
   "fight-for-whats-right/index.html": {
-    "bytes": 4066,
-    "sha256": "be8503627cbe248fd8e530c1e8690b8e3bfb3895d9114f55c3b7b7557d9b8e26"
+    "bytes": 4065,
+    "sha256": "30b1102dc4d6bf3c815eae17435be31aebd05caf701c9e6b6b61a5d92ac2dd88"
   },
   "filmreisen/index.html": {
-    "bytes": 15826,
-    "sha256": "fe63ef3ba8258ae04af2b20144176fa70593b4f0e0f114fa2c418a45da6f96e5"
+    "bytes": 15824,
+    "sha256": "83716ff22bcc2ca1e8dfc5cfa435e6a1ebb087c24bcefc3445be5836aef9a185"
   },
   "forebygging-og-forum/index.html": {
     "bytes": 14196,
@@ -3228,16 +3228,16 @@
     "sha256": "a8dfa499e854c40fa8ddc4ce4646552b6cb7c32e6ce4316e46fbd0a57ad484c2"
   },
   "galleri-3d/catalog.json": {
-    "bytes": 24606,
-    "sha256": "3afaab1d16e488ef945c6697c10377e2d2d3e37b0e3c9b558ab2460bb62c4b55"
+    "bytes": 24579,
+    "sha256": "a193677509da3571e5cdbc8fd4f54b4968b2331fef21a8d206ac75a227e65bcb"
   },
   "galleri-3d/index.html": {
-    "bytes": 10592,
-    "sha256": "12f9bace27f39e35a17e39f30bdcd5fa9e7d41d5b1dd356b19139de78b47cabb"
+    "bytes": 10591,
+    "sha256": "d07e1b978a07f7f2088cd673ba813272112191981f1c8be27ecbc20969b30baf"
   },
   "galleri-3d/init.js": {
-    "bytes": 14274,
-    "sha256": "98540c16e6b87a8c852bfe0b7b15798cde6f459255743cb066ba10120410d48b"
+    "bytes": 14270,
+    "sha256": "76a4a4cd8957b7a55bec26b5074e611dd3bfca7982172f96808db9a4eeee9cc3"
   },
   "gallery-locomotion.mjs": {
     "bytes": 1683,
@@ -3252,52 +3252,52 @@
     "sha256": "f5beb718133d7aeb8bf406e6da58d585ba66a99bd2fa3fac41af4f5ae2d3495c"
   },
   "gallery-webgl.mjs": {
-    "bytes": 20533,
-    "sha256": "b7aef1e04092377160617a01e390c85c23adf123497a2032775917d3eb30f5f5"
+    "bytes": 20531,
+    "sha256": "75974b50c09d6d67ec52fefcb5fe51b63e950190dd022811ef5a424916e8019a"
   },
   "gjennomgang/advokatkonto/index.html": {
-    "bytes": 18955,
-    "sha256": "7a17dc88f3fc326fccb5c365079a569f3bf9430b557ef290bf00c2b8d8b8de13"
+    "bytes": 18954,
+    "sha256": "0b4ab41d78edac4be3ec22b062e11b6edaf1e695062ffa5941e8c350bc8955e0"
   },
   "gjennomgang/fremdrift/index.html": {
-    "bytes": 10056,
-    "sha256": "06ee81b198835defb812dee3dd023c8fbd0fd3e77cb4f91fa9da4d5051b84093"
+    "bytes": 10055,
+    "sha256": "64de298f0f52e457768a96519120e19d85aa1f55790d4e23ebad61ae79b1db21"
   },
   "gjennomgang/index.html": {
-    "bytes": 5790,
-    "sha256": "6441037c4546ca7e05c052c2fb53f222508d39914df912a1a5d3a6a8c251c8b8"
+    "bytes": 5788,
+    "sha256": "a3152b2b1a0aa5831fb4f91569fee923edff110e9a63e529266ca1829e845940"
   },
   "gjennomgang/lagmannsrett/index.html": {
-    "bytes": 21104,
-    "sha256": "5313d1e7eea93f50bcd887824d1eeb07a21a42d0c648dc1d2ca2e7b4298afcc2"
+    "bytes": 21103,
+    "sha256": "7c15508c2dfdb45fa281dc2b380dcf3c046135033118118dac9c501750f951c4"
   },
   "gjennomgang/maite/index.html": {
-    "bytes": 6576,
-    "sha256": "2252510792dcbf846f2778faced2aa10fca38d1698f357075d740ac78ac1bc8e"
+    "bytes": 6575,
+    "sha256": "b71fcb17520ad26c082f20a1d80691f9f819cda06f428749735233b9782a52de"
   },
   "home-entrances.css": {
     "bytes": 9290,
     "sha256": "b196c02b50039a84c34e31bd05c368a6d006c883c09d4ebde33a29cfed232076"
   },
   "i18n/yue-Hant.js": {
-    "bytes": 148992,
-    "sha256": "fdf6912fd52adbe067f3c4171e0dddededd884616e44c0ecc6830d3cb5692097"
+    "bytes": 148974,
+    "sha256": "2d50995e0aae2df0e8602f82af4d3ceb9deabe5969de3d991346196508f16f1a"
   },
   "i18n/zh-Hans-journey.js": {
     "bytes": 30316,
     "sha256": "4fedacb4ea84a1f8eadcea1db553a553663cdcbc8a458ed6b8b54cb5fbf12ea0"
   },
   "i18n/zh-Hans-navigation.js": {
-    "bytes": 5159,
-    "sha256": "99b76e30c2beccfb7b87f5b115f5e510822a01527450f9e9770041888b8f099d"
+    "bytes": 5157,
+    "sha256": "5f750e21b0fe06b75ad565c83bba3425183a6cd23746dfb0585dfa54cfc7d439"
   },
   "i18n/zh-Hans-public-complete.js": {
-    "bytes": 949347,
-    "sha256": "4b84ae271efc193d6b2b60da0e53f673a5405b20540183047a031cc8f22d7d62"
+    "bytes": 949307,
+    "sha256": "877f9e8c8666b1e30f0ee5ba713d4b9a160ee6453ecd31690f0e48c7bd3be9fa"
   },
   "i18n/zh-Hans.js": {
-    "bytes": 147154,
-    "sha256": "abd7d48573b8dcc0125a09a5424e3815339dd276d1ec0d7e80595b1a63b96cdf"
+    "bytes": 147126,
+    "sha256": "e147dcc660df901b23b69e8078e4bd9a5bd680d07e85b5cf49b7d381214d331f"
   },
   "illustrasjoner/illustrasjon_02.png": {
     "bytes": 3118292,
@@ -3336,32 +3336,32 @@
     "sha256": "2e8822d28db221cc57ab24caa2d37ee2cdd1bff0002697061d3c76e7fab95e76"
   },
   "immersive-media/stemmen-intro-manifest.json": {
-    "bytes": 3252,
-    "sha256": "e34927c0cdd5eaec9e574d563c856a36359f6f6cc720cd4a43322cf6b547dfc6"
+    "bytes": 3250,
+    "sha256": "0d9e900ee7a025d6bb94f07c240bdc8720fdf3e4aef9fc1a283ed7319d77802a"
   },
   "immersive-media/stemmen-intro-poster.jpg": {
     "bytes": 124512,
     "sha256": "a084bd6560ee8c16152ac161af4106617118686f4e7a42bf3085bc8d3e12da71"
   },
   "immersive-media/stemmen-intro.en.vtt": {
-    "bytes": 331,
-    "sha256": "5a0c8b29da89584e1377c3d747c37bb0f1c9c8ca69e8e61aea8866f12da8055d"
+    "bytes": 330,
+    "sha256": "9966660efaa0f8e06c90085d2dae463bf33ff33ad01232f34e595efc67d033ba"
   },
   "immersive-media/stemmen-intro.mp4": {
     "bytes": 2947599,
     "sha256": "7ac80698f91ecd458a1c751fecfcc17f990276ed14be2e7a0ad23ea48cb4239b"
   },
   "immersive-media/stemmen-intro.vtt": {
-    "bytes": 319,
-    "sha256": "1408ecf8524601e046c24264957877344e6452b636d085551a67647666ebda31"
+    "bytes": 318,
+    "sha256": "eb5c85b64002d005c4d57befd3f56f39039eb9e60884deb111250a705baa734c"
   },
   "index.html": {
-    "bytes": 11510,
-    "sha256": "228379ffbc2436d351059c1ec41e050a33754faf8d6b99af2b186ccbdce641f2"
+    "bytes": 11461,
+    "sha256": "2df7733cd723d8272342985e6e024550525d790a7a3d37d4c215f650effab8d2"
   },
   "inmaite/index.html": {
-    "bytes": 40484,
-    "sha256": "27d7584964ccbe418cc86c08c2b1fd551ceca09d95563c083c4aa8bd84c8cb5c"
+    "bytes": 40483,
+    "sha256": "cc6bc8842be8dc10a0b29a26e3e92a78c3fb80240969d395689738a4815e98e6"
   },
   "inngang/_next/static/QTM7_CfAqMXDBOweXpQAp/_buildManifest.js": {
     "bytes": 219,
@@ -3404,8 +3404,12 @@
     "sha256": "49677e34a6803bf45781ad4140be2372b9f98011a79b75be159787c93ae2c3f5"
   },
   "inngang/_next/static/chunks/3ob5mpnw0uuv_.js": {
-    "bytes": 23119,
-    "sha256": "318672e76300bfd8f9a590962324b71cbff0972ecb0bbe2c7efd2a8a9aff9f50"
+    "bytes": 23116,
+    "sha256": "b3bb4f7010e8e58f4059b97cfffe7c14d84ec4c8b8b1f1e93dbd6b64ad2bd9b2"
+  },
+  "inngang/_next/static/chunks/film-47b4ddda13387b.js": {
+    "bytes": 23124,
+    "sha256": "47b4ddda13387bc8decacf001be5752c16ae8cb0967e1b9cf9b6d78589be16a9"
   },
   "inngang/_next/static/chunks/film-5884722b6e0665.js": {
     "bytes": 23127,
@@ -3416,16 +3420,16 @@
     "sha256": "2c9711428bdf4e5adae90da7daa9320cc4c9d26c9b2e42f80f7efea3141e8348"
   },
   "inngang/en/index.html": {
-    "bytes": 20508,
-    "sha256": "ab3ac27c3e6fddb9750630a374ef7b13b824893ea71816654129934bb45efbb1"
+    "bytes": 20506,
+    "sha256": "894ed495deb8ef2433bc6a47048f41a3a0c7b578daeb918ad87b08d7c3dd4586"
   },
   "inngang/home-link.css": {
     "bytes": 617,
     "sha256": "b0725c91213e1c55fbe9ba1125ce29e3485f2e3ec848c94358107d09137dbd90"
   },
   "inngang/index.html": {
-    "bytes": 19756,
-    "sha256": "ba9e82f7f595923f34c32e88a1cf1809a86ba0218b7b7f864b39a0672af9b1c7"
+    "bytes": 19754,
+    "sha256": "3761efda615d68f50485b79acaed5d00d808e356a2b245c367171e2b6b4fc65b"
   },
   "inngang/media/gallery-room.webp": {
     "bytes": 170766,
@@ -3436,20 +3440,20 @@
     "sha256": "0a24f16b9c0fc2c0e4f6e7cb1f559ecbc1366f40a832fc26d902b277c415a922"
   },
   "innsyn-i-makt/index.html": {
-    "bytes": 4330,
-    "sha256": "7bf819a9ac80790ff2a2e60331168c7ad678493e5484d2b1290d640f85903d78"
+    "bytes": 4329,
+    "sha256": "3f8027206478e93075e9e18eb1ef3a3026c08672bb0bb77dbf57a8d949528906"
   },
   "innsyn/index.html": {
-    "bytes": 17728,
-    "sha256": "c7ae1fa2031551683bd2755a1c047685473894635528359185f8e56ed0c4533f"
+    "bytes": 17726,
+    "sha256": "ccacf7c9b405b881372e934f876e10971cafcdc49e22b89c89194b3c8f6d6caf"
   },
   "juridisk-motvekt/index.html": {
-    "bytes": 7915,
-    "sha256": "b66425e8a2be5cbfb04084db3da437a37f717533f0762d3fb9a75a7339218ae2"
+    "bytes": 7914,
+    "sha256": "ffbb4d6b12a04a235446e0e500c761933011e396c4228a53d7dd7fa6ec33f7f4"
   },
   "kapitler/index.html": {
-    "bytes": 15302,
-    "sha256": "3efc3176a7e6db55fd6d925f8a8c57b2fdbed6f6600bbdf5cd2c91a2b384b8d7"
+    "bytes": 15298,
+    "sha256": "34445676a2a40acb781ed79bb65f2c8faa7a8d1211cfbc696e5ebbed57e8aed9"
   },
   "kapitler/kapittel-10-original-r3.pdf": {
     "bytes": 117158,
@@ -3468,132 +3472,132 @@
     "sha256": "240458a56ddb8e0f9aa463a2eeae9836ab4388bf873bef3a93566e699423d811"
   },
   "kapittel-10/index.html": {
-    "bytes": 18958,
-    "sha256": "7ca340c062302acc21d1523a7a11f768969c8b66214d0e0bdb22485f5ad0067e"
+    "bytes": 18954,
+    "sha256": "eaa57889b592a96d9a1a15a945baf800247e25ed8b356949a41293c8ff39bfed"
   },
   "kapittel-11/index.html": {
-    "bytes": 38605,
-    "sha256": "5b573874ca8e37f7f10f79292a3b456a0fd6ce7ba4c698328027edf2ac30dd49"
+    "bytes": 38601,
+    "sha256": "f884998d9a07a0716ce59283a74ec5e0822a9a0fecc1c19c35e85da4ae71b357"
   },
   "kapittel-9/index.html": {
-    "bytes": 26866,
-    "sha256": "ea5dbf881ffe005ba4eb8274e89ca4b6b8b4b9546a53bdbfabc1f8d8dbb3b7ae"
+    "bytes": 26862,
+    "sha256": "f579aacef2aefd5d7b3ac3baff8925c9df017b0c7ae8aa5b1612e2f0b8d40baa"
   },
   "klagehjelp/index.html": {
-    "bytes": 6444,
-    "sha256": "3b48c2abb6894728786dd9fd0ef5f2083d990d3393e0dcc69a77d1da7a4d6c1b"
+    "bytes": 6443,
+    "sha256": "fb5a02554ae0743c80bc01ae3c6814359847a4c392319ca98b637bc87ec7312c"
   },
   "kunstfellesskap/index.html": {
-    "bytes": 33347,
-    "sha256": "a9774906f45a9d3cfa7d59c56f92dc81a8d00d9728621c84a75fbb3198cc2a4c"
+    "bytes": 33292,
+    "sha256": "d7ad355654f932955c3befe0b92b1e988f867794f10b4e84068055b24c7d27c7"
   },
   "kunstfellesskap/verk/book-page-12/index.html": {
-    "bytes": 8451,
-    "sha256": "c0c554c283cebc195857407001a2e3a1789e9283b06b4a5776c5f0e4b5613a77"
+    "bytes": 8447,
+    "sha256": "3f119a4a97b867d31638c96973e19cab2643436b787eaa0d64671238e0030ad9"
   },
   "kunstfellesskap/verk/book-page-122/index.html": {
-    "bytes": 8444,
-    "sha256": "b52139159472ee0ac545d33b82a6e02665a2f1b0a6309f8aa14381391714aa4e"
+    "bytes": 8440,
+    "sha256": "c40d1cbda04f587c8870453185c8f25772f5ef3efbb2da54d9d9dd1036b8c3c3"
   },
   "kunstfellesskap/verk/book-page-14/index.html": {
-    "bytes": 8439,
-    "sha256": "5dbf7997c972a7659a34d12e1754a09c7649781555bcca2f88d89b06067acf0b"
+    "bytes": 8435,
+    "sha256": "4a619c90fbc02d472ac65cbdc65fb5f4da05a0190991f21a04c10739c3fe81d9"
   },
   "kunstfellesskap/verk/book-page-18/index.html": {
-    "bytes": 8302,
-    "sha256": "02a31c1d21c182c7504bf64f9f025e4ae134add1d0f5f48bdf929b70c32008f6"
+    "bytes": 8298,
+    "sha256": "cd19a310ef0a1ae162f4c7d92dd893240d1603ff13beea7cdb2809d8a082398e"
   },
   "kunstfellesskap/verk/book-page-184/index.html": {
-    "bytes": 8474,
-    "sha256": "ec589dade0552d0860291a152f463fc41e2ee09ad1a1ccb35ce5ce02ea91e7f6"
+    "bytes": 8470,
+    "sha256": "c75adef402689e866069dad837ee979d71cff536ad9239ea96b0c16a8def6054"
   },
   "kunstfellesskap/verk/book-page-218/index.html": {
-    "bytes": 8514,
-    "sha256": "e50456a4d6fac3564ebdd17d2ff8bcc992f7cccb591d402fbaef3e6d8d7c6bf3"
+    "bytes": 8510,
+    "sha256": "d27a6883b1330af3264c32cf3347a4d9588efd5f697cd47f72b9ff6c4ee1c85d"
   },
   "kunstfellesskap/verk/book-page-22/index.html": {
-    "bytes": 8314,
-    "sha256": "15ea8fb8934053602f5d55fc1226f83c5b57b0383effcdc7999b10a02bd1237e"
+    "bytes": 8310,
+    "sha256": "94d4f169233adcf39e3391b013afe8955249d87ca33f254f6d62b8f06f875c30"
   },
   "kunstfellesskap/verk/book-page-224/index.html": {
-    "bytes": 8610,
-    "sha256": "160c69ad686ca3ced4206d7ac337fe9e43783c4dd09f439262505a1ad70ce30a"
+    "bytes": 8606,
+    "sha256": "32432f68af90aa91a3ab39e935a7b21a2a123f9fa183ef6c2cbc5b5a6c1e9fa9"
   },
   "kunstfellesskap/verk/book-page-256/index.html": {
-    "bytes": 8433,
-    "sha256": "2ae752f9d4faccfefcfcca0b130580bd7b30b33f890bf22fa32bc66d4f9617c4"
+    "bytes": 8429,
+    "sha256": "fa1644e88151ba589845c410bc364a8dc7fdb58799acf30e1348e63c8f57cef7"
   },
   "kunstfellesskap/verk/book-page-324/index.html": {
-    "bytes": 8383,
-    "sha256": "53bf8a4bda365b7f65d8a7534aeeecb1bdbb5963cb4c186f805363ed5eba2753"
+    "bytes": 8379,
+    "sha256": "8d416be5c2bd47222a7cdf766314a8853e4e7c234efed761b7bde17792000582"
   },
   "kunstfellesskap/verk/book-page-336/index.html": {
-    "bytes": 8426,
-    "sha256": "c569264655d2c2ae6cec586000dad4224328b1b9c823e79892fc07821b021de5"
+    "bytes": 8422,
+    "sha256": "985cdd27c46e3170ecf14275d9811d24ec03bb8b5c47166efa031536ff3a216b"
   },
   "kunstfellesskap/verk/book-page-34/index.html": {
-    "bytes": 8348,
-    "sha256": "dfa9f86382f3c11cf770e42606de3769fd0f91126789673a58c5537e09683ad1"
+    "bytes": 8344,
+    "sha256": "24c34b891edc5a58ef3d4e5df12ccfeac895a144b73a077edeff7bbd0612c818"
   },
   "kunstfellesskap/verk/book-page-340/index.html": {
-    "bytes": 8453,
-    "sha256": "8444d43ba3b134bed98bebc4bcd63889bb2afb2e0ea42c7ac889177ba13e189b"
+    "bytes": 8449,
+    "sha256": "90a54a9626128b2a97bc9707c55f2502b5214ccf18aaca532106cbd824c63ffd"
   },
   "kunstfellesskap/verk/book-page-344/index.html": {
-    "bytes": 8421,
-    "sha256": "4dd10442c30be6b7da5fd4b27db9f38a67410c7d260a2f24e72147a7581126e2"
+    "bytes": 8417,
+    "sha256": "3fa15b8b996a98fb54a03f8da3264cf7c7e7600477be661c643eb4b20b3f42d8"
   },
   "kunstfellesskap/verk/book-page-348/index.html": {
-    "bytes": 8497,
-    "sha256": "e6e67e98f8884ab06ca97826d85e0bfdefed08a95894f0de76d537d8d55437c7"
+    "bytes": 8493,
+    "sha256": "cbdb6b17c8f02792a5a05684ecda1c1d66c18bbaf58ade4bf2729657d48e6bba"
   },
   "kunstfellesskap/verk/book-page-352/index.html": {
-    "bytes": 8359,
-    "sha256": "dda8332b805559454908799de01e00019bf6036a273f0102902068a0ae37cbd0"
+    "bytes": 8355,
+    "sha256": "adb481ada8e92fc93634808aaf42a5c6e105f0f19955da86914a6b232ce1140e"
   },
   "kunstfellesskap/verk/book-page-358/index.html": {
-    "bytes": 8305,
-    "sha256": "aafff5e2696bc85220a3a77f20485623afc5915ace0184cfe20fa05167e75d8a"
+    "bytes": 8301,
+    "sha256": "2d4a865aff8753c39d8ffd5221272c0afdb44666cc8dea8611c4b818d101b2ed"
   },
   "kunstfellesskap/verk/book-page-366/index.html": {
-    "bytes": 8421,
-    "sha256": "72aae65a52a53d223ab6600bb6852683730e43469832f17ac1b5eea22e159411"
+    "bytes": 8417,
+    "sha256": "4544611ff987d17d4bcab373473b787ac07b6609f031dc36f37f5c1abea0e7b9"
   },
   "kunstfellesskap/verk/book-page-38/index.html": {
-    "bytes": 8354,
-    "sha256": "77c0befff4f3980a66d0f5a86ff8d3e830d56cf915f4b6b904583f588b6ac90c"
+    "bytes": 8350,
+    "sha256": "fbf0a0bbe4c94342ff947cc6aed19386ae6c6318789f6469ea7c2b2cef6889da"
   },
   "kunstfellesskap/verk/book-page-384/index.html": {
-    "bytes": 8359,
-    "sha256": "a6cc8bdd4d5b149a7c6fb01ddfab78722af039718dd79349bc732d8629596fb1"
+    "bytes": 8355,
+    "sha256": "e00cf910924b330859ea0ab4bed1188d450bbac0be0ad2422998f9bda7e53984"
   },
   "kunstfellesskap/verk/book-page-42/index.html": {
-    "bytes": 8377,
-    "sha256": "2f6b161248a2f8a65537ab8418fdd7ea2b5f065518ec35bb7ccf1c56630c6005"
+    "bytes": 8373,
+    "sha256": "30a33911eb3df77e9b4c32bf071f6739f524ca6f9d1fad93bbc548e4b22fe3cd"
   },
   "kunstfellesskap/verk/fem-minutter-i-skolegangen/index.html": {
-    "bytes": 8673,
-    "sha256": "a191b9fa504eb0ed7aa5dad99ba5f74cef963178694aaee068f41109948bcdb3"
+    "bytes": 8669,
+    "sha256": "dea4c6fc86df8277bb1c083e3fad87c1f8f494319a1770861b0a4574c982c0a6"
   },
   "kunstfellesskap/verk/fri-presse/index.html": {
-    "bytes": 8325,
-    "sha256": "553a71fdb638f82b3808374449f46de5360e8f82abe800a39c58dae6be3fa3e3"
+    "bytes": 8321,
+    "sha256": "98665b33d375d04bdaf7015ee416c256acf48d75dadd63d76434dc59f89fe46e"
   },
   "kunstfellesskap/verk/gjenbruk/index.html": {
-    "bytes": 8215,
-    "sha256": "03b1dd9c7265d9a89764013779539ace737b7a5319f255209d78e2ca6cc80d64"
+    "bytes": 8211,
+    "sha256": "7d4cd8df897ccc67aba0b52734b371fc2aa300d3506ba5734f4c3b1d1f1d5f82"
   },
   "kunstfellesskap/verk/kampsport-diary/index.html": {
-    "bytes": 8734,
-    "sha256": "5ca0a8d8315b7b00916be2510dcac30c1fe04e133b50798fe3e34db8dede27b4"
+    "bytes": 8730,
+    "sha256": "56845df21699c1df7f89db68368c91303081be6d628a2c234593fd0ea0ed7022"
   },
   "kunstfellesskap/verk/lar-bak-murene/index.html": {
-    "bytes": 8441,
-    "sha256": "12dcbba8f99fc8fcecf4ee2c170e59c149cbfe8724812628dbe6937f7d4a9437"
+    "bytes": 8437,
+    "sha256": "46f3ed79bfedfc04cdc314dd879879d2643264d066115afb4a81ae819cc5bbd3"
   },
   "kunstfellesskap/verk/skoleplassen-diary/index.html": {
-    "bytes": 8763,
-    "sha256": "02cc25ebcfa80ce79277429949cc1469faa726dae9afb0f85cfbb2327b4bb4c2"
+    "bytes": 8759,
+    "sha256": "f627040b9c33661e5208e810e00d465b8bd4fd0156382ba5f898330565247de9"
   },
   "kunstner/index.html": {
     "bytes": 3433,
@@ -3604,88 +3608,88 @@
     "sha256": "653ca07382cb9e97f17f75de4fb427a2a509fdce6e7e99d1ae2e8546011e6428"
   },
   "kunstsamfunnet/verk/book-page-12/index.html": {
-    "bytes": 4671,
-    "sha256": "391021a81b09d3caaeb2eab1811770d4ca7d73fc2393a012e33e1f23081fd79d"
+    "bytes": 4667,
+    "sha256": "998f22f8c404951a7911ab801c57daaa66f986d0de1ad7a443ac8284c308382d"
   },
   "kunstsamfunnet/verk/book-page-122/index.html": {
-    "bytes": 4640,
-    "sha256": "30ca510c3601f64f5046f192e1d968e67d2846794a01067548f05bb8e25b0653"
+    "bytes": 4636,
+    "sha256": "11f089f4e38dfa9cda215d43e62d086425382fd6c445117042185703930a473a"
   },
   "kunstsamfunnet/verk/book-page-14/index.html": {
-    "bytes": 4647,
-    "sha256": "4aed5753d1e3a22f88bf78d6fd98dc268f35f3f1870af3ea19500c77c3b23bd4"
+    "bytes": 4643,
+    "sha256": "31cb203c2dcf48239cb51e282db783d90e251ec45340bca32a9ea570d33d37cd"
   },
   "kunstsamfunnet/verk/book-page-18/index.html": {
-    "bytes": 4511,
-    "sha256": "dc44b75fd1c1ac6a77e6bc83dfb31584be1394f3df1298f9326b089bc210043b"
+    "bytes": 4507,
+    "sha256": "7302d2fb2d966fabdd76f0690bd9843ab4f63379fe674266760ed7dbd9d5e7ab"
   },
   "kunstsamfunnet/verk/book-page-184/index.html": {
-    "bytes": 4656,
-    "sha256": "1494055c1da126fffe10fbc1cf2d44de69ca18fa5d31cdc6aa833eaa187dcfd7"
+    "bytes": 4652,
+    "sha256": "43cccb6028797a01c51302faad3affd4d776b3b2ca2a5018c8ef289c61eaf665"
   },
   "kunstsamfunnet/verk/book-page-218/index.html": {
-    "bytes": 4712,
-    "sha256": "257f670cad379ce643d450e261f24d4cb8060493137bd91db7c9cb445f7a5c22"
+    "bytes": 4708,
+    "sha256": "4c33a23638cea9884c582bb69cafd7431607f5cbba7cf0b9126a95749b5044c2"
   },
   "kunstsamfunnet/verk/book-page-22/index.html": {
-    "bytes": 4535,
-    "sha256": "cd97c2f4811a77ad61b3f98b81eb4162004fe71b0b4cdacadbc767e6c4f7d6e2"
+    "bytes": 4531,
+    "sha256": "240c12f9d27e828de90574a4eefa34a48e44e9b298fb60dee864909958c4879d"
   },
   "kunstsamfunnet/verk/book-page-224/index.html": {
-    "bytes": 4568,
-    "sha256": "86ecd745ad00c8b9c38d8ad0acb63a105992d37bc4e104365b898d7bb8ef93fc"
+    "bytes": 4564,
+    "sha256": "9d98b73c428229cee5a9264fe9dc1c4a27d6cecd66f08cbafa851630d7683fc8"
   },
   "kunstsamfunnet/verk/book-page-256/index.html": {
-    "bytes": 4640,
-    "sha256": "a6b50f82d657630a6e1b138f13a78f2b0746262b6acf0b9851131b69f6309e25"
+    "bytes": 4636,
+    "sha256": "7bf02ccacd1249240a72e9b266327ec8ade0b1ea48942b21233c83a45a73f8a7"
   },
   "kunstsamfunnet/verk/book-page-324/index.html": {
-    "bytes": 4576,
-    "sha256": "423aad5b2cc1910d7cef006ad8ee82402096757efa9ac840de40db8043a0b062"
+    "bytes": 4572,
+    "sha256": "c2aea9e671a0864b45fd2891a947da23f365598f6a65124a4c96ab5fe865dd4e"
   },
   "kunstsamfunnet/verk/book-page-336/index.html": {
-    "bytes": 4624,
-    "sha256": "ba46638e00a06a5bb6b3745b9e2f59dde4a7f43a0efe8a3ee6dd1629521e33d3"
+    "bytes": 4620,
+    "sha256": "eed128387f1aef4fff749ac4fc5e6a69a7b9ba650f18a46492348d1d32960364"
   },
   "kunstsamfunnet/verk/book-page-34/index.html": {
-    "bytes": 4567,
-    "sha256": "a6620e8149a38d9ea0a92a446489c2556e09c5a6fbdc47cf9290de7ffa4d2e6e"
+    "bytes": 4563,
+    "sha256": "55a0b325a558b0c84fbde40de7aab40e69bfec46b5019e0aa7c8fc156ab91cee"
   },
   "kunstsamfunnet/verk/book-page-340/index.html": {
-    "bytes": 4648,
-    "sha256": "2a6657c2fb6c65bd98e3713aee555c6e371661abe4fca6ad9410ce39b768c4bb"
+    "bytes": 4644,
+    "sha256": "e41046fbfa64904156bca3789879db7fcefcbe4d00100e1f30b4eee9eb1782a6"
   },
   "kunstsamfunnet/verk/book-page-344/index.html": {
-    "bytes": 4600,
-    "sha256": "c8df7f6a2494bb1cd357b3a848673fb3190902f8c7fb7d2b075244c23526023a"
+    "bytes": 4596,
+    "sha256": "44851591d7a5eb0c28a63d45d11055c02f4d3c8c1fe57f7cd458b6075d8ae411"
   },
   "kunstsamfunnet/verk/book-page-348/index.html": {
-    "bytes": 4704,
-    "sha256": "d7a9314eb50e2d5ae8082354c22af15f04508d630aaf21f88f4b004b33562c6a"
+    "bytes": 4700,
+    "sha256": "ef684c72c44100eaa02f17ae8cc8a03a7bb99690d72915b2c0e4ca7f579a571d"
   },
   "kunstsamfunnet/verk/book-page-352/index.html": {
-    "bytes": 4552,
-    "sha256": "1dcb7b9997f5ccd6cc3508108fa46e77ed314610c39a6466231f502c6292f706"
+    "bytes": 4548,
+    "sha256": "4fca98386dc4310a4903ff5fe3cb6fb33d1cd59407b0147c8281e58982efd3eb"
   },
   "kunstsamfunnet/verk/book-page-358/index.html": {
-    "bytes": 4504,
-    "sha256": "bc0b1b777a85d5a37f09fadd7a6b3a592eecc5dd5ed572c80a9c1a38b275ab4c"
+    "bytes": 4500,
+    "sha256": "d7e8fe0122c388da83b64bd56e5f257f1ae041315e56b669edc3e87903afc40a"
   },
   "kunstsamfunnet/verk/book-page-366/index.html": {
-    "bytes": 4640,
-    "sha256": "512fe1f40c529421aced2cedfdeedb1b170bc85e2621acbc5565a1b23ae7d2bd"
+    "bytes": 4636,
+    "sha256": "3e70169fcb9cf8a92798f491148dc7d556e51821098e8f26cb40f0e5f61fd2b1"
   },
   "kunstsamfunnet/verk/book-page-38/index.html": {
-    "bytes": 4567,
-    "sha256": "86b13a0352059cd08f24a42fdb0140c8dd1b7c89244f0dbed5d8ca92c30486ba"
+    "bytes": 4563,
+    "sha256": "848a40c8037409d50f52cddc384c643e97d51b7e75ff1c03f3dbced0f408d40a"
   },
   "kunstsamfunnet/verk/book-page-384/index.html": {
-    "bytes": 4544,
-    "sha256": "45458a21f5cd69678e536db293881db0c1f43876ddb9a9c3e7a792406b5b34c0"
+    "bytes": 4540,
+    "sha256": "a231ffbc977cb7e7ee5a681ee569b688ba81b7d1e58f0dcff71777d831e23dbf"
   },
   "kunstsamfunnet/verk/book-page-42/index.html": {
-    "bytes": 4583,
-    "sha256": "8693b72a335193445e85324e249033487d0677d9c672e2753ec5f3f315b44ce4"
+    "bytes": 4579,
+    "sha256": "58b328f0048f055e9d9234cf76493179ec5329cde1d35667f01d1541fe8efe47"
   },
   "kunstsamfunnet/verk/fem-minutter-i-skolegangen/index.html": {
     "bytes": 3190,
@@ -3696,8 +3700,8 @@
     "sha256": "5e1ce7f5c706a09852b86f1ac075a076dc54d208c656a876d7486adba4882647"
   },
   "kunstsamfunnet/verk/gjenbruk/index.html": {
-    "bytes": 4441,
-    "sha256": "75d38ca26554e6b579c5a1eea9da1d9c47a677e05c6baea70d5c0f76b8dc1d99"
+    "bytes": 4437,
+    "sha256": "d566a29b651e89f90463b143c449aaf51b6132b607d8aee3193e54fcec7c71c3"
   },
   "kunstsamfunnet/verk/kampsport-diary/index.html": {
     "bytes": 3157,
@@ -3716,12 +3720,12 @@
     "sha256": "4bdd1fa59a6b7d5954bc3b213dbc34e455c635a94bbcecf9293553797d0fad02"
   },
   "litteratur/index.html": {
-    "bytes": 11416,
-    "sha256": "283a0c1374e8cc9816510c06cd4373f325d9035ac907253e366b50392fe482c4"
+    "bytes": 11406,
+    "sha256": "28ba622c90cd4d44b1ada65af4bb33954cb2696212d9446df4877735e60adfd0"
   },
   "maite/index.html": {
-    "bytes": 4195,
-    "sha256": "d48268969864399c64b528712ee16f0a32fa67449294a2d954344c010881fafa"
+    "bytes": 4194,
+    "sha256": "3bf978e4741293e9ca2a7291e42d126a1510caf18ff58a3b9d8c178dba7e9d6d"
   },
   "merch-designer-core.mjs": {
     "bytes": 8046,
@@ -3748,8 +3752,8 @@
     "sha256": "6ff30ef51df8b1c2996a866fac70cad67a2160aef63c7c6aa21f574b80d00b3e"
   },
   "merch-shop-core.mjs": {
-    "bytes": 8506,
-    "sha256": "9d2bb1e71531278887ab9d48f5df719f190e38a993a2b7e2ccd16176b43d6c3f"
+    "bytes": 8504,
+    "sha256": "6aeb1cc76005ab22afe03451046ec8e21dfec092961d8ec2378819e76293e6aa"
   },
   "merch-shop.css": {
     "bytes": 20761,
@@ -3916,8 +3920,8 @@
     "sha256": "d7eee3b46158ec62f4e72ea96a3ea585432b3bc897a3fc76d51067cf02741ef0"
   },
   "nytt/index.html": {
-    "bytes": 17903,
-    "sha256": "6e98d227603a4f692a36b6710326f1129fa6c89f62b0e42a52c6b9350f336e65"
+    "bytes": 17900,
+    "sha256": "12559c0e686eeb164e5c1080d8c6f64616ebf25a658f89d312c50017b41032d9"
   },
   "og-cover.png": {
     "bytes": 19503,
@@ -3968,8 +3972,8 @@
     "sha256": "e171836a1ce360b1f2010b7dde739427ad64bb27fc7c235b1e1b2be0313a51d7"
   },
   "premium-experience.js": {
-    "bytes": 18445,
-    "sha256": "b4844f17779ca3702957345c5e071b591ca3dec80c90e98168086a5577199d38"
+    "bytes": 18444,
+    "sha256": "74e36e97c93113cd7e67fc9d7be0a7011e3c3f07c73b1acf5aa4e31e8cd4e16e"
   },
   "premium-gallery.css": {
     "bytes": 23532,
@@ -4004,8 +4008,8 @@
     "sha256": "05afb5e517472152fc1e077cfbb4d45b87b6a637c7dd22640e98916280f62f41"
   },
   "presse/index.html": {
-    "bytes": 18096,
-    "sha256": "8e656ca221440837bb1b697f905646560f5ecbb612d8962cb4bc93addbd18003"
+    "bytes": 18094,
+    "sha256": "7e703c128cb6135d4165671d69a91c6afaa851ea812c76704ac1d6d34dad273f"
   },
   "preview-portal.css": {
     "bytes": 3313,
@@ -4020,8 +4024,8 @@
     "sha256": "c0ad84319699402c7a32062d79118cb840bddcffa5f5567c58dafa09ee2b04e4"
   },
   "rettsspeil/index.html": {
-    "bytes": 24463,
-    "sha256": "488ce89a286f0b7bee678d20722effc9244e798f524b478d23c077ff5cfaa907"
+    "bytes": 24462,
+    "sha256": "b1b4d3f8a4bc4b61a4aed0505dae53f45733e39e1b35fce16fb9705b567d6cdb"
   },
   "review-hub.css": {
     "bytes": 2804,
@@ -4048,8 +4052,8 @@
     "sha256": "ec7de4d34a23657783155158fb59e2476e74da9bd246720cf12a91a11da2ba8f"
   },
   "site-search-data.js": {
-    "bytes": 536886,
-    "sha256": "a251a6a18ae1d9c9f797769635e6eade2e014ea8f3d208bc781863568cc8af82"
+    "bytes": 536574,
+    "sha256": "cb4db353607af27d4c7175336f847c593648e0997cd415620030a161a391adb6"
   },
   "sitemap.xml": {
     "bytes": 11452,
@@ -4080,32 +4084,32 @@
     "sha256": "f0037efb0d843b7cdd99a652cde20769de26c66bc5bfe435fa35fdf142aadfc5"
   },
   "statistikk/index.html": {
-    "bytes": 14210,
-    "sha256": "0c0fd0178d5b1b0c550ce4f6e4f606058af5c65932be9c5520f5e56f7a5c401a"
+    "bytes": 14208,
+    "sha256": "d1ab6d56dd711dcc5c1d59eb250f6b2d4144a6654011aa5d7c760f7f6323d8e1"
   },
   "stemmer/index.html": {
-    "bytes": 7679,
-    "sha256": "10a4812996a28ef93605c73a98470da573df121fef0d69f22c14f30a306d8f15"
+    "bytes": 7678,
+    "sha256": "4433db4bbc180d6f0d8bca73bbf3e706978239d83ecdffefe2182d036a685d39"
   },
   "unified-experience.css": {
     "bytes": 16768,
     "sha256": "470e21af25634d43c9f2b83b38689a7651dcfce9af4109d457f839475a26755e"
   },
   "unified-experience.js": {
-    "bytes": 19459,
-    "sha256": "389de7bb5554bdc79f683cba70c6f3311c439503ec9900fb33f57edb715358b3"
+    "bytes": 19456,
+    "sha256": "9cc29bec0bfa884aece7624ca8e637cecca74de74dabbc69ff4e439c2b7ca1b2"
   },
   "unified-scene.js": {
-    "bytes": 26849,
-    "sha256": "e89795e29318dc69c4c9c35f5de6705c640c7040e40cc8f04e05f8da01ce7217"
+    "bytes": 26846,
+    "sha256": "035a18ccdd7bf19c3f439369c626e51da80d610b379cf2e5f4359a9efb44cb2a"
   },
   "unified-workshop.css": {
     "bytes": 9377,
     "sha256": "bd514cfbd50efd6b0eac99bfe16602bb9ad4fb97256322ddbf9f16575fd6740c"
   },
   "unified-workshop.js": {
-    "bytes": 53408,
-    "sha256": "6350127ae6cebac39d524fc5107cbca05d303e3b601a7d450bf995ffd9d6f978"
+    "bytes": 53407,
+    "sha256": "9ded73f5bb2e158feaacb098f6ca6d5b4c992c7564e361680302d998d2a915ca"
   },
   "vendor/three/BufferGeometryUtils.js": {
     "bytes": 31780,
@@ -4124,12 +4128,12 @@
     "sha256": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb"
   },
   "verksted/fellesskap/index.html": {
-    "bytes": 4440,
-    "sha256": "f1b4a341fc01df8f7d2d37bd172e41b04ec604c9fbf9c72d6e08aff247317c5f"
+    "bytes": 4439,
+    "sha256": "a69db36384a701828cf6c43b34cbd87a437819a0a218420fe8d78766d1478e98"
   },
   "verksted/index.html": {
-    "bytes": 8048,
-    "sha256": "f485c0060423f2bbb875a610fd3592c1a7e41b89ea524a5573988874092a4af3"
+    "bytes": 8047,
+    "sha256": "7f7acc5514b0dd888de0ffaab2518114ce15ee44bd4749161adfafd4bfca264d"
   },
   "witness-ledger-core.mjs": {
     "bytes": 4573,
