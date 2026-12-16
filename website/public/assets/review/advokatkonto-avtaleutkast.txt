@@ -1,0 +1,88 @@
+# Forslag til avtale om advokatstyrt rettshjelpskonto
+
+Utkast til advokatens vurdering og utfylling – ikke signert og ikke åpnet for innbetaling.
+
+Dette forslaget gjelder Stemmen fra innsiden og arbeidet med å undersøke dokumenterte spørsmål om forvaltningspraksis. Jeg ønsker at eventuelle bidrag går direkte til en ordning du som advokat forvalter, og at bare du har ordinær disposisjonsrett. Jeg, nettsiden og KI-systemet skal ikke kunne ta ut eller flytte pengene.
+
+Jeg ber deg først vurdere et avgrenset oppdrag om kontohold, avstemming og rapportering, hvilken kontotype som er riktig, og hvilke bidragsvilkår du trenger. Dette innebærer ikke at du allerede påtar deg å vurdere eller føre en rettssak. Den vurderingen kommer senere, når nok foreløpig analysert materiale og bekreftet finansiering foreligger, og kan utføres av en annen advokat. Ingen opplysninger om en faktisk konto skal publiseres før du har bekreftet ordningen skriftlig.
+
+## 1. Parter og formål
+
+Ansvarlig advokat: [navn]. Advokatforetak og organisasjonsnummer: [fylles ut]. Bekreftet kontaktkanal: [fylles ut].
+
+Klient/oppdragsgiver: [navn eller juridisk enhet]. Hvem som eier midlene mens vilkårene er uavklarte: [fylles ut]. Hvem som kan gi instrukser innenfor de avtalte vilkårene: [fylles ut].
+
+Pengene skal bare kunne brukes til [konkret beskrivelse av juridisk gjennomgang og eventuell rettslig bistand], innenfor et skriftlig budsjett. Bidrag skal ikke brukes til prosjekteiers private økonomi, bloggdrift, bokproduksjon eller andre formål. Bidrag gir ikke automatisk klientstatus, partsstilling, rett til individuell representasjon eller løfte om erstatning.
+
+## 2. Konto og rådighet
+
+Kontotype, kontohaver og bank: [advokaten bekrefter riktig struktur]. Bankens bekreftelse og intern saks-/regnskapsreferanse: [fylles ut privat].
+
+Avtalens ordinære disponent skal være den navngitte advokaten. Prosjekteier, nettstedets driftsansvarlige og KI-leverandører får ingen bankfullmakt eller betalingsnøkler. Ingen slik fullmakt skal kunne oppstå ved endring av nettsiden. En eventuell lovlig etterfølger-/forvalterordning ved fratreden, sykdom eller offentlig inngrep håndteres etter punkt 8; midlene overføres ikke til prosjekteier.
+
+Advokaten avgjør før åpning om bidragene kan mottas som planlagt, hvem som er klient og reell rettighetshaver, hvilke kontroller som trengs, og hvordan hvert bidrag registreres. Betalingsreferanser skal være nøytrale og ikke inneholde sensitive saksopplysninger.
+
+Kontotype må avklares særskilt: Advokattilsynets veiledning skiller fra 1. januar 2026 mellom ordinære klientmidler og forskudd på salær/utlegg. Dette forslaget forutsetter ikke at samme konto kan brukes til alle formål eller at fondsmidler fritt kan flyttes mellom kontotypene. [Advokattilsynets veiledning](https://tilsynet.no/advokatvirksomhet/avstemming-av-klientmidler/_/attachment/inline/edb82371-3463-4f87-a9c3-8a97e5002aed%3A8f3b058854da00d2c635e8bb953acf34f7c15342/Veiledning%20-%20innf%C3%B8ring%20av%20forskuddsklientbankkonto.pdf).
+
+## 3. Innsamling, invitasjon og senere bruk
+
+Fase 1 – parallell innsamling: Vedtak samles og analyseres foreløpig mens midler samles under den avtalte kontoordningen. Foreløpig analyserte vedtak kan telle uten at en advokat først vurderer hvert enkelt vedtak. Analysegrunnlagets metode, kvalitet og duplikatkontroll må kunne etterprøves. Et maskinelt flagg betyr mulig kontrollbehov, ikke et fastslått lovbrudd.
+
+Fase 2 – grunnlag for invitasjon: Avtalt analyseterskel er [antall unike, foreløpig analyserte vedtak, metode og rapportdato]. Finansieringsmål er [NOK]. Begge vilkår må være oppfylt: nok foreløpig analysert materiale og en oppdatert, avstemt rapport som bekrefter nok disponibelt beløp etter bruk og refusjoner. Brutto innbetaling eller løfter om støtte er ikke tilstrekkelig. Da kan en advokat inviteres til å vurdere materialet. Systemet sender ikke invitasjon eller bestilling automatisk.
+
+Fase 3 – selvstendig vurdering og mulig oppdrag: Den inviterte advokaten avgjør om et oppdrag kan og bør påtas. Kontoansvarlig advokat kan være samme eller en annen advokat. Ingen er bundet til å føre en sak fordi tersklene er nådd. Før senere bruk av midler skal ansvarlig advokat ha dokumentert:
+
+1. At klient-/oppdragsforholdet er etablert, og at nødvendige fullmakter foreligger.
+2. En selvstendig juridisk vurdering av grunnlaget, videre arbeid og prosess-/kostnadsrisiko.
+3. Et oppdragsbudsjett med beløpsgrense, prisgrunnlag, kostnadskategorier og hvem som mottar betaling.
+4. At giverne er informert om de aktuelle vilkårene, inkludert hva som kan brukes og hva som skal tilbakebetales.
+
+Tersklene gjelder invitasjon til en senere vurdering. De er ikke beviskrav og utløser ikke rettssak, aksept av oppdrag eller utbetaling. KI-systemet gir aldri betalingsfullmakt. Betaling for den innledende juridiske vurderingen, kostnadstak og refusjonsvirkning må avtales særskilt før den bestilles; den vurderingen er ikke et inngangsvilkår for å samle materiale og bidrag.
+
+Egen salæravregning krever den kontobehandlingen, oppdragsavtalen, fakturaen og dokumentasjonen advokaten har fastsatt. En godkjenningsknapp på nettsiden er ikke tilstrekkelig. Kostnadstak for kontooppdraget før saksvurdering: [NOK]. Senere juridisk vurdering og eventuell prosess krever egne vilkår og [uttrykkelig avtalt prosedyre].
+
+## 4. Frister og penger tilbake
+
+Åpning: [dato og klokkeslett, Europe/Oslo]. Innsamlingen avsluttes: [dato/tid]. Juridisk vurdering og beslutning om bruk skal foreligge senest: [dato/tid]. Siste frist for bruk av godkjent budsjett: [dato/tid]. Refusjonsoppfølging skal påbegynnes senest: [dato/tid].
+
+Hvis vilkårene for bruk ikke er oppfylt innen fristen, er forslaget at hele det ubrukte bidraget tilbakebetales. Full refusjon av innbetalt hovedstol før frislipp kan bare loves dersom gebyrer, oppbevaring og innledende vurdering dekkes separat. Kostnadsbærer og reserve: [navn, beløp og bekreftelse]. Hvis dette ikke kan avtales, må giverteksten og refusjonsmodellen endres før første innbetaling.
+
+Etter lovlig bruk av midler kan den brukte delen ikke samtidig loves refundert. Fordeling av ubrukte midler, renter og eventuell senere kostnadsdekning fra motpart: [konkret beregningsregel]. Minimumsbeløp, avrunding og håndtering av ukjent/endrede bankopplysninger: [fylles ut]. Ingen rest går automatisk til et annet formål.
+
+Nettstedet kan lage en refusjonsliste og minne om frister. Advokaten kontrollerer mottaker, beløp og gjennomfører overføringen. En refusjon vises som bekreftet først når advokaten har avstemt den gjennomførte betalingen. Feil, avvist betaling eller uavklart mottaker skal følges opp og ikke skjules som «refundert».
+
+## 5. Giverinformasjon
+
+Før innbetaling skal giveren kunne lese og lagre den daterte vilkårsversjonen med formål, ansvarlig advokat/foretak, frister, utbetalingsvilkår, gebyrmodell, refusjon og kontaktkanal. Innbetaling skal være frivillig. Bruk av analyseverktøy og deltakelse i undersøkelsen skal ikke forutsette økonomisk bidrag.
+
+Giverens bekreftelse på vilkår: [advokatgodkjent løsning]. Ingen innsamling åpnes før advokaten har vurdert hvordan et stort antall bidrag og eventuelle utenlandsbetalinger kan håndteres forsvarlig. Feilinnbetalinger og betalinger uten nødvendig identifikasjon: [retur-/avklaringsrutine].
+
+## 6. Regnskap og offentlig oversikt
+
+Advokaten beholder det nødvendige giver- og transaksjonsgrunnlaget og fører regnskapet. Nettsiden skal bare få en datert, avstemt rapport med samlede beløp: innbetalt, brukt, tilbakebetalt og rest, samt synlige forklaringer på eventuelle avvik. Beløp som bare er godkjent eller planlagt, skal holdes atskilt fra gjennomførte betalinger.
+
+Avstemming og offentlig rapportering avtales slik: [frekvens, ansvar og godkjenningskanal]. Forslaget er offentlig oppdatering etter hver godkjente rapport, med datoen synlig. Advokattilsynets veiledning beskriver treveis avstemming av klientmidler; nettsidens oppstilling erstatter ikke advokatens regnskap. [Advokattilsynet: Klientmidler](https://tilsynet.no/advokatvirksomhet/avstemming-av-klientmidler).
+
+## 7. Personopplysninger og kontakt
+
+Givernavn, private kontonumre, betalingsmeldinger og bilag skal ikke publiseres. Avklar ansvar, sikker kontakt, lagringstid og hvilke regnskapsopplysninger som må beholdes: [fylles ut]. Advokaten bekrefter på forhånd hvilke samlede tall som kan vises uten å røpe fortrolige forhold. Ingen offentlig giverliste opprettes som standard.
+
+Kontakt om innbetaling/refusjon: [advokatens kanal]. Kontakt om egen rettslig sak: [separat kanal]. Bidrag til fondet erstatter ikke en individuell oppdragsavtale eller nødvendig fullmakt.
+
+## 8. Fratreden, avvik og avslutning
+
+Hvis advokaten fratrer, kontoen ikke lenger kan brukes, eller det oppstår uavklart eierskap eller vesentlig avvik, stanses nye bidrag og nye disposisjoner etter avtalt prosedyre. Forslaget er tilbakebetaling, med mindre en lovlig etterfølgerordning er avtalt og nødvendige autorisasjoner foreligger. Lovpålagte tiltak og eventuell offentlig forvalterordning skal ikke hindres av avtalen.
+
+Prosjekteier får aldri automatisk tilgang. Kontakt-/varsling ved avvik: [fylles ut]. Klage- og tvisteløsningsmåte: [advokaten fyller ut relevante ordninger og kontaktinformasjon].
+
+## 9. Bekreftelser før åpning
+
+- Kontoansvarlig advokat aksepterer kontooppdraget og fastsetter kontotype, disposisjonsrett og juridisk struktur. Et rettslig oppdrag er ikke akseptert ved dette.
+- Banken bekrefter nødvendig konto-/fullmaktsoppsett.
+- Kontoavtale, bidragsvilkår, kostnader ved kontohold, innsamlingsmål, frister og refusjonsfinansiering er skriftlig avklart. Budsjett og mandat for senere rettslig arbeid avtales særskilt.
+- Advokaten godkjenner informasjonen som skal stå på nettstedet.
+- Prosjekteier godkjenner den konkrete publiseringen. Ingen innbetaling åpnes gjennom dette utkastet.
+
+Sted/dato: [fylles ut]. Advokatens signatur: [fylles ut]. Klientens/oppdragsgiverens signatur: [fylles ut]. Gjelder vilkårsversjon: [fylles ut].
+
+Kilde- og statusmerknad: Dette er et forslag til gjennomgang, ikke en erklæring om at kontoen eller avtalen finnes. Advokattilsynets kilder ble lest 1. november 2026. Advokaten må sluttkontrollere gjeldende regler og tilpasse avtalen til oppdraget før den tas i bruk.

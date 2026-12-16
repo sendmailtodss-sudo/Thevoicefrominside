@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "status": "PASS",
+  "engine": "chromium",
+  "synthetic": false,
+  "file_overrides": false,
+  "manifest_sha256": "1d86c07bc59bfdb7e6061e19c2f953a55cfd3a975e4b8a2a21d1b43fc1cc3232",
+  "entry": "/filmreisen/",
+  "loaded_files": {
+    "assets/journey/journey.css": "66d7981ba90861605cd89dbe59d66201f9ba5ce1e1abb5bcecde413a64d0e839",
+    "assets/journey/hero.css": "d9819f72db6cfb5b2368bc84a2a86e012bfd43f3728a57d65102170721fcc9f6",
+    "assets/journey/hero.js": "aa6df5d2134ba6ef669dded1350452919ca18229cb80519bd37c1c2aeff330d0",
+    "assets/journey/journey.js": "3b802fb52cc499b39f126b2bb0352a9bc0fb2143f4120a0728e4e54ee6b49906",
+    "assets/journey/timeline.mjs": "c1c9b862290c19164f13a9fc78dbd51fe65abd195ec6324b6cf53ed58c5f4a7c",
+    "assets/journey/frame-runtime.mjs": "b5828e5cb1300771ba311176b6741b7de9ac644337b0f005149bc52a5422e6ed"
+  },
+  "geometry": [
+    {
+      "hero_width": 390,
+      "viewport_width": 390,
+      "viewport_height": 844,
+      "scale_x": 1,
+      "scale_y": 1,
+      "scrollY": 0,
+      "rootProgress": -0.002651748067463106,
+      "rootHeight": 23612,
+      "actualTop": 60.375
+    },
+    {
+      "hero_width": 390,
+      "viewport_width": 390,
+      "viewport_height": 844,
+      "scale_x": 1,
+      "scale_y": 1,
+      "scrollY": 55,
+      "rootProgress": -0.00023607695010541112,
+      "rootHeight": 23612,
+      "actualTop": 5.375
+    },
+    {
+      "hero_width": 390,
+      "viewport_width": 390,
+      "viewport_height": 844,
+      "scale_x": 1,
+      "scale_y": 1,
+      "scrollY": 75,
+      "rootProgress": 0.0006423489107519326,
+      "rootHeight": 23612,
+      "actualTop": 0
+    }
+  ],
+  "hops": [
+    {
+      "reference_mae": 0,
+      "nonblack_ratio": 0.9981553819444444,
+      "reference_seek": 0.010416,
+      "reference_media_time": 0,
+      "scene": "c7-route",
+      "frame": 0,
+      "source_sha256": "efcc58ecbc00b63cdace2d69ec9a34236b9e6d977e19148f0cfe5c94363ecd71",
+      "runtime_evidence": "video-frame-callback+seeked",
+      "evidence": "verified-rvfc",
+      "ffmpeg_pts": 0.0,
+      "pts_matches": true,
+      "pending": false,
+      "media_error": null,
+      "picture_matches": true,
+      "dimensions": [
+        390,
+        844
+      ]
+    },
+    {
+      "reference_mae": 0,
+      "nonblack_ratio": 0.9946831597222222,
+      "reference_seek": 0.010416,
+      "reference_media_time": 0,
+      "scene": "c7-window",
+      "frame": 0,
+      "source_sha256": "372d5714df88e4a124a8f8807e129d35c8ad14c3bcd39df59ddb60e5b74b2c44",
+      "runtime_evidence": "video-frame-callback+seeked",
+      "evidence": "verified-rvfc",
+      "ffmpeg_pts": 0.0,
+      "pts_matches": true,
+      "pending": false,
+      "media_error": null,
+      "picture_matches": true,
+      "dimensions": [
+        390,
+        844
+      ]
+    }
+  ],
+  "errors": [],
+  "browser_version": "156.0.8078.79",
+  "loaded_entry_sha256": "fe63ef3ba8258ae04af2b20144176fa70593b4f0e0f114fa2c418a45da6f96e5",
+  "legacy_full_film": {
+    "path": "/assets/journey/filmreisen-27f6da27ae9388d9.mp4",
+    "sha256": "27f6da27ae9388d9a28a457f1aefd79ac3d4645354310d0440374852a9166de2",
+    "range": "bytes 0-1023/103884456"
+  },
+  "resize": [
+    {
+      "hero_width": 390,
+      "viewport_width": 390,
+      "viewport_height": 844,
+      "scale_x": 1,
+      "scale_y": 1,
+      "scrollY": 75,
+      "rootProgress": 0.0006423489107519326,
+      "rootHeight": 23612,
+      "actualTop": 0
+    },
+    {
+      "hero_width": 390,
+      "viewport_width": 390,
+      "viewport_height": 730,
+      "scale_x": 1,
+      "scale_y": 1,
+      "scrollY": 73,
+      "rootProgress": 0.0006411232988015438,
+      "rootHeight": 20422,
+      "actualTop": 0
+    },
+    {
+      "hero_width": 390,
+      "viewport_width": 390,
+      "viewport_height": 844,
+      "scale_x": 1,
+      "scale_y": 1,
+      "scrollY": 75,
+      "rootProgress": 0.0006423489107519326,
+      "rootHeight": 23612,
+      "actualTop": 0
+    }
+  ],
+  "viewport_resize_preserved": true,
+  "orientation": [
+    {
+      "hero_width": 390,
+      "viewport_width": 390,
+      "viewport_height": 844,
+      "scale_x": 1,
+      "scale_y": 1,
+      "scrollY": 75,
+      "rootProgress": 0.0006423489107519326,
+      "rootHeight": 23612,
+      "actualTop": 0
+    },
+    {
+      "hero_width": 844,
+      "viewport_width": 844,
+      "viewport_height": 390,
+      "scale_x": 1,
+      "scale_y": 1,
+      "scrollY": 67,
+      "rootProgress": 0.000629692994962456,
+      "rootHeight": 10911,
+      "actualTop": 0
+    },
+    {
+      "hero_width": 390,
+      "viewport_width": 390,
+      "viewport_height": 844,
+      "scale_x": 1,
+      "scale_y": 1,
+      "scrollY": 75,
+      "rootProgress": 0.0006423489107519326,
+      "rootHeight": 23612,
+      "actualTop": 0
+    }
+  ],
+  "orientation_preserved": true,
+  "film_entry": {
+    "reference_mae": 0,
+    "nonblack_ratio": 0.9988064236111112,
+    "reference_seek": 2.593749,
+    "reference_media_time": 2.583333,
+    "scene": "big-bang",
+    "frame": 62,
+    "source_sha256": "731674d415de48d53477615af8df2c370f8f42d087a49bfe634835e640b4c06a",
+    "runtime_evidence": "video-frame-callback",
+    "evidence": "verified-rvfc",
+    "ffmpeg_pts": 2.583333,
+    "pts_matches": true,
+    "pending": false,
+    "media_error": null,
+    "picture_matches": true,
+    "dimensions": [
+      390,
+      844
+    ]
+  },
+  "stopped_picture_unchanged": true,
+  "reverse_frame_reference": {
+    "reference_mae": 0,
+    "nonblack_ratio": 1,
+    "reference_seek": 3.968749,
+    "reference_media_time": 3.958333,
+    "scene": "big-bang",
+    "frame": 95,
+    "source_sha256": "731674d415de48d53477615af8df2c370f8f42d087a49bfe634835e640b4c06a",
+    "runtime_evidence": "video-frame-callback",
+    "evidence": "verified-rvfc",
+    "ffmpeg_pts": 3.958333,
+    "pts_matches": true,
+    "pending": false,
+    "media_error": null,
+    "picture_matches": true,
+    "dimensions": [
+      390,
+      844
+    ]
+  },
+  "scroll_frames": [
+    132,
+    95
+  ],
+  "reverse_changed_picture": true,
+  "range": [
+    206,
+    "bytes 0-511/6084140",
+    512
+  ],
+  "real_desktop_wheel": {
+    "initial": 62,
+    "forward": 150,
+    "backward": 111,
+    "scrollY": [
+      429,
+      609,
+      529
+    ],
+    "forward_png_data_url_sha256": "f216f67882a2e7c6d0764a194373b365cfdb37c4af7860b3296f5bbd127f30bb",
+    "backward_png_data_url_sha256": "5815c04ce0ccbe126647908bb812791d87e832128b44561e5c2a48ab930f6a28",
+    "hold_same_png": true
+  },
+  "new_entry": {
+    "/inngang/": {
+      "page_status": 200,
+      "lang": "nb",
+      "native_video_src": "/assets/journey/filmreisen-27f6da27ae9388d9.mp4",
+      "direct_link": true,
+      "range": "bytes 0-1023/103884456"
+    },
+    "/inngang/en/": {
+      "page_status": 200,
+      "lang": "en",
+      "native_video_src": "/assets/journey/filmreisen-27f6da27ae9388d9.mp4",
+      "direct_link": true,
+      "range": "bytes 0-1023/103884456"
+    }
+  },
+  "at": "2026-12-08T18:59:42.044228+00:00"
+}

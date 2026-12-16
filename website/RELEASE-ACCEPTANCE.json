@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "status": "PASS",
+  "manifest_sha256": "1d86c07bc59bfdb7e6061e19c2f953a55cfd3a975e4b8a2a21d1b43fc1cc3232",
+  "blockers": [],
+  "physical_iPhone_verified": false,
+  "proofs": [
+    {
+      "file": "release-evidence/chromium-nb.json",
+      "sha256": "da59d27dab4eaea06c9ba734f501eab43ad18e7c2c6c05a76c895e5a13cd92c2"
+    },
+    {
+      "file": "release-evidence/webkit-nb.json",
+      "sha256": "e4f9d9f8981ad4fe7b31e6fd6668b49461c700b0190d6faca2cbc6481e8f6f7c"
+    },
+    {
+      "file": "release-evidence/chromium-en.json",
+      "sha256": "83fdc88e6e6567585dd1bf2c94290717c653c22e86773193288b8d1e6162422b"
+    },
+    {
+      "file": "release-evidence/webkit-en.json",
+      "sha256": "c2422ca6c71ccf66334b34d9d3d71da60006ce211f1ddb445180ee31cd6ef5fb"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "G054",
+      "source": "Arbeidsordre 17. november, W38 og W93",
+      "change": "Den ordinære rullefilmen viser et dekodet bilde ved stopp, revers og to scenehopp.",
+      "checks": [
+        "stopped_picture_unchanged",
+        "reverse_changed_picture",
+        "reverse_frame_reference",
+        "hops",
+        "loaded_files",
+        "range"
+      ]
+    },
+    {
+      "id": "G056",
+      "source": "Arbeidsordre 17. november, W93",
+      "change": "Første stillbilde etter vanlig filminngang er prøvd mot kilden i begge motorer.",
+      "checks": [
+        "geometry",
+        "film_entry"
+      ]
+    },
+    {
+      "id": "G057",
+      "source": "Arbeidsordre 17. november, W138 og W69",
+      "change": "Rulleposisjonen ved inngangen er kontrollert ved endret mobilhøyde og når visningsflaten endrer retning.",
+      "checks": [
+        "viewport_resize_preserved",
+        "orientation_preserved"
+      ]
+    },
+    {
+      "id": "ENTRY-FILM",
+      "source": "Combined public entry and continuous film release",
+      "change": "Norwegian and English entries expose the new continuous film alongside the retained interactive journey.",
+      "checks": [
+        "new_entry",
+        "range"
+      ]
+    },
+    {
+      "id": "DAGBOK-20261203",
+      "source": "Redaksjonell publisering av Hit, men ikke lenger",
+      "change": "Datert norsk dagbokinnlegg, kildeutdrag, mottakerstatus, arkiv og meny.",
+      "checks": [
+        "source_hashes",
+        "entry_filter_mobile_desktop",
+        "local_anchors",
+        "last_recipient_link",
+        "separate_editorial_and_publication_dates"
+      ]
+    },
+    {
+      "id": "DAGBOK-20261203-STATUS",
+      "source": "Redaksjonell publisering av Hit, men ikke lenger",
+      "change": "Oppdatert datert leserstatus fra avstemt sendelogg. Artikkelbytes og arkiv verifisert identiske.",
+      "checks": [
+        "source_hashes",
+        "entry_filter_mobile_desktop",
+        "local_anchors",
+        "last_recipient_link",
+        "separate_editorial_and_publication_dates"
+      ]
+    },
+    {
+      "id": "LEGACY-FILM-ROUTES",
+      "source": "Front-page publication assignment, December 8 2026",
+      "change": "Both localized routes preserve the original interactive film and verified standalone film links.",
+      "checks": [
+        "loaded_entry_sha256",
+        "geometry",
+        "viewport_resize_preserved",
+        "orientation_preserved",
+        "film_entry",
+        "hops",
+        "real_desktop_wheel",
+        "range",
+        "legacy_full_film"
+      ]
+    }
+  ],
+  "known_limitations": [
+    "Kontrollen gjelder den ordinære skrollreisen i to nettlesermotorer med mobile visningsflater.",
+    "Den fysiske iPhone-prøven og redaksjonell eller visuell godkjenning av hele reisen behandles separat.",
+    "These focused acceptance records do not certify every legal tool, room or editorial result. No device, publication or external data submission was tested here.",
+    "De nye filmprøvene gjelder den kildelåste programvarekandidaten. Utsending og mottak avgjøres av den separate private loggen."
+  ]
+}

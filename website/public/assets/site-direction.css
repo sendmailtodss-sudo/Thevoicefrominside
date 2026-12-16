@@ -1,0 +1,867 @@
+/* Direction atmospheres. Decorative light follows native scroll only. */
+body[data-site-direction="story"],body[data-site-direction="art"]{isolation:isolate;position:relative;min-height:100vh;--direction-y:0px;--direction-x:0px;--direction-line-y:0px}
+body[data-site-direction="story"]{background:#09191c}
+body[data-site-direction="art"]{background:#f5f2e9;color:#182e2d;--ac-paper:#f5f2e9;--ac-ink:#182e2d;--ac-muted:#4b615d;--ac-line:#c9d0c4;--ac-accent:#1b6258;--ac-gold:#9e7438}
+body[data-site-direction="story"]::before,body[data-site-direction="art"]::before{content:"";position:fixed;inset:-90px;z-index:-1;pointer-events:none;transform:translate3d(var(--direction-x),var(--direction-y),0);background-repeat:no-repeat}
+body[data-site-direction="story"]::before{background-image:radial-gradient(ellipse at 92% 20%,#317d7542 0,transparent 40%),radial-gradient(ellipse at 2% 75%,#284e694d 0,transparent 38%),linear-gradient(116deg,transparent 38%,#acd3c20d 38.08%,transparent 38.25%,transparent 70%,#acd3c20b 70.1%,transparent 70.25%),linear-gradient(180deg,#09191c,#10292d 50%,#091b20);background-size:auto}
+body[data-site-direction="art"]::before{background-image:radial-gradient(ellipse at 90% 13%,#d4bc8255 0,transparent 43%),radial-gradient(ellipse at 0% 80%,#8bbcaf30 0,transparent 39%),linear-gradient(114deg,transparent 36%,#a8864b20 36.08%,transparent 36.24%,transparent 74%,#a8864b12 74.1%,transparent 74.25%),linear-gradient(180deg,#f9f7f0,#f0eee3 62%,#fbfaf5)}
+body[data-site-direction="story"] .sfi-header{background:#0b2024f5;color:#eaf2ee;border-color:#44645f;box-shadow:0 4px 24px #00000022}
+body[data-site-direction="art"] .sfi-header{background:#faf8f0f7;color:#182e2d;border-color:#c7c9b8;box-shadow:0 4px 24px #685b3d14}
+body[data-site-direction="story"] .sfi-submenu{background:#102b30;color:#edf4ee}
+body[data-site-direction="art"] .sfi-submenu{background:#fffdf5;color:#182e2d;border-color:#bfc6b7}
+body[data-site-direction="art"] .sfi-menu-button{background:#e6ebdf;color:#183f36;border-color:#aebcae}
+body[data-site-direction="art"] .sfi-header .sfi-brand-mark{color:#916b2c}
+body[data-site-direction="art"] .sfi-header :is(a,summary,button){color:inherit}
+body[data-site-direction="art"] :focus-visible{outline-color:#156b62!important}
+body[data-site-direction="story"].sfi-editorial-reading main{background:#10262bef;border:1px solid #52736b70;box-shadow:0 20px 70px #00000024}
+body[data-site-direction="art"] :is(.ac-create,.ac-shop-note,.ac-empty){background:#e8eddf;color:#182e2d}
+body[data-site-direction="art"] :is(.ac-frame,.ac-detail-art>a){background:#e5e6da}
+body[data-site-direction="art"] .ac-hero-word{color:#dfdfcf}
+body[data-site-direction="art"] :is(.ac-button,.ac-filters button[aria-pressed="true"]){background:#1c5b50;color:#fffdf3!important;border-color:#1c5b50}
+body[data-site-direction="art"] .ac-view{color:#182e2d}
+body[data-site-direction="art"] .ac-hero-art{color:#182e2d}
+@media(prefers-reduced-motion:reduce){body[data-site-direction]::before{transform:none!important}}
+@media print{body[data-site-direction="story"],body[data-site-direction="art"]{background:#fff!important;color:#111!important}body[data-site-direction]::before{display:none!important}}
+
+/* One documentary reading rhythm across the prison, diary and legal pages. */
+body[data-site-direction="story"] {
+  --ed-copper: #e0b889;
+  --ed-muted: #c5d0cf;
+  --ed-text: #f1eee6;
+}
+/* Workspace disclosure styles must not spill into the shared navigation. */
+body[data-site-direction="story"] .sfi-header details {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+}
+body[data-site-direction="story"] .sfi-header details > summary {
+  margin: 0;
+  background: transparent;
+  color: inherit;
+}
+body[data-site-direction="story"] :is(#complaint, .step-section) {
+  scroll-margin-top: 160px;
+}
+body[data-site-direction="story"] main {
+  margin-block: clamp(24px, 4vw, 56px) clamp(48px, 7vw, 96px);
+}
+body[data-site-direction="story"].sfi-editorial-reading main {
+  max-width: 1040px;
+  padding: clamp(24px, 5vw, 64px);
+  border-color: #66817955;
+  background: #10262bf5;
+}
+body[data-site-direction="story"] .reading {
+  width: 100%;
+  max-width: 70ch;
+  margin-inline: auto;
+}
+body[data-site-direction="story"] :is(h1, h2, h3) {
+  text-wrap: balance;
+  scroll-margin-top: 150px;
+}
+body[data-site-direction="story"] h1 {
+  max-width: 20ch;
+  font-weight: 500;
+  line-height: 1.08;
+  margin-bottom: 32px;
+}
+body[data-site-direction="story"] .reading > p {
+  line-height: 1.82;
+  margin-block: 1.15em;
+}
+body[data-site-direction="story"] .reading :is(h2, h3) {
+  margin-block: 1.7em .65em;
+}
+body[data-site-direction="story"] .reading :is(p, li) a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: .2em;
+}
+body[data-site-direction="story"] .reading blockquote {
+  border-color: var(--ed-copper);
+  padding: .4em 1.4em;
+  margin: 2em 0;
+  font-size: 1.08em;
+  color: #f0dfc7;
+}
+body[data-site-direction="story"] .reading :is(.note, .caption, figcaption) {
+  max-width: 76ch;
+  line-height: 1.65;
+}
+body[data-site-direction="story"] .reading :is(.cards, .two-up) {
+  align-items: start;
+}
+body[data-site-direction="story"] .reading .card {
+  padding: clamp(20px, 3vw, 32px);
+  background: #193137;
+  border-color: #58756f;
+  box-shadow: none;
+}
+body[data-site-direction="story"] .reading .card a {
+  color: #f1d2a7;
+}
+body[data-site-direction="story"].sfi-editorial-reading main > p {
+  max-width: 70ch;
+  margin-inline: auto;
+}
+body[data-site-direction="story"] details.ss-support {
+  margin-block: 24px;
+  padding: 0 20px;
+  border: 1px solid #58756f;
+  background: #193137;
+}
+body[data-site-direction="story"] details.ss-support > summary {
+  padding-block: 16px;
+  min-height: 48px;
+  cursor: pointer;
+  color: #f1d2a7;
+  font: 600 15px/1.6 system-ui, sans-serif;
+}
+body[data-site-direction="story"] details.ss-support[open] {
+  padding-bottom: 20px;
+}
+body[data-site-direction="story"] details.ss-support > summary:focus-visible {
+  outline: 3px solid #f3c88e;
+  outline-offset: 4px;
+}
+body[data-site-direction="story"] .table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+body[data-site-direction="story"] .clean-direction-landing.entry-landing {
+  margin: 0;
+}
+body[data-site-direction="story"] .entry-hero {
+  gap: clamp(32px, 5vw, 90px);
+}
+body[data-site-direction="story"] .entry-document {
+  right: 0;
+  left: 7%;
+  top: 5%;
+  height: 76%;
+  transform: rotate(3deg);
+  pointer-events: auto;
+  text-decoration: none;
+  border-top: 3px solid #b59c68;
+}
+body[data-site-direction="story"] .entry-document:focus-visible {
+  outline: 3px solid #f3c88e;
+  outline-offset: 8px;
+}
+body[data-site-direction="story"] .entry-document .entry-doc-date {
+  font: 12px/1.6 system-ui, sans-serif;
+  color: #3f5a54;
+}
+body[data-site-direction="story"] .entry-document strong {
+  font: 500 clamp(38px, 4vw, 62px)/1.1 StemDisplay, Georgia, serif;
+  margin-block: 10px 0;
+}
+body[data-site-direction="story"] .entry-document .entry-doc-excerpt {
+  font: 18px/1.65 Georgia, serif;
+  max-width: 30ch;
+  margin: 0;
+}
+body[data-site-direction="story"] .entry-document .entry-doc-read {
+  margin-top: auto;
+  font: 600 12px/1.6 system-ui, sans-serif;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+body[data-site-direction="story"] .entry-doc-arrow {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-left: 8px;
+  border-top: 1px solid currentColor;
+  border-right: 1px solid currentColor;
+  background: linear-gradient(-45deg, transparent 44%, currentColor 45% 54%, transparent 55%);
+}
+body[data-site-direction="story"] .direction-link-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 32px;
+  padding-block: 24px 56px;
+}
+body[data-site-direction="story"] .direction-link-grid a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 84px;
+  padding: 20px 0;
+  border: 0;
+  border-bottom: 1px solid #72918a66;
+  border-radius: 0;
+  background: transparent;
+  color: #f1eee6;
+  text-decoration: none;
+  font-size: 21px;
+}
+body[data-site-direction="story"] .direction-link-grid a::after {
+  content: "";
+  flex: 0 0 12px;
+  width: 12px;
+  height: 12px;
+  border-top: 1px solid currentColor;
+  border-right: 1px solid currentColor;
+  background: linear-gradient(-45deg, transparent 46%, currentColor 47% 53%, transparent 54%);
+  color: #e0b889;
+}
+body[data-site-direction="story"] .direction-link-grid a:hover {
+  color: #f3c88e;
+  border-bottom-color: #e0b889;
+}
+body[data-site-direction="story"] > footer {
+  color: #c5d0cf;
+}
+body[data-site-direction="story"] > footer a {
+  color: #f1d2a7;
+  text-underline-offset: .2em;
+}
+body[data-site-direction="story"] > .clean-section-footer {
+  padding-block: 24px 40px;
+}
+@media (max-width: 800px) {
+  body[data-site-direction="story"] .entry-document {
+    left: 4%;
+    right: 4%;
+    height: 80%;
+    padding: 26px;
+  }
+  body[data-site-direction="story"] .direction-link-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 24px;
+  }
+}
+@media (max-width: 560px) {
+  body[data-site-direction="story"].sfi-editorial-reading main {
+    margin: 16px 12px 48px;
+    padding: 28px 20px;
+  }
+  body[data-site-direction="story"] h1 {
+    font-size: clamp(34px, 9vw, 48px);
+    overflow-wrap: anywhere;
+  }
+  body[data-site-direction="story"] .reading :is(.cards, .two-up) {
+    grid-template-columns: 1fr;
+  }
+  body[data-site-direction="story"] .direction-link-grid {
+    grid-template-columns: 1fr;
+  }
+  body[data-site-direction="story"] .direction-link-grid a {
+    min-height: 68px;
+  }
+}
+@media print {
+  body[data-site-direction="story"].sfi-editorial-reading main {
+    margin: 0;
+    padding: 0;
+    background: #fff;
+    border: 0;
+    box-shadow: none;
+  }
+  body[data-site-direction="story"] .reading blockquote {
+    color: #111;
+  }
+}
+
+/* 17 November: graphite/steel and limestone/clay are distinct room materials. */
+body[data-site-direction="story"]{--ed-text:#f3f3f1;--ed-muted:#c3c7cc;--ed-copper:#c8cdd3;--ink:#f3f3f1;--muted:#c3c7cc;--paper:#17191c;--line:#464b53;--accent:#e1e5e9;background:#101113;color:#f3f3f1}
+body[data-site-direction="story"]::before{background-image:radial-gradient(ellipse at 90% 10%,#68717c17,transparent 45%),linear-gradient(180deg,#101113,#1c1f23 65%,#111214)}
+body[data-site-direction="story"] .sfi-header{background:#141619fa;color:#f3f3f1;border-color:#4a5059;box-shadow:0 5px 22px #0005}
+body[data-site-direction="story"] :is(.sfi-submenu,.split-page-links){background:#1a1d22;color:#f3f3f1;border-color:#626a75;border-radius:0;box-shadow:0 8px 20px #0005}
+body[data-site-direction="story"] .split-page-links a:hover,body[data-site-direction="story"] .split-page-links a[aria-current]{background:#30353d;color:#fff;border-color:#a4adb9}
+body[data-site-direction="story"].sfi-editorial-reading main{background:#17191cf5;border-color:#565e6855;box-shadow:0 14px 40px #0003}
+body[data-site-direction="story"] :is(.page,.resource-page){background:#17191c;color:#f3f3f1;border-color:#464b53}
+body[data-site-direction="story"] :is(.deck,.eyebrow,.byline,.source-note,.stats-status){color:#c3c7cc}
+body[data-site-direction="story"] :is(.share button,.action-link,.split-menu-languages button){background:#d5d9de;color:#17191c;border:1px solid #aeb6c0;border-radius:0}
+body[data-site-direction="story"] :is(a,summary,button):focus-visible{outline:3px solid #e4e9ef;outline-offset:3px}
+body[data-site-direction="story"] :is(.stats-card,.stats-table){background:transparent;color:#f3f3f1;border-color:#555d68}
+body[data-site-direction="story"] .stats-card strong{color:#f3f3f1}
+body[data-site-direction="story"] #statistics[data-measurement="disabled"],body[data-site-direction="story"] #statistics[data-measurement="unavailable"],body[data-site-direction="story"] #statistics[data-measurement="stale"]{border-inline-start:3px solid #bca27c;padding-inline-start:18px}
+body[data-site-direction="art"]{--ac-paper:#f6f2e9;--ac-ink:#302b27;--ac-muted:#645c54;--ac-line:#d4c8bb;--ac-accent:#774c3c;--ac-gold:#936e42;background:#f6f2e9;color:#302b27}
+body[data-site-direction="art"]::before{background-image:radial-gradient(ellipse at 90% 0,#e8d5ba55,transparent 45%),linear-gradient(180deg,#fbf8f1,#eee6db 70%,#f8f4ec)}
+body[data-site-direction="art"] .sfi-header{background:#faf7f0fa;color:#302b27;border-color:#d0c4b7;box-shadow:0 4px 18px #6b4c3214}
+body[data-site-direction="art"] :is(.sfi-submenu,.split-page-links){background:#fcf9f2;color:#302b27;border-color:#d0c4b7;border-radius:0 0 7px 7px;box-shadow:0 9px 22px #6b4c3222}
+body[data-site-direction="art"] .split-page-links a:hover,body[data-site-direction="art"] .split-page-links a[aria-current]{background:#eee3d7;color:#633d2e;border-color:#a38470}
+body[data-site-direction="art"] :is(.ac-button,.ac-filters button[aria-pressed="true"],.split-menu-languages button){background:#774c3c;color:#fffaf2!important;border-color:#774c3c;border-radius:5px}
+body[data-site-direction="art"] :is(.ac-create,.ac-shop-note,.ac-empty){background:#eee6da;color:#302b27}
+body[data-site-direction="art"] :is(.ac-frame,.ac-detail-art>a){background:#ebe2d4}
+body[data-site-direction="art"] :focus-visible{outline:3px solid #774c3c!important;outline-offset:3px}
+body:is([data-site-direction="story"],[data-site-direction="art"]) .sfi-header{transition:transform 180ms ease;will-change:transform}
+body:is([data-site-direction="story"],[data-site-direction="art"]) .sfi-header[data-scroll-hidden="true"]{transform:translateY(calc(-100% - 2px));pointer-events:none}
+body:is([data-site-direction="story"],[data-site-direction="art"]) .sfi-header:focus-within{transform:none;pointer-events:auto}
+body:is([data-site-direction="story"],[data-site-direction="art"]) .sfi-header .sfi-brand-mark{width:44px;height:44px;min-width:44px;flex-basis:44px}
+body:is([data-site-direction="story"],[data-site-direction="art"]) .sfi-top{padding-block:5px}
+body:is([data-site-direction="story"],[data-site-direction="art"]) .split-page-navigation>details>summary{padding-block:7px;min-height:44px}
+@media(prefers-reduced-motion:reduce){body[data-site-direction] .sfi-header{transition:none!important}}
+@media print{body[data-site-direction="story"] :is(main,.page,.resource-page){background:white!important;color:#111!important;border:0!important}body[data-site-direction="story"] :is(.deck,.byline,.source-note){color:#333!important}}
+
+.stats-period-label{display:flex;flex-wrap:wrap;gap:12px;align-items:center;font:15px/1.5 system-ui,sans-serif;margin-block:18px}
+.stats-period-label select{min-height:44px;padding:8px 12px;background:#e0e3e7;color:#1b1d20;border:1px solid #9ba5b1;font:inherit}
+.stats-timeline{display:block;width:100%;height:auto;max-height:240px;margin-block:24px;color:#cdd5df}
+#stats-history .stats-table{font:14px/1.5 system-ui,sans-serif;width:100%;border-collapse:collapse}
+#stats-history :is(th,td){padding:8px 10px;text-align:left;border-bottom:1px solid #58616b66}
+#stats-history th{font-weight:600}
+#stats-history caption{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+body[data-site-direction="art"] .stats-timeline{color:#774c3c}
+
+.contact-draft{max-width:850px;margin:48px auto;padding:24px;border-top:1px solid #b9aa9a}
+.contact-draft form{display:grid;gap:18px;margin-block:24px}
+.contact-draft label{display:grid;gap:7px;font:15px/1.5 system-ui,sans-serif}
+.contact-draft :is(input,textarea,select){box-sizing:border-box;width:100%;min-height:44px;padding:10px;border:1px solid #aa9887;background:#fcf9f2;color:#302b27;font:inherit}
+.contact-draft .contact-draft-remember{display:flex;align-items:center;gap:10px}
+.contact-draft input[type="checkbox"]{width:22px;min-height:22px;flex:0 0 22px}
+.contact-draft-actions{display:flex;flex-wrap:wrap;gap:12px}
+.contact-draft button{min-height:44px;padding:10px 15px;border:1px solid #774c3c;background:#774c3c;color:#fffaf2;font:15px/1.4 system-ui,sans-serif;cursor:pointer;border-radius:4px}
+.contact-draft p{max-width:68ch;line-height:1.65}
+
+/* Keep the story palette on legacy workspaces and dynamically inserted guides. */
+body[data-site-direction="story"] {
+  --ed-canvas: #101113;
+  --ed-surface: #17191c;
+  --ed-raised: #22262b;
+  --ed-line: #565e68;
+  --copper: #b9c2ce;
+  --gold: #c8cdd3;
+  --dark: #17191c;
+}
+body[data-site-direction="story"] .hero:not([hidden]) {
+  background: linear-gradient(115deg, #101113, #252930);
+  color: #f3f3f1;
+  border-bottom-color: #565e68;
+}
+body[data-site-direction="story"] .hero::after {
+  background: linear-gradient(0deg, #11121466, transparent 43%);
+}
+body[data-site-direction="story"] .hero h1 {
+  color: #f3f3f1;
+  text-shadow: none;
+}
+body[data-site-direction="story"] .hero .deck {
+  border-inline-start-color: #aeb6c0;
+}
+body[data-site-direction="story"] :is(.ig-invite, .fp-invite, .ss-support) {
+  background: #17191c;
+  color: #f3f3f1;
+  border-color: #565e68;
+  box-shadow: 0 12px 30px #0002;
+}
+body[data-site-direction="story"] :is(.ig-kicker, .fp-kicker, .ss-support-kicker) {
+  color: #b9c2ce;
+}
+body[data-site-direction="story"] :is(.ig-invite h2, .fp-invite h2, .ss-support h2) {
+  color: #f3f3f1;
+}
+body[data-site-direction="story"] :is(.ig-intro, .fp-intro, .ss-support-note) {
+  color: #c3c7cc;
+}
+body[data-site-direction="story"] :is(.ig-launch, .fp-launch, .fp-primary, .ss-support-example summary) {
+  background: #d5d9de;
+  color: #17191c;
+  border-color: #aeb6c0;
+  border-radius: 0;
+  font: 600 14px/1.45 system-ui, sans-serif;
+  min-height: 44px;
+}
+body[data-site-direction="story"] :is(.ig-launch, .fp-launch, .fp-primary, .ss-support-example summary):hover {
+  background: #f3f3f1;
+  color: #101113;
+  border-color: #e4e9ef;
+}
+body[data-site-direction="story"] :is(.resource-card, .chapter-card, .ss-support-steps li) {
+  background: #22262b;
+  color: #f3f3f1;
+  border-color: #565e68;
+}
+body[data-site-direction="story"] :is(.page, .resource-page) :is(h2, h3) {
+  color: #f3f3f1;
+}
+body[data-site-direction="story"] :is(.resource-card, .chapter-card, .page, .resource-page) a {
+  color: #d5dce5;
+  text-decoration-color: #919cab;
+}
+body[data-site-direction="story"] .ss-support-steps :is(strong, span) {
+  color: #e1e5e9;
+}
+/* These are interface surfaces; original document images and white evidence mats stay intact. */
+@media (max-width: 560px) {
+  body[data-site-direction="story"] main .hero h1 {
+    font-size: clamp(28px, 8.2vw, 42px);
+    line-height: 1.12;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: auto;
+    max-width: 100%;
+  }
+}
+@media print {
+  body[data-site-direction="story"] :is(.hero:not([hidden]), .resource-card, .chapter-card, .ss-support-steps li) {
+    background: #fff;
+    color: #111;
+    border-color: #777;
+    box-shadow: none;
+  }
+  body[data-site-direction="story"] :is(.hero h1, .page h2, .page h3, .resource-page h2, .resource-page h3) {
+    color: #111;
+  }
+  body[data-site-direction="story"] .hero::after { background: none; }
+  body[data-site-direction="story"] :is(.resource-card, .chapter-card, .page, .resource-page) a { color: #111; }
+}
+
+/* The active dropdown and its language controls belong to their current world. */
+body[data-site-direction="story"] .sfi-navigation .split-page-links {
+  background: #1a1d22;
+  color: #f3f3f1;
+  border-color: #626a75;
+  border-radius: 0;
+  box-shadow: 0 8px 20px #0005;
+}
+body[data-site-direction="story"] .sfi-navigation .split-page-links a:is(:hover, [aria-current]) {
+  background: #30353d;
+  color: #fff;
+  border-bottom-color: #a4adb9;
+}
+body[data-site-direction="story"] .split-menu-languages { border-color: #626a75; }
+body[data-site-direction="story"] .split-menu-languages button {
+  background: #30353d;
+  color: #f3f3f1;
+  border-color: #626a75;
+}
+body[data-site-direction="story"] .split-menu-languages button[aria-current] { border-color: #e4e9ef; }
+body[data-site-direction="art"] .sfi-navigation .split-page-links {
+  background: #fcf9f2;
+  color: #302b27;
+  border-color: #d0c4b7;
+  border-radius: 0 0 7px 7px;
+  box-shadow: 0 9px 22px #6b4c3222;
+}
+body[data-site-direction="art"] .sfi-navigation .split-page-links a:is(:hover, [aria-current]) {
+  background: #eee3d7;
+  color: #633d2e;
+  border-bottom-color: #a38470;
+}
+body[data-site-direction="art"] .split-menu-languages { border-color: #d0c4b7; }
+body[data-site-direction="art"] .sfi-navigation .split-menu-languages button {
+  background: #eee3d7;
+  color: #302b27 !important;
+  border-color: #a38470;
+}
+body[data-site-direction="art"] .sfi-navigation .split-menu-languages button[aria-current] { border-color: #633d2e; }
+body[data-site-direction="story"] .sfi-language-notice {
+  color: #c3c7cc;
+  background: #17191c;
+  border-inline-start-color: #aeb6c0;
+  opacity: 1;
+}
+
+/* Warm contribution and collaboration interfaces share the gallery materials. */
+body[data-site-direction="art"] :is(.hero:not([hidden]),.ig-invite,.fp-invite){background:linear-gradient(115deg,#fcf9f2,#eee3d7);color:#302b27;border-color:#c9b7a5;box-shadow:none}
+body[data-site-direction="art"] .hero::after{background:linear-gradient(0deg,#e7d9c766,transparent 43%)}
+body[data-site-direction="art"] :is(.hero h1,.ig-invite h2,.fp-invite h2){color:#302b27;text-shadow:none}
+body[data-site-direction="art"] :is(.ig-kicker,.fp-kicker,.hub-kicker){color:#774c3c}
+body[data-site-direction="art"] :is(.ig-intro,.fp-intro,.hub-lead){color:#554a42}
+body[data-site-direction="art"] .hub-action{color:#774c3c;border-color:#b79a82;text-underline-offset:.2em}
+body[data-site-direction="art"] .hub-action:hover{color:#4c2d21}
+body[data-site-direction="art"] :is(.ig-launch,.fp-launch,.fp-primary){background:#774c3c;color:#fffaf3;border-color:#774c3c;min-height:44px;border-radius:0;font:600 14px/1.45 system-ui,sans-serif}
+body[data-site-direction="art"] :is(.ig-launch,.fp-launch,.fp-primary):hover{background:#5d3729;color:#fffaf3;border-color:#5d3729}
+body[data-site-direction="art"] .hero .deck{border-inline-start-color:#a38470}
+@media(max-width:560px){body[data-site-direction="art"] main .hero h1{font-size:clamp(28px,8.2vw,42px);line-height:1.12;overflow-wrap:normal;word-break:normal;hyphens:auto;max-width:100%}}
+@media print{body[data-site-direction="art"] :is(.hero:not([hidden]),.ig-invite,.fp-invite){background:#fff;color:#111;border-color:#777}body[data-site-direction="art"] .hero::after{background:none}}
+body[data-site-direction="art"] .hero .deck{color:#554a42;opacity:1}
+body[data-site-direction="art"] .hero .eyebrow{color:#774c3c;opacity:1}
+
+/* G008/G015, 17 November: shared materials, room-specific composition.
+   Diary index/reading keeps its separate owner and .diary-* layout.
+   Only decorative generated press/justice identities are suppressed below;
+   original artwork, scanned documents and functional examples remain intact. */
+body[data-site-direction="story"] {
+  color-scheme: dark;
+  --room-canvas: #101214;
+  --room-surface: #171a1e;
+  --room-raised: #22272c;
+  --room-ink: #f1f2ef;
+  --room-muted: #c3c9ce;
+  --room-line: #555e67;
+  --room-action: #dce2e5;
+  --room-action-ink: #192126;
+  --room-radius: 0px;
+}
+body[data-site-direction="art"] {
+  color-scheme: light;
+  --room-canvas: #f5eee2;
+  --room-surface: #fcf8f0;
+  --room-raised: #eee3d5;
+  --room-ink: #352d27;
+  --room-muted: #655548;
+  --room-line: #bba58f;
+  --room-action: #75482f;
+  --room-action-ink: #fff7ef;
+  --room-radius: 3px;
+  --ed-canvas: var(--room-canvas);
+  --ed-surface: var(--room-surface);
+  --ed-raised: var(--room-raised);
+  --ed-text: var(--room-ink);
+  --ed-muted: var(--room-muted);
+  --ed-line: var(--room-line);
+  --ed-copper: var(--room-action);
+  --ig-coral: var(--room-action);
+  --ig-ink: var(--room-ink);
+}
+/* Documentary rooms: calm steel links and plain useful rows, not blue defaults. */
+body[data-site-direction="story"] .hub-main .hub-tools {
+  list-style: none;
+  margin: 28px 0;
+  padding: 0;
+  border-top: 1px solid var(--room-line);
+}
+body[data-site-direction="story"] .hub-main .hub-tools li {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--room-line);
+  color: var(--room-muted);
+  line-height: 1.65;
+}
+body[data-site-direction="story"] .hub-main .hub-tools a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--room-action);
+  text-decoration-thickness: 1px;
+  text-underline-offset: .2em;
+}
+body[data-site-direction="story"] .hub-main :is(.hub-kicker,.hub-lead) {
+  color: var(--room-muted);
+}
+body[data-site-direction="story"] .hub-main :is(.hub-card,.hub-note,details.ss-support) {
+  background: var(--room-surface);
+  color: var(--room-ink);
+  border-color: var(--room-line);
+  border-radius: 0;
+  box-shadow: none;
+}
+body[data-site-direction="story"] .hub-main details.ss-support > summary {
+  color: var(--room-action);
+  min-height: 48px;
+}
+body[data-site-direction="story"]:not([data-diary-index]):not([data-diary-reading]) .reading :is(p,li,nav) a {
+  color: var(--room-action);
+  text-underline-offset: .2em;
+}
+/* These wrappers are authored by section-motion/story-motion.js as decorative
+   SVG identities. They contain no original letter or source-document pixels. */
+body[data-site-direction="story"] main .ss-cinematic:is([data-story-motion="press"],[data-story-motion="justice"]) {
+  display: none;
+}
+/* Gallery retains its carousel/grid/artist layouts and all artwork geometry. */
+body[data-site-direction="art"] .ig-main :is(.ig-eyebrow,.ig-hero h1 em) {
+  color: var(--room-action);
+}
+body[data-site-direction="art"] :is(.ig-review,.wc-private) {
+  background: var(--room-raised);
+  color: var(--room-muted);
+  border-bottom: 1px solid var(--room-line);
+}
+body[data-site-direction="art"] .ig-main :is(.ig-toolbar,.ig-detail,.ig-values>section,.ig-card,.ig-join) {
+  background: var(--room-surface);
+  color: var(--room-ink);
+  border-color: var(--room-line);
+  border-radius: var(--room-radius);
+  box-shadow: none;
+}
+body[data-site-direction="art"] .ig-main :is(.ig-detail h2,.ig-card h2,.ig-values h2,.ig-join h2) {
+  color: var(--room-ink);
+}
+body[data-site-direction="art"] .ig-main :is(.ig-results,.ig-provenance,.ig-card-credit,.ig-original,.ig-sales-note,.ig-join p) {
+  color: var(--room-muted);
+}
+body[data-site-direction="art"] .ig-main :is(.ig-pill,.ig-feed-status) {
+  background: var(--room-raised);
+  color: var(--room-action);
+  border-color: var(--room-line);
+  border-radius: var(--room-radius);
+}
+body[data-site-direction="art"] .ig-main :is(.ig-card-open,.ig-navigation) {
+  background: #e7ddce;
+  color: var(--room-ink);
+  border-color: var(--room-line);
+}
+body[data-site-direction="art"] .ig-main :is(.ig-actions .pg-button,.ig-modes .pg-button,.ig-load-more,.ig-navigation .pg-button,.pg-tour-link) {
+  background: var(--room-action);
+  color: var(--room-action-ink);
+  border-color: var(--room-action);
+  border-radius: var(--room-radius);
+  min-height: 44px;
+}
+body[data-site-direction="art"] .ig-main .ig-primary {
+  background: var(--room-action)!important;
+  border-color: var(--room-action);
+  color: var(--room-action-ink)!important;
+  border-radius: var(--room-radius);
+}
+body[data-site-direction="art"] .ig-main :is(.ig-join a,.ig-card-design,.ig-artist-link) {
+  color: var(--room-action);
+}
+/* Practical warm rooms keep their own forms, writing rows and workflow states. */
+body[data-site-direction="art"] .hub-main :is(.hub-card,.hub-note,.hub-status) {
+  background: var(--room-surface);
+  color: var(--room-ink);
+  border-color: var(--room-line);
+  border-radius: var(--room-radius);
+  box-shadow: none;
+}
+body[data-site-direction="art"] .hub-main .hub-card :is(h2,h3,p,li) {
+  color: var(--room-ink);
+}
+body[data-site-direction="art"] main :is(.ig-launch,.fp-launch,.fp-primary) {
+  border-radius: var(--room-radius);
+}
+body[data-site-direction="art"] .wc-main h1 {
+  max-width: 18ch;
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: auto;
+  line-height: 1.08;
+  letter-spacing: -.025em;
+}
+body[data-site-direction="art"] .wc-main :is(.wc-lead,.wc-intro>p) {
+  max-width: 65ch;
+}
+@media(max-width:700px) {
+  body[data-site-direction="art"] .wc-main h1 {
+    font-size: clamp(30px,8.7vw,44px);
+  }
+  body[data-site-direction="story"] .hub-main .hub-tools {
+    margin-block: 24px;
+  }
+}
+@media print {
+  body[data-site-direction] :is(.hub-main .hub-card,.hub-main .hub-note,.ig-main .ig-card,.ig-main .ig-detail,.ig-main .ig-values>section,.ig-main .ig-join) {
+    background: #fff;
+    color: #111;
+    border-color: #777;
+    box-shadow: none;
+  }
+  body[data-site-direction] :is(.hub-main .hub-tools a,.ig-main .ig-card h2,.ig-main .ig-card-credit,.ig-main .ig-original) {
+    color: #111;
+  }
+}
+/* Explicit paired foreground/background prevents legacy share-button contrast. */
+body[data-site-direction="art"] .ig-main .ig-card-share {
+  background: var(--room-action);
+  color: var(--room-action-ink);
+  border-color: var(--room-action);
+  border-radius: var(--room-radius);
+  min-height: 44px;
+}
+body[data-site-direction="art"] .ig-main :is(.ig-social-link,.ig-search input,.ig-filter) {
+  color: var(--room-action);
+  border-color: var(--room-line);
+}
+body[data-site-direction="art"] .ig-main :is(.ig-search input,.ig-filter) {
+  background: var(--room-surface);
+  color: var(--room-ink);
+}
+/* Legacy gallery button colour also uses !important; keep this pair readable. */
+body[data-site-direction="art"] .ig-main button.ig-card-share {
+  color: #fff7ef!important;
+}
+
+/* 23 November: two architectural environments. This is CSS material, not a
+   photograph or a claim about the appearance of a named institution. Text and
+   original documents stay on their existing opaque, high-contrast surfaces. */
+body[data-site-direction="story"]::before {
+  transform: none;
+  background-repeat: repeat,repeat,repeat,no-repeat;
+  background-image:
+    linear-gradient(90deg,transparent 0 12%,#8d98a00c 12.2%,transparent 12.5% 66%,#00000022 66.3%,transparent 66.6%),
+    repeating-linear-gradient(0deg,transparent 0 69px,#00000065 70px 72px,#89949b20 73px 74px,transparent 75px 140px),
+    repeating-linear-gradient(90deg,transparent 0 207px,#0000003b 208px 210px,#aab3ba12 211px 212px,transparent 213px 420px),
+    linear-gradient(145deg,#171b1e,#252a2e 48%,#101316);
+}
+body[data-site-direction="art"]::before {
+  transform: none;
+  background-repeat: no-repeat,repeat,no-repeat;
+  background-image:
+    radial-gradient(ellipse at 50% 0%,#fffdf4e8,transparent 66%),
+    repeating-linear-gradient(90deg,transparent 0 29%,#b6a28c16 29.1% 29.25%,transparent 29.4% 59%),
+    linear-gradient(155deg,#fffdf8,#f1e9dd 58%,#e7d8c8);
+}
+/* Framed entrances make the room atmosphere visible while reading controls,
+   photographs and original artwork retain their own independent layout. */
+body[data-site-direction="story"] :is(.hub-main,.diary-index) {
+  border-inline-start: 2px solid #8d99a447;
+  padding-inline-start: clamp(14px,2vw,28px);
+}
+body[data-site-direction="art"] :is(.ig-hero,.wc-intro,.lit-main>header) {
+  border-inline-start: 2px solid #c4a58c;
+  padding-inline-start: clamp(16px,2vw,28px);
+}
+@media print {
+ body[data-site-direction="story"]::before,body[data-site-direction="art"]::before {display:none!important}
+ body[data-site-direction="story"] :is(.hub-main,.diary-index),body[data-site-direction="art"] :is(.ig-hero,.wc-intro,.lit-main>header) {border:0;padding-inline-start:0}
+}
+
+/* 23 November: visual continuity with the prison and gallery environments.
+   The gallery photograph is the project's existing labelled film frame. Both
+   backgrounds are atmospheric only; reading and controls retain their own
+   high-contrast surfaces and the source artwork remains untouched. */
+@media screen {
+  body[data-site-direction="story"]::before {
+    background-repeat: repeat, repeat, repeat, no-repeat;
+    background-image:
+      repeating-linear-gradient(90deg, transparent 0 107px, #06080ab8 108px 114px, #87919a26 115px 116px, transparent 117px 226px),
+      repeating-linear-gradient(0deg, transparent 0 69px, #0000008c 70px 72px, #9ea5a426 73px 74px, transparent 75px 140px),
+      repeating-linear-gradient(90deg, transparent 0 207px, #00000060 208px 210px, #aab3ba16 211px 212px, transparent 213px 420px),
+      radial-gradient(ellipse at 50% -12%, #69717a, #272d33 46%, #0c0f12 100%);
+  }
+  body[data-site-direction="art"]::before {
+    background-image:
+      linear-gradient(180deg, #fffdf8bb 0%, #fffdf8c4 40%, #f9f3eacc 100%),
+      url('/assets/journey/finished/gallery-e4628a5769149a8a.webp');
+    background-position: center, center top;
+    background-size: cover, cover;
+    background-repeat: no-repeat, no-repeat;
+  }
+  /* The prison reading areas retain legibility against the barred backdrop. */
+  body[data-site-direction="story"] :is(.hub-main,.diary-index,.reading) {
+    border-inline-start-color: #9da9b375;
+  }
+  body[data-site-direction="story"] .hero:not([hidden]) {
+    background-image:
+      linear-gradient(90deg, #15191ef2, #171b20dd),
+      repeating-linear-gradient(90deg, transparent 0 68px, #bac4cf40 69px 73px, transparent 74px 142px);
+    border-color: #6e7883;
+  }
+  body[data-site-direction="art"] :is(.ig-hero,.wc-intro,.lit-main>header) {
+    border-inline-start-color: #b08b4d;
+    box-shadow: inset 1px 0 #ead8ae;
+  }
+}
+
+/* Use the art-room palette for the workshop entrance. */
+body[data-site-direction="art"].movement-workshop {
+  --paper: var(--room-canvas);
+  --card: var(--room-surface);
+  --line: var(--room-line);
+  --gold: var(--room-action);
+  --text: var(--room-ink);
+  --muted: var(--room-muted);
+  background: var(--paper);
+  color: var(--text);
+}
+body[data-site-direction="art"].movement-workshop .card {
+  border-top-color: var(--line);
+}
+body[data-site-direction="art"].movement-workshop :is(.intro .note, .tool-grid section) {
+  background: var(--card);
+}
+body[data-site-direction="art"].movement-workshop .intro .eyebrow {
+  color: var(--gold);
+}
+body[data-site-direction="art"].movement-workshop .card button {
+  background: var(--room-action);
+  color: var(--room-action-ink);
+  border-color: var(--room-action);
+}
+
+/* Room-local navigation: steel on the editorial side, limestone and brass on the art side. */
+@media screen {
+  body[data-site-direction="story"] :is(.section-nav, .press-document-jumps),
+  body[data-site-direction="art"] .ac-section-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .45rem;
+    align-items: stretch;
+    padding-block: .8rem;
+  }
+  body[data-site-direction="story"] :is(.section-nav, .press-document-jumps) > a,
+  body[data-site-direction="art"] .ac-section-nav > a {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    min-block-size: 44px;
+    padding: .4rem .85rem;
+    line-height: 1.35;
+    border: 1px solid;
+    border-radius: 2px;
+    text-decoration: none;
+  }
+  body[data-site-direction="story"] :is(.section-nav, .press-document-jumps) > a {
+    color: #f2f1ed;
+    background: #272c30;
+    border-color: #78818a;
+  }
+  body[data-site-direction="art"] .ac-section-nav > a {
+    color: #47351f;
+    background: #faf6eb;
+    border-color: #ac9375;
+  }
+  body[data-site-direction="art"] .ac-work .ac-frame {
+    box-shadow: inset 0 0 0 1px #6f59393b, 0 .5rem 1rem -.7rem #49341f73;
+  }
+  body[data-site-direction="art"] .ac-work-link:focus-visible .ac-view {
+    opacity: 1;
+  }
+  body[data-site-direction="art"] .lit-read {
+    min-block-size: 44px;
+    display: inline-flex;
+    align-items: center;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: .25em;
+  }
+  body[data-site-direction="story"] :is(.section-nav, .press-document-jumps) > a:focus-visible,
+  body[data-site-direction="art"] .ac-section-nav > a:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: .2em;
+  }
+}
+@media screen and (hover:hover) {
+  body[data-site-direction="story"] :is(.section-nav, .press-document-jumps) > a:hover {
+    color: #fff;
+    background: #3b424a;
+  }
+  body[data-site-direction="art"] .ac-section-nav > a:hover {
+    color: #342317;
+    background: #ebdfcb;
+  }
+}
+
+/* Printed pages and the evidence itself retain their own palettes. */
+@media screen {
+  html:has(link[href^="/assets/study.css"]) body[data-site-direction="story"] :is(.panel, .notice) {
+    --ink: #1c2d32;
+    --muted: #40575e;
+    --gold: #65491f;
+    --line: #b7c4c2;
+    --card: #faf8f1;
+    --pale: #eaf0eb;
+    --teal: #155861;
+    color: var(--ink);
+    background: var(--card);
+    border-color: var(--line);
+  }
+  html:has(link[href^="/assets/study.css"]) body[data-site-direction="story"] .notice {
+    background: #f4ead5;
+    border-inline-start: 4px solid #896129;
+  }
+  html:has(link[href^="/assets/study.css"]) body[data-site-direction="story"] :is(.panel, .notice) :is(h2, h3, h4, p, li, label, legend, summary) {
+    color: var(--ink);
+  }
+  html:has(link[href^="/assets/study.css"]) body[data-site-direction="story"] .panel :is(.eyebrow, .small) {
+    color: var(--muted);
+  }
+  html:has(link[href^="/assets/study.css"]) body[data-site-direction="story"] :is(.panel, .notice) a {
+    color: #155861;
+    text-underline-offset: .2em;
+  }
+  html:has(link[href^="/assets/study.css"]) body[data-site-direction="story"] :is(.panel, .notice) :focus-visible {
+    outline: 3px solid #75481d;
+    outline-offset: 3px;
+  }
+}

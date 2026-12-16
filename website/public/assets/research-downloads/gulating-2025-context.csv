@@ -1,0 +1,6 @@
+court,year,measure,count,unit,pdf_page,limitation
+Gulating,2025,received appeal-screening cases,400,case,13,not defendants or guilt outcomes
+Gulating,2025,decided appeal-screening cases,405,case,13,not defendants or guilt outcomes
+Gulating,2025,decided evidentiary appeals over six-year maximum,47,case,13,not acquittals or defendant counts
+Gulating,2025,decided mixed professional/lay bench cases,76,case,13,includes evidentiary appeals below six years AND limited mixed-bench cases
+Gulating,2025,decided professional-judge cases,56,case,13,not acquittals or defendant counts

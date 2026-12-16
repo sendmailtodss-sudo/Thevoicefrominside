@@ -1,0 +1,4010 @@
+{
+  "advokatkonto/index.html": {
+    "bytes": 6135,
+    "sha256": "5189cbab64c9762b09e550580a1162caae723b8e5ed0b42fa6e275b4d00dabea"
+  },
+  "advokatkonto/rapport/index.html": {
+    "bytes": 5514,
+    "sha256": "e59cfdd73b6e350c806d6f0a2c045ff27573ecb26b2491e97577aa65b0b6bc55"
+  },
+  "advokatvalg/index.html": {
+    "bytes": 7696,
+    "sha256": "a0cf2d9bb805c1b814e4dc40b3fe8e1c904138c89337b58d5abebb99869ab21a"
+  },
+  "analyse/index.html": {
+    "bytes": 5756,
+    "sha256": "f73d8e1a744f3938a7f7220d056a255f624f36db79604823923f9a6e485df8fe"
+  },
+  "analyseverksted/index.html": {
+    "bytes": 5548,
+    "sha256": "f431a0f598eace39f034146a1df2c39c6424f298f706e23dacf5f523fa16e121"
+  },
+  "art-depth-viewer.js": {
+    "bytes": 5309,
+    "sha256": "84cfbad95603a35ac8797b8e792a6f54aa88e93acb00e1b9ab12e864c1f9b46a"
+  },
+  "assets/alarmen-reading.css": {
+    "bytes": 4424,
+    "sha256": "9d376c236858e00af130979a454b3db80f2b2a23866e9e0693b5d36775fc0655"
+  },
+  "assets/alarmen-reading.js": {
+    "bytes": 3134,
+    "sha256": "f1d1ab9d3e1750d23f8796cf0111d73275a1c740516e26d843460320961db154"
+  },
+  "assets/analysis-core.mjs": {
+    "bytes": 17290,
+    "sha256": "a9082a1aff94c66b64cc5494483fd5526abb745f4f922214bac29d86b61e6e89"
+  },
+  "assets/analysis-workbench.css": {
+    "bytes": 3220,
+    "sha256": "178c8168360ce362bf43cf54526e12d4565ed9b3475df4b6ee52926309e7ac04"
+  },
+  "assets/analysis-workbench.mjs": {
+    "bytes": 21270,
+    "sha256": "8bed5de1e116ea4737084dc1e73df03f043f04f56f57a2255c994a7dcbfe6b45"
+  },
+  "assets/appeal-analysis-app.mjs": {
+    "bytes": 3646,
+    "sha256": "5a8dc019cf23b5278a4e95979f0488cf30d1055464b0ed4ea12013fdcfc35d06"
+  },
+  "assets/appeal-analysis.mjs": {
+    "bytes": 2950,
+    "sha256": "338d090fdce520bd4d4837d2cc03e9c5bd5ed9b473978dee89feda0942d99a51"
+  },
+  "assets/art-community.css": {
+    "bytes": 16713,
+    "sha256": "339aeeda3c541cb1bc6b49a94bc5bd36659e9df4c8f24c683f60f92f8bf5c0c2"
+  },
+  "assets/art-community.js": {
+    "bytes": 15337,
+    "sha256": "2e845756db01164cba2dad609362db0b5e65192b46e5a3100b26d4c568790ec1"
+  },
+  "assets/chapter11/brev-9-oktober-side-1.png": {
+    "bytes": 324254,
+    "sha256": "59f528a61c213382803b51797c4f487b653ffed0945a39785cb1d769a8a088e4"
+  },
+  "assets/chapter11/brev-9-oktober-side-2.png": {
+    "bytes": 37107,
+    "sha256": "1a7f2bd5422deafb62ab939f4f02795de987681d2862a00cf99e3e88ccee2990"
+  },
+  "assets/chapter11/kapittelillustrasjon.png": {
+    "bytes": 2474230,
+    "sha256": "adceb9d69be95fb220b9f9e8afdb1317ff7f05b46c2bd7bb93f06912dee1474f"
+  },
+  "assets/community.css": {
+    "bytes": 9638,
+    "sha256": "4fa08196890cec8e0a399bad5a2108a3bd0ecf3b0eb00d21da321b62f30652bc"
+  },
+  "assets/community.js": {
+    "bytes": 35296,
+    "sha256": "f180e89afba2e8fae083a807491593f0596133c808e81e2b5374e0ddb1658126"
+  },
+  "assets/complaints.css": {
+    "bytes": 3246,
+    "sha256": "84a4c4d2e2bab2b33fd0d48267d6bfa3a54f17c7ccfc17c7ee09364bd5a32648"
+  },
+  "assets/complaints.js": {
+    "bytes": 24305,
+    "sha256": "d022fc6a0181dce31d28be4626ba76d002f1de301c67594c09df5b65e0b31ddb"
+  },
+  "assets/contact-draft.js": {
+    "bytes": 11711,
+    "sha256": "310ce82b6b4bda8d8b6aa333f2f6d229e967bb627273cb9dfd204e8ef1515cf7"
+  },
+  "assets/contribution-draft.css": {
+    "bytes": 4431,
+    "sha256": "b25ddae264b7f24e0a51a0c624f92878b7018fca664176e46a5c139d19065fc6"
+  },
+  "assets/diary-index.css": {
+    "bytes": 18970,
+    "sha256": "b80309877bd41b7ace785c80533d157d7574aef7314a7ebb64fb94ffd2344231"
+  },
+  "assets/diary-index.js": {
+    "bytes": 15409,
+    "sha256": "3554f6ccb966815b9682b501bbaa00e0e7e4d50f20b65276e5a1b5d82cbd6f92"
+  },
+  "assets/diary/2026-11-12-svar-til-regionen/page-01.webp": {
+    "bytes": 94956,
+    "sha256": "d215666456e349f6b6ee729f0fe2b5994375962db8554ca42ad6d81b37699d0b"
+  },
+  "assets/diary/2026-11-12-svar-til-regionen/page-02.webp": {
+    "bytes": 103842,
+    "sha256": "2e5b63d1ac7f57758e181cb1dd8c9bb8d7469ea781996c3893efb3a2614e8c59"
+  },
+  "assets/diary/2026-11-12-svar-til-regionen/page-03.webp": {
+    "bytes": 45846,
+    "sha256": "c9ab89975e3b87c5ac76bdf25cca255e50de4b11823890f728a9211ff0a5f69a"
+  },
+  "assets/diary/2026-11-12-svar-til-regionen/page-04.webp": {
+    "bytes": 103482,
+    "sha256": "3427656d72b14ea23f8f60306f5347a9603c462367065ac666a1dd4021f1d063"
+  },
+  "assets/diary/2026-11-12-svar-til-regionen/page-05.webp": {
+    "bytes": 372596,
+    "sha256": "4d9e6d2d5c9ae2ae30c5bac9c2678853c0b1d41249acce808d93e88f721abce4"
+  },
+  "assets/diary/2026-11-12-svar-til-regionen/page-06.webp": {
+    "bytes": 101524,
+    "sha256": "b7b78d3d85aae01573acb45bf77a7fda94241eb14384699297049702544b9b14"
+  },
+  "assets/diary/2026-11-12-svar-til-regionen/page-07.webp": {
+    "bytes": 9618,
+    "sha256": "ce650eecab05969123c75c1aba00e311ffaf918e0f557e21d721a87eafefe2a3"
+  },
+  "assets/diary/bergen-fengsel-cellevinduer.jpg": {
+    "bytes": 176582,
+    "sha256": "860b948dc35739e93eb2fd55dd0833e17103d40089bfa6f3a488709633938d95"
+  },
+  "assets/diary/gi-joe-satire-0b403c05b315bc22.webp": {
+    "bytes": 1730608,
+    "sha256": "0b403c05b315bc2285eb9d3f33dddc95e4d72b6cba807b5a11eb6267c3dd2abf"
+  },
+  "assets/editorial-design-system.css": {
+    "bytes": 9356,
+    "sha256": "23af2f8c003d0e975b6229505af7d7fee39f185de4b27c8d7d6adf0f447e9f4e"
+  },
+  "assets/entry-hero.css": {
+    "bytes": 5693,
+    "sha256": "37c3b2d3fd19f8c81721ce683616c1d6d0c845bb74427d920b8ed218f01e44a2"
+  },
+  "assets/entry-hero.js": {
+    "bytes": 2868,
+    "sha256": "3088c930f5eaa61477bcf3e1a7dc03c114c73db8e449b5c2506e86539d03ce14"
+  },
+  "assets/entry/art-intro.mp4": {
+    "bytes": 698419,
+    "sha256": "a91a9609a18b8f93d498b389d43f36bbf786157e8ce0885a2bd2e0091a6320c5"
+  },
+  "assets/entry/art-intro.webp": {
+    "bytes": 10072,
+    "sha256": "4d9254bdac63c076e950577cdad5bb20e8adac90dd4e51f1cf65d9b696a283da"
+  },
+  "assets/entry/story-intro.mp4": {
+    "bytes": 196768,
+    "sha256": "b4a5a74ae2626f478249ab643d9e6191428f97da2a09943debcbf957714e529e"
+  },
+  "assets/entry/story-intro.webp": {
+    "bytes": 31770,
+    "sha256": "3730b3ad5cb1b15df62e42a4024b94dbb7c7da1829ee5ddbc3798d04e7fcbead"
+  },
+  "assets/featured-art.js": {
+    "bytes": 1385,
+    "sha256": "8836a7b427a6283f8c312e1d35419dba81683669aa0758d42174d16564992e80"
+  },
+  "assets/forum-public-demo-model.mjs": {
+    "bytes": 4794,
+    "sha256": "0f5db5dd56b8e86200663d4041a9aceeed9414c6147c54b2c695bc8d12e51bce"
+  },
+  "assets/forum-public-demo.css": {
+    "bytes": 2284,
+    "sha256": "aea7d2efe2366aa791b3cd4b26ba4b6b6ddd881c66b79cadfc5cffbd4344c30d"
+  },
+  "assets/forum-public-demo.mjs": {
+    "bytes": 12794,
+    "sha256": "2207e8f620549ed36b713e4a83560327f31d723a4e7e2585ae03615b0446500c"
+  },
+  "assets/forum-status.css": {
+    "bytes": 2024,
+    "sha256": "63d993cca419e6e05867c64a38f29b3e5b4f944d4f2394b34c7a222864db520c"
+  },
+  "assets/garments/bergen-lar.webp": {
+    "bytes": 170284,
+    "sha256": "1c4eeb7bdb8f08e6ce878d536c61431c445b445538f93d33361d12e56ed15388"
+  },
+  "assets/garments/paris-pappa.webp": {
+    "bytes": 148364,
+    "sha256": "850ece0f081a9b4d4c3eece9dcdf23e3164466f4cbeb7c93e95099fe0a5f5449"
+  },
+  "assets/home-experience/audio.css": {
+    "bytes": 1435,
+    "sha256": "f987a07fbef192329d9dc8d1c897ea6447042af8bda75371071b5acde2d15ccd"
+  },
+  "assets/home-experience/audio.mjs": {
+    "bytes": 20672,
+    "sha256": "a6a7ff897e7037140581fcdd57fc94e34576dab195b2f9932dd4e66cc80a71cc"
+  },
+  "assets/home-experience/debussy/drums-00.m4a": {
+    "bytes": 221068,
+    "sha256": "5bcfa1aceda057f791c73c9477f89c403094da4d79faf47f7e3c74708954c37c"
+  },
+  "assets/home-experience/debussy/drums-01.m4a": {
+    "bytes": 222677,
+    "sha256": "a4a83c158abb681a9fc7f0ea60b4d7ad41902e89a7c73f34e0c1c755440698cd"
+  },
+  "assets/home-experience/debussy/drums-02.m4a": {
+    "bytes": 223260,
+    "sha256": "e78d827f6155255f147ebb79a2b0d57ac7aedbd60bbfeb885ad03bebadef21a8"
+  },
+  "assets/home-experience/debussy/drums-03.m4a": {
+    "bytes": 228679,
+    "sha256": "715d96e08b26a1ad80d18b4321fef78bba29ab9d0d964b627ad754072666ccd2"
+  },
+  "assets/home-experience/debussy/drums-04.m4a": {
+    "bytes": 240705,
+    "sha256": "2e63014144e3891e139326b3568da7240d03d6a8633de820ceeb8b2180b88770"
+  },
+  "assets/home-experience/debussy/drums-05.m4a": {
+    "bytes": 247056,
+    "sha256": "c19407352340cd9b38ad2b4626f5e020f37b9e5f2dfe8ea1bae93ee259fb35da"
+  },
+  "assets/home-experience/debussy/drums-06.m4a": {
+    "bytes": 239319,
+    "sha256": "e4f269bc3697a8585c84fc18cfa1eea3b0626b615b26797b389a79f4bd7bb68e"
+  },
+  "assets/home-experience/debussy/drums-07.m4a": {
+    "bytes": 229657,
+    "sha256": "8d4babc1af48108640e37af4bb768845e2be391cda6511904714882aa21f32d9"
+  },
+  "assets/home-experience/debussy/drums-08.m4a": {
+    "bytes": 251769,
+    "sha256": "6d479232128149fad8b86d969019551f827af3821705f7f9d7cfec6dcd87dd38"
+  },
+  "assets/home-experience/debussy/drums-09.m4a": {
+    "bytes": 247458,
+    "sha256": "4d368eb84601ecc0e8de5e2eb2eec0c2d32b95b0f6bbe5a9064bd4057c357078"
+  },
+  "assets/home-experience/debussy/drums-10.m4a": {
+    "bytes": 245088,
+    "sha256": "27a790637e1bf141caf2ad0845d5504de6d194871628e544dca6973412229a3f"
+  },
+  "assets/home-experience/debussy/drums-11.m4a": {
+    "bytes": 248357,
+    "sha256": "99b14e9bbed30fc4ea33d0ba2a7c13ed2d00943836ff01c147d22f023d092f2d"
+  },
+  "assets/home-experience/debussy/drums-12.m4a": {
+    "bytes": 232304,
+    "sha256": "ab6efafb56b1191ab94a5955d1fa1130901ddbc8fe884266a6386ebda8ec1cee"
+  },
+  "assets/home-experience/debussy/drums-13.m4a": {
+    "bytes": 235027,
+    "sha256": "5beb287046b73575b6a6f8762cbb02f14b6bbb04d3b91477d99980fc8708453e"
+  },
+  "assets/home-experience/debussy/drums-14.m4a": {
+    "bytes": 249750,
+    "sha256": "9f5aed681b1c9a1d10b78565f5fee03990c5113bc568897485414c8639e1f80e"
+  },
+  "assets/home-experience/debussy/drums-15.m4a": {
+    "bytes": 242660,
+    "sha256": "6117bda666ccb177b5a0330271c2ff0c230d39f7d1e25eb6de634f62f783a5f0"
+  },
+  "assets/home-experience/debussy/drums-16.m4a": {
+    "bytes": 222787,
+    "sha256": "140c901bccf7ad4fca66b4710f5bd7041789fcc9c9aca77b8fa3d8cb507813d0"
+  },
+  "assets/home-experience/debussy/drums-17.m4a": {
+    "bytes": 222636,
+    "sha256": "c07ac8fae322596c914ca247a133cc6a1059d0fe54868650fc7d5cdccc96efea"
+  },
+  "assets/home-experience/debussy/drums-18.m4a": {
+    "bytes": 222563,
+    "sha256": "76fde2ea2954bdea3d0b85e71a1cb037fbf76644d39849fba2c0d028cfb2119d"
+  },
+  "assets/home-experience/debussy/drums-19.m4a": {
+    "bytes": 21394,
+    "sha256": "e8eb4e87bfd4e5779d9f3c8b6dbc26e93368127ad2852fb5b3d37922befc11bf"
+  },
+  "assets/home-experience/debussy/layers.json": {
+    "bytes": 5336,
+    "sha256": "30a9d6d5bb5ae65f0e2650005fb7918d77e612847372a78790a45244cb308dcc"
+  },
+  "assets/home-experience/debussy/master.mp3": {
+    "bytes": 5498336,
+    "sha256": "f28cf2281b8dc94c16db8c5ad2588412ebba3865cf6b9d7a011b13f310d13997"
+  },
+  "assets/home-experience/debussy/melody-00.m4a": {
+    "bytes": 221318,
+    "sha256": "83594ad86dfe8ed95ddcec240deba57c1597b6f49ed45e6c8484f1df80a339fd"
+  },
+  "assets/home-experience/debussy/melody-01.m4a": {
+    "bytes": 222439,
+    "sha256": "6fbc9b92e553455cc9e590fa8485d292282bed7b3d798d2e88ecc31d44184d71"
+  },
+  "assets/home-experience/debussy/melody-02.m4a": {
+    "bytes": 222550,
+    "sha256": "c4c9ca80b8b1facf58aac4408b56a1b4323b9c8dfdbfceaf794587f2d8b0c669"
+  },
+  "assets/home-experience/debussy/melody-03.m4a": {
+    "bytes": 224040,
+    "sha256": "ab60f33c60ec41fb05ae81d49cc6a5e64f402a0e21fd59b1e8bb0b6dc66f8e1e"
+  },
+  "assets/home-experience/debussy/melody-04.m4a": {
+    "bytes": 223732,
+    "sha256": "dc46317b1cfc439e82b80c1043e17590cf3c1dd8edc44f77fc0abac5b632f9f2"
+  },
+  "assets/home-experience/debussy/melody-05.m4a": {
+    "bytes": 223815,
+    "sha256": "c4d127f49364b91aa4f4145058976d6560156581d5a89469dd4ae126a096698f"
+  },
+  "assets/home-experience/debussy/melody-06.m4a": {
+    "bytes": 222639,
+    "sha256": "f75c50da5f76555db315e93e4678d9bdeafefbe7d410f9d8fdb09546b01278eb"
+  },
+  "assets/home-experience/debussy/melody-07.m4a": {
+    "bytes": 223448,
+    "sha256": "3770e65dbd2be5737013524a679ee35020465f8b3ec5c0323d3329f5fab2a6e1"
+  },
+  "assets/home-experience/debussy/melody-08.m4a": {
+    "bytes": 223552,
+    "sha256": "3939175298a9288f92c80e560444dd9fb3a53449db10f8dcc29fb33c589ad601"
+  },
+  "assets/home-experience/debussy/melody-09.m4a": {
+    "bytes": 223480,
+    "sha256": "ec7d07d99f8457fa6dd96f5e1e875f53100df1c4a934576ed5180b6eb22c1db2"
+  },
+  "assets/home-experience/debussy/melody-10.m4a": {
+    "bytes": 222531,
+    "sha256": "8ce5c2dcfc80d95a8d75cf3d6203c88dcf0b60a05abc54f6ceb8a5df084f0fb4"
+  },
+  "assets/home-experience/debussy/melody-11.m4a": {
+    "bytes": 222811,
+    "sha256": "659f20de3761a6808092fd4134c7277c22ff0fdab8a8a51d8e9da6fef6bd8e43"
+  },
+  "assets/home-experience/debussy/melody-12.m4a": {
+    "bytes": 223342,
+    "sha256": "62a17ff2a15ccd6eb60a4c1c906eaacc1fed12978c9e07f26dd4768d63bbae48"
+  },
+  "assets/home-experience/debussy/melody-13.m4a": {
+    "bytes": 223388,
+    "sha256": "704961abd66d17a0cd00203524595209d1e750f7b1a93f181fc752a639384369"
+  },
+  "assets/home-experience/debussy/melody-14.m4a": {
+    "bytes": 222820,
+    "sha256": "816ebaa24716553bb37f7ad9c70b2668c4a3fbc7570dd944482567e75066c67e"
+  },
+  "assets/home-experience/debussy/melody-15.m4a": {
+    "bytes": 223656,
+    "sha256": "fc53063b7ab3682a07433778b9ed7a689d097c8ff413faae8d8ba9e97a41e737"
+  },
+  "assets/home-experience/debussy/melody-16.m4a": {
+    "bytes": 222440,
+    "sha256": "6336246da06e0df3a1a0d2ca0d2b7f527786651944ebc86bf8fc46668bb5034b"
+  },
+  "assets/home-experience/debussy/melody-17.m4a": {
+    "bytes": 222623,
+    "sha256": "0504a8db280d845b568ea47c0f753d514c8aee734db42b6625bf319e48a33e89"
+  },
+  "assets/home-experience/debussy/melody-18.m4a": {
+    "bytes": 222605,
+    "sha256": "4e6c3cf3a98f59ac06a7a1a1186d2ab0332444adc3123e394490e8b168bd147e"
+  },
+  "assets/home-experience/debussy/melody-19.m4a": {
+    "bytes": 21575,
+    "sha256": "91f163d26d3f143cd0193b14ef827ef8c082ffa2b9bc05f1f88a01ece336f24a"
+  },
+  "assets/home-experience/diary-facilities.json": {
+    "bytes": 303,
+    "sha256": "a3a6ee596d1bf871308d79f0a8144644aae430cf6ebec8f750a7cedcd7789a66"
+  },
+  "assets/home-experience/gallery-catalog.json": {
+    "bytes": 3651,
+    "sha256": "440b0ce51de506165de4c4690e4fd14cdf8908706f5a45eb34a1a8f419eb72ca"
+  },
+  "assets/home-experience/gallery-model.mjs": {
+    "bytes": 2563,
+    "sha256": "17cd284b0aec745c2600d1a61c958c42f52f51470eb1c91fa841fe99f02c06ea"
+  },
+  "assets/home-experience/gallery.css": {
+    "bytes": 9934,
+    "sha256": "bf82421a4772c75cb658068c57acf036c4f8237bcb44e56b124b8c151160422d"
+  },
+  "assets/home-experience/gallery.mjs": {
+    "bytes": 24010,
+    "sha256": "400292ed0182bb8d2261f7ad6b2081e4be032f6245754c11f2f1b0d50403c2be"
+  },
+  "assets/home-experience/gate.css": {
+    "bytes": 19454,
+    "sha256": "a1644f296987f539b7455472251959843e35ef85a4e09ac9af810e0264732000"
+  },
+  "assets/home-experience/gate.js": {
+    "bytes": 246538,
+    "sha256": "cba1e9e3b55a041cf0bbf77ed0511090596b30c4260e4be7425b28b56e7d4682"
+  },
+  "assets/home-experience/home.css": {
+    "bytes": 10037,
+    "sha256": "47fd31bcf41db90de78342f797e71852c25c52eb8f6cc6954a87f38d6ecee3db"
+  },
+  "assets/home-experience/home.mjs": {
+    "bytes": 5174,
+    "sha256": "ecb95e54fe2ca9ab0fc0430102dc2104faed633b4fb5eb9e6c88145c163fbbfc"
+  },
+  "assets/home-reader-path.css": {
+    "bytes": 1068,
+    "sha256": "d2e44b5e8bd96d5ba80238230281e16142330b189828e7710d7f8d8422c41458"
+  },
+  "assets/i18n.css": {
+    "bytes": 827,
+    "sha256": "0604f1558033f71786c6ca15e775001e79621fc625ee20189268277e9484460c"
+  },
+  "assets/i18n.js": {
+    "bytes": 36726,
+    "sha256": "ce68ad94ab4663893197891524f042d38866cfdde0c49e22b13a684b45bdadc3"
+  },
+  "assets/inmaite-legacy-redirect.js": {
+    "bytes": 275,
+    "sha256": "17707923bc7c2d39d9e196a345529c50993da7e785e32e9509d12c2a72471227"
+  },
+  "assets/inmaite.css": {
+    "bytes": 493,
+    "sha256": "3b1905bcc2411571c85a10db165fb520bd15e2075f4eb2fe9342f46fd084a08c"
+  },
+  "assets/journey/ai.mp4": {
+    "bytes": 770016,
+    "sha256": "d7a05c458405d5142f9c62481efb05cc516384891f599670467fa07cd3aefc5c"
+  },
+  "assets/journey/ai.webp": {
+    "bytes": 25862,
+    "sha256": "367986ef01f6aad891a9d1e9e019572bc47ffd8599fce97ff3d0f76ced10311b"
+  },
+  "assets/journey/apning-lyddesign.mp4": {
+    "bytes": 27914541,
+    "sha256": "da7c3bae0fe1249f6e413cb3a319e07a2040f4537bb80682e9f18b727749cd3c"
+  },
+  "assets/journey/bergen-fashion-study-lar-a85a7dc8e087b0ce-poster.webp": {
+    "bytes": 73340,
+    "sha256": "7c701537cfb4858d22d8661b5d5f6d2b9c19f47203e8f69be500bf9b88cc3b07"
+  },
+  "assets/journey/bergen-fashion-study-lar-gop1s-818e7dfe511dae24.mp4": {
+    "bytes": 4891788,
+    "sha256": "818e7dfe511dae24d2634090b88da7f854f5a090c2c0af3afa5808bdaa3e189e"
+  },
+  "assets/journey/bergen.mp4": {
+    "bytes": 980754,
+    "sha256": "024e98f119688b4f5fa03098982b2bd8a25b3ad29eb895794917ff6284e72870"
+  },
+  "assets/journey/bergen.webp": {
+    "bytes": 24264,
+    "sha256": "6ac4a470ec79a1ccb07a5b483d347c143855c53de4536196497874c40d0dd286"
+  },
+  "assets/journey/big-bang.mp4": {
+    "bytes": 2329660,
+    "sha256": "5b458fa2e3c5cd39080bc9f0c7b3b23c8133c67f55a89aeb7149fad768597a1e"
+  },
+  "assets/journey/big-bang.webp": {
+    "bytes": 2028,
+    "sha256": "09e1c7da6aa0b4419a086fefe5a7fa33421c3e7418547c9009263c1c68474181"
+  },
+  "assets/journey/brains.mp4": {
+    "bytes": 1126892,
+    "sha256": "5318d27ba74ea814b86e3e4ecf94d7510f12f0adb081c15dacd7954c07cd07b1"
+  },
+  "assets/journey/brains.webp": {
+    "bytes": 10144,
+    "sha256": "4b3857e2d52687c774a03d09e91878beb3062116f008b9dd9256e66b02a7dd69"
+  },
+  "assets/journey/collective-portal.mp4": {
+    "bytes": 4275973,
+    "sha256": "f121a57bc4061b804c587aa269b59f866557ba0cae376093ee37ffecd60a25e3"
+  },
+  "assets/journey/collective-portal.webp": {
+    "bytes": 27578,
+    "sha256": "dfd73efa0f08105f884468abe0df73503c3f28deee1d720edaffd678963549a8"
+  },
+  "assets/journey/diamant-med-gullstjerne.webp": {
+    "bytes": 137904,
+    "sha256": "1ad83b2cbed604033ea3d0b0952bbdaa4d3307781d92e158f687772acfb30f4c"
+  },
+  "assets/journey/dna-before-arrival-gop1s-726caffae9c01f9e.mp4": {
+    "bytes": 1319786,
+    "sha256": "726caffae9c01f9e04d73c82005faee6b9770d0d0a3b9728cae52307adf2d0b5"
+  },
+  "assets/journey/dna.mp4": {
+    "bytes": 923692,
+    "sha256": "b5cb5f5928c4f957468dfb5b4c4c639f53a2b9f91880074b8ef98f4f871382c9"
+  },
+  "assets/journey/dna.webp": {
+    "bytes": 29184,
+    "sha256": "9212b45bdf4ee4f46d8995b52ee742134cfa814d2e5470b9a840b83bbc8d4502"
+  },
+  "assets/journey/film-player.css": {
+    "bytes": 5445,
+    "sha256": "8fb5303529d3070736d7499fd708444efd80feb7d9e56be90d399acd64675365"
+  },
+  "assets/journey/film-player.js": {
+    "bytes": 18142,
+    "sha256": "c7e8528d6fd7a365a1184af395688abd9840d04bc71c077826495f16dbef1eff"
+  },
+  "assets/journey/filmmaker.mp4": {
+    "bytes": 466130,
+    "sha256": "1ceda674d279fddb6b15559d4a96b176fe016284884a436efa72464510b13ae8"
+  },
+  "assets/journey/filmmaker.webp": {
+    "bytes": 19592,
+    "sha256": "b8e105e1f29400681d6524445b7007a6770f9c87ae2ad2cda2adacd49dd264aa"
+  },
+  "assets/journey/filmreisen-269f309b.mp4": {
+    "bytes": 104328227,
+    "sha256": "269f309b7b6897d5425d5ec3e6d8e4a57d0eb7fd34538fb0630259049c35b074"
+  },
+  "assets/journey/filmreisen-27f6da27ae9388d9.en.vtt": {
+    "bytes": 452,
+    "sha256": "ba5228d2fac8b5fd8518993e95fff4702731796e54814d7f9771bb7d30390196"
+  },
+  "assets/journey/filmreisen-27f6da27ae9388d9.mp4": {
+    "bytes": 103884456,
+    "sha256": "27f6da27ae9388d9a28a457f1aefd79ac3d4645354310d0440374852a9166de2"
+  },
+  "assets/journey/filmreisen-27f6da27ae9388d9.nb.vtt": {
+    "bytes": 452,
+    "sha256": "a3133476a05cc1a2868cbba40f452d46defe7fbf29c79b3a2bd079323c7de03c"
+  },
+  "assets/journey/filmreisen-27f6da27ae9388d9.zh-Hans.vtt": {
+    "bytes": 453,
+    "sha256": "8761c7948a37dc76c5a8061da44dda7810831664856f03936e1b1436b934c55c"
+  },
+  "assets/journey/filmreisen-470d29b1bce285c4.mp4": {
+    "bytes": 84421979,
+    "sha256": "470d29b1bce285c4dcf3e76053b6e16adb3494e4f455955cf7e424d26f1cd41f"
+  },
+  "assets/journey/finale.mjs": {
+    "bytes": 448,
+    "sha256": "c1ab6ce0b01da0c6b67f2d069cc4c4e588e31716b2d72ae8bdb390622eafcc8f"
+  },
+  "assets/journey/finished/bergen-66eb70a076c86467.mp4": {
+    "bytes": 4208375,
+    "sha256": "66eb70a076c86467603be7e50d674cb44c1042434e4853730c5c44eed77c69ea"
+  },
+  "assets/journey/finished/bergen-66eb70a076c86467.webp": {
+    "bytes": 111442,
+    "sha256": "9023cf2a18231b5a1f3c2e731dd5c9467348f2fe1c28f549f05ea80bc467f172"
+  },
+  "assets/journey/finished/bergen-runway-3d886faf51376fb0.mp4": {
+    "bytes": 11048417,
+    "sha256": "3d886faf51376fb0a7bd8bbe4ae02155557484298a9409234197c2b42e40718a"
+  },
+  "assets/journey/finished/c7-gjennom-doeren-372d5714df88e4a1.mp4": {
+    "bytes": 6084140,
+    "sha256": "372d5714df88e4a124a8f8807e129d35c8ad14c3bcd39df59ddb60e5b74b2c44"
+  },
+  "assets/journey/finished/c7-gjennom-doeren-372d5714df88e4a1.webp": {
+    "bytes": 37156,
+    "sha256": "09932ff1e51faecd82fbd7d28491070eecb0d6e2d354b564e91c90dc08f96078"
+  },
+  "assets/journey/finished/corridor-to-painter-passage-91a39873174ce62d.mp4": {
+    "bytes": 3966686,
+    "sha256": "91a39873174ce62d1662ce3b96d63bed47a22e7c2ada60aed97fabf69a05e487"
+  },
+  "assets/journey/finished/corridor-to-painter-passage-a5a7480428085c4f.mp4": {
+    "bytes": 3966686,
+    "sha256": "a5a7480428085c4fa474b89c5a20a2652b7db78a4e4e2ffe1214783289ff0518"
+  },
+  "assets/journey/finished/courtyard-graffiti-7d97e2f232c5fb6d.mp4": {
+    "bytes": 4126000,
+    "sha256": "7d97e2f232c5fb6d9874f9913a1021b5b3efdaa1e30b36829ab90eb7650ee4b9"
+  },
+  "assets/journey/finished/courtyard-graffiti-7d97e2f232c5fb6d.webp": {
+    "bytes": 137054,
+    "sha256": "45e012effc048ae35b1b45cc34a7f63b5adaf001e2d77f4c8ef4d46b87a84b1f"
+  },
+  "assets/journey/finished/courtyard-graffiti-passage-2e28f1f81379c4c4.mp4": {
+    "bytes": 8365726,
+    "sha256": "2e28f1f81379c4c4497dd75a0651754805ab62e57867df3a821997a927369675"
+  },
+  "assets/journey/finished/courtyard-graffiti-passage-4fb4eb0bc31f3acb.mp4": {
+    "bytes": 8365726,
+    "sha256": "4fb4eb0bc31f3acbe9ebe271860a8716880575b0e7dc059951fb8d0a6e80a730"
+  },
+  "assets/journey/finished/earth-gate-9119c30e8da69db4.mp4": {
+    "bytes": 4127330,
+    "sha256": "9119c30e8da69db446c0695ccacca376aa0945b228f102976a1b1ea260767264"
+  },
+  "assets/journey/finished/earth-gate-9119c30e8da69db4.webp": {
+    "bytes": 28820,
+    "sha256": "92370e26d3bb65998ce7dd070696b653a9ead435ce9372bf4ad6741e0543ce6a"
+  },
+  "assets/journey/finished/galaxy-descent-be3b0b370f702ef6.mp4": {
+    "bytes": 17928692,
+    "sha256": "be3b0b370f702ef61ea34d6b4c9142cd83fd28bc61b438f607af788f990dc28f"
+  },
+  "assets/journey/finished/galaxy-descent-be3b0b370f702ef6.webp": {
+    "bytes": 140906,
+    "sha256": "83dc0c4c67cc0436c5c652b26a179274254ea6405252cb506cd17887c2251852"
+  },
+  "assets/journey/finished/galaxy-descent-composite-9e1181145627807a.mp4": {
+    "bytes": 7278172,
+    "sha256": "9e1181145627807ac4bbe96623ff6356aa8df8b3fce7a1afc7722e8e671e641e"
+  },
+  "assets/journey/finished/gallery-e4628a5769149a8a.mp4": {
+    "bytes": 14913271,
+    "sha256": "e4628a5769149a8aeed759cfe02216e41db5b5c4082179df87e3946653105e8c"
+  },
+  "assets/journey/finished/gallery-e4628a5769149a8a.webp": {
+    "bytes": 134876,
+    "sha256": "ffc54c0f78e40c41f56469f27d87bf4c3a6c36c80b0989941ec6d4eeae3e9f2b"
+  },
+  "assets/journey/finished/gallery-studio-d7ce2e96c6500411.mp4": {
+    "bytes": 29223934,
+    "sha256": "d7ce2e96c650041170290dd638d7d208154a4bafcc48c6e030acba7b5f6a27ae"
+  },
+  "assets/journey/finished/impulses-composite-dbd602bf3d225911.mp4": {
+    "bytes": 6012351,
+    "sha256": "dbd602bf3d2259112228da8315250beead5ad8bb0bf9bc3c431290363827b68c"
+  },
+  "assets/journey/finished/interior-5383d5d8959c4ab3.mp4": {
+    "bytes": 18100157,
+    "sha256": "5383d5d8959c4ab321f8a4ee403938b6b6a8cf35c43752c44d62bbf3344dee42"
+  },
+  "assets/journey/finished/interior-5383d5d8959c4ab3.webp": {
+    "bytes": 325174,
+    "sha256": "464ce48b4f4c393429d450ee3904e83617a69646ba8bbc93c63ef6462c32ab7a"
+  },
+  "assets/journey/finished/interior-city-cctv-30389feac957e89c.mp4": {
+    "bytes": 23550902,
+    "sha256": "30389feac957e89c355cac59fe013356ef2b2bb7d37f05b1cc33c47366c3025f"
+  },
+  "assets/journey/finished/interior-final-frame192-ead93f747fcac555.png": {
+    "bytes": 3129402,
+    "sha256": "ead93f747fcac555d799621cb19eb06bf2f1091f912cda3274e816efb323dd2f"
+  },
+  "assets/journey/finished/interior-gatekunst-4f09c5fb725d0ea0.mp4": {
+    "bytes": 25430207,
+    "sha256": "4f09c5fb725d0ea04edd2ca446857676e017619d8ca0ce23eb32654b9d73d931"
+  },
+  "assets/journey/finished/la-arrival-2372949f1f11f872.mp4": {
+    "bytes": 11102143,
+    "sha256": "2372949f1f11f872fe718d3fb064080a1198c73ff21ad17d1740aab37d9e5a51"
+  },
+  "assets/journey/finished/la-arrival-2372949f1f11f872.webp": {
+    "bytes": 19116,
+    "sha256": "d72304cedc4aca6527ffde67af3a8e1025478fb1c202b1c628e9d112cf4f9baa"
+  },
+  "assets/journey/finished/literature-a312d8c1fbe282b6.mp4": {
+    "bytes": 2465724,
+    "sha256": "a312d8c1fbe282b64ef33197636a32414d769f6f55681d4ffc58a29890666159"
+  },
+  "assets/journey/finished/music-send-521ce423fe482771.mp4": {
+    "bytes": 2985928,
+    "sha256": "521ce423fe482771d693175d3c0bf02a8a91bb9419b7df4cc7a19137ab98311a"
+  },
+  "assets/journey/finished/music-send-521ce423fe482771.webp": {
+    "bytes": 82264,
+    "sha256": "70de7800a5359e6200393868001f02e910d462659b3b2f807fc6c70fbad45aa1"
+  },
+  "assets/journey/finished/music-send-keys-ece802c057c8ad9c.mp4": {
+    "bytes": 4290097,
+    "sha256": "ece802c057c8ad9ca2ff252a36ad33bb72ad9fc6d67b3008af709b2c32b81ca6"
+  },
+  "assets/journey/finished/music-send-keys-ece802c057c8ad9c.webp": {
+    "bytes": 36814,
+    "sha256": "e376345e3703abcaaa59eea2c34526d7c77855ce9ce7d22fd65a3900ad1f3a17"
+  },
+  "assets/journey/finished/opening-cloud-join-d34992b69371eb45.mp4": {
+    "bytes": 17630078,
+    "sha256": "d34992b69371eb45263d1f09d03aa8c3db54489def2c0c6c9f8c34f9b34064d4"
+  },
+  "assets/journey/finished/opening-filmreisen-27d8a6a7c090.webp": {
+    "bytes": 23882,
+    "sha256": "27d8a6a7c090a3dba14b6f2b6b014d8036a77e6bca131412f358f99c157ece77"
+  },
+  "assets/journey/finished/opening-filmreisen-731674d415de.mp4": {
+    "bytes": 30782532,
+    "sha256": "731674d415de48d53477615af8df2c370f8f42d087a49bfe634835e640b4c06a"
+  },
+  "assets/journey/finished/painter-workshop-30f5d3b560212d5a.mp4": {
+    "bytes": 5743696,
+    "sha256": "30f5d3b560212d5ad58cca325fe6a75c543b15bc855dd83569335114aa94b60c"
+  },
+  "assets/journey/finished/paris-los-angeles-07776c4d6bcc4ea3.mp4": {
+    "bytes": 6175536,
+    "sha256": "07776c4d6bcc4ea3528bb99e71158abd4b659b6e5af4e700e67d60cbf84a7a99"
+  },
+  "assets/journey/finished/supernova-aa82b3674df0b241.mp4": {
+    "bytes": 15758912,
+    "sha256": "aa82b3674df0b24145e8401ea0628afea10186d7c9bae81fd6fc55deb961aec3"
+  },
+  "assets/journey/finished/supernova-aa82b3674df0b241.webp": {
+    "bytes": 214450,
+    "sha256": "d41de96bc345e461c188ae35359d88a8f0e29e0056ddf094b82b2415a5916a69"
+  },
+  "assets/journey/finished/workshop-poet-be9b6dba14f7c359.mp4": {
+    "bytes": 5999045,
+    "sha256": "be9b6dba14f7c359f5123202626f6f6d66e2ede6f60e606297387a15bbcea046"
+  },
+  "assets/journey/frame-runtime.mjs": {
+    "bytes": 4414,
+    "sha256": "b5828e5cb1300771ba311176b6741b7de9ac644337b0f005149bc52a5422e6ed"
+  },
+  "assets/journey/galaxy.mp4": {
+    "bytes": 956330,
+    "sha256": "bd5d35c3ecbddda82b140f6c0f637f2e5ef7640ee4c4be331e766b205ba65527"
+  },
+  "assets/journey/galaxy.webp": {
+    "bytes": 17258,
+    "sha256": "d6451a1a97bcfbce5ef3c7b39d04dbcf24e26c3db131d24bc9ea1ea94e6a3572"
+  },
+  "assets/journey/gallery-float/gallery-float.css": {
+    "bytes": 6392,
+    "sha256": "7cf550ea3ad67cc4aea2d63b883251018fb2af05a6fc09ab3dc2844658d33c02"
+  },
+  "assets/journey/gallery-float/gallery-float.js": {
+    "bytes": 10322,
+    "sha256": "68529b9f9420d513b87574572d83f9e9e14c5cda533dedde14e3de9c58b4252e"
+  },
+  "assets/journey/gallery-float/gjenbruk-preview.webp": {
+    "bytes": 75302,
+    "sha256": "6786b003061c5c851c758a27645e54797dc2f95fe5ea9d9e462f5fbe26e9f5e7"
+  },
+  "assets/journey/gallery.mp4": {
+    "bytes": 3650878,
+    "sha256": "5ff96b199bdc5b0324370c2432cada20a9165d511fa72d3c6aaabcce6d5362bb"
+  },
+  "assets/journey/gallery.webp": {
+    "bytes": 44380,
+    "sha256": "367083869e7363b588fe32d278b9456b25c01953cbf01896a09ed09fdae4bbf0"
+  },
+  "assets/journey/granite-cross-section.svg": {
+    "bytes": 675,
+    "sha256": "c895dcb294df2cc8fa240615c8f043d48e7f81a019ccbb9b172d076ccb7666c4"
+  },
+  "assets/journey/granite-divider.css": {
+    "bytes": 2765,
+    "sha256": "26891844a7803e707045c23468dafddce357a2fe8d18a8dcb4350e6a300d7120"
+  },
+  "assets/journey/hero-medallion.mjs": {
+    "bytes": 13882,
+    "sha256": "7a03856a584181768f76f541ab45d8ab3bc89a1eed00ec2c2b7d7efa48e36d1c"
+  },
+  "assets/journey/hero.css": {
+    "bytes": 21120,
+    "sha256": "d9819f72db6cfb5b2368bc84a2a86e012bfd43f3728a57d65102170721fcc9f6"
+  },
+  "assets/journey/hero.js": {
+    "bytes": 26985,
+    "sha256": "aa6df5d2134ba6ef669dded1350452919ca18229cb80519bd37c1c2aeff330d0"
+  },
+  "assets/journey/hero/granite-1280.webp": {
+    "bytes": 175278,
+    "sha256": "4590ddeb3b6322a4e1e615fa547fe04a54628c9516b34607ce5f0044805718b6"
+  },
+  "assets/journey/hero/universe-1920.webp": {
+    "bytes": 213024,
+    "sha256": "fcc592b35dedf34e7f2dc9c523959b7e590680f42bac1241a440de3126b35a43"
+  },
+  "assets/journey/hero/universe-3840.webp": {
+    "bytes": 420746,
+    "sha256": "da8c1114a0de07cac5bc60b2eb51714aca1a0f5c90bb6cbeeab1b41ec46bdb48"
+  },
+  "assets/journey/hero/universe-portrait-1080.webp": {
+    "bytes": 209508,
+    "sha256": "dff1a5d3405fc39a5f686ea72a1f2f4e37c816e16f91515760e1200ae11619fc"
+  },
+  "assets/journey/impulses.mp4": {
+    "bytes": 1312504,
+    "sha256": "74bee4fc8345bd89f75ad13602065367ff879c86544348c13602fd6d928e32e5"
+  },
+  "assets/journey/impulses.webp": {
+    "bytes": 34568,
+    "sha256": "f188405975ae4b8d60e587fe0b38e7489197217e36e7d3b8a7087c03be4c3fe2"
+  },
+  "assets/journey/interior.mp4": {
+    "bytes": 1166888,
+    "sha256": "b008e242405ed1f28e16fe0377e97ce22841bf6735b6f86dd49d03d78fff1efb"
+  },
+  "assets/journey/interior.webp": {
+    "bytes": 83066,
+    "sha256": "923cb0c91fc7e372496b49dff5adf0d75b0ad4445aa8a78334355a86485a68af"
+  },
+  "assets/journey/journey.css": {
+    "bytes": 51300,
+    "sha256": "66d7981ba90861605cd89dbe59d66201f9ba5ce1e1abb5bcecde413a64d0e839"
+  },
+  "assets/journey/journey.js": {
+    "bytes": 75815,
+    "sha256": "3b802fb52cc499b39f126b2bb0352a9bc0fb2143f4120a0728e4e54ee6b49906"
+  },
+  "assets/journey/la-interior-study-gjenbruk-df689cc1545ebcc0-poster.webp": {
+    "bytes": 100342,
+    "sha256": "f02d4f48b84b83450e07f8040df0c3965d315efdf49b021bb68a9a46dbd81cf5"
+  },
+  "assets/journey/la-interior-study-gjenbruk-gop1s-5aea9c2b5b554657.mp4": {
+    "bytes": 7742913,
+    "sha256": "5aea9c2b5b55465780c385a889575c70a14875e71fe1721f80e8173e3c528c4a"
+  },
+  "assets/journey/low/bergen-9202145952aa.mp4": {
+    "bytes": 2290123,
+    "sha256": "9202145952aae58d768d4ee310b6ba0c4fc02eba118dbc8ec35c6cbd48639233"
+  },
+  "assets/journey/low/big-bang-172b739458e0.mp4": {
+    "bytes": 6834016,
+    "sha256": "172b739458e093e960ec98a4cedb5f0bc192fba55338fe21880e547a9d096273"
+  },
+  "assets/journey/low/big-bang-5ac7fb5359bb.mp4": {
+    "bytes": 2199639,
+    "sha256": "5ac7fb5359bbdbc12fd0064c609e6901d71e36ad6d529ad247cd78022e9d1e2b"
+  },
+  "assets/journey/low/c7-route-dd3c4afb6e12.mp4": {
+    "bytes": 1217609,
+    "sha256": "dd3c4afb6e12ceeaa77670267d256032fea519d0d23cf84c2270af15149543f2"
+  },
+  "assets/journey/low/c7-window-c80578319c38.mp4": {
+    "bytes": 784075,
+    "sha256": "c80578319c38f0d92bdc103933db6bb8d203475026e6d749a4b1ec4134a984ce"
+  },
+  "assets/journey/low/gallery-2e21b78ec0aa.mp4": {
+    "bytes": 2220618,
+    "sha256": "2e21b78ec0aae9e8d7c8ac1f1d6cd2f2941c8aaca979308e84b3781935b2eb19"
+  },
+  "assets/journey/low/la-arrival-557f7aed1c7e.mp4": {
+    "bytes": 1686939,
+    "sha256": "557f7aed1c7e553644fcaecae2a55abf2834aaba129e04fecdf55e1b757a9a94"
+  },
+  "assets/journey/low/lar-painter-transfer-ab1c3b538392.mp4": {
+    "bytes": 1126229,
+    "sha256": "ab1c3b538392f111c7e4af477f2e82d84de1e81a4260f61a58c4deb92b2f601c"
+  },
+  "assets/journey/low/literature-f9fbbf5ed8f5.mp4": {
+    "bytes": 379464,
+    "sha256": "f9fbbf5ed8f53d43b9b0670b4691338a72295f770d159d23030a598d44417f5e"
+  },
+  "assets/journey/low/metal-workshop-8b282a067d6a.mp4": {
+    "bytes": 1130757,
+    "sha256": "8b282a067d6a72d98de967b807f2f6733c886f660c280a83144427a2099957b5"
+  },
+  "assets/journey/low/music-send-cf201aa75706.mp4": {
+    "bytes": 616638,
+    "sha256": "cf201aa757065ff10d4615040ae90184c581f75cf882559f1c8ca7a8dc0e076b"
+  },
+  "assets/journey/low/paris-b067c6adca38.mp4": {
+    "bytes": 1208702,
+    "sha256": "b067c6adca381c4eab3d5536a2805b15309c175641b40da38f61123a2e5036fc"
+  },
+  "assets/journey/manifest.json": {
+    "bytes": 63826,
+    "sha256": "11989cbf9e290aa3e573a277e8922c686e8422196f0d2eac8f3b160591bfa9e9"
+  },
+  "assets/journey/metal.mp4": {
+    "bytes": 598257,
+    "sha256": "1b504995c9e78c34cc4dc2728b35724e3aa3501cb458d9a0ea10d73352ed36ad"
+  },
+  "assets/journey/metal.webp": {
+    "bytes": 29168,
+    "sha256": "a5696e58d18acb55a519a0aa6906c735d761bb6533adf3675aff052ad755729d"
+  },
+  "assets/journey/new-york.mp4": {
+    "bytes": 908498,
+    "sha256": "accf86b1076d0d4f732589c43babb3f480ee7e3339b17f03eac9e2dbe026be67"
+  },
+  "assets/journey/new-york.webp": {
+    "bytes": 28876,
+    "sha256": "adb3e51c453884cdb9f285ea2f162392527e3c6c1883226958d70d5d72fb6b04"
+  },
+  "assets/journey/origin.svg": {
+    "bytes": 192,
+    "sha256": "8f8d7f92d17309a41303687e939096a0d2eabb9571fd9d0dea9c98f181ca7fb9"
+  },
+  "assets/journey/painter.mp4": {
+    "bytes": 772660,
+    "sha256": "2f85627424bdc27b2643267327651c1f26ccd5505548d1a33edee1831cc3ffc5"
+  },
+  "assets/journey/painter.webp": {
+    "bytes": 27828,
+    "sha256": "6239f707fae93ce28e9fbe08b417392954a55da32c85c369a9544ac1eacaa7df"
+  },
+  "assets/journey/paris.mp4": {
+    "bytes": 963110,
+    "sha256": "597f07a85288d98071e715aaa957c1203b1ee3a327e735210fe9b0f92e326427"
+  },
+  "assets/journey/paris.webp": {
+    "bytes": 30972,
+    "sha256": "2f269ba03e3cf84e60661e437bd2421cc1a12662847fb2733bf9d016bd8e4e4b"
+  },
+  "assets/journey/penthouse-lydskisse.mp4": {
+    "bytes": 9628577,
+    "sha256": "e36972253e9dd9ad34921a6d24b0451b9ecbd5c9a4ef4c9dcf44e60cf0b671e0"
+  },
+  "assets/journey/poet.mp4": {
+    "bytes": 484165,
+    "sha256": "bf9ac0498afd0eb0cfd50d466c724c029fc77468f7c256df72dc61dc5c865f0b"
+  },
+  "assets/journey/poet.webp": {
+    "bytes": 17356,
+    "sha256": "3d3145eb41a9d029636dd9e1d01a4feed1d17bcff3a9c67cfbf54d15521af707"
+  },
+  "assets/journey/prison-arrival.mp4": {
+    "bytes": 4688322,
+    "sha256": "7a58aaf5967081889e1f84616eaa80b908a121eccd1e78fa0ba2341631020f00"
+  },
+  "assets/journey/prison-arrival.webp": {
+    "bytes": 34258,
+    "sha256": "d8fecfd062d107125da4b85f679d4c5ed964fdff413b20233c4f15f1b0406f2f"
+  },
+  "assets/journey/prison-courtyard.mp4": {
+    "bytes": 1726074,
+    "sha256": "33241dfe6942cf9f27952d030946266b6655fab7f797bf282c7d95c34e3d9344"
+  },
+  "assets/journey/prison-courtyard.webp": {
+    "bytes": 24176,
+    "sha256": "185df296d8fe2715b7589cd96c364f39ab7271852ed9711756d96f805236accc"
+  },
+  "assets/journey/prison-exterior.svg": {
+    "bytes": 2615,
+    "sha256": "2343c32dc5e887048be35df25ab8904284d9bb73852efafd7ca0250cceaac28e"
+  },
+  "assets/journey/prison-letter-paper.webp": {
+    "bytes": 17792,
+    "sha256": "4615c7711c620dba3b64d011edcaae66007f7c78322b47febfc3d6a15cf21142"
+  },
+  "assets/journey/prison-music.mp4": {
+    "bytes": 2624392,
+    "sha256": "cdd00c883cd5d7a18f22423d9c1224e6918ed1809e88a3dbd2576f3792168ff8"
+  },
+  "assets/journey/prison-music.webp": {
+    "bytes": 27682,
+    "sha256": "5a22ba5dd7d51e4b2148559d4a63fbf298f2bce435a077f35a1d7ea810dca038"
+  },
+  "assets/journey/prison-night-ai.webp": {
+    "bytes": 275984,
+    "sha256": "0a24f16b9c0fc2c0e4f6e7cb1f559ecbc1366f40a832fc26d902b277c415a922"
+  },
+  "assets/journey/prison-night-mobile-ai.webp": {
+    "bytes": 257222,
+    "sha256": "391fc104dcf4a78fc8b145a3ad91cb6837a323241039365d19cdec1d01f49f5b"
+  },
+  "assets/journey/prison-portal.css": {
+    "bytes": 11020,
+    "sha256": "dab05908b25cab9c7486e1f9ac0be9cf57dd959998e940707b80be430940dfcc"
+  },
+  "assets/journey/prison-portal.js": {
+    "bytes": 9033,
+    "sha256": "623fab66f31a954426e39fc8c13bc2a51946b30d066cc2b3d44482d5b063d167"
+  },
+  "assets/journey/rapper.mp4": {
+    "bytes": 541831,
+    "sha256": "c4a5a27bc4a42c1dced5c67cbff117694801efcaee19510e80748542e2174a76"
+  },
+  "assets/journey/rapper.webp": {
+    "bytes": 16764,
+    "sha256": "285e4a4bb3c5c34028e9b71512cde7cd4634b11bfe661f75eb93cd6cfd728dad"
+  },
+  "assets/journey/spatial-fonts/NotoSansMono-LICENSE.txt": {
+    "bytes": 5208,
+    "sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125"
+  },
+  "assets/journey/spatial-fonts/NotoSansMonoCJKSC-LICENSE.txt": {
+    "bytes": 14712,
+    "sha256": "849f4ea9c214fa4ac3593b770c699f387534b11ce671264c1b10d85bdcb5997b"
+  },
+  "assets/journey/spatial-fonts/PROVENANCE.json": {
+    "bytes": 1441,
+    "sha256": "c5cf59500f567fec38e16b12be1bfea40c8043d171063e19ade2f2a430838db4"
+  },
+  "assets/journey/spatial-glyphs.json": {
+    "bytes": 1628119,
+    "sha256": "10749a84cb9f5a56d3c37203eb9cb6017fcb9e4c03c5996d0f96f0c2d88d6565"
+  },
+  "assets/journey/spatial-thoughts.mjs": {
+    "bytes": 50241,
+    "sha256": "a67cd87864edfd85c5dd83cd83ebd562713581fb08515a7844d994a4ca8fed28"
+  },
+  "assets/journey/stencil.mp4": {
+    "bytes": 1273174,
+    "sha256": "f1de0f92b4cba5d0e9a7f3c42a3aeb49074a3209a3d4db53da610281357c7f2b"
+  },
+  "assets/journey/stencil.webp": {
+    "bytes": 12312,
+    "sha256": "11869078b74ce88eacf167a1e6ec27593468a65817ae0c7108b938d598aecf40"
+  },
+  "assets/journey/streetart.mp4": {
+    "bytes": 729851,
+    "sha256": "d0f0c27c5a3a0aafe86df9bb69a29c9a5b672a065a4bd1122f894d3a229e60d4"
+  },
+  "assets/journey/streetart.webp": {
+    "bytes": 30042,
+    "sha256": "afe55f1c3162e07fb0f6f77e8cd34f147eb871b8cdf1200174a4e66885cb9c09"
+  },
+  "assets/journey/supernova.mp4": {
+    "bytes": 1210033,
+    "sha256": "4950f4ff7ae3661e4190bb3f1d5bba24b74de3ddd6038ea18ee721d5393d5e89"
+  },
+  "assets/journey/supernova.webp": {
+    "bytes": 22134,
+    "sha256": "7e2abd86f062d58502e34732ce0ddfd0ade8f763df4a79362a31d24f975256e2"
+  },
+  "assets/journey/timeline.mjs": {
+    "bytes": 8847,
+    "sha256": "c1c9b862290c19164f13a9fc78dbd51fe65abd195ec6324b6cf53ed58c5f4a7c"
+  },
+  "assets/journey/ui-20261112/bergen-woman-v2-1280-g12.mp4": {
+    "bytes": 4379972,
+    "sha256": "4c47796b6ce5162f4fcb303d306bac0d5d02c53ec3ba21a0c7356b5b85db23c8"
+  },
+  "assets/journey/ui-20261112/bergen-woman-v2-1280-g12.webp": {
+    "bytes": 103838,
+    "sha256": "e5f31636174b188ade78ad1416f58125d72ef4ba4a41a38c390f16dabd626595"
+  },
+  "assets/journey/ui-20261112/c7-route-gate-to-c7-1280-g12.mp4": {
+    "bytes": 6157463,
+    "sha256": "09ad7bc3dfe21c35309e70dee3cc0953b4ccfbf4a9f61314e3076d5cc7b5964e"
+  },
+  "assets/journey/ui-20261112/c7-route-gate-to-c7-1280-g12.webp": {
+    "bytes": 69810,
+    "sha256": "1a7f9f6f1c17263b2d87cf61f8329ccdee75c270dc16edf1c58f1ddbcec53344"
+  },
+  "assets/journey/ui-20261112/c7-route-real-c7-v2-1280-g12.mp4": {
+    "bytes": 4575437,
+    "sha256": "efcc58ecbc00b63cdace2d69ec9a34236b9e6d977e19148f0cfe5c94363ecd71"
+  },
+  "assets/journey/ui-20261112/c7-route-real-c7-v2-1280-g12.webp": {
+    "bytes": 71628,
+    "sha256": "acb01e16c756c66e9b09f93a0e354ba8b34a41588613e7a3304f9758449c1739"
+  },
+  "assets/journey/ui-20261112/c7-window-real-cell-v2-1280-g12.mp4": {
+    "bytes": 3562511,
+    "sha256": "b402e55d6dd4d23ff9cea23bb953cab96975404e39a01c7f6ad3a93a2f64bc24"
+  },
+  "assets/journey/ui-20261112/c7-window-real-cell-v2-1280-g12.webp": {
+    "bytes": 78466,
+    "sha256": "1774a69bc1d6b7199d4ec5de4cd12da8d2a7d78eae71575defe5848ba9436475"
+  },
+  "assets/journey/ui-20261112/c7-window-to-man-1280-g12.mp4": {
+    "bytes": 2460081,
+    "sha256": "edc20cf0cc0509d11f9d4c8b9efc209e9fec414e282e87271d14a1140ac9319f"
+  },
+  "assets/journey/ui-20261112/c7-window-to-man-1280-g12.webp": {
+    "bytes": 61022,
+    "sha256": "e38b925bfd4ba834337966284b303f0294819b4e82da6fc45011f913a355f392"
+  },
+  "assets/journey/ui-20261112/legacy-brains-1280-g15.mp4": {
+    "bytes": 3080336,
+    "sha256": "7aeff6b9f5de28e1d325961f3badb33db4ddf5d9fcd7668197adf4708ff7039b"
+  },
+  "assets/journey/ui-20261112/legacy-brains-1280-g15.webp": {
+    "bytes": 30544,
+    "sha256": "b221e5db8a09bb3f1d2fc82bfb50254779c8092e74e298695fa9f2aa0fbb4256"
+  },
+  "assets/journey/ui-20261112/legacy-impulses-1280-g15.mp4": {
+    "bytes": 3885141,
+    "sha256": "c15ee91d42492140594925d176eae2b102c86ba138167e026f47c5740c0452cd"
+  },
+  "assets/journey/ui-20261112/legacy-impulses-1280-g15.webp": {
+    "bytes": 52468,
+    "sha256": "5811804b9892c858f43481d337267b7af4595159f06c36d4f3fe88e1a8eae1e5"
+  },
+  "assets/journey/ui-20261112/legacy-vortex-1280-g15.mp4": {
+    "bytes": 3406337,
+    "sha256": "4569e5c4be108f7b9200c71795ceacd7179b2a3ddefc5915e3741a772d7f636d"
+  },
+  "assets/journey/ui-20261112/legacy-vortex-1280-g15.webp": {
+    "bytes": 28856,
+    "sha256": "2e8cbcb35207ee3206ffbc483c3fadeffe2cff6c767e2e1cf9f7bf1c93f04722"
+  },
+  "assets/journey/ui-20261112/man-luxe-gold-v2-1280-g12.mp4": {
+    "bytes": 2649446,
+    "sha256": "ae7bcee6b0609327dd4d6d488fe0fb563a0e6b11c151fdfa27ffe9577a9818a7"
+  },
+  "assets/journey/ui-20261112/man-luxe-gold-v2-1280-g12.webp": {
+    "bytes": 51850,
+    "sha256": "271040af8ebd76b76306fa5ce180f2dd8024b15c514a25414be9655508a801b5"
+  },
+  "assets/journey/ui-20261112/man-luxe-wink-1280-g12.mp4": {
+    "bytes": 2673761,
+    "sha256": "6984a1d8f49db489747ae133afbe431779e082221e5e5d348efa4fa634b90f11"
+  },
+  "assets/journey/ui-20261112/man-luxe-wink-1280-g12.webp": {
+    "bytes": 57682,
+    "sha256": "53f38dd249532c73211d7761e29ee4b6909eb132d2fa802ed1e8c80bcf661e8a"
+  },
+  "assets/journey/ui-20261112/paris-one-man-v2-1280-g12.mp4": {
+    "bytes": 3007457,
+    "sha256": "3cc4a8b5aa3787d3062235c53a69a4c9ad35f185eb656767e8b6b11ed613fdb1"
+  },
+  "assets/journey/ui-20261112/paris-one-man-v2-1280-g12.webp": {
+    "bytes": 73008,
+    "sha256": "21c419d9710ba69294d0b6472bd53bd1218d49a58969bef6b760736f69daab4d"
+  },
+  "assets/journey/ui-20261112/s01-point-galaxy-1280-g12.mp4": {
+    "bytes": 3643414,
+    "sha256": "4a9ab3a870fd789d23d48fc7f3f48258e97bbc2eb87b9987584d97f8bb1a90ae"
+  },
+  "assets/journey/ui-20261112/s01-point-galaxy-1280-g12.webp": {
+    "bytes": 2144,
+    "sha256": "61adcc5e434e5e154b3da8724163a6bf26fe7c2c989fe1c7f2633d922856b083"
+  },
+  "assets/journey/ui-20261112/s04-earth-gate-1280-g12.mp4": {
+    "bytes": 3379970,
+    "sha256": "550fd2eddcd50da2c0fdfa8e06fe54736c2bb34449b6c3162b11ca5b4cdffdd4"
+  },
+  "assets/journey/ui-20261112/s04-earth-gate-1280-g12.webp": {
+    "bytes": 21048,
+    "sha256": "b61b2e7b55a1bebce2a3e7640e62a335e7cfba566d91cb4c159b31af27dbb26a"
+  },
+  "assets/journey/ui-20261112/s05-c7-arrival-1280-g12.mp4": {
+    "bytes": 3790261,
+    "sha256": "559510a96600743c68031a2bfd41b4026f61bdbc1e9873887a88cd58b88bccd5"
+  },
+  "assets/journey/ui-20261112/s05-c7-arrival-1280-g12.webp": {
+    "bytes": 74646,
+    "sha256": "cd34fc52822ea0b54cff3b51564f51dc7228690baffc7e197088ad0239c5576e"
+  },
+  "assets/journey/ui-20261112/s06a-man-wink-1280-g12.mp4": {
+    "bytes": 2714161,
+    "sha256": "3643bfbfbfa0315d031b359546efa2593f2c5634720d3c445eb05c11a0c2e5ca"
+  },
+  "assets/journey/ui-20261112/s06a-man-wink-1280-g12.webp": {
+    "bytes": 48618,
+    "sha256": "b17a8e97847cc6b51fe52da6582cfd06f8acdb52528283f9757bc46e898117b0"
+  },
+  "assets/journey/ui-20261112/s07-corridor-closed-door-v2-1280-g12.mp4": {
+    "bytes": 1823037,
+    "sha256": "e79da74791c88c7a1a6221dda96bd810473873d299d85f0ade750384b8187c3c"
+  },
+  "assets/journey/ui-20261112/s07-corridor-closed-door-v2-1280-g12.webp": {
+    "bytes": 42896,
+    "sha256": "0c1a6979cd85299c85c2fcf1caa2fc123a761ef320d00c90fd319cd13149ce4c"
+  },
+  "assets/journey/ui-20261112/s07-corridor-to-painter-1280-g12.mp4": {
+    "bytes": 1691169,
+    "sha256": "283233ced4df06f2ecd53a24f5e912fe2b698d7e72f3e10a43a2ae0df7e77f4d"
+  },
+  "assets/journey/ui-20261112/s07-corridor-to-painter-1280-g12.webp": {
+    "bytes": 40012,
+    "sha256": "2f9e9deba0be6d94cd2d6ef8f1e5fd30127054d9a3d450e49cfea27c238bd5ac"
+  },
+  "assets/journey/ui-20261112/s08-lar-painter-transfer-1280-g12.mp4": {
+    "bytes": 2310295,
+    "sha256": "c10153c1366f775ea83af042443fbe31aaddff70f100c99d4ce569efa3c48f82"
+  },
+  "assets/journey/ui-20261112/s08-lar-painter-transfer-1280-g12.webp": {
+    "bytes": 58228,
+    "sha256": "c994d1e1f5c2ad2c3be84f252cb9c52c2bf64b59fe82403f816f41759f8213b7"
+  },
+  "assets/journey/ui-20261112/s08-painter-flash-v2-1280-g12.mp4": {
+    "bytes": 2856481,
+    "sha256": "247373f7edd409cd1f3ffacb9e4d1076e08e32c2348c1c12cd122fd5046f4935"
+  },
+  "assets/journey/ui-20261112/s08-painter-flash-v2-1280-g12.webp": {
+    "bytes": 62224,
+    "sha256": "792c31aa3cf54e2e0defb8ea4166defab7d1045b0178b3b49da21ffbd31ef957"
+  },
+  "assets/journey/ui-20261112/s09-metal-workshop-1280-g12.mp4": {
+    "bytes": 2105853,
+    "sha256": "9691d26ab8561ca4da0959cfe2dfb7d5d8ceee0cd5787cec10cc61fb7e5ccaa3"
+  },
+  "assets/journey/ui-20261112/s09-metal-workshop-1280-g12.webp": {
+    "bytes": 48024,
+    "sha256": "67afd660fd7024f35ef9072dadf84ec3b3ede8edadfa0693bdbfe19bfe5f77ec"
+  },
+  "assets/journey/ui-20261112/s10-courtyard-graffiti-1280-g12.mp4": {
+    "bytes": 2616929,
+    "sha256": "fa70c1ab07eabf6f7615392ca33313364307c1ec1cb11565c4703a70da10d916"
+  },
+  "assets/journey/ui-20261112/s10-courtyard-graffiti-1280-g12.webp": {
+    "bytes": 60320,
+    "sha256": "9dc55a7d67d50f41fe585936ca2a390cce5a58ecdd9efb08486157d76614db14"
+  },
+  "assets/journey/ui-20261112/s11-literature-1280-g12.mp4": {
+    "bytes": 1697827,
+    "sha256": "dcfe89ed85e8ae21ffad16bd9fb59967f00817e9c29a23fe4f2a341657189bfc"
+  },
+  "assets/journey/ui-20261112/s11-literature-1280-g12.webp": {
+    "bytes": 37182,
+    "sha256": "96c67ca215bf7977bacddd8565b49b21ce114ee3d252e929d65deb401ed42ec3"
+  },
+  "assets/journey/ui-20261112/s12-music-send-1280-g12.mp4": {
+    "bytes": 3867360,
+    "sha256": "633092d7f11659e1d6d8e20ac1b6df32064d70fa79291cfa8e149e5a51a0c703"
+  },
+  "assets/journey/ui-20261112/s12-music-send-1280-g12.webp": {
+    "bytes": 42840,
+    "sha256": "df51c26dcb510432574bdbad5c9e410da900c57f1898b5e63708d50c18fbd52a"
+  },
+  "assets/journey/vortex.mp4": {
+    "bytes": 1168072,
+    "sha256": "fbe1deb62597bf1986bea962a1af264a17c18f1d5ac8f5c806095f24ab75aaaa"
+  },
+  "assets/journey/vortex.webp": {
+    "bytes": 38138,
+    "sha256": "1ab70fd9502b848dd11a7b2c9bddd72d8df560fb8334636edf2a657e29afeb37"
+  },
+  "assets/legal-desk.css": {
+    "bytes": 3035,
+    "sha256": "f8a9e5b74f31bb08d5130397379c3d87ddc962ba76075078e9f97460d489f480"
+  },
+  "assets/legal-hub-redirect.js": {
+    "bytes": 194,
+    "sha256": "dda40ce6a68971420ce75d7dff6faa9d54b3a0b25d492cef5695d2991aafd1c7"
+  },
+  "assets/legal-room.css": {
+    "bytes": 4007,
+    "sha256": "0dc3b06fc63ddecea65f4232e845bb7d2ccc949a31625d6365815e5ad5d42d87"
+  },
+  "assets/literature.css": {
+    "bytes": 4394,
+    "sha256": "bb077b9e9a39f5e3a8f9af266b2b7c12c4fe59d9f67e87c66b304f33dd8bdac7"
+  },
+  "assets/literature.js": {
+    "bytes": 7423,
+    "sha256": "dbb8195d432354b73f354aae260f90f95b6fb2b20a1d2e7ffc21d4934b53c40e"
+  },
+  "assets/main-direction-gate.js": {
+    "bytes": 661,
+    "sha256": "d619361c10b9e022c8dbf54cae8beef0c7efc62f977953880910003f3cacb376"
+  },
+  "assets/maite-case-app.mjs": {
+    "bytes": 54165,
+    "sha256": "bbd69048ee71c91eaa121fe8d8426e38e524c33ec0136a6013073aaacbc9a344"
+  },
+  "assets/maite-case-core.mjs": {
+    "bytes": 36825,
+    "sha256": "1ea1abe9264d6bfac2d00bffbf9841cc14814cee509b104f79b474465a13321c"
+  },
+  "assets/maite-case.css": {
+    "bytes": 7848,
+    "sha256": "de9851ec4cf7a6bc1103e983a721ac10256e8ddd8d3ecb657a43d15cbef95d1b"
+  },
+  "assets/maite-i18n.mjs": {
+    "bytes": 40257,
+    "sha256": "3b7a183c63e54c82fb5d87d84ca08b71290c0d01b6a4b26dd7de3d66299198c5"
+  },
+  "assets/maite-resume.mjs": {
+    "bytes": 9389,
+    "sha256": "3b400f4e574071b6c861438acf49eb571c082e959c16f332a939800a98ab5459"
+  },
+  "assets/merch-catalog-preview.json": {
+    "bytes": 2744,
+    "sha256": "21db2768288c63517478542936083e9b2475ba171172389ea003f37c59d51692"
+  },
+  "assets/minds-cinematic-webgl.css": {
+    "bytes": 135,
+    "sha256": "ad2300242a52749aab4f2a148a0312c4f88798e6ec537038cebf9affbc8f3608"
+  },
+  "assets/minds-cinematic-webgl.mjs": {
+    "bytes": 12318,
+    "sha256": "d8b5de15e33b9890791ae23da5fb301527c16a85566198b4908a55e714570ad8"
+  },
+  "assets/minds-landing.css": {
+    "bytes": 17119,
+    "sha256": "c85486122d8125803c1f58c40bb09448bcebfd745c3f073c233c5ae6226da1ca"
+  },
+  "assets/minds-landing.js": {
+    "bytes": 20644,
+    "sha256": "049b5b8552e56f95bedb6b2f17de98ceaacfc57786e3d8ea957baf81811d8193"
+  },
+  "assets/page-report.css": {
+    "bytes": 1211,
+    "sha256": "0d322ff51918d92b73c05508e9e9b608a22b39bd45d1195754bcca641a15d817"
+  },
+  "assets/page-report.js": {
+    "bytes": 9103,
+    "sha256": "869db4689dcf07466b7f7ebf454f80c6e8df1c4a34a3e1fe1f45c4b97ffb4a24"
+  },
+  "assets/press-documents.css": {
+    "bytes": 1173,
+    "sha256": "c94c6faf2e97e213b946680b61fe72954f5949002f7c15c11c66a6c5f88dfe9a"
+  },
+  "assets/press-source-reader.css": {
+    "bytes": 5065,
+    "sha256": "e48efe69e1099fb2346f0fa4618e475c0a63a86a98762e67c9a21db1018dc477"
+  },
+  "assets/press-source-reader.js": {
+    "bytes": 7945,
+    "sha256": "eb121c03dbaeb078dac54a9b4e7f9fdb05db3bf4f327b19576fff64e9392b351"
+  },
+  "assets/presse/lar-tipset-20260811-sladdet-side-01.png": {
+    "bytes": 300716,
+    "sha256": "058933e5ded9a9c91e4d482434c796b38e5bf3805bd72a498611133a86c91044"
+  },
+  "assets/presse/lar-tipset-20260811-sladdet-side-02.png": {
+    "bytes": 205657,
+    "sha256": "3cd1430d586a5461b92e875d1b15e2145d66cb0f3223e98e5dd2e6cba1b54ac7"
+  },
+  "assets/presse/lar-tipset-20260811-sladdet.pdf": {
+    "bytes": 500935,
+    "sha256": "fb9765cf394239d213bfba95c8ae6533fe6072a36c76a3ed232345ef28f42951"
+  },
+  "assets/presse/lar-tipset-20260811-sladdet.txt": {
+    "bytes": 4777,
+    "sha256": "29ce20631b93230cb854568e367a47f4af0470028b685400a1181efd23a6a32d"
+  },
+  "assets/presse/masterbrev-digital-rettssikkerhet-20260807-sladdet-side-01.png": {
+    "bytes": 290749,
+    "sha256": "e6066cc76f227881b5120bad3ded5217e3b5bc7633237baa6f7fccce915bdd3a"
+  },
+  "assets/presse/masterbrev-digital-rettssikkerhet-20260807-sladdet-side-02.png": {
+    "bytes": 257533,
+    "sha256": "6031bf3ebc68fc441c8c5fa979d6c2c9dd6e76ae3d6e71e756a88a9a264993b2"
+  },
+  "assets/presse/masterbrev-digital-rettssikkerhet-20260807-sladdet-side-03.png": {
+    "bytes": 296617,
+    "sha256": "d7e2ed81bde070d39c48f39ae6d5082ae3c5447bc075634d1880b68c0dc4b31f"
+  },
+  "assets/presse/masterbrev-digital-rettssikkerhet-20260807-sladdet-side-04.png": {
+    "bytes": 339673,
+    "sha256": "9e9135c18235a4b05ce719849aec68e4ebd22dc2fb456fce23c3a42902f7e2c1"
+  },
+  "assets/presse/masterbrev-digital-rettssikkerhet-20260807-sladdet-side-05.png": {
+    "bytes": 359151,
+    "sha256": "2b2900c030da25ec37c2f5339c0bf7bb85772b4bef01a39b5e56d83e75ae4108"
+  },
+  "assets/presse/masterbrev-digital-rettssikkerhet-20260807-sladdet-side-06.png": {
+    "bytes": 358413,
+    "sha256": "a6cc67597b827752ec174026d0cd5a99334464083107e328fee33fcee4fe94f6"
+  },
+  "assets/presse/masterbrev-digital-rettssikkerhet-20260807-sladdet-side-07.png": {
+    "bytes": 104094,
+    "sha256": "86b248b06feaa806b9f1aa74ddc8a3507dbf29e7b10e9caaabec08d9a5cdd64b"
+  },
+  "assets/presse/masterbrev-digital-rettssikkerhet-20260807-sladdet.pdf": {
+    "bytes": 1980757,
+    "sha256": "4e64eb2334a0568f5111d592f153d4d7bf2f2f46442ce773cfd37c1d529375fe"
+  },
+  "assets/presse/masterbrev-digital-rettssikkerhet-20260807-sladdet.txt": {
+    "bytes": 22232,
+    "sha256": "0f970f859a13ac43ac888b4575c8c7741a91a3c29c29a86e51b2c5b44fc9d08c"
+  },
+  "assets/private-backup-dialog.mjs": {
+    "bytes": 3119,
+    "sha256": "dc900fab3ba126032cb8ca4f22f2cd611e7d45858812361be59bdb56a9de5ebe"
+  },
+  "assets/private-backup.css": {
+    "bytes": 1192,
+    "sha256": "0045da4eda5a616cddaf3988c15536724886523c0500297b566c7e5a0b215fc2"
+  },
+  "assets/private-work-backup.mjs": {
+    "bytes": 5505,
+    "sha256": "cb028aec91251ca353ced5b6ed77f502b4f07ee11faf2aec4acb5954e5b5996d"
+  },
+  "assets/product-interest.js": {
+    "bytes": 6163,
+    "sha256": "30abd6498e761fc720baa5a7b06d8d14419132fccdc3d4a288351c450efabb46"
+  },
+  "assets/project-hubs.css": {
+    "bytes": 2191,
+    "sha256": "3ecc3752637ac92ed3cac383d9914a138cd82d4e21cfaa6a38f98b302dc9c0e5"
+  },
+  "assets/public-page-tools.css": {
+    "bytes": 1442,
+    "sha256": "dc30de66ddfba80a72c7ffd19c3db09f19ca9602f01b9a26bffa611e54b3222e"
+  },
+  "assets/reader-audio.css": {
+    "bytes": 1533,
+    "sha256": "f9396bd8dfffca2637a49da08d6ed57c91cfab68a8de7c515267366ecbb891a6"
+  },
+  "assets/reader-audio.js": {
+    "bytes": 11398,
+    "sha256": "f0d0019f7eed629e99d372a33db31ce12c51c4b9b7275d2e8a77942a32665829"
+  },
+  "assets/research-downloads/aggregate-template.json": {
+    "bytes": 977,
+    "sha256": "9feab088d305007a047ab3f545776e395e835f36b088e77c2cb211048e2686b0"
+  },
+  "assets/research-downloads/gulating-2025-context.csv": {
+    "bytes": 583,
+    "sha256": "d09f1dcce816a494e9c37e090bbfd4dd8a8e9a7e59c2942562484795badc9832"
+  },
+  "assets/research-downloads/oppgave-1-dataforesporsel-DA.txt": {
+    "bytes": 3507,
+    "sha256": "2bb7c57a867f1ce3305962f8390f199a42d8cb3040c9b68532ba9d830d78acc5"
+  },
+  "assets/research-downloads/oppgave-1-dataforesporsel-SSB.txt": {
+    "bytes": 2571,
+    "sha256": "2e78f31d562ad35fea5682a2813425a5d58ada797b6b8062ba89a2355bda5acf"
+  },
+  "assets/research-downloads/oppgave-1-datagap.csv": {
+    "bytes": 3288,
+    "sha256": "07a3e3151c73c45bf8670614229a11d30ad0e20e2b6ab0ddc94249f0c2b96181"
+  },
+  "assets/research-downloads/oppgave-1-offisielle-tall.csv": {
+    "bytes": 2375,
+    "sha256": "1581094012bd67ddbce96e15fd37af025d8065088c7465169531909029fe5ea4"
+  },
+  "assets/review.css": {
+    "bytes": 4927,
+    "sha256": "99ab1c87927124c1758dd3f7de2b1061f558028848ccfb58471be4743f526d13"
+  },
+  "assets/review/advokatkonto-avtaleutkast.txt": {
+    "bytes": 10448,
+    "sha256": "a211c8ef95ab40248e4efab06a2870f13ecb62cbe58625d813ced2cc64052bf6"
+  },
+  "assets/review/belt-refusal-transcript.txt": {
+    "bytes": 1001,
+    "sha256": "dc03628d7ca5f86338a383c5e9224db8e3e9b75f15467c7bdac77f1132673ae5"
+  },
+  "assets/review/digital-master-redacted-en.txt": {
+    "bytes": 23102,
+    "sha256": "ca8ca2ff64954a3ef3041e0390c35c158ffd42dfdf23998090b048c31682aeee"
+  },
+  "assets/review/digital-master-redacted.txt": {
+    "bytes": 22879,
+    "sha256": "c1ed7156493edab4e47ff6f1afbbdbd9474b746bead3dcaf028d7896f8cd10ae"
+  },
+  "assets/review/empty-desk.png": {
+    "bytes": 2128722,
+    "sha256": "1cf3c0fd6c92cd11a9b3bc7579071588b30e8382091766efceb153da492c2ccf"
+  },
+  "assets/review/floor-hidden.png": {
+    "bytes": 2804292,
+    "sha256": "d13067657da716c09235e42698c6beae74f79c280ba16ec6c36d85e74986eaa9"
+  },
+  "assets/review/fri-presse-allegori-20261105.png": {
+    "bytes": 2296311,
+    "sha256": "4111f60d0f4c4bb9037702dfc7d3a79c465f280d088e4c92d7e4234d9c5f8f66"
+  },
+  "assets/review/hatch-boxers.png": {
+    "bytes": 2315119,
+    "sha256": "49405d87d3cb7a714d027e5f9c771e66e72d2bff2fb51bc1866bbdf79b51bc08"
+  },
+  "assets/review/kampsport-fotarbeid-illustrasjon.png": {
+    "bytes": 2963666,
+    "sha256": "300aa4e88ec217abf75b98918d9e7a4dc2f941aa374296f4f5bb42e59550ca4a"
+  },
+  "assets/review/lar-allegory-v2.png": {
+    "bytes": 2683635,
+    "sha256": "8fa2eb8cb10a00f5a91edaaa15f9d7f35a297cd74817e796d65e5a16b4964858"
+  },
+  "assets/review/lar-realistic-20261105.png": {
+    "bytes": 3062267,
+    "sha256": "13fc9a4e98abac65b573a5f3bffa04e420b2d7c22c9f6e441d319c0f9e95cdbc"
+  },
+  "assets/review/martial-diary.png": {
+    "bytes": 2144428,
+    "sha256": "9bf27a50c191c36260dd9ef3c20b0691771270416e281ad084468545c858f49f"
+  },
+  "assets/review/music-room-notice-20260909-redacted.jpg": {
+    "bytes": 4372233,
+    "sha256": "03cdd538af8c3f7f578397fcd87cf31e2ec401eafd88e0e3ddcad769d4dd4730"
+  },
+  "assets/review/music-room-notice-20260909-transcript.txt": {
+    "bytes": 509,
+    "sha256": "8d52a48c70d1c7771f4d3ae0d2c3407098a9703912a59e0b48d5dd0bb3db2a7a"
+  },
+  "assets/review/o-dog-20261111-approved.webp": {
+    "bytes": 229820,
+    "sha256": "b0bf70b4653548c0baae5e66d12f6a1eee199dd26aa7d5ca3dedb1c0eb9f5a24"
+  },
+  "assets/review/redacted-originals/kampsport-avslag.png": {
+    "bytes": 906912,
+    "sha256": "7eb0e5e1682105fbb66a95785d6adf2d14db2fd300e57b0debf36d55eade430d"
+  },
+  "assets/review/redacted-originals/kampsport-soknad-side-1.png": {
+    "bytes": 213176,
+    "sha256": "391ae46ed4c51710943da814cfd7e23dfdd7e7b31511044aa2efe597f8f8c4e4"
+  },
+  "assets/review/redacted-originals/kampsport-soknad-side-2.png": {
+    "bytes": 263432,
+    "sha256": "383e5f5ac6be33e567f9d21692e659a3c9aed69f6015b788f998eb052e2de014"
+  },
+  "assets/review/redacted-originals/kampsport-soknad-side-3.png": {
+    "bytes": 226340,
+    "sha256": "0309e76a8c9f4f214a799b601768c5432a37053d3039d8b37712d8de4fe400eb"
+  },
+  "assets/review/redacted-originals/treningsbelte-avslag.png": {
+    "bytes": 319424,
+    "sha256": "a648999e49f68113b4514e73f2e4717618b3076a3f88ca7c6916dfc6dcfede81"
+  },
+  "assets/review/sbd-reference.png": {
+    "bytes": 98901,
+    "sha256": "0e6ae49d6df2d6574c028455e0ffd9644b22c0eaa9fa18b55ab4325d7ba6b414"
+  },
+  "assets/review/skoleplassen-illustrasjon.png": {
+    "bytes": 3326919,
+    "sha256": "16714755260a2b920e227b8958a58cfcb7af10d4c1b08cc905c86fc8b4bfff3d"
+  },
+  "assets/review/training-application-transcript-en.txt": {
+    "bytes": 9209,
+    "sha256": "56f7fb42068dca0c0a43fbd75292514017fc23f32bd20c5fc70c60e5a2795934"
+  },
+  "assets/review/training-application-transcript.txt": {
+    "bytes": 9157,
+    "sha256": "a210dddaf7d4d419e9677f6022becd122e97ce53f3e62a6f9f5c471725fa3996"
+  },
+  "assets/review/training-refusal-transcript-en.txt": {
+    "bytes": 1356,
+    "sha256": "8a78d25430cf0da42d1f83927e6aa7107f3fae26356fc113efc488c4d6717e8a"
+  },
+  "assets/review/training-refusal-transcript.txt": {
+    "bytes": 1205,
+    "sha256": "a290ca44555455116dd0eb6a9aaa4def6ed16734c0f76b29208d91cbfc6c4560"
+  },
+  "assets/romlyd/drums.flac": {
+    "bytes": 4034154,
+    "sha256": "7dcd419bbfb173655cd781168455a641bc467d7d8d11baad3d165c69591c263c"
+  },
+  "assets/romlyd/full.flac": {
+    "bytes": 4402718,
+    "sha256": "87517f5e81c129665e05284688bafafdace2e3578b962ee4b91380fae9a8fc5c"
+  },
+  "assets/romlyd/melody.flac": {
+    "bytes": 3831361,
+    "sha256": "0e97be4c7fd19919d4adf99daccf6c25a9f437010671c9b1ad2e9223ecf540e0"
+  },
+  "assets/romlyd/tro.wav": {
+    "bytes": 6879702,
+    "sha256": "30e1ac76b6eaa22ba47e0a7415e0e856b834bf1d8f626512053793bfa2f6bfb5"
+  },
+  "assets/romlyd/tyngre.wav": {
+    "bytes": 6879702,
+    "sha256": "df50305aa588e75253f6a6973652eb8320824ab3eb551d551c5d09f2c1c7998a"
+  },
+  "assets/room-guide.css": {
+    "bytes": 3385,
+    "sha256": "ac4280ba51bf11eb65e990871a1daa738ff7f2d51a18c01c6b9808564f5f19f6"
+  },
+  "assets/room-guide.js": {
+    "bytes": 26752,
+    "sha256": "0e6dea286ca1014a27b444a03ebfe63a0b61b4be8ac4c67e417bb25bea61bf83"
+  },
+  "assets/section-motion/story-motion.css": {
+    "bytes": 7209,
+    "sha256": "2808ade9d0988e4579bfe94ab819288974b845215936b990f37e1899d65077e2"
+  },
+  "assets/section-motion/story-motion.js": {
+    "bytes": 5572,
+    "sha256": "df609b60add80648e3b8370ea60691add17905928eca591bc40af6ec273a9cae"
+  },
+  "assets/section-motion/support-call.webp": {
+    "bytes": 103314,
+    "sha256": "756adeed6de747380c7ea7e3c563e12de91f3ca13db4fbc61cbe20e6920723a3"
+  },
+  "assets/section-motion/support-story.mp4": {
+    "bytes": 2427521,
+    "sha256": "5666c86b5bcb62ce54d715cf33d5d9827b2ebc72cdbed0acb72920efcfb71cae"
+  },
+  "assets/section-motion/support-video.css": {
+    "bytes": 198,
+    "sha256": "c0da25bab278a5555e4075afc2905695428426763d31c4614ad20b7ab7204d31"
+  },
+  "assets/share/alarmen-250418.png": {
+    "bytes": 36298,
+    "sha256": "cf9924746bf09879ba28d9b6aba997de24d3f828491c029fddf619866d2cee46"
+  },
+  "assets/site-direction.css": {
+    "bytes": 37206,
+    "sha256": "55bb4ea3f2eea1ce951512fd2e6c6d644143a230bdc7fad7bc050815d47f270e"
+  },
+  "assets/site-direction.js": {
+    "bytes": 2878,
+    "sha256": "ec27cdf6168c65fadfbba3a7dec1f27df16488f46adbc5734734dcef1c1cdd38"
+  },
+  "assets/site-navigation.css": {
+    "bytes": 8194,
+    "sha256": "21397727a1870d2665123f997361247f7a10dde0565684bbe9a182c430b3467f"
+  },
+  "assets/site-navigation.js": {
+    "bytes": 43315,
+    "sha256": "3f4301f0cf27e18d6bfd3e0a86d0956913acc500cf9fb1117280d645d4cb1213"
+  },
+  "assets/site.css": {
+    "bytes": 4194,
+    "sha256": "213d3acf76b6887cb93b66bcb2635fc3d4542c50fbf6119b77562319e82db78d"
+  },
+  "assets/site.js": {
+    "bytes": 20303,
+    "sha256": "6bb4d56f52b637d81fcde45266eaa343f83aabf6b87207f93cfc057fe1f37180"
+  },
+  "assets/social-fulltext-20261103/beltet-en-side01.png": {
+    "bytes": 316906,
+    "sha256": "074a3832a43ee78d2caa35002efff7781850e9486ff0ae27462ec647ed8e5334"
+  },
+  "assets/social-fulltext-20261103/beltet-en-side02.png": {
+    "bytes": 252029,
+    "sha256": "3d7cf11a6f8d343961f672fee89e2510ea05e87abec99a6dba1ea5a2a9e635cc"
+  },
+  "assets/social-fulltext-20261103/beltet-no-side01.png": {
+    "bytes": 254245,
+    "sha256": "9763e5774e8d108d5deaac8b6f3ca37beb5235685c31d6f277c9f3ce67404b29"
+  },
+  "assets/social-fulltext-20261103/beltet-no-side02.png": {
+    "bytes": 332919,
+    "sha256": "dbb615e7d8887adc8c83b6731e147af8bfaeae3d6dedf5c0557b17db9288ab2f"
+  },
+  "assets/social-fulltext-20261103/kampsport-avslag.png": {
+    "bytes": 906912,
+    "sha256": "7eb0e5e1682105fbb66a95785d6adf2d14db2fd300e57b0debf36d55eade430d"
+  },
+  "assets/social-fulltext-20261103/kampsport-en-side01.png": {
+    "bytes": 419334,
+    "sha256": "b4d915015673bfe5fc6116d52dd0bfb01bac2dced88063bc213bb81eacbc8911"
+  },
+  "assets/social-fulltext-20261103/kampsport-en-side02.png": {
+    "bytes": 360186,
+    "sha256": "fa42dfa5860037ec3e9d22033f809c83dd88e88c61971ecb70db8307c9290ef2"
+  },
+  "assets/social-fulltext-20261103/kampsport-en-side03.png": {
+    "bytes": 422949,
+    "sha256": "1617be72671899817d23b053631abf55f3ca2149eb6f555f5ebf0f267af4d3b9"
+  },
+  "assets/social-fulltext-20261103/kampsport-en-side04.png": {
+    "bytes": 159549,
+    "sha256": "c94c0c3b202b22d1d11e3a4bcdf9eafdff4c28bde399b0a199dbc35792da2af7"
+  },
+  "assets/social-fulltext-20261103/kampsport-fotarbeid-illustrasjon.png": {
+    "bytes": 2963666,
+    "sha256": "300aa4e88ec217abf75b98918d9e7a4dc2f941aa374296f4f5bb42e59550ca4a"
+  },
+  "assets/social-fulltext-20261103/kampsport-no-side01.png": {
+    "bytes": 413285,
+    "sha256": "c6626784b98b3575607165abbe060bc3176e9951802644664280598c3b2bb896"
+  },
+  "assets/social-fulltext-20261103/kampsport-no-side02.png": {
+    "bytes": 418820,
+    "sha256": "9fd988f093541d64befe82a49ce92caeb60dc58703ff74ac515407a1111b6778"
+  },
+  "assets/social-fulltext-20261103/kampsport-no-side03.png": {
+    "bytes": 349114,
+    "sha256": "b5577547233fc11774e063377d5d09219b24d08e11d10967e0292727e47374ab"
+  },
+  "assets/social-fulltext-20261103/kampsport-no-side04.png": {
+    "bytes": 156436,
+    "sha256": "5bf8ebf5557819aa3c834cb37d3e0043f3ba5ce11d79ced988182d0d960e3277"
+  },
+  "assets/social-fulltext-20261103/kampsport-soknad-1-og-svar.jpg": {
+    "bytes": 560781,
+    "sha256": "dcb6876fefcc011854c983910aaa5bfce66a6e034d7f5799382297a39fa01698"
+  },
+  "assets/social-fulltext-20261103/kampsport-soknad-2-og-svar.jpg": {
+    "bytes": 642697,
+    "sha256": "9a2e30697b0704fe06023b1cc6491af0a1496ce01b5dab909bacf813292b2242"
+  },
+  "assets/social-fulltext-20261103/kampsport-soknad-3-og-svar.jpg": {
+    "bytes": 566361,
+    "sha256": "80ab74dfe0db79cd80f1d91af2ef0c1dc7bee57a0827896429a3fbc90081ecd6"
+  },
+  "assets/social-fulltext-20261103/kampsport-soknad-side-1.png": {
+    "bytes": 213176,
+    "sha256": "391ae46ed4c51710943da814cfd7e23dfdd7e7b31511044aa2efe597f8f8c4e4"
+  },
+  "assets/social-fulltext-20261103/kampsport-soknad-side-2.png": {
+    "bytes": 263432,
+    "sha256": "383e5f5ac6be33e567f9d21692e659a3c9aed69f6015b788f998eb052e2de014"
+  },
+  "assets/social-fulltext-20261103/kampsport-soknad-side-3.png": {
+    "bytes": 226340,
+    "sha256": "0309e76a8c9f4f214a799b601768c5432a37053d3039d8b37712d8de4fe400eb"
+  },
+  "assets/social-fulltext-20261103/lar-allegory-v2.png": {
+    "bytes": 2683635,
+    "sha256": "8fa2eb8cb10a00f5a91edaaa15f9d7f35a297cd74817e796d65e5a16b4964858"
+  },
+  "assets/social-fulltext-20261103/lar-en-side01.png": {
+    "bytes": 303980,
+    "sha256": "a11cff54c09cd1f612b4def4650c5235b4a82dc46dd832fe4340a519cc1e4f03"
+  },
+  "assets/social-fulltext-20261103/lar-en-side02.png": {
+    "bytes": 285215,
+    "sha256": "817b975e7ca6ec7c7749e5e4538d4024bb1b9a9f23fb97f42bc76ebadfeb52fd"
+  },
+  "assets/social-fulltext-20261103/lar-en-side03.png": {
+    "bytes": 284017,
+    "sha256": "067ce46e7503bb8f49d950176942134e31c12297b23f658fcade64fdd6bf5cbf"
+  },
+  "assets/social-fulltext-20261103/lar-en-side04.png": {
+    "bytes": 179302,
+    "sha256": "68335720c11962a7bc075b0e635ec92cb9c5be3056cba162758158b09a277813"
+  },
+  "assets/social-fulltext-20261103/lar-en-side05.png": {
+    "bytes": 361305,
+    "sha256": "6e78494b5fbe894d77ea05c3ece6398816332b76b7c9640d574f6a006058b96c"
+  },
+  "assets/social-fulltext-20261103/lar-en-side06.png": {
+    "bytes": 244402,
+    "sha256": "66a3879e1643a4cb46eebadb4237ca0de5575994be09f818d5733f077446c24c"
+  },
+  "assets/social-fulltext-20261103/lar-no-side01.png": {
+    "bytes": 304040,
+    "sha256": "0f891a9fd827e58563bd13393437a8059984fbc176080fd293f407fc113ec7fa"
+  },
+  "assets/social-fulltext-20261103/lar-no-side02.png": {
+    "bytes": 323460,
+    "sha256": "eaee796e8f82cdd1ac26d49f470758e4ce71e49ee9be4c1d2a3d8a268bf7f4f8"
+  },
+  "assets/social-fulltext-20261103/lar-no-side03.png": {
+    "bytes": 327202,
+    "sha256": "27f17d7bd7b184451fe3e3fb4c4d15a926e6788a49b5380a4e21929d35c7e648"
+  },
+  "assets/social-fulltext-20261103/lar-no-side04.png": {
+    "bytes": 313126,
+    "sha256": "8d2611caef53f4d78ab6be8d560f8ff41996cc837a90ad89b94df836185cd9fd"
+  },
+  "assets/social-fulltext-20261103/lar-no-side05.png": {
+    "bytes": 234838,
+    "sha256": "6fed16420b48dbf58ca32ce412f1e25d61ca1deee9fd8596fb23ad6f67240594"
+  },
+  "assets/social-fulltext-20261103/lar-tipset-20260811-sladdet-side-01.png": {
+    "bytes": 300716,
+    "sha256": "058933e5ded9a9c91e4d482434c796b38e5bf3805bd72a498611133a86c91044"
+  },
+  "assets/social-fulltext-20261103/lar-tipset-20260811-sladdet-side-02.png": {
+    "bytes": 205657,
+    "sha256": "3cd1430d586a5461b92e875d1b15e2145d66cb0f3223e98e5dd2e6cba1b54ac7"
+  },
+  "assets/social-fulltext-20261103/sbd-reference.jpg": {
+    "bytes": 98901,
+    "sha256": "0e6ae49d6df2d6574c028455e0ffd9644b22c0eaa9fa18b55ab4325d7ba6b414"
+  },
+  "assets/social-fulltext-20261103/sbd-reference.png": {
+    "bytes": 98901,
+    "sha256": "0e6ae49d6df2d6574c028455e0ffd9644b22c0eaa9fa18b55ab4325d7ba6b414"
+  },
+  "assets/social-fulltext-20261103/skole-en-side01.png": {
+    "bytes": 315716,
+    "sha256": "6d5fe11de0267839c3410e6ef6b9c3353765e3053a14fde7ff6354a75167c945"
+  },
+  "assets/social-fulltext-20261103/skole-en-side02.png": {
+    "bytes": 316073,
+    "sha256": "1374d68759f104413e518a8e39fbdbb4c94f186e611ff46d67060d1849d64c57"
+  },
+  "assets/social-fulltext-20261103/skole-en-side03.png": {
+    "bytes": 353543,
+    "sha256": "619d61255986a8e86480f7dce7349732ac9e7d6d144696155552a812167929aa"
+  },
+  "assets/social-fulltext-20261103/skole-en-side04.png": {
+    "bytes": 368679,
+    "sha256": "86cda82a38009e0d26b3c982425ca4dd6190ca0b0ef6d32de6af2da1744175f5"
+  },
+  "assets/social-fulltext-20261103/skole-en-side05.png": {
+    "bytes": 312959,
+    "sha256": "a42174e4042bc5c31735ac9752be4f68e2901c687cda32f7f7cfccb294d2e22a"
+  },
+  "assets/social-fulltext-20261103/skole-en-side06.png": {
+    "bytes": 335912,
+    "sha256": "1cecec0e655a226bc04975c1bd8b9fa22a26aa81aaff780694f76d632e33d5c2"
+  },
+  "assets/social-fulltext-20261103/skole-en-side07.png": {
+    "bytes": 369031,
+    "sha256": "7c10ed49e373df282aa2d3f02207739739eaf26b89fe1eb5030d98a69f16fa39"
+  },
+  "assets/social-fulltext-20261103/skole-en-side08.png": {
+    "bytes": 181509,
+    "sha256": "35b566f8c726ea80cb3d903dc94842c099272bb2939095a574547e5a19343234"
+  },
+  "assets/social-fulltext-20261103/skole-no-side01.png": {
+    "bytes": 287795,
+    "sha256": "445b2399c1865413a09c37f948098cbffa5d54086431013826e1133d1d2ceba0"
+  },
+  "assets/social-fulltext-20261103/skole-no-side02.png": {
+    "bytes": 295881,
+    "sha256": "e2dc23cbeddce44ef3b821a119d7ec589579c96e5b3846d4f301719e7bb9d51e"
+  },
+  "assets/social-fulltext-20261103/skole-no-side03.png": {
+    "bytes": 341358,
+    "sha256": "baa703f3f63e0b71fb8b0286363cf31ea8bb43f28d7e2c8b2157db1c72b4b01c"
+  },
+  "assets/social-fulltext-20261103/skole-no-side04.png": {
+    "bytes": 346307,
+    "sha256": "682cdf799ee2c7be48fc4ad9f6b89a53d49cb41789b189fedb9d7cf31ae24d4e"
+  },
+  "assets/social-fulltext-20261103/skole-no-side05.png": {
+    "bytes": 391486,
+    "sha256": "7e709462fdf213a179a10f137eab7bbf31bc1b87fd327beab067c54f58a42030"
+  },
+  "assets/social-fulltext-20261103/skole-no-side06.png": {
+    "bytes": 363188,
+    "sha256": "aec4c5bd0c6f2c0792070a71c5fcdc065f84328d17cfd40d7d76165ea5f3c623"
+  },
+  "assets/social-fulltext-20261103/skole-no-side07.png": {
+    "bytes": 341006,
+    "sha256": "98d5507dbe0dfb0e22171ddbc91e28d2cfd0a45c6bb8c831f4dbe4d83ea13e7e"
+  },
+  "assets/social-fulltext-20261103/skoleplassen-illustrasjon.png": {
+    "bytes": 3326919,
+    "sha256": "16714755260a2b920e227b8958a58cfcb7af10d4c1b08cc905c86fc8b4bfff3d"
+  },
+  "assets/social-fulltext-20261103/treningsbelte-avslag.png": {
+    "bytes": 319424,
+    "sha256": "a648999e49f68113b4514e73f2e4717618b3076a3f88ca7c6916dfc6dcfede81"
+  },
+  "assets/split-navigation.css": {
+    "bytes": 17527,
+    "sha256": "22ef7d4c5beeae5d6aabeb00ac39495669c693beabce1c62dc4c62597b80d3a1"
+  },
+  "assets/split-navigation.js": {
+    "bytes": 33010,
+    "sha256": "ef357abc4a3898ae926370cb0b48c33472cc73fd86b30600a2388f53332e1225"
+  },
+  "assets/study-app.mjs": {
+    "bytes": 41438,
+    "sha256": "b9e8ea554d7bbe1b7c8414c2d18241bcb24c9e41b919b308658a5dbd6ba29fdc"
+  },
+  "assets/study-core.mjs": {
+    "bytes": 13359,
+    "sha256": "db69546e31da46ecfd5c89eb539d648b301bc191325eea5d4d4103e76054d5c6"
+  },
+  "assets/study-funding.mjs": {
+    "bytes": 22465,
+    "sha256": "f747d41a307273abf2b7bca161c5b059a6e2d546678516f3e30cb129e214cb9a"
+  },
+  "assets/study-i18n.mjs": {
+    "bytes": 27959,
+    "sha256": "b1b1ac0ca196db4ab828e12f58fa255f2a2f41cb75116f43afe75adc39538dd8"
+  },
+  "assets/study-intake-app.mjs": {
+    "bytes": 34101,
+    "sha256": "c1f3ec392ed6f2d0626a974fd186ad0bd438b0aae61e6288541d48185c33f4f8"
+  },
+  "assets/study-intake-client.mjs": {
+    "bytes": 10406,
+    "sha256": "a87e021071c130676b8a5e7df592e127c894198f053628fe04f7f4de22d793b3"
+  },
+  "assets/study-intake.css": {
+    "bytes": 4779,
+    "sha256": "de28595c3e14264075ccca6e578d3ce9537b1b0fa39869067669f484d1f880d2"
+  },
+  "assets/study-progress.mjs": {
+    "bytes": 26297,
+    "sha256": "f3c4357b62b40f1a6b4ce71479771192b2709e120b4f6c519260c676dea7686b"
+  },
+  "assets/study-vault.mjs": {
+    "bytes": 1969,
+    "sha256": "8c1028056994abfd26f38687b20c9c58dccac97d54c61bc6bc05c5f8b4fde0aa"
+  },
+  "assets/study.css": {
+    "bytes": 11337,
+    "sha256": "f7c05be1c4908805e2f82112de3de2928288e107a4ede4d83661b410725ea26f"
+  },
+  "assets/subpage-art.css": {
+    "bytes": 1246,
+    "sha256": "da39a8751c8520088b7be213bf3c8bb2723bd248ebeb55a494bc56d74f4db276"
+  },
+  "assets/subpage-art.js": {
+    "bytes": 3772,
+    "sha256": "19295138df07ea844fc05fd3f78e86737bdad019cfe1f747cad83ae5d705b0d5"
+  },
+  "assets/testimony-review.js": {
+    "bytes": 3268,
+    "sha256": "dba8e16dc51c5a162ccfd3c0d07c6eef80292221df8b02f726e5bb1d2428c78a"
+  },
+  "assets/witness-analysis-bridge.mjs": {
+    "bytes": 1489,
+    "sha256": "9fb323829f20795799ad9f639f2350036344f823ea2aefc3cf0cabac31de69a2"
+  },
+  "audio-letters.css": {
+    "bytes": 2737,
+    "sha256": "f5336ef66a0b90746bb546146d6eb98503ebab0734cfef1984bedbe7ddb283f8"
+  },
+  "audio-letters.js": {
+    "bytes": 8870,
+    "sha256": "4f9848ceb54253ec110d89cc5d9c6a9de58e623a12511413bb0ecd6eccc3303c"
+  },
+  "bergen-port/atmosphere.js": {
+    "bytes": 8790,
+    "sha256": "b8b0d2ccb0941a349c04c221ade6501da23fe4d21b72e0ea64242da410ee005f"
+  },
+  "bergen-port/entries.js": {
+    "bytes": 123945,
+    "sha256": "164134e2eb58902c6c7c25c4e4ffe8e212e8c530ec6d866be7bc5c2d0fda2d62"
+  },
+  "bergen-port/gate.css": {
+    "bytes": 7899,
+    "sha256": "634786fa0a2fd4353a148fe3f6568254d6706f1dfcf56392b8e6f9a22092d44c"
+  },
+  "bergen-port/gate.js": {
+    "bytes": 7312,
+    "sha256": "84432165c3f1632bbfc5ceaa2ba09361a0535833f820b50928b67ccc2ae82585"
+  },
+  "bergen-port/index.html": {
+    "bytes": 2328,
+    "sha256": "945eff3ba92d8c36540763aa7a37a81e86cfb9a0382a1ff234d26a1239f531e8"
+  },
+  "bergen-port/live-entries.js": {
+    "bytes": 5414,
+    "sha256": "2325027aea38d48d772a51fe565ebce6c6769327ae1100eff3803ed8068e5843"
+  },
+  "bergen-port/night.webp": {
+    "bytes": 222824,
+    "sha256": "5019dbc6aaa4ae07d454bb4a8563ea857523e53c4fabc6af6e07c6330557859e"
+  },
+  "bergen-port/paper-grain.png": {
+    "bytes": 28955,
+    "sha256": "067950505734e3a94d71080800f02d703f61aaa184631c243a9f7fb3c1ae4556"
+  },
+  "bidrag/index.html": {
+    "bytes": 23719,
+    "sha256": "a6b2ca254bccef3bae170cd28a1809c482411e456cd16cbaf4ec01f35eb319bb"
+  },
+  "boken/index.html": {
+    "bytes": 16808,
+    "sha256": "5513e19081f87b39338bb9540246e8f1389714784e5e4911e38c7721aad72424"
+  },
+  "boken/normalitetsprinsippet/index.html": {
+    "bytes": 12967,
+    "sha256": "44316f6c83f580f11e1b86b18a7983fc26a6f5e48bb08e96fcd637de58c276ac"
+  },
+  "book-art-data.js": {
+    "bytes": 24306,
+    "sha256": "bb6a6706adff7c481411b79126b07b0f0a1b95ccfc32b8d78400ab7b2daa6e5b"
+  },
+  "butikk/index.html": {
+    "bytes": 4716,
+    "sha256": "e141c59a2580d1f0a44a55abf17e6f1cefa18d62e3f97ea8bad17541e97265f2"
+  },
+  "cinema-experience.css": {
+    "bytes": 6816,
+    "sha256": "b158c9941af158905d86a046e932ccc015bd2c6231b6bcc9d0e7f76de4a8e6ba"
+  },
+  "cinema-experience.js": {
+    "bytes": 9577,
+    "sha256": "47da2514ae8d1b7c53574e8b74fe2d77cdcffa2c982d5548223b7fbc19102d85"
+  },
+  "collaborate/index.html": {
+    "bytes": 5595,
+    "sha256": "4bae264fc57cfb1d4c0e3c33fb5673cd7a5a04d8c7a73e318e6aa3a2e330f83d"
+  },
+  "counsel-choice.css": {
+    "bytes": 2965,
+    "sha256": "60075158631f12733e6ceb319d18a4315b6dccd2793504170ed863bcc9d790d6"
+  },
+  "counsel-choice.js": {
+    "bytes": 9424,
+    "sha256": "e17bcbe44a8ec2da80b74d45b2e6238a865da4bc79af7e36d8517d717c653e73"
+  },
+  "creative-movement.css": {
+    "bytes": 6708,
+    "sha256": "080de1f8752f600cb91de098d25a32ebbe7d58aabe59e463a9027bf602ad9913"
+  },
+  "creative-studio.js": {
+    "bytes": 50602,
+    "sha256": "1430cd3284467a2a53db0e6116335a9d9b1c4baa1f73d02353f214dfe3ab3b7f"
+  },
+  "creator-atlas-preview.mjs": {
+    "bytes": 2630,
+    "sha256": "9576ed6f18af673bab9cb6184be8e4b9cccc126accb8a55e7af27e1c981e8164"
+  },
+  "creator-print-placement.js": {
+    "bytes": 295,
+    "sha256": "86259f4b28a24b456c77a04642990d08ad84817487ba249a62bf52d431b107b8"
+  },
+  "dagbok/2026-11-07-gi-joe/index.html": {
+    "bytes": 19551,
+    "sha256": "7c189667c99e9b4b8207e16b42356b75e26b77c1c2796ac610b97bf9db42543d"
+  },
+  "dagbok/2026-11-09-vi-krever-svar/index.html": {
+    "bytes": 16197,
+    "sha256": "ff3e415d872ac5bab309dabfcd21d5c065910d4a138698759e1b44f17d950edb"
+  },
+  "dagbok/2026-11-11-o-dog/index.html": {
+    "bytes": 21128,
+    "sha256": "8c7fec9a55426d8986a555c18b82f54330068a06f3dae113834e55c57ca431e0"
+  },
+  "dagbok/2026-11-12-svar-til-regionen/index.html": {
+    "bytes": 10093,
+    "sha256": "d7961615395ebbe1beaab9a0c6abeda1379c1b4bb38e06da253b7653adc56f3a"
+  },
+  "dagbok/alarmen/index.html": {
+    "bytes": 12197,
+    "sha256": "25200c5d46e0f8d148f83c344495b26af79306334211d59844b3169289432457"
+  },
+  "dagbok/fanger-til-gjenbruk/index.html": {
+    "bytes": 51227,
+    "sha256": "9f0a47d50f747878e7de80af8a839d3f1e05e5b1d323e817ae5e10a2c23118ef"
+  },
+  "dagbok/fem-minutter-i-skolegangen/index.html": {
+    "bytes": 20779,
+    "sha256": "c9ef142d5ede3fc88c9bf0bf8ab9400978830bf838b51fd0d30178a141183fe0"
+  },
+  "dagbok/hit-men-ikke-lenger/Mottakerstatus.html": {
+    "bytes": 83131,
+    "sha256": "4e1c5c05d4a3b12891adf632cb9a06271ffb57db70ecefb11b862611b4346522"
+  },
+  "dagbok/hit-men-ikke-lenger/index.html": {
+    "bytes": 2364103,
+    "sha256": "e2d0bd917e50cfc98b012860cae6d13940882efe5602cb88953a3cec32bf7174"
+  },
+  "dagbok/index.html": {
+    "bytes": 25873,
+    "sha256": "20975eab0e5b00b8a81edeb634c7f2ff01480f0cb24cb946c23d3e3214e6fb21"
+  },
+  "dagbok/lar-bak-murene/index.html": {
+    "bytes": 22873,
+    "sha256": "91c00809329742e5aefdc1a0c17ebc539664275a5f5cec5b1e0f75ae82a49d26"
+  },
+  "dagbok/musikkrommet/index.html": {
+    "bytes": 4508,
+    "sha256": "4a0a53eacca4714a6e2c47361c14abb547edc290edf0de249815bef7c017ecce"
+  },
+  "dagbok/nar-dorene-til-kunnskapen-stenges/index.html": {
+    "bytes": 11931,
+    "sha256": "941aa21b0c6eec4703d6708b896bc7122deaf6a785e49b4993e9a4e630577040"
+  },
+  "dagbok/pa-rastgarden/index.html": {
+    "bytes": 9612,
+    "sha256": "a74ce14ecba1afad83cbe982ceb49e4c5a0f305a534cbf342a242decfb40368a"
+  },
+  "dagbok/skoleplassen/index.html": {
+    "bytes": 19613,
+    "sha256": "2ff3a2e5253ff55a5ab83217b3a312932215ecdf35408d83aa78194d9ecdac80"
+  },
+  "dagbok/trening/index.html": {
+    "bytes": 17828,
+    "sha256": "373544a9b05325bc2b4773b43c862ae6ce5b07b33e511de3b8206072a5f2cc53"
+  },
+  "dagbok/treningsbeltet/index.html": {
+    "bytes": 12273,
+    "sha256": "f8c18ade2534b2f78d6965d21bb3b38e5c791b9f73862e9884f2f47521763491"
+  },
+  "den-trojanske-hesten/index.html": {
+    "bytes": 9050,
+    "sha256": "2849557b0395034d45dc10fdff36058f36a760a0a9f9d006afc8833872191a00"
+  },
+  "design-20261029.css": {
+    "bytes": 11951,
+    "sha256": "1e4ccd3334bc508878499c9d8cd84e927f1486b49fd662711a06bf4f00a314c5"
+  },
+  "design-assets/FONT-LICENSE.txt": {
+    "bytes": 5208,
+    "sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125"
+  },
+  "design-assets/approved-illustrations/active-illustration-versions.json": {
+    "bytes": 17652,
+    "sha256": "9851cf47096ad58152f859b91d10e9f56311768439e680bf506a9503bf3a7501"
+  },
+  "design-assets/approved-illustrations/book-page-12-fd7c50729ca3bbe429ee10b8dce13f7b6adda6bcf80c34a953e1225783d7bb7f.webp": {
+    "bytes": 2139236,
+    "sha256": "fd7c50729ca3bbe429ee10b8dce13f7b6adda6bcf80c34a953e1225783d7bb7f"
+  },
+  "design-assets/approved-illustrations/book-page-122-848c400007067126a0059f2463b9ba7544b963f1dd83d075e6a4b20b1a588e79.webp": {
+    "bytes": 1644676,
+    "sha256": "848c400007067126a0059f2463b9ba7544b963f1dd83d075e6a4b20b1a588e79"
+  },
+  "design-assets/approved-illustrations/book-page-14-3732d45ca359dfb5e8b1521925dd6fecf6174042586b60f3c2b60c08f525006e.webp": {
+    "bytes": 1948692,
+    "sha256": "3732d45ca359dfb5e8b1521925dd6fecf6174042586b60f3c2b60c08f525006e"
+  },
+  "design-assets/approved-illustrations/book-page-18-98c37eb8b5755f65ee481fe8821ddf210b6db027dc0f0b22fa9b1fb54ba19d45.webp": {
+    "bytes": 2298358,
+    "sha256": "98c37eb8b5755f65ee481fe8821ddf210b6db027dc0f0b22fa9b1fb54ba19d45"
+  },
+  "design-assets/approved-illustrations/book-page-184-0f1e53d9f08f45625622b8009153ce34a886c453c4a5b377c7b73163260dbd04.webp": {
+    "bytes": 2255622,
+    "sha256": "0f1e53d9f08f45625622b8009153ce34a886c453c4a5b377c7b73163260dbd04"
+  },
+  "design-assets/approved-illustrations/book-page-218-1861f0df4727f1a326b3664b1ad02250308c4bfd415ca1795bafd3a383a1883e.webp": {
+    "bytes": 2195420,
+    "sha256": "1861f0df4727f1a326b3664b1ad02250308c4bfd415ca1795bafd3a383a1883e"
+  },
+  "design-assets/approved-illustrations/book-page-22-9a9eaf8c27821b9709d200f3bd9e1050ace73944bb9b7ce00a58ba5d69e61829.webp": {
+    "bytes": 2425032,
+    "sha256": "9a9eaf8c27821b9709d200f3bd9e1050ace73944bb9b7ce00a58ba5d69e61829"
+  },
+  "design-assets/approved-illustrations/book-page-224-2f81982f5a65769313ab8aa25f7a0ba9af8993e2ac2adec528caf227663fcbf1.webp": {
+    "bytes": 376940,
+    "sha256": "2f81982f5a65769313ab8aa25f7a0ba9af8993e2ac2adec528caf227663fcbf1"
+  },
+  "design-assets/approved-illustrations/book-page-256-833c62843bc2418bd1283e402d6bfd8b390899e46fd43a3eeb1a1495f423730c.webp": {
+    "bytes": 2122920,
+    "sha256": "833c62843bc2418bd1283e402d6bfd8b390899e46fd43a3eeb1a1495f423730c"
+  },
+  "design-assets/approved-illustrations/book-page-324-56c167becedad9291960a20ef76904c13047ac4a51fa363b449e5ee890bc6536.webp": {
+    "bytes": 2035168,
+    "sha256": "56c167becedad9291960a20ef76904c13047ac4a51fa363b449e5ee890bc6536"
+  },
+  "design-assets/approved-illustrations/book-page-336-974e10cb397cb7e591b8c91e29dee509366643646fddf824da1e09c394e46e04.webp": {
+    "bytes": 2421474,
+    "sha256": "974e10cb397cb7e591b8c91e29dee509366643646fddf824da1e09c394e46e04"
+  },
+  "design-assets/approved-illustrations/book-page-34-b8e7de61b34475404b4fe2ba72352c8e500428dfafee03f201ec377daf36ab9f.webp": {
+    "bytes": 2444246,
+    "sha256": "b8e7de61b34475404b4fe2ba72352c8e500428dfafee03f201ec377daf36ab9f"
+  },
+  "design-assets/approved-illustrations/book-page-340-ae56a2741681370d204caf6ca619af51513743eb51f99ee7e197753c27b42a7d.webp": {
+    "bytes": 2263760,
+    "sha256": "ae56a2741681370d204caf6ca619af51513743eb51f99ee7e197753c27b42a7d"
+  },
+  "design-assets/approved-illustrations/book-page-344-19c32d3d5ee97938dd6afe8f6bb7513b2d4b0b872c4d41f3c8853cd5f3bbca29.webp": {
+    "bytes": 1873232,
+    "sha256": "19c32d3d5ee97938dd6afe8f6bb7513b2d4b0b872c4d41f3c8853cd5f3bbca29"
+  },
+  "design-assets/approved-illustrations/book-page-348-18f9c815f4b6230cf52174109c42b4bdf1ea40c66a7085dcc5d7a56306e50995.webp": {
+    "bytes": 1905618,
+    "sha256": "18f9c815f4b6230cf52174109c42b4bdf1ea40c66a7085dcc5d7a56306e50995"
+  },
+  "design-assets/approved-illustrations/book-page-352-651b0abcef10d9fbd1b6937d285a55986b8d3084eb62b781bd78cfb9e012234d.webp": {
+    "bytes": 2691970,
+    "sha256": "651b0abcef10d9fbd1b6937d285a55986b8d3084eb62b781bd78cfb9e012234d"
+  },
+  "design-assets/approved-illustrations/book-page-358-ae214f6b3a9e3d3d925dc8ddd24c88445af57572166207036145c748468c094f.webp": {
+    "bytes": 1900804,
+    "sha256": "ae214f6b3a9e3d3d925dc8ddd24c88445af57572166207036145c748468c094f"
+  },
+  "design-assets/approved-illustrations/book-page-366-aa4a00416864d4de6e1160f80e4a3e336e62673613cef6adbcbd7ee4dc7fcd0d.webp": {
+    "bytes": 2068234,
+    "sha256": "aa4a00416864d4de6e1160f80e4a3e336e62673613cef6adbcbd7ee4dc7fcd0d"
+  },
+  "design-assets/approved-illustrations/book-page-38-5028ac7205f656b72f23c4d73b95c9397dc14ebb092ef8762b269c1a7beed9a0.webp": {
+    "bytes": 2210144,
+    "sha256": "5028ac7205f656b72f23c4d73b95c9397dc14ebb092ef8762b269c1a7beed9a0"
+  },
+  "design-assets/approved-illustrations/book-page-384-70d36b6a6de260050a2952df1cffd3ad917dce7f63611c816a34136bbf9c2099.webp": {
+    "bytes": 2168494,
+    "sha256": "70d36b6a6de260050a2952df1cffd3ad917dce7f63611c816a34136bbf9c2099"
+  },
+  "design-assets/approved-illustrations/book-page-42-96399e8f6dbf8e725c8eda44fbb62fa5d83b4a39f4fb067b4394d615aa25e2dc.webp": {
+    "bytes": 2595096,
+    "sha256": "96399e8f6dbf8e725c8eda44fbb62fa5d83b4a39f4fb067b4394d615aa25e2dc"
+  },
+  "design-assets/approved-illustrations/fri-presse-c2082aa9b1401973757fc9f9520dada4c4e36ac98651a99a03fe2059e0c37a58.webp": {
+    "bytes": 2136900,
+    "sha256": "c2082aa9b1401973757fc9f9520dada4c4e36ac98651a99a03fe2059e0c37a58"
+  },
+  "design-assets/approved-illustrations/gjenbruk-16872400f1db5e2c943824b4540506faf285e00bbc1e056b30cc09573a1b36e9.png": {
+    "bytes": 3089299,
+    "sha256": "16872400f1db5e2c943824b4540506faf285e00bbc1e056b30cc09573a1b36e9"
+  },
+  "design-assets/approved-illustrations/gjenbruk-c38d5fda603e9bb4f7d6e6bfd6c946aaf7a6db749ae47aadf1e6f38ac39bd797.webp": {
+    "bytes": 2692760,
+    "sha256": "c38d5fda603e9bb4f7d6e6bfd6c946aaf7a6db749ae47aadf1e6f38ac39bd797"
+  },
+  "design-assets/approved-illustrations/kampsport-diary-b04bb7dfcc2cf6443c038428c70202c351e125bcc695d8f2636f5014157adce4.webp": {
+    "bytes": 2072644,
+    "sha256": "b04bb7dfcc2cf6443c038428c70202c351e125bcc695d8f2636f5014157adce4"
+  },
+  "design-assets/approved-illustrations/lar-bak-murene-80643262351fb9d6e4de954d72707ed2fb72610c7d8a3e6296027439d3b07136.webp": {
+    "bytes": 2310206,
+    "sha256": "80643262351fb9d6e4de954d72707ed2fb72610c7d8a3e6296027439d3b07136"
+  },
+  "design-assets/approved-illustrations/skoleplassen-diary-a261e5ecdf855f130d37df7c6c5d07e478f18fdd640d6e728c86bd9ce7b35d25.webp": {
+    "bytes": 2443608,
+    "sha256": "a261e5ecdf855f130d37df7c6c5d07e478f18fdd640d6e728c86bd9ce7b35d25"
+  },
+  "design-assets/art-depth/book-page-12.png": {
+    "bytes": 174094,
+    "sha256": "ee0a9c58d1b63893e812479d87a9694d6d951230d65e18007e893bf98baa878d"
+  },
+  "design-assets/art-depth/book-page-122.png": {
+    "bytes": 223877,
+    "sha256": "5c363b15a7f644b58153ad50ff7123de2eb057b0e6cd1f280e6b3c75e5d2954d"
+  },
+  "design-assets/art-depth/book-page-14.png": {
+    "bytes": 265198,
+    "sha256": "4f13e3ef8379193670a91d31d3748a89038376d043596c5519cf330b331ec8d0"
+  },
+  "design-assets/art-depth/book-page-18.png": {
+    "bytes": 208448,
+    "sha256": "6c8fd0bd348d063c97ad19aed644b35c0f189490aff7d50712b208adf00e8c5c"
+  },
+  "design-assets/art-depth/book-page-184.png": {
+    "bytes": 224997,
+    "sha256": "31a6b9f98c57fec92bf70f031d6c2db8a80b256d480d7a5a45613bf976637459"
+  },
+  "design-assets/art-depth/book-page-218.png": {
+    "bytes": 261031,
+    "sha256": "a1800e3f6ca2d02c6e040d55f205a5e76e8b153253206209b027800beb98cc11"
+  },
+  "design-assets/art-depth/book-page-22.png": {
+    "bytes": 204462,
+    "sha256": "d2fbb1df5c7725c2aa28408c41e69bf7f672edc22b2cd4acddeeca5e377d97a9"
+  },
+  "design-assets/art-depth/book-page-256.png": {
+    "bytes": 280480,
+    "sha256": "a395dfc0be81b45ea9360cf412ba6940c9346231406dacaf68e4ce67406ee6ce"
+  },
+  "design-assets/art-depth/book-page-324.png": {
+    "bytes": 265516,
+    "sha256": "067d4389c9cf343fa47f4c0c5888c1bd2826cbfd0bc59ca623b71944e10a2b4b"
+  },
+  "design-assets/art-depth/book-page-336.png": {
+    "bytes": 279316,
+    "sha256": "883e63eac9656fe2ded8a8309e747c6e05edcaebac1ee0c2c234a8858f5c4268"
+  },
+  "design-assets/art-depth/book-page-34.png": {
+    "bytes": 241467,
+    "sha256": "07d4d632f10ab4fbfbe918e48d7422a28b9bf11c442f4113366948b6fa002bf5"
+  },
+  "design-assets/art-depth/book-page-340.png": {
+    "bytes": 237729,
+    "sha256": "ddad947440709911526574ea8b918e0f84cf88fd4b7e751fde371502adcddff9"
+  },
+  "design-assets/art-depth/book-page-344.png": {
+    "bytes": 232613,
+    "sha256": "abb0c1ca505ce016a279c7dd151ef530117915a5bc3e561840c1a8309402750a"
+  },
+  "design-assets/art-depth/book-page-348.png": {
+    "bytes": 201712,
+    "sha256": "4cb1a7244f47484e1337264e054ebf02b0f575fa6927620f46f8f3917086d79b"
+  },
+  "design-assets/art-depth/book-page-352.png": {
+    "bytes": 191707,
+    "sha256": "66d51ac5be40d2bbcbfd547225b5705d8b8708aeffc00a527e2a5365119864af"
+  },
+  "design-assets/art-depth/book-page-366.png": {
+    "bytes": 212838,
+    "sha256": "a2b14fe29eb3ddf61d6a31eaf40edbaba35c5b4075eb1b5dea073e1caabc5bae"
+  },
+  "design-assets/art-depth/book-page-38.png": {
+    "bytes": 279717,
+    "sha256": "4136bb2a9c6a14fe6a5491825fd06bc91541884a04615703e47a9b3f1a2175ed"
+  },
+  "design-assets/art-depth/book-page-384.png": {
+    "bytes": 188574,
+    "sha256": "f2542084bf5cf1943119f33222daf9b104c0f4eff216d5de2c8abd9d8146df48"
+  },
+  "design-assets/art-depth/book-page-42.png": {
+    "bytes": 180399,
+    "sha256": "dfeb849c75bfb304cc5b7c0f7bbfeb9df970e99adc90bab0d05cc12e2d0a7cf1"
+  },
+  "design-assets/art-depth/fem-minutter-i-skolegangen.png": {
+    "bytes": 200384,
+    "sha256": "8ddad439c286cf4b3b1edc47c16170e224bb39f3a6d9e348f6911849c1f72f85"
+  },
+  "design-assets/art-depth/fri-presse-diary-allegory.png": {
+    "bytes": 262253,
+    "sha256": "763c8c94605de8016982a2858b87a7f503ebc905174d685217f7d0db907ef04b"
+  },
+  "design-assets/art-depth/fri-presse.png": {
+    "bytes": 262253,
+    "sha256": "763c8c94605de8016982a2858b87a7f503ebc905174d685217f7d0db907ef04b"
+  },
+  "design-assets/art-depth/gjenbruk.png": {
+    "bytes": 228140,
+    "sha256": "8b8ddb19f824827f3188ed440fd1d4d39dc3e805b66a37f32b509bef45bdb6a9"
+  },
+  "design-assets/art-depth/kampsport-diary.png": {
+    "bytes": 296772,
+    "sha256": "ee2b40c569d985bc3f60cd6bd555ed67b6569ca86f2e91f59a9ac711185f46ac"
+  },
+  "design-assets/art-depth/lar-bak-murene.png": {
+    "bytes": 232383,
+    "sha256": "78b0a397de672cb15ad536db93e5cd452583d37a409d2e9152b5aaddbd04f0a1"
+  },
+  "design-assets/art-depth/lar-diary-realistic.png": {
+    "bytes": 232383,
+    "sha256": "78b0a397de672cb15ad536db93e5cd452583d37a409d2e9152b5aaddbd04f0a1"
+  },
+  "design-assets/art-depth/manifest.json": {
+    "bytes": 10685,
+    "sha256": "e8ac33e03f87c6ce0d45b67bc52fe132c5678f9b4e06cd9beabbd04feebe13e6"
+  },
+  "design-assets/art-depth/skoleplassen-diary.png": {
+    "bytes": 322013,
+    "sha256": "62dd74acb8cdce393f007e9669f4fe510efbcce31ed32bd4ccf0ba3e534395e1"
+  },
+  "design-assets/book-corrected-20261030/r8-page-038-corrected.jpeg": {
+    "bytes": 687001,
+    "sha256": "2e8d174a67ebb4c9ae0b99eb1fddce7de4fdfaa2cb2d717ea64a78a2bfe5b9c9"
+  },
+  "design-assets/book-corrected-20261030/r8-page-038-corrected.webp": {
+    "bytes": 369908,
+    "sha256": "164f2c443aa70028954eb05b7e197bd4d9b9c9c96405a53f011ba98365b7d21d"
+  },
+  "design-assets/book-corrected-20261030/r8-page-348-corrected.jpeg": {
+    "bytes": 587002,
+    "sha256": "cdade5218cb961168ff1ba9a035011e5c5dbeb489ce18d4b44b7ae8e093eb433"
+  },
+  "design-assets/book-corrected-20261030/r8-page-348-corrected.webp": {
+    "bytes": 276432,
+    "sha256": "af1daa20f59f8581c330a9d94ce5846c3b60203b6fcd2c701add4b2caf76aebe"
+  },
+  "design-assets/book-r7/page-012.jpeg": {
+    "bytes": 937221,
+    "sha256": "d0b2ac6d3834617019c9b0c279af24119071ac16a3f83ba61e2cdd85f8c643cb"
+  },
+  "design-assets/book-r7/page-012.webp": {
+    "bytes": 268046,
+    "sha256": "46f6a9d56047e1606bf0e08d1162e50d5fd8f7c5f9ea008e51a1058ec2b6bd81"
+  },
+  "design-assets/book-r7/page-014.jpeg": {
+    "bytes": 876271,
+    "sha256": "8f35b03039dd0fb970e4418b92b6eb0959937b00c113600cdc4250592dc3dfd0"
+  },
+  "design-assets/book-r7/page-014.webp": {
+    "bytes": 224032,
+    "sha256": "211abfda35c9762f2f8c09e6937d6dbc406a3e5a4598a17717831f9387381e08"
+  },
+  "design-assets/book-r7/page-018.jpeg": {
+    "bytes": 1031052,
+    "sha256": "1b12f5255510fb465191f552f56892d76f0abce47bb1ee998fcdd5a1ba65aa69"
+  },
+  "design-assets/book-r7/page-018.webp": {
+    "bytes": 286638,
+    "sha256": "71900f11001aeff4a8614a63bb8c661b225384f89fb30a79b45fba7581ce74d2"
+  },
+  "design-assets/book-r7/page-022.jpeg": {
+    "bytes": 1052595,
+    "sha256": "1d9d24c415e9623ece263dedc5dd6343a7f51fb6a40393d755e9b22b9b640912"
+  },
+  "design-assets/book-r7/page-022.webp": {
+    "bytes": 288746,
+    "sha256": "a6fde2a497b5cb0d44c65cfb4d5a6bbff0174d2f65d500f002be2e9fee7c3453"
+  },
+  "design-assets/book-r7/page-028.jpeg": {
+    "bytes": 1067313,
+    "sha256": "dfd76eac077cdcb5a15f4f9b9550f001e404b6a7db07c57738ad3f2b061aae7d"
+  },
+  "design-assets/book-r7/page-028.webp": {
+    "bytes": 296574,
+    "sha256": "3872e7fe49c6f14ea9ba213c4b994026760b0d371815052f29cfd6090a313309"
+  },
+  "design-assets/book-r7/page-036.jpeg": {
+    "bytes": 1030243,
+    "sha256": "26cb2593189cf18531064d9cd3fc385aa936af8bdf8b523aedd9a89e5ddfae1b"
+  },
+  "design-assets/book-r7/page-036.webp": {
+    "bytes": 299422,
+    "sha256": "dc2dadcfcd9e760642d96dfc31ccf9e4c95cbc20c3c560e716f2825b8728b980"
+  },
+  "design-assets/book-r7/page-116.jpeg": {
+    "bytes": 927982,
+    "sha256": "ed154c3a312ea3041dede7b02c4d33aca622597620d80959fc4db79942bb57bc"
+  },
+  "design-assets/book-r7/page-116.webp": {
+    "bytes": 240428,
+    "sha256": "4e008a305ac97a446ba413a4f367eca9c190c30ada98a1260cccd5b5855aa396"
+  },
+  "design-assets/book-r7/page-164.jpeg": {
+    "bytes": 994483,
+    "sha256": "754e6aef33acd1cf67e35e97e381e401c94c58fa09698774ffe1a459f8a168f1"
+  },
+  "design-assets/book-r7/page-164.webp": {
+    "bytes": 268350,
+    "sha256": "464426e459faff5595da32ddbe1c3bb2b57f65a381a12e6048d96073d45b0b7f"
+  },
+  "design-assets/book-r7/page-198.jpeg": {
+    "bytes": 866536,
+    "sha256": "3eec39136061af0ca2b0a5c69a4c10ad767b316b045b42c2f43deca58d937fa5"
+  },
+  "design-assets/book-r7/page-198.webp": {
+    "bytes": 219976,
+    "sha256": "5f4e8d2e0090781dd129862aa733c7d607ee8f51f373b6420b3b495ac9376115"
+  },
+  "design-assets/book-r7/page-204.jpeg": {
+    "bytes": 778590,
+    "sha256": "8bd9cec32fcbbe54c56883dbcddb8900c8260546e861fcd5ef1dd16719d481d2"
+  },
+  "design-assets/book-r7/page-204.webp": {
+    "bytes": 204382,
+    "sha256": "855ce744063131a269c656fadcccfd5fa264411c211a6f02cda6597608bbf52b"
+  },
+  "design-assets/book-r7/page-234.jpeg": {
+    "bytes": 816087,
+    "sha256": "f56a0a7b0afb7a047957681042a4e3d450004a4faf851fa46eb691165c2c0d4a"
+  },
+  "design-assets/book-r7/page-234.webp": {
+    "bytes": 217638,
+    "sha256": "d2780928b956e3c2e1b239cfee4f9c44c31a8780ad6be1d1aac279b7c398e52d"
+  },
+  "design-assets/book-r7/page-302.jpeg": {
+    "bytes": 904417,
+    "sha256": "ff108e37e374d09353bdb66afdc18b5b1614985374403f66d05f0ed5509147fb"
+  },
+  "design-assets/book-r7/page-302.webp": {
+    "bytes": 239202,
+    "sha256": "a953492a03a201e33a746b5e3e23f2319cc9ed08363f06e3ec9812cb8bd3eaba"
+  },
+  "design-assets/book-r7/page-310.jpeg": {
+    "bytes": 1037496,
+    "sha256": "c1fad6988c86ced06ed996ec322000995a09a6a2e796936a9272c5ea9cd57418"
+  },
+  "design-assets/book-r7/page-310.webp": {
+    "bytes": 281280,
+    "sha256": "cb75db6490bab45d6e3178033d1d1dac20d52bdeab8fce256fc9b31a1589470e"
+  },
+  "design-assets/book-r7/page-314.jpeg": {
+    "bytes": 885967,
+    "sha256": "9fec687ecb560d0277566f803230e03e84a9e6006a5877906b88d9912bb41334"
+  },
+  "design-assets/book-r7/page-314.webp": {
+    "bytes": 217774,
+    "sha256": "67639a79685a14bc634e286ff6d2aa4c6c55526e06298420c8bc87346de27af4"
+  },
+  "design-assets/book-r7/page-318.jpeg": {
+    "bytes": 718653,
+    "sha256": "72aae67d51d1c69d2d77101f180b15ae4dab84ee8ac71e2bec1d9811a1ebc54a"
+  },
+  "design-assets/book-r7/page-318.webp": {
+    "bytes": 142076,
+    "sha256": "4178436111f143bfa6a34a37cea3b11d23b2f1826a200c8853f388f600e316a2"
+  },
+  "design-assets/book-r7/page-326.jpeg": {
+    "bytes": 987654,
+    "sha256": "f6cb91607a574884c4aa1eb3b3bbb9a01c7a4657aabe3dffa264fd08ca706fd7"
+  },
+  "design-assets/book-r7/page-326.webp": {
+    "bytes": 258164,
+    "sha256": "7e42b41b32639af6d33916ba8e119cb731596289d33b451dc0ae1651d60079b2"
+  },
+  "design-assets/book-r7/page-328.jpeg": {
+    "bytes": 1156144,
+    "sha256": "4ef5de37d4645a8694a0b9aa01b3b7984c00ce5db0ccad4111e1cb6ceb17be84"
+  },
+  "design-assets/book-r7/page-328.webp": {
+    "bytes": 327188,
+    "sha256": "2c234f73d959b4c0152711c48cf4af7f533a768bd7a094b75df2e3f1f58c1950"
+  },
+  "design-assets/book-r7/page-332.jpeg": {
+    "bytes": 589738,
+    "sha256": "977604463e564b0ab17442fa93eb39563331b66ba40fbbf788063a84984818b4"
+  },
+  "design-assets/book-r7/page-332.webp": {
+    "bytes": 124378,
+    "sha256": "3a4fc1573c2dae4edee320c2b535dfa30bd24d7795ebf744681273310e8e9198"
+  },
+  "design-assets/book-r7/page-340.jpeg": {
+    "bytes": 923896,
+    "sha256": "ad49fc95b1d92cafd54f4f428a5998c3e0f06dbbf06f608ce214ffdd6d1fbcae"
+  },
+  "design-assets/book-r7/page-340.webp": {
+    "bytes": 227282,
+    "sha256": "933928a5a18357cb92411edba7d8f6bdbc67333adc9a667057e633153ca5877b"
+  },
+  "design-assets/book-r7/page-358.jpeg": {
+    "bytes": 913733,
+    "sha256": "4ed85976a3edd4bd7a1b09428b245128bcc1c5e9cf51594eea18816d52fdb86b"
+  },
+  "design-assets/book-r7/page-358.webp": {
+    "bytes": 216400,
+    "sha256": "13892011d7890839799ef6ba74b03d0183e8c240513a06e91be0a7415f25ef23"
+  },
+  "design-assets/book-r8/page-354.jpeg": {
+    "bytes": 1068616,
+    "sha256": "6b7db21040f6a54172541d598a26b2919d40dc86f119b830fe116ad01f569b7e"
+  },
+  "design-assets/book-r8/page-354.webp": {
+    "bytes": 417448,
+    "sha256": "1fbcdd7e4118528e61785ada3c24c2b3501f0e08cbc1a5440f04e212e0ebc0f4"
+  },
+  "design-assets/cover-preview.jpg": {
+    "bytes": 338906,
+    "sha256": "e3a556235dc1ac475e39cd10814718eae2e90d1c27f93ae2b02220746f137c0f"
+  },
+  "design-assets/creators-atlas-20261105.png": {
+    "bytes": 1678169,
+    "sha256": "d38b743dcb77270e92eaa6bddd88e22ba11f0c8d18cf7d47ff2b3931d00f95d9"
+  },
+  "design-assets/display.woff": {
+    "bytes": 25976,
+    "sha256": "18c509ea02245577b1bee2ece5f5273bb380a0bec09bd683020067b7ad9efc44"
+  },
+  "design-assets/dna-sculpture-trellis2-attribution.txt": {
+    "bytes": 361,
+    "sha256": "be43975322059719088aa81c8491191379dc785b3aa26bc5ca30744565eda8c6"
+  },
+  "design-assets/dna-sculpture-trellis2.glb": {
+    "bytes": 2071320,
+    "sha256": "474da21014672453b008b616fee5baa19e842e565d9d0526a2f3446c2ffde4b4"
+  },
+  "design-assets/fellesskap-dame-ny.png": {
+    "bytes": 1853108,
+    "sha256": "dbb6410b8bc98e14bde4de81e090b17a0d23d66e02781d775d6a249bee15cfdb"
+  },
+  "design-assets/fellesskap-herre-ny.png": {
+    "bytes": 1875761,
+    "sha256": "e00e616e0820827a9db249daed0f3f214d0d06a9a4364ce1d0dbc12c63cc6643"
+  },
+  "design-assets/gallery/gjenbruk-korrigert.webp": {
+    "bytes": 368202,
+    "sha256": "32a6f50068592a9dd0366f674cdee2e6bfbc99ebe45feba7123a022226bad8c2"
+  },
+  "design-assets/gallery/illustrasjon_02.webp": {
+    "bytes": 345320,
+    "sha256": "37b4def38a521b3134bdddc9ce05e9b9baca95ac885d6ea43d70e22e16b86f3a"
+  },
+  "design-assets/gallery/illustrasjon_03.webp": {
+    "bytes": 357436,
+    "sha256": "4d0dc11db8c22191b854d2c9bc5a638d9696a9d20c86f3e7c5b4f69890236ea4"
+  },
+  "design-assets/gallery/illustrasjon_04.webp": {
+    "bytes": 393886,
+    "sha256": "08ba859eb2b62aa76093a18e7fe0ea085ecc8009df21028461686a765b823594"
+  },
+  "design-assets/gallery/illustrasjon_05.webp": {
+    "bytes": 376926,
+    "sha256": "de65bf70b21d045d3e64798be7547ae86d32b8402cb12367ee1adb0d78af61d9"
+  },
+  "design-assets/gallery/illustrasjon_07.webp": {
+    "bytes": 338734,
+    "sha256": "f4d24b3efa6b48cef1a8275ff3262a9d07af35495ca2252ca6e30f6608c6d880"
+  },
+  "design-assets/gallery/illustrasjon_08.webp": {
+    "bytes": 428296,
+    "sha256": "3eb435f22d524712f70e1a2e521a69168b82b7c7e62cffebd065dae7cc6337e6"
+  },
+  "design-assets/gallery/illustrasjon_09.webp": {
+    "bytes": 372648,
+    "sha256": "a3deb0fd54896f79a613e119e369e20fe8f190406a276791350628e3db52182b"
+  },
+  "design-assets/gjenbruk-korrigert.png": {
+    "bytes": 3201523,
+    "sha256": "defb52e5436534767ce1d674790c610e495a445d0b9f16651d8a3c42c6f2f947"
+  },
+  "design-assets/hiphop-female-blank.png": {
+    "bytes": 1794642,
+    "sha256": "8647f29900cc78b685fa06ba554d522a1febca7d710d67d7c1e3f3cb288215f6"
+  },
+  "design-assets/hiphop-male-blank.png": {
+    "bytes": 1781373,
+    "sha256": "307fd9d65af5631e9c32e8fa4f7d782535402166475eb5a718e836e4b448e625"
+  },
+  "design-assets/justice-dame.png": {
+    "bytes": 1935314,
+    "sha256": "cf01dad9df6da7d91ca18e73ef372bb9c2195a6aea614669aa1cea275b4e24fb"
+  },
+  "design-assets/justice-herre.png": {
+    "bytes": 1966852,
+    "sha256": "2091fad4ed21d492f56554a596861c54e4bdd53477843881b9fca62e5f4dd68b"
+  },
+  "design-assets/merch/redhood.jpeg": {
+    "bytes": 201874,
+    "sha256": "c53b213e3768de3dbe85be9ce27b077177428d468ec2446d9516a91502ca9955"
+  },
+  "design-assets/new-works/fem-minutter-i-skolegangen.webp": {
+    "bytes": 1530112,
+    "sha256": "a3226123dff43b40349fbd593ab114bb9705c5873a68066dbbce6ccc59995522"
+  },
+  "design-assets/new-works/fri-presse.png": {
+    "bytes": 2296311,
+    "sha256": "4111f60d0f4c4bb9037702dfc7d3a79c465f280d088e4c92d7e4234d9c5f8f66"
+  },
+  "design-assets/new-works/lar-bak-murene.png": {
+    "bytes": 3062267,
+    "sha256": "13fc9a4e98abac65b573a5f3bffa04e420b2d7c22c9f6e441d319c0f9e95cdbc"
+  },
+  "design-assets/saksbord.webp": {
+    "bytes": 56076,
+    "sha256": "4e71440951ee7c8852cdf9a1396f53645ae62af111b1ed55021cc452d12a7ab3"
+  },
+  "design-assets/text.woff": {
+    "bytes": 25068,
+    "sha256": "34c3f71cbb25a8658f0b1f5dc1295ac37b4d39d653dce0f53e67bd5f41cb40de"
+  },
+  "en/about/index.html": {
+    "bytes": 1867,
+    "sha256": "88f8533c93d07e3a8de1f064d85a680dc49bbb04f83e85100ec97e9581682e32"
+  },
+  "en/analyseverksted/index.html": {
+    "bytes": 5557,
+    "sha256": "8877f61763ad248eb2002b8d1807f470a6d495a4b8571fccd396dd2622906fe9"
+  },
+  "en/analysis/index.html": {
+    "bytes": 5751,
+    "sha256": "084758622c11e0cb7f28be7b27366571a76a0093fc618d57d27e4495a5e6b91d"
+  },
+  "en/art-community/art/book-page-12/index.html": {
+    "bytes": 4677,
+    "sha256": "6d4cbea5250a92d3f2fbc3d1031f05684ff7dc0655c455d1b13b749af3df61ec"
+  },
+  "en/art-community/art/book-page-122/index.html": {
+    "bytes": 4726,
+    "sha256": "be7dd46cf5217fb7bea6a45683130be75a88896511187079d9dbfdc010a2768d"
+  },
+  "en/art-community/art/book-page-14/index.html": {
+    "bytes": 4637,
+    "sha256": "7180887458c2fab69d73b91a5e6098a8f360c58e9feeb93ca19979d3a8fb7f3e"
+  },
+  "en/art-community/art/book-page-18/index.html": {
+    "bytes": 4525,
+    "sha256": "5361a3eed1876edb4da23ddc7ff04efd9a942f1dbf841db93fad44ba234098fe"
+  },
+  "en/art-community/art/book-page-184/index.html": {
+    "bytes": 4710,
+    "sha256": "f0172813f74dff90765acb7e5f6ca07cd0900651f48821d5e61af0f326029aed"
+  },
+  "en/art-community/art/book-page-218/index.html": {
+    "bytes": 4710,
+    "sha256": "2a93ba223d1d54593d6fdcb8372be93efc6bae78c88aaa4fbe1a2188e2a45e0b"
+  },
+  "en/art-community/art/book-page-22/index.html": {
+    "bytes": 4525,
+    "sha256": "714e75e474eaf290938a80293e31dd03ca1941fd1f61b5303139909ac26d4e3b"
+  },
+  "en/art-community/art/book-page-224/index.html": {
+    "bytes": 4614,
+    "sha256": "944ec3a217c75693cd6ccb624adf8739dfbfa64fe3e511104958e6b14e46a2ea"
+  },
+  "en/art-community/art/book-page-256/index.html": {
+    "bytes": 4654,
+    "sha256": "9bbd05a038ca47028efccd6ca47fcf2aba163d1aae07abfa184e078841dd111d"
+  },
+  "en/art-community/art/book-page-324/index.html": {
+    "bytes": 4598,
+    "sha256": "ddb8831b6f15401ebac74cace7e8feabadacaac6b260de10ab741c920810a1f8"
+  },
+  "en/art-community/art/book-page-336/index.html": {
+    "bytes": 4654,
+    "sha256": "f57947f690cbd469f00849c365cd093baf4be2365d3b97f928e1b4b295619648"
+  },
+  "en/art-community/art/book-page-34/index.html": {
+    "bytes": 4597,
+    "sha256": "ff97565ce427e76e2a0950983b88b6ed8be3f1d5cf1f7a70106ff008577c88e3"
+  },
+  "en/art-community/art/book-page-340/index.html": {
+    "bytes": 4630,
+    "sha256": "a799b6631d61f3d16039d5c91130efd3ac516abaa83554901a58a459c1393c9d"
+  },
+  "en/art-community/art/book-page-344/index.html": {
+    "bytes": 4622,
+    "sha256": "1db58b174a44cd5ee65a8a81a3d151c10128e6c7635dc4ce5ba3c870735996ae"
+  },
+  "en/art-community/art/book-page-348/index.html": {
+    "bytes": 4710,
+    "sha256": "df9ea6b8f6fe40280b3d8adb1dfddfd2d4d272a5e0838a56a0671cf05e076614"
+  },
+  "en/art-community/art/book-page-352/index.html": {
+    "bytes": 4598,
+    "sha256": "8fcaf2cb20247ae9bfeb54292b507c6a21e389384ee4a9dd7ffc0a6d8dabfbc5"
+  },
+  "en/art-community/art/book-page-358/index.html": {
+    "bytes": 4558,
+    "sha256": "c93b6a1afc1ba61a63eb6774f67fb0e456794cdf01dee8c1ce7c55987f6ea885"
+  },
+  "en/art-community/art/book-page-366/index.html": {
+    "bytes": 4662,
+    "sha256": "1ff82104c0f38880d59e14a7befc47bb3ad66936763b9885e5e34ba77f8800fc"
+  },
+  "en/art-community/art/book-page-38/index.html": {
+    "bytes": 4565,
+    "sha256": "f643ec458345b3ba9aadc05bdd4134b01d695a27ce0055e661986623c57dc05a"
+  },
+  "en/art-community/art/book-page-384/index.html": {
+    "bytes": 4566,
+    "sha256": "985931b03052d3296fb31fc0aa7a45839139f35f8f848cc861afaa0c2ab986e5"
+  },
+  "en/art-community/art/book-page-42/index.html": {
+    "bytes": 4669,
+    "sha256": "170c41a384fca93551dce6cfa5b172c9b0ffc29f9407478aa57ace5a4d4c366b"
+  },
+  "en/art-community/art/fem-minutter-i-skolegangen/index.html": {
+    "bytes": 3208,
+    "sha256": "7bde33349895606139fd47f83d6003f203a7abff0dd2b059633a60f683c5edeb"
+  },
+  "en/art-community/art/fri-presse/index.html": {
+    "bytes": 3160,
+    "sha256": "74d550c5a25d88881860e8f7cee2ffc92e6e152e083acc7fc0d9733f1b98c156"
+  },
+  "en/art-community/art/gjenbruk/index.html": {
+    "bytes": 4439,
+    "sha256": "cc8574fec4072bf1eb9bb0defc18d55c09df6282f67bf539da3c05311845e34f"
+  },
+  "en/art-community/art/kampsport-diary/index.html": {
+    "bytes": 3175,
+    "sha256": "f0630947e7931f999877f2a940629e6f8637cb995e86ba93ae54f263be6184df"
+  },
+  "en/art-community/art/lar-bak-murene/index.html": {
+    "bytes": 3172,
+    "sha256": "ee24945270a5467ea1969eee9870c5a39cb2f7601d10d3d333adf55785fbec0d"
+  },
+  "en/art-community/art/skoleplassen-diary/index.html": {
+    "bytes": 3184,
+    "sha256": "92841e141379febfc8cca539197478a6b6feb253d07dd9274f472257712f21b4"
+  },
+  "en/art-community/index.html": {
+    "bytes": 3114,
+    "sha256": "e04694fa4e493e15d9435d45ec30e4f32479fb576dc6fd814487fe975a2f4b8a"
+  },
+  "en/artist/index.html": {
+    "bytes": 3440,
+    "sha256": "1a56a4f7af10850d972a9edb7e1662d1d2f2993c9ab1bd77de0e1bd2658fdc2e"
+  },
+  "en/bidrag/index.html": {
+    "bytes": 23815,
+    "sha256": "f09d4684cbc601052457c39442d222e793b4460cdebe575197ebae92b0da9cf1"
+  },
+  "en/boken/index.html": {
+    "bytes": 17250,
+    "sha256": "6f3ef432a269f47492475f9f721fee1145ebef4b2e99e6bb34ab38f836c107e8"
+  },
+  "en/boken/normalitetsprinsippet/index.html": {
+    "bytes": 13320,
+    "sha256": "2a80520c873b2ddf39bb41588b3872bcd7b8daef3056a82e8845f3fd7f87065c"
+  },
+  "en/collaborate/index.html": {
+    "bytes": 5664,
+    "sha256": "718ee30c86c95eed449b2df7eea08e37c602bd9da95b75ade11c90a211919648"
+  },
+  "en/counsel-choice/index.html": {
+    "bytes": 7684,
+    "sha256": "926a0ecdb1ab0208d51c2e95d98e46cab6bba1151c941c9f426e86e0ea8b1c1f"
+  },
+  "en/creative-community/art/book-page-12/index.html": {
+    "bytes": 8489,
+    "sha256": "e49bf4d8b4665bb5188ae15aa4a55fda5f74eb868e70f44993e462039b032957"
+  },
+  "en/creative-community/art/book-page-122/index.html": {
+    "bytes": 8582,
+    "sha256": "fcc178bb59a4fe9a53c7b556c7a01b50d5811140ef8dcd13e7fb6e4b3a319dc8"
+  },
+  "en/creative-community/art/book-page-14/index.html": {
+    "bytes": 8464,
+    "sha256": "2da3707714636cc6a424bb31c0de0ffbf4b91974d0596d4e9565c7ee74df97ea"
+  },
+  "en/creative-community/art/book-page-18/index.html": {
+    "bytes": 8347,
+    "sha256": "de0adfa4ac4c2b8ac9f61f25da00563cd7f4c4d4b49c6733bc90055a42cfd209"
+  },
+  "en/creative-community/art/book-page-184/index.html": {
+    "bytes": 8572,
+    "sha256": "ceae144ef00db2756c4b6e2fcb81004479b700a7643ccd4fda9d89b366f48ff7"
+  },
+  "en/creative-community/art/book-page-218/index.html": {
+    "bytes": 8558,
+    "sha256": "55b7e1d2b45ab20b33bcfd480cce7f84e09fa94ab5c72d13a808afb349696966"
+  },
+  "en/creative-community/art/book-page-22/index.html": {
+    "bytes": 8342,
+    "sha256": "49d991e8bd9f1a0c6d3587f45628d9d442f658b16b98031d5696b386dbd5e0f8"
+  },
+  "en/creative-community/art/book-page-224/index.html": {
+    "bytes": 8679,
+    "sha256": "8b7a76b3ed5dd000da0099bd18ce66b610a588ce00d2ded6d385cdbc93a5aa86"
+  },
+  "en/creative-community/art/book-page-256/index.html": {
+    "bytes": 8488,
+    "sha256": "9d71f414d5b55c805f4f7117062685817f2ef4c778fbe872a2cdca47470bb467"
+  },
+  "en/creative-community/art/book-page-324/index.html": {
+    "bytes": 8444,
+    "sha256": "0baf76884898c92e2e46d73a83d92b88ccab1ebc7e1912b728c6953cf5cbf81a"
+  },
+  "en/creative-community/art/book-page-336/index.html": {
+    "bytes": 8491,
+    "sha256": "10173427f3e6da9abbf9543f5b821865978819528d9157e50794ee3fde663b4c"
+  },
+  "en/creative-community/art/book-page-34/index.html": {
+    "bytes": 8410,
+    "sha256": "ea3287ce1382bab82da543791d5ce5d84cc1f714999a8e2536aae563267426c9"
+  },
+  "en/creative-community/art/book-page-340/index.html": {
+    "bytes": 8476,
+    "sha256": "d751a68ea9540723b1512d9a673cdc4e300bcae1b9f19c9f8c77fb5ea557bb00"
+  },
+  "en/creative-community/art/book-page-344/index.html": {
+    "bytes": 8476,
+    "sha256": "d214e80a5d7879da7838b7ba1ec4065606f3a1c9e88eaa91e7586e07fc7c68bf"
+  },
+  "en/creative-community/art/book-page-348/index.html": {
+    "bytes": 8546,
+    "sha256": "620bf0ec38feff1a3448e3cfefa21ce6083565d3b9cc62fe014f4b50e1054a1d"
+  },
+  "en/creative-community/art/book-page-352/index.html": {
+    "bytes": 8445,
+    "sha256": "2bed1e5f248762294404ac93a88e19d2a49becb63778236fe8771d7478ec3772"
+  },
+  "en/creative-community/art/book-page-358/index.html": {
+    "bytes": 8402,
+    "sha256": "dbea5b13174c521df4950a324bee2725d6232c5000eab7904d4eb5b2652bbef7"
+  },
+  "en/creative-community/art/book-page-366/index.html": {
+    "bytes": 8485,
+    "sha256": "29b75d4d754898192681f7848e4785da91a8902d28e8bc358550183f9b11a354"
+  },
+  "en/creative-community/art/book-page-38/index.html": {
+    "bytes": 8401,
+    "sha256": "b1df312c08768cb481be8717adfe296a298871f7bc486c33206251a95d94a34d"
+  },
+  "en/creative-community/art/book-page-384/index.html": {
+    "bytes": 8424,
+    "sha256": "50eab515ec90ecaf33489a0254e0cd3607edff995c8ee8dcc63c24b28defafdf"
+  },
+  "en/creative-community/art/book-page-42/index.html": {
+    "bytes": 8508,
+    "sha256": "6a18560dc3c03565912cbb91f7d145e2c68d9b4d4785954cde093adff8dfc31b"
+  },
+  "en/creative-community/art/fem-minutter-i-skolegangen/index.html": {
+    "bytes": 8806,
+    "sha256": "d24e82e335ae5cba42bbdab335b793ccef57c15adee5cb992139022b1ac64df1"
+  },
+  "en/creative-community/art/fri-presse/index.html": {
+    "bytes": 8378,
+    "sha256": "91f59c43db33beb6fd01990340f92da8b7a446e59a56167c26c644134663bc83"
+  },
+  "en/creative-community/art/gjenbruk/index.html": {
+    "bytes": 8249,
+    "sha256": "34a81bb43dce5e608f9fb6ed80594ab1a67942c66bc67e9197191019af4124de"
+  },
+  "en/creative-community/art/kampsport-diary/index.html": {
+    "bytes": 8794,
+    "sha256": "d7508b77249bd540c06bda4e3ace5c4b3e6f723f9817b5e24f758d6802ee4c58"
+  },
+  "en/creative-community/art/lar-bak-murene/index.html": {
+    "bytes": 8548,
+    "sha256": "61b96b8a788ce7cfb0c4234128408c9d99f878e7ae44960263ba459f36d96b2a"
+  },
+  "en/creative-community/art/skoleplassen-diary/index.html": {
+    "bytes": 8842,
+    "sha256": "0bcd422aeb54600f97f8d8c7573e34e7be3fce75880a34dcb49171770e6f9305"
+  },
+  "en/creative-community/index.html": {
+    "bytes": 33665,
+    "sha256": "7442088581b48630fea8a51011775bcd65558ddc245b78af1683c063d8b21403"
+  },
+  "en/custody-support/index.html": {
+    "bytes": 2080,
+    "sha256": "1c63cc2d156b69a7e64b9818418a94ea61151d696e80db10fdc7694e30668e47"
+  },
+  "en/dagbok/2026-11-07-gi-joe/index.html": {
+    "bytes": 19694,
+    "sha256": "71142a48e9d85e9dd00ee20373ad163befba98c3aed9a08732d039dc1f542b05"
+  },
+  "en/dagbok/2026-11-09-vi-krever-svar/index.html": {
+    "bytes": 16340,
+    "sha256": "3952d51563555a32ef7f22ceb9946aa35efc0cbf095e737cca026d8f1e216cf6"
+  },
+  "en/dagbok/2026-11-11-o-dog/index.html": {
+    "bytes": 21259,
+    "sha256": "75a883752b6eef6710e7c3ad1db6b981415282bafc301a7dad3a529d06a72772"
+  },
+  "en/dagbok/2026-11-12-svar-til-regionen/index.html": {
+    "bytes": 10394,
+    "sha256": "a1c8e6a7160f60093f6aad291290efc42915bd788244bf4a4324650b759ac45d"
+  },
+  "en/dagbok/alarmen/index.html": {
+    "bytes": 12386,
+    "sha256": "0a501d14cf868d4c382cbf0aba947e9b1ef2ec234267a42dc8ad5853b1be1552"
+  },
+  "en/dagbok/fanger-til-gjenbruk/index.html": {
+    "bytes": 53470,
+    "sha256": "235d0f3ea3ac3ae56dca87b41693dbc2523a1a803d07e2bab4e18e21c2539058"
+  },
+  "en/dagbok/fem-minutter-i-skolegangen/index.html": {
+    "bytes": 8847,
+    "sha256": "609ed232bc7c26668f12a0474dfe9109f7965dfd253e5a6654d4ef8deba2b2f0"
+  },
+  "en/dagbok/index.html": {
+    "bytes": 25583,
+    "sha256": "23e86e197783e72b3a2f2d16c6e5a6927b828347d3b5dfa3bc78d6380aa5ead7"
+  },
+  "en/dagbok/lar-bak-murene/index.html": {
+    "bytes": 19919,
+    "sha256": "38a0a63a48eaf63d77c7ce5139f18b030559966a80ef8f416cc5fa9623d806e2"
+  },
+  "en/dagbok/musikkrommet/index.html": {
+    "bytes": 4535,
+    "sha256": "47f871b18e40844c08858bf941aa9a7f30102df1d19af181317306b261fb8ccb"
+  },
+  "en/dagbok/nar-dorene-til-kunnskapen-stenges/index.html": {
+    "bytes": 11287,
+    "sha256": "49e44525875a98a04a6d0419aec1460900e126672df7a405d02a48cd795b1cea"
+  },
+  "en/dagbok/pa-rastgarden/index.html": {
+    "bytes": 9782,
+    "sha256": "d188336bd7a9a234581884fc005edce5c08970538d23c64cbc2f48e4b5a7bf5c"
+  },
+  "en/dagbok/skoleplassen/index.html": {
+    "bytes": 20506,
+    "sha256": "38ad1461ebb7f40c7adfccfaa95e723b6bf5d5c3de061d52d3d91991c15d5a1b"
+  },
+  "en/dagbok/trening/index.html": {
+    "bytes": 18275,
+    "sha256": "f29bfa1d6ac8ba447d9e046f027df59c083d789b3d66e61c24742452566f4df6"
+  },
+  "en/dagbok/treningsbeltet/index.html": {
+    "bytes": 12447,
+    "sha256": "cf538a221e924b76968abf629a6fcdc8b807c15398f19bfebd19ac4d29b9845c"
+  },
+  "en/den-trojanske-hesten/index.html": {
+    "bytes": 9107,
+    "sha256": "d535832a64abd0420dda7dfb69504bbdceaa87b40d5029bff370b0c2f24386d5"
+  },
+  "en/discussion-rules/index.html": {
+    "bytes": 2986,
+    "sha256": "6bb39867b1a8739d04fe7758c7a317506420dc7db1f7db0e3d879a14444c5868"
+  },
+  "en/fengslene-vest-for-loven/index.html": {
+    "bytes": 9013,
+    "sha256": "fa5ea532824e67fa8d8cf9e97c96c24051845746419e5424ebc9c4f955c8f7b3"
+  },
+  "en/fight-for-whats-right/index.html": {
+    "bytes": 4119,
+    "sha256": "bc87e5b46c2fb42c711c513d1f0ad2d4be422a74ff32d772e558de5a168475e9"
+  },
+  "en/filmreisen/index.html": {
+    "bytes": 15821,
+    "sha256": "e05cbd8d896af6c8bdb0906d7eba9fbb1654126fbabe3152b49013d84f021636"
+  },
+  "en/forebygging-og-forum/index.html": {
+    "bytes": 13756,
+    "sha256": "a9b04a0c68e13d354c43301dc92a0cf6424b9293692de374c22ed8e8b8970391"
+  },
+  "en/galleri-3d/index.html": {
+    "bytes": 10713,
+    "sha256": "3f9c38adf506307116ab028b891f39e03db1562668b644374489d480880a22ba"
+  },
+  "en/gjennomgang/advokatkonto/index.html": {
+    "bytes": 19728,
+    "sha256": "281d8584c4d3ae00e10f05467ccfd96b480794d407b7fc013501d0b1b4b856fa"
+  },
+  "en/gjennomgang/fremdrift/index.html": {
+    "bytes": 10312,
+    "sha256": "01644338adbcc8347ee1a7fa9d74b0efb8aab5b7f9338b8885c93c859c93c5f4"
+  },
+  "en/gjennomgang/lagmannsrett/index.html": {
+    "bytes": 14904,
+    "sha256": "2fd07bd4e005acd179ed5abfa2b03183bd0e9365b1e67f91b88c6059f22b5b2a"
+  },
+  "en/gjennomgang/maite/index.html": {
+    "bytes": 7966,
+    "sha256": "4566c4612ed368d40d7f74b21b8ba67a7700f71c24db5d4f4270233f5d223afe"
+  },
+  "en/index.html": {
+    "bytes": 9627,
+    "sha256": "cf66cef7ee4171f9cc70e64dfdada039be4a9cc968b913600417cae608279fc8"
+  },
+  "en/inmaite/index.html": {
+    "bytes": 41776,
+    "sha256": "1552624bb658adc0e4ed0c65f2f4bc61fd88fb39ce017f3e9f1f90884738493d"
+  },
+  "en/innsyn-i-makt/index.html": {
+    "bytes": 4342,
+    "sha256": "919ca2c99d83ee4cf6725cfecb408fc73dbe2717f964aa14b97820612d6a9621"
+  },
+  "en/innsyn/index.html": {
+    "bytes": 18370,
+    "sha256": "5f74ef94e2200e2bac3400878cf9fde31b87cabd876d71033891865c77c44f3b"
+  },
+  "en/juridisk-motvekt/index.html": {
+    "bytes": 8065,
+    "sha256": "563e8a5275c74f8830ab997e172ec50ffe7c0385d597329ca849fc750e453d23"
+  },
+  "en/kapitler/index.html": {
+    "bytes": 14956,
+    "sha256": "d77042b01bb4c651f70edd49776e92bf53d453cf2de6fe83bed4086d8c39c6cb"
+  },
+  "en/kapittel-10/index.html": {
+    "bytes": 19518,
+    "sha256": "3955823b3ba51a913461a8f46cde1d791d04ff3cfa83837484427326c7e6d41d"
+  },
+  "en/kapittel-11/index.html": {
+    "bytes": 39324,
+    "sha256": "ec517d7a63ff5f1bf16ba600ee58d9e64d7c275cefd48c1b8bc6f4ee31d2c6f0"
+  },
+  "en/kapittel-9/index.html": {
+    "bytes": 27897,
+    "sha256": "60d0066f435216f39ddda5d73f1f7497dbc39837653bd0df01a3cac8eb688ea9"
+  },
+  "en/klagehjelp/index.html": {
+    "bytes": 6577,
+    "sha256": "80df00b2367cb6b214499edbfe1c0786543ab924ceb583741930ac093b6a0315"
+  },
+  "en/lawyer-account/index.html": {
+    "bytes": 6257,
+    "sha256": "b0b798e51357a1be6c6564a20116788a40b93fad591b62c0b36b7d4c68aa1543"
+  },
+  "en/lawyer-account/report/index.html": {
+    "bytes": 5548,
+    "sha256": "3791edd46f6bebbf98a59c45af3ce6e1795e87c3fb997fdb014c71af3f884b13"
+  },
+  "en/literature/index.html": {
+    "bytes": 11452,
+    "sha256": "3590fcf89ded22103865752cb2d5d193be7fe0e37568ba453b88d38b7b5008d4"
+  },
+  "en/maite/index.html": {
+    "bytes": 4239,
+    "sha256": "5471b9c64fd3838e18ecfd2ee2379c67174d30a56596024f38e7db5b2ec041f4"
+  },
+  "en/music/index.html": {
+    "bytes": 7880,
+    "sha256": "baff624b6743b68cbbd67ef684d52dc28a71b7cbb8eaa05d4ffd4e84c2fae0f6"
+  },
+  "en/nytt/index.html": {
+    "bytes": 18281,
+    "sha256": "ef9381064ff2a1a8ccff11df2a8cb3fe50824a8551a3271039c56357190c6c34"
+  },
+  "en/original-art/index.html": {
+    "bytes": 4614,
+    "sha256": "87fb0c3c8836ec53a88b5d73badabce8e9c45011acad843f47017e0fd9cdb872"
+  },
+  "en/presse/index.html": {
+    "bytes": 17778,
+    "sha256": "214e3c93f4bdf95a8deea29f9b645811fba1789c52622baf98c429f6446750b1"
+  },
+  "en/report-an-error/index.html": {
+    "bytes": 686,
+    "sha256": "424cb76f1be3cc02da2ce3d4c2ec2540501a1579235792b72fecfdf4818ee320"
+  },
+  "en/rettsspeil/index.html": {
+    "bytes": 24871,
+    "sha256": "d24db7cd604d89f6a4122348f268994f764139a6dbfe4e11351a3fa0e958ce25"
+  },
+  "en/review/index.html": {
+    "bytes": 5818,
+    "sha256": "9d4f752e0a144231887fb740c8afe8c02de786000520817b30f5efb233e8e39b"
+  },
+  "en/sentence-planner/index.html": {
+    "bytes": 4095,
+    "sha256": "8b8b2777f9634d142be8ff8316a0200209b9f38a4785a063fe1d5be03ad11813"
+  },
+  "en/shop/index.html": {
+    "bytes": 4755,
+    "sha256": "c49c6a2aa106adbead770d83b22587715a021819dcb15f3a6ee15a8c5b53e282"
+  },
+  "en/statistikk/index.html": {
+    "bytes": 14317,
+    "sha256": "0cb5dcc4740265b2ef9846c9d1b89c60ac18bbc4a0e69ca5f72b1a642e35d93d"
+  },
+  "en/stemmer/index.html": {
+    "bytes": 7738,
+    "sha256": "5c98a043c161c12b34d83cecdc3a0a55c01bc04952e4d13a061369f8d16276a5"
+  },
+  "en/verksted/community/index.html": {
+    "bytes": 4494,
+    "sha256": "1e13697473c3b51f0d006e12095fecb2443f0f4a90afb78f44ed5d4a95b9f791"
+  },
+  "en/verksted/index.html": {
+    "bytes": 8141,
+    "sha256": "4f9f178cbecda9b0b01cde19d4f2343c78def436abe59524276f8ebe5fc17a82"
+  },
+  "experience-collections.css": {
+    "bytes": 9156,
+    "sha256": "86c007137177dd2f86e761912d983795fe7615ae12d4de3c93b4c6a37f98f249"
+  },
+  "experience-collections.js": {
+    "bytes": 19960,
+    "sha256": "fb5c5ec1dfcf370ba33ae62c4f850774cebfac9fe429d3b3143b0aa60a3c5824"
+  },
+  "family-path.css": {
+    "bytes": 4052,
+    "sha256": "422eba21d65f374e1a243db52a42420682669bf02ee7c413106925485bbef9ca"
+  },
+  "family-path.js": {
+    "bytes": 10293,
+    "sha256": "e3618f65eea880473ef8a7ff279be472f8e09fb2f157ff542a9c51bff454940e"
+  },
+  "feilrapport/index.html": {
+    "bytes": 688,
+    "sha256": "3dd6222e8f63f5adf23c98d96cea2077cc2e377d0d4e358ff6ce73fd542714f8"
+  },
+  "fengslene-vest-for-loven/index.html": {
+    "bytes": 8953,
+    "sha256": "6c8e885d2bf438d8b34f52f725f6ffeb3b96d901884c2563faa7907d65a9a337"
+  },
+  "fight-for-whats-right/index.html": {
+    "bytes": 4066,
+    "sha256": "be8503627cbe248fd8e530c1e8690b8e3bfb3895d9114f55c3b7b7557d9b8e26"
+  },
+  "filmreisen/index.html": {
+    "bytes": 15826,
+    "sha256": "fe63ef3ba8258ae04af2b20144176fa70593b4f0e0f114fa2c418a45da6f96e5"
+  },
+  "forebygging-og-forum/index.html": {
+    "bytes": 14196,
+    "sha256": "17287a15fb3d3ccaf6d85eaa1515c37491af63a330d65db3a400481f721d82b4"
+  },
+  "forum-preview.css": {
+    "bytes": 2134,
+    "sha256": "255ec9214727b796076b05c3da9767ed5182b5833095a51cba11fa7377363567"
+  },
+  "forum-preview.js": {
+    "bytes": 6444,
+    "sha256": "7660da6fd563d1754f983b50cf6e2d09f4b716305b9de71d7a741d999117b08d"
+  },
+  "fund-account.css": {
+    "bytes": 5678,
+    "sha256": "fd6e1149f7e82e567c89ab720d5c939cfaf193ed87906f1dd34351a284cb5903"
+  },
+  "fund-account.js": {
+    "bytes": 34650,
+    "sha256": "a8dfa499e854c40fa8ddc4ce4646552b6cb7c32e6ce4316e46fbd0a57ad484c2"
+  },
+  "galleri-3d/catalog.json": {
+    "bytes": 24606,
+    "sha256": "3afaab1d16e488ef945c6697c10377e2d2d3e37b0e3c9b558ab2460bb62c4b55"
+  },
+  "galleri-3d/index.html": {
+    "bytes": 10592,
+    "sha256": "12f9bace27f39e35a17e39f30bdcd5fa9e7d41d5b1dd356b19139de78b47cabb"
+  },
+  "galleri-3d/init.js": {
+    "bytes": 14274,
+    "sha256": "98540c16e6b87a8c852bfe0b7b15798cde6f459255743cb066ba10120410d48b"
+  },
+  "gallery-locomotion.mjs": {
+    "bytes": 1683,
+    "sha256": "11069a1cdb6b338f2581684d58380cdb578228bd03fd83bb2b100634f1538c70"
+  },
+  "gallery-wall.css": {
+    "bytes": 2338,
+    "sha256": "3e3fead6700fd172a120d6d79b2ad8b08cae8253b1943369d59b739ef9a2c508"
+  },
+  "gallery-webgl.css": {
+    "bytes": 2070,
+    "sha256": "f5beb718133d7aeb8bf406e6da58d585ba66a99bd2fa3fac41af4f5ae2d3495c"
+  },
+  "gallery-webgl.mjs": {
+    "bytes": 20533,
+    "sha256": "b7aef1e04092377160617a01e390c85c23adf123497a2032775917d3eb30f5f5"
+  },
+  "gjennomgang/advokatkonto/index.html": {
+    "bytes": 18955,
+    "sha256": "7a17dc88f3fc326fccb5c365079a569f3bf9430b557ef290bf00c2b8d8b8de13"
+  },
+  "gjennomgang/fremdrift/index.html": {
+    "bytes": 10056,
+    "sha256": "06ee81b198835defb812dee3dd023c8fbd0fd3e77cb4f91fa9da4d5051b84093"
+  },
+  "gjennomgang/index.html": {
+    "bytes": 5790,
+    "sha256": "6441037c4546ca7e05c052c2fb53f222508d39914df912a1a5d3a6a8c251c8b8"
+  },
+  "gjennomgang/lagmannsrett/index.html": {
+    "bytes": 21104,
+    "sha256": "5313d1e7eea93f50bcd887824d1eeb07a21a42d0c648dc1d2ca2e7b4298afcc2"
+  },
+  "gjennomgang/maite/index.html": {
+    "bytes": 6576,
+    "sha256": "2252510792dcbf846f2778faced2aa10fca38d1698f357075d740ac78ac1bc8e"
+  },
+  "home-entrances.css": {
+    "bytes": 9290,
+    "sha256": "b196c02b50039a84c34e31bd05c368a6d006c883c09d4ebde33a29cfed232076"
+  },
+  "i18n/yue-Hant.js": {
+    "bytes": 148992,
+    "sha256": "fdf6912fd52adbe067f3c4171e0dddededd884616e44c0ecc6830d3cb5692097"
+  },
+  "i18n/zh-Hans-journey.js": {
+    "bytes": 30316,
+    "sha256": "4fedacb4ea84a1f8eadcea1db553a553663cdcbc8a458ed6b8b54cb5fbf12ea0"
+  },
+  "i18n/zh-Hans-navigation.js": {
+    "bytes": 5159,
+    "sha256": "99b76e30c2beccfb7b87f5b115f5e510822a01527450f9e9770041888b8f099d"
+  },
+  "i18n/zh-Hans-public-complete.js": {
+    "bytes": 949347,
+    "sha256": "4b84ae271efc193d6b2b60da0e53f673a5405b20540183047a031cc8f22d7d62"
+  },
+  "i18n/zh-Hans.js": {
+    "bytes": 147154,
+    "sha256": "abd7d48573b8dcc0125a09a5424e3815339dd276d1ec0d7e80595b1a63b96cdf"
+  },
+  "illustrasjoner/illustrasjon_02.png": {
+    "bytes": 3118292,
+    "sha256": "981962399b017e44ee7a6506917d578764ac29f163f2c5cd3d304dea44ed5b31"
+  },
+  "illustrasjoner/illustrasjon_03.png": {
+    "bytes": 3094841,
+    "sha256": "814ee5bec085479f96e18f98e7cac676106f50f0f8bcf9d7230accfda56db647"
+  },
+  "illustrasjoner/illustrasjon_04.png": {
+    "bytes": 3146067,
+    "sha256": "c44051dfeae2e224b4e673e72425cce0779606b8f176d07393cda9867eb5e88f"
+  },
+  "illustrasjoner/illustrasjon_05.png": {
+    "bytes": 3125108,
+    "sha256": "52c7bdbba8e1d47fe9a89ed4ad9153fb6ada97f08596ac998e666d26cfa59375"
+  },
+  "illustrasjoner/illustrasjon_07.png": {
+    "bytes": 3024226,
+    "sha256": "5bd8cf866cf1fe85024d6685f6248e4ea4fbe84ffc1d9ad135643994b1b1cb26"
+  },
+  "illustrasjoner/illustrasjon_08.png": {
+    "bytes": 3353220,
+    "sha256": "b4d3cd1facaed159349d88711f7504fc87bfe151b90e59ed8cd335f4aa9f749f"
+  },
+  "illustrasjoner/illustrasjon_09.png": {
+    "bytes": 3209264,
+    "sha256": "e4a2f91cafab44f68d21060737ec79bab2998ba9bad669109a8bf5d7cfa9ff3e"
+  },
+  "immersive-guide.css": {
+    "bytes": 4143,
+    "sha256": "8c0d82b5065f102d061232d3f382d1cca36bae61becbfadbc03d80992d59945c"
+  },
+  "immersive-guide.js": {
+    "bytes": 12135,
+    "sha256": "2e8822d28db221cc57ab24caa2d37ee2cdd1bff0002697061d3c76e7fab95e76"
+  },
+  "immersive-media/stemmen-intro-manifest.json": {
+    "bytes": 3252,
+    "sha256": "e34927c0cdd5eaec9e574d563c856a36359f6f6cc720cd4a43322cf6b547dfc6"
+  },
+  "immersive-media/stemmen-intro-poster.jpg": {
+    "bytes": 124512,
+    "sha256": "a084bd6560ee8c16152ac161af4106617118686f4e7a42bf3085bc8d3e12da71"
+  },
+  "immersive-media/stemmen-intro.en.vtt": {
+    "bytes": 331,
+    "sha256": "5a0c8b29da89584e1377c3d747c37bb0f1c9c8ca69e8e61aea8866f12da8055d"
+  },
+  "immersive-media/stemmen-intro.mp4": {
+    "bytes": 2947599,
+    "sha256": "7ac80698f91ecd458a1c751fecfcc17f990276ed14be2e7a0ad23ea48cb4239b"
+  },
+  "immersive-media/stemmen-intro.vtt": {
+    "bytes": 319,
+    "sha256": "1408ecf8524601e046c24264957877344e6452b636d085551a67647666ebda31"
+  },
+  "index.html": {
+    "bytes": 9611,
+    "sha256": "49c176a9ffb93e53121b30aeffa5a9ba75366be33ff8eeaa623919859b69c6d0"
+  },
+  "inmaite/index.html": {
+    "bytes": 40786,
+    "sha256": "066804ff256486e88a7e6b01e48ae5ca61bfc6b0e7c948f166b6b46ce7b5f7b4"
+  },
+  "inngang/_next/static/QTM7_CfAqMXDBOweXpQAp/_buildManifest.js": {
+    "bytes": 219,
+    "sha256": "9476e0afd3f9da68a64e6ec58631191fd3eaca62c9f5a377e7517fe9a89e59ea"
+  },
+  "inngang/_next/static/QTM7_CfAqMXDBOweXpQAp/_clientMiddlewareManifest.js": {
+    "bytes": 96,
+    "sha256": "5483e3295dc35dfe29ea932efc85341c916f10ff78ff5b0e965e003710893a4a"
+  },
+  "inngang/_next/static/QTM7_CfAqMXDBOweXpQAp/_ssgManifest.js": {
+    "bytes": 80,
+    "sha256": "678f6ce2cb80b1fe72fc67e7412be6e2ab6ada083111b64f7c40d35e3cba5e00"
+  },
+  "inngang/_next/static/chunks/0b0jm06tr-5eg.css": {
+    "bytes": 6701,
+    "sha256": "4f45efc1bf6087f8ad823d60caf4f45326bd2ccbfd9cca16307dd3da0f597e3c"
+  },
+  "inngang/_next/static/chunks/0cz1d0mv5g_q7.js": {
+    "bytes": 112594,
+    "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683"
+  },
+  "inngang/_next/static/chunks/0uyl-6artxdov.js": {
+    "bytes": 16905,
+    "sha256": "d30f2e262e40e8a2fc439a5dbd94f50ca6b58eb91a3ef12069a9b36083eaa64f"
+  },
+  "inngang/_next/static/chunks/10-phvxaad2pr.css": {
+    "bytes": 3822,
+    "sha256": "5e77c6bce8fae5aff9b5c90222c4eadb63d50043e336e33ed46dc6275f87026b"
+  },
+  "inngang/_next/static/chunks/12zzghlqdi8c5.js": {
+    "bytes": 13756,
+    "sha256": "94683818262d28049241febb20e91adc31a7dafeb2137a3046e2b3c8a02a8d43"
+  },
+  "inngang/_next/static/chunks/1pl7rf0cisway.js": {
+    "bytes": 188596,
+    "sha256": "52db3c119ff4579ed0c325173ff2f58f5fffa361fac7f6ededd201e958b16bee"
+  },
+  "inngang/_next/static/chunks/3f59deov-4q1z.js": {
+    "bytes": 229533,
+    "sha256": "49677e34a6803bf45781ad4140be2372b9f98011a79b75be159787c93ae2c3f5"
+  },
+  "inngang/_next/static/chunks/3ob5mpnw0uuv_.js": {
+    "bytes": 23119,
+    "sha256": "318672e76300bfd8f9a590962324b71cbff0972ecb0bbe2c7efd2a8a9aff9f50"
+  },
+  "inngang/_next/static/chunks/film-5884722b6e0665.js": {
+    "bytes": 23127,
+    "sha256": "5884722b6e0665cf7842c8e5cc0e33774a03da0e7dff47bf12c2a38faecaac21"
+  },
+  "inngang/_next/static/chunks/turbopack-10er6d3mh3609.js": {
+    "bytes": 10556,
+    "sha256": "2c9711428bdf4e5adae90da7daa9320cc4c9d26c9b2e42f80f7efea3141e8348"
+  },
+  "inngang/en/index.html": {
+    "bytes": 20508,
+    "sha256": "ab3ac27c3e6fddb9750630a374ef7b13b824893ea71816654129934bb45efbb1"
+  },
+  "inngang/home-link.css": {
+    "bytes": 617,
+    "sha256": "b0725c91213e1c55fbe9ba1125ce29e3485f2e3ec848c94358107d09137dbd90"
+  },
+  "inngang/index.html": {
+    "bytes": 19756,
+    "sha256": "ba9e82f7f595923f34c32e88a1cf1809a86ba0218b7b7f864b39a0672af9b1c7"
+  },
+  "inngang/media/gallery-room.webp": {
+    "bytes": 170766,
+    "sha256": "754629187f4cc41889b6393dd53a6b49be20133613addfb2f5dd68fb3aa2680b"
+  },
+  "inngang/media/prison-night-ai.webp": {
+    "bytes": 275984,
+    "sha256": "0a24f16b9c0fc2c0e4f6e7cb1f559ecbc1366f40a832fc26d902b277c415a922"
+  },
+  "innsyn-i-makt/index.html": {
+    "bytes": 4330,
+    "sha256": "7bf819a9ac80790ff2a2e60331168c7ad678493e5484d2b1290d640f85903d78"
+  },
+  "innsyn/index.html": {
+    "bytes": 17728,
+    "sha256": "c7ae1fa2031551683bd2755a1c047685473894635528359185f8e56ed0c4533f"
+  },
+  "juridisk-motvekt/index.html": {
+    "bytes": 7915,
+    "sha256": "b66425e8a2be5cbfb04084db3da437a37f717533f0762d3fb9a75a7339218ae2"
+  },
+  "kapitler/index.html": {
+    "bytes": 15302,
+    "sha256": "3efc3176a7e6db55fd6d925f8a8c57b2fdbed6f6600bbdf5cd2c91a2b384b8d7"
+  },
+  "kapitler/kapittel-10-original-r3.pdf": {
+    "bytes": 117158,
+    "sha256": "3d80d6104a8fce53c30202139dd980f87c2e14318358010208620e9efc1ae94f"
+  },
+  "kapitler/kapittel-11-r8.pdf": {
+    "bytes": 1767113,
+    "sha256": "a1078fc35d2a6f55f4005359dc61c669e7dc7986acf9d4e8cc4874f10a771c50"
+  },
+  "kapitler/kapittel-9-og-10-original-r3.pdf": {
+    "bytes": 131425,
+    "sha256": "bb6e5276f88961a13696497afb50a3cc6a75dbf0a01aaf17c98971bc374c838d"
+  },
+  "kapitler/kapittel-9-original-r3.pdf": {
+    "bytes": 126557,
+    "sha256": "240458a56ddb8e0f9aa463a2eeae9836ab4388bf873bef3a93566e699423d811"
+  },
+  "kapittel-10/index.html": {
+    "bytes": 18958,
+    "sha256": "7ca340c062302acc21d1523a7a11f768969c8b66214d0e0bdb22485f5ad0067e"
+  },
+  "kapittel-11/index.html": {
+    "bytes": 38605,
+    "sha256": "5b573874ca8e37f7f10f79292a3b456a0fd6ce7ba4c698328027edf2ac30dd49"
+  },
+  "kapittel-9/index.html": {
+    "bytes": 26866,
+    "sha256": "ea5dbf881ffe005ba4eb8274e89ca4b6b8b4b9546a53bdbfabc1f8d8dbb3b7ae"
+  },
+  "klagehjelp/index.html": {
+    "bytes": 6444,
+    "sha256": "3b48c2abb6894728786dd9fd0ef5f2083d990d3393e0dcc69a77d1da7a4d6c1b"
+  },
+  "kunstfellesskap/index.html": {
+    "bytes": 33347,
+    "sha256": "a9774906f45a9d3cfa7d59c56f92dc81a8d00d9728621c84a75fbb3198cc2a4c"
+  },
+  "kunstfellesskap/verk/book-page-12/index.html": {
+    "bytes": 8451,
+    "sha256": "c0c554c283cebc195857407001a2e3a1789e9283b06b4a5776c5f0e4b5613a77"
+  },
+  "kunstfellesskap/verk/book-page-122/index.html": {
+    "bytes": 8444,
+    "sha256": "b52139159472ee0ac545d33b82a6e02665a2f1b0a6309f8aa14381391714aa4e"
+  },
+  "kunstfellesskap/verk/book-page-14/index.html": {
+    "bytes": 8439,
+    "sha256": "5dbf7997c972a7659a34d12e1754a09c7649781555bcca2f88d89b06067acf0b"
+  },
+  "kunstfellesskap/verk/book-page-18/index.html": {
+    "bytes": 8302,
+    "sha256": "02a31c1d21c182c7504bf64f9f025e4ae134add1d0f5f48bdf929b70c32008f6"
+  },
+  "kunstfellesskap/verk/book-page-184/index.html": {
+    "bytes": 8474,
+    "sha256": "ec589dade0552d0860291a152f463fc41e2ee09ad1a1ccb35ce5ce02ea91e7f6"
+  },
+  "kunstfellesskap/verk/book-page-218/index.html": {
+    "bytes": 8514,
+    "sha256": "e50456a4d6fac3564ebdd17d2ff8bcc992f7cccb591d402fbaef3e6d8d7c6bf3"
+  },
+  "kunstfellesskap/verk/book-page-22/index.html": {
+    "bytes": 8314,
+    "sha256": "15ea8fb8934053602f5d55fc1226f83c5b57b0383effcdc7999b10a02bd1237e"
+  },
+  "kunstfellesskap/verk/book-page-224/index.html": {
+    "bytes": 8610,
+    "sha256": "160c69ad686ca3ced4206d7ac337fe9e43783c4dd09f439262505a1ad70ce30a"
+  },
+  "kunstfellesskap/verk/book-page-256/index.html": {
+    "bytes": 8433,
+    "sha256": "2ae752f9d4faccfefcfcca0b130580bd7b30b33f890bf22fa32bc66d4f9617c4"
+  },
+  "kunstfellesskap/verk/book-page-324/index.html": {
+    "bytes": 8383,
+    "sha256": "53bf8a4bda365b7f65d8a7534aeeecb1bdbb5963cb4c186f805363ed5eba2753"
+  },
+  "kunstfellesskap/verk/book-page-336/index.html": {
+    "bytes": 8426,
+    "sha256": "c569264655d2c2ae6cec586000dad4224328b1b9c823e79892fc07821b021de5"
+  },
+  "kunstfellesskap/verk/book-page-34/index.html": {
+    "bytes": 8348,
+    "sha256": "dfa9f86382f3c11cf770e42606de3769fd0f91126789673a58c5537e09683ad1"
+  },
+  "kunstfellesskap/verk/book-page-340/index.html": {
+    "bytes": 8453,
+    "sha256": "8444d43ba3b134bed98bebc4bcd63889bb2afb2e0ea42c7ac889177ba13e189b"
+  },
+  "kunstfellesskap/verk/book-page-344/index.html": {
+    "bytes": 8421,
+    "sha256": "4dd10442c30be6b7da5fd4b27db9f38a67410c7d260a2f24e72147a7581126e2"
+  },
+  "kunstfellesskap/verk/book-page-348/index.html": {
+    "bytes": 8497,
+    "sha256": "e6e67e98f8884ab06ca97826d85e0bfdefed08a95894f0de76d537d8d55437c7"
+  },
+  "kunstfellesskap/verk/book-page-352/index.html": {
+    "bytes": 8359,
+    "sha256": "dda8332b805559454908799de01e00019bf6036a273f0102902068a0ae37cbd0"
+  },
+  "kunstfellesskap/verk/book-page-358/index.html": {
+    "bytes": 8305,
+    "sha256": "aafff5e2696bc85220a3a77f20485623afc5915ace0184cfe20fa05167e75d8a"
+  },
+  "kunstfellesskap/verk/book-page-366/index.html": {
+    "bytes": 8421,
+    "sha256": "72aae65a52a53d223ab6600bb6852683730e43469832f17ac1b5eea22e159411"
+  },
+  "kunstfellesskap/verk/book-page-38/index.html": {
+    "bytes": 8354,
+    "sha256": "77c0befff4f3980a66d0f5a86ff8d3e830d56cf915f4b6b904583f588b6ac90c"
+  },
+  "kunstfellesskap/verk/book-page-384/index.html": {
+    "bytes": 8359,
+    "sha256": "a6cc8bdd4d5b149a7c6fb01ddfab78722af039718dd79349bc732d8629596fb1"
+  },
+  "kunstfellesskap/verk/book-page-42/index.html": {
+    "bytes": 8377,
+    "sha256": "2f6b161248a2f8a65537ab8418fdd7ea2b5f065518ec35bb7ccf1c56630c6005"
+  },
+  "kunstfellesskap/verk/fem-minutter-i-skolegangen/index.html": {
+    "bytes": 8673,
+    "sha256": "a191b9fa504eb0ed7aa5dad99ba5f74cef963178694aaee068f41109948bcdb3"
+  },
+  "kunstfellesskap/verk/fri-presse/index.html": {
+    "bytes": 8325,
+    "sha256": "553a71fdb638f82b3808374449f46de5360e8f82abe800a39c58dae6be3fa3e3"
+  },
+  "kunstfellesskap/verk/gjenbruk/index.html": {
+    "bytes": 8215,
+    "sha256": "03b1dd9c7265d9a89764013779539ace737b7a5319f255209d78e2ca6cc80d64"
+  },
+  "kunstfellesskap/verk/kampsport-diary/index.html": {
+    "bytes": 8734,
+    "sha256": "5ca0a8d8315b7b00916be2510dcac30c1fe04e133b50798fe3e34db8dede27b4"
+  },
+  "kunstfellesskap/verk/lar-bak-murene/index.html": {
+    "bytes": 8441,
+    "sha256": "12dcbba8f99fc8fcecf4ee2c170e59c149cbfe8724812628dbe6937f7d4a9437"
+  },
+  "kunstfellesskap/verk/skoleplassen-diary/index.html": {
+    "bytes": 8763,
+    "sha256": "02cc25ebcfa80ce79277429949cc1469faa726dae9afb0f85cfbb2327b4bb4c2"
+  },
+  "kunstner/index.html": {
+    "bytes": 3433,
+    "sha256": "20b674cb217262743f25ae2b89279fec924e1fba040474f9d856306190b0e574"
+  },
+  "kunstsamfunnet/index.html": {
+    "bytes": 3095,
+    "sha256": "653ca07382cb9e97f17f75de4fb427a2a509fdce6e7e99d1ae2e8546011e6428"
+  },
+  "kunstsamfunnet/verk/book-page-12/index.html": {
+    "bytes": 4671,
+    "sha256": "391021a81b09d3caaeb2eab1811770d4ca7d73fc2393a012e33e1f23081fd79d"
+  },
+  "kunstsamfunnet/verk/book-page-122/index.html": {
+    "bytes": 4640,
+    "sha256": "30ca510c3601f64f5046f192e1d968e67d2846794a01067548f05bb8e25b0653"
+  },
+  "kunstsamfunnet/verk/book-page-14/index.html": {
+    "bytes": 4647,
+    "sha256": "4aed5753d1e3a22f88bf78d6fd98dc268f35f3f1870af3ea19500c77c3b23bd4"
+  },
+  "kunstsamfunnet/verk/book-page-18/index.html": {
+    "bytes": 4511,
+    "sha256": "dc44b75fd1c1ac6a77e6bc83dfb31584be1394f3df1298f9326b089bc210043b"
+  },
+  "kunstsamfunnet/verk/book-page-184/index.html": {
+    "bytes": 4656,
+    "sha256": "1494055c1da126fffe10fbc1cf2d44de69ca18fa5d31cdc6aa833eaa187dcfd7"
+  },
+  "kunstsamfunnet/verk/book-page-218/index.html": {
+    "bytes": 4712,
+    "sha256": "257f670cad379ce643d450e261f24d4cb8060493137bd91db7c9cb445f7a5c22"
+  },
+  "kunstsamfunnet/verk/book-page-22/index.html": {
+    "bytes": 4535,
+    "sha256": "cd97c2f4811a77ad61b3f98b81eb4162004fe71b0b4cdacadbc767e6c4f7d6e2"
+  },
+  "kunstsamfunnet/verk/book-page-224/index.html": {
+    "bytes": 4568,
+    "sha256": "86ecd745ad00c8b9c38d8ad0acb63a105992d37bc4e104365b898d7bb8ef93fc"
+  },
+  "kunstsamfunnet/verk/book-page-256/index.html": {
+    "bytes": 4640,
+    "sha256": "a6b50f82d657630a6e1b138f13a78f2b0746262b6acf0b9851131b69f6309e25"
+  },
+  "kunstsamfunnet/verk/book-page-324/index.html": {
+    "bytes": 4576,
+    "sha256": "423aad5b2cc1910d7cef006ad8ee82402096757efa9ac840de40db8043a0b062"
+  },
+  "kunstsamfunnet/verk/book-page-336/index.html": {
+    "bytes": 4624,
+    "sha256": "ba46638e00a06a5bb6b3745b9e2f59dde4a7f43a0efe8a3ee6dd1629521e33d3"
+  },
+  "kunstsamfunnet/verk/book-page-34/index.html": {
+    "bytes": 4567,
+    "sha256": "a6620e8149a38d9ea0a92a446489c2556e09c5a6fbdc47cf9290de7ffa4d2e6e"
+  },
+  "kunstsamfunnet/verk/book-page-340/index.html": {
+    "bytes": 4648,
+    "sha256": "2a6657c2fb6c65bd98e3713aee555c6e371661abe4fca6ad9410ce39b768c4bb"
+  },
+  "kunstsamfunnet/verk/book-page-344/index.html": {
+    "bytes": 4600,
+    "sha256": "c8df7f6a2494bb1cd357b3a848673fb3190902f8c7fb7d2b075244c23526023a"
+  },
+  "kunstsamfunnet/verk/book-page-348/index.html": {
+    "bytes": 4704,
+    "sha256": "d7a9314eb50e2d5ae8082354c22af15f04508d630aaf21f88f4b004b33562c6a"
+  },
+  "kunstsamfunnet/verk/book-page-352/index.html": {
+    "bytes": 4552,
+    "sha256": "1dcb7b9997f5ccd6cc3508108fa46e77ed314610c39a6466231f502c6292f706"
+  },
+  "kunstsamfunnet/verk/book-page-358/index.html": {
+    "bytes": 4504,
+    "sha256": "bc0b1b777a85d5a37f09fadd7a6b3a592eecc5dd5ed572c80a9c1a38b275ab4c"
+  },
+  "kunstsamfunnet/verk/book-page-366/index.html": {
+    "bytes": 4640,
+    "sha256": "512fe1f40c529421aced2cedfdeedb1b170bc85e2621acbc5565a1b23ae7d2bd"
+  },
+  "kunstsamfunnet/verk/book-page-38/index.html": {
+    "bytes": 4567,
+    "sha256": "86b13a0352059cd08f24a42fdb0140c8dd1b7c89244f0dbed5d8ca92c30486ba"
+  },
+  "kunstsamfunnet/verk/book-page-384/index.html": {
+    "bytes": 4544,
+    "sha256": "45458a21f5cd69678e536db293881db0c1f43876ddb9a9c3e7a792406b5b34c0"
+  },
+  "kunstsamfunnet/verk/book-page-42/index.html": {
+    "bytes": 4583,
+    "sha256": "8693b72a335193445e85324e249033487d0677d9c672e2753ec5f3f315b44ce4"
+  },
+  "kunstsamfunnet/verk/fem-minutter-i-skolegangen/index.html": {
+    "bytes": 3190,
+    "sha256": "fae20aab39b34b0af431e5631a1ca4b4b9759a84e5575910365830a8e78c94d0"
+  },
+  "kunstsamfunnet/verk/fri-presse/index.html": {
+    "bytes": 3142,
+    "sha256": "5e1ce7f5c706a09852b86f1ac075a076dc54d208c656a876d7486adba4882647"
+  },
+  "kunstsamfunnet/verk/gjenbruk/index.html": {
+    "bytes": 4441,
+    "sha256": "75d38ca26554e6b579c5a1eea9da1d9c47a677e05c6baea70d5c0f76b8dc1d99"
+  },
+  "kunstsamfunnet/verk/kampsport-diary/index.html": {
+    "bytes": 3157,
+    "sha256": "306a2cf7415d0fa110630bb840e87d409a9314eed8944d349d42afd8ed9f76c6"
+  },
+  "kunstsamfunnet/verk/lar-bak-murene/index.html": {
+    "bytes": 3154,
+    "sha256": "e675669a81652c8fddffe725adfbac5d1e87c2310769f50af412cdd6f3936eb7"
+  },
+  "kunstsamfunnet/verk/skoleplassen-diary/index.html": {
+    "bytes": 3166,
+    "sha256": "6466d3879eca3585ebfc0263df6917bfb0bf344312e2fda48a45d599a7b6cb6f"
+  },
+  "licenses/react-bits-LICENSE.md": {
+    "bytes": 2060,
+    "sha256": "4bdd1fa59a6b7d5954bc3b213dbc34e455c635a94bbcecf9293553797d0fad02"
+  },
+  "litteratur/index.html": {
+    "bytes": 11416,
+    "sha256": "283a0c1374e8cc9816510c06cd4373f325d9035ac907253e366b50392fe482c4"
+  },
+  "maite/index.html": {
+    "bytes": 4195,
+    "sha256": "d48268969864399c64b528712ee16f0a32fa67449294a2d954344c010881fafa"
+  },
+  "merch-designer-core.mjs": {
+    "bytes": 8046,
+    "sha256": "b688982d35dc0c41d4251e85565e6924aef52afe886996697a2e647d0a1ee479"
+  },
+  "merch-designer-ui.mjs": {
+    "bytes": 13575,
+    "sha256": "a290dd31cb76f33b3a8ce52c1907276016e7f9390006d86d52c2f7b8c8284678"
+  },
+  "merch-garment-lookbook.mjs": {
+    "bytes": 13436,
+    "sha256": "91200f9083c5b48ca7031c25a6dd5403e02975c112c65ad5224330e848db54f8"
+  },
+  "merch-model-preview.mjs": {
+    "bytes": 11613,
+    "sha256": "9f06b07c2fd1324886521266dac8c679aff8b5d304efbd8d9066f7df770cb8ea"
+  },
+  "merch-print-previews.mjs": {
+    "bytes": 7801,
+    "sha256": "7aa59a2df46f9c76660a5ac440eb252da5f601508b2d9d91af60ad22a33d75e0"
+  },
+  "merch-shirt-preview.mjs": {
+    "bytes": 8234,
+    "sha256": "6ff30ef51df8b1c2996a866fac70cad67a2160aef63c7c6aa21f574b80d00b3e"
+  },
+  "merch-shop-core.mjs": {
+    "bytes": 8506,
+    "sha256": "9d2bb1e71531278887ab9d48f5df719f190e38a993a2b7e2ccd16176b43d6c3f"
+  },
+  "merch-shop.css": {
+    "bytes": 20761,
+    "sha256": "5251e12c9924246f4b6a101c5db7eb09d6c3a981bc69ac28d1c1e9266e68ac0a"
+  },
+  "merch-shop.js": {
+    "bytes": 36324,
+    "sha256": "2d0d7b03056e3557e44b977533303fec5e9808a865946fd834a84bea162aa252"
+  },
+  "model-cohort.mjs": {
+    "bytes": 1817,
+    "sha256": "f5b7982970afb8e2e9f5606a686b8f5fc4e8ca35de247666a3972c6a297e8d6e"
+  },
+  "musikk/index.html": {
+    "bytes": 7777,
+    "sha256": "0f2dd828b6025e1307cb6433eee47c990c90619df7353c1e19d14fa0a6d45b6f"
+  },
+  "nedlastinger/innsyn-alt-om-meg-en.docx": {
+    "bytes": 40465,
+    "sha256": "96e58b40e86a9a8f6ec78ce2497e24a0db7123b96b4fda711e4d73a5e70fae7a"
+  },
+  "nedlastinger/innsyn-alt-om-meg-en.pdf": {
+    "bytes": 56705,
+    "sha256": "4830f6b2040742a0e312357cc27db7664f7f0b1f82f19589ad49fb6c14807877"
+  },
+  "nedlastinger/innsyn-alt-om-meg-en.txt": {
+    "bytes": 7072,
+    "sha256": "bd035413200dffcd9db4655c473a8cb51fd292ea1692e4af88f2352e28c28363"
+  },
+  "nedlastinger/innsyn-alt-om-meg.docx": {
+    "bytes": 40241,
+    "sha256": "d3711a15a245ed53b0730d9368dfa193816e674405d5fe4b20782d39b9a329b6"
+  },
+  "nedlastinger/innsyn-alt-om-meg.pdf": {
+    "bytes": 54003,
+    "sha256": "a806f06d93c392cfa14e9dbf2426b8d0e8441e020e1d4c0d959fcf892eb58df0"
+  },
+  "nedlastinger/innsyn-alt-om-meg.txt": {
+    "bytes": 6364,
+    "sha256": "16a53ace33c198eb11d2776678fc8719c90cf5f7313061e62a4d79d0f12b70cc"
+  },
+  "nedlastinger/innsyn-infoflyt-en.docx": {
+    "bytes": 38402,
+    "sha256": "1e27426169f14fda6a1a37b62498b647ddaeca95da2928a3046f06a20d8d3986"
+  },
+  "nedlastinger/innsyn-infoflyt-en.pdf": {
+    "bytes": 45342,
+    "sha256": "1ab118107f573ac1bd078caf983542554ca5143c93097bf4d0aa5deb96e16e0d"
+  },
+  "nedlastinger/innsyn-infoflyt-en.txt": {
+    "bytes": 1876,
+    "sha256": "9594e79fd0668bfba1b36dca0b40afc89b2f23062f4c844eb13e0725f5e8a71d"
+  },
+  "nedlastinger/innsyn-infoflyt.docx": {
+    "bytes": 38318,
+    "sha256": "770031334a5814f01821e97bbd6382160a5d647c92b4b31a3996c7283e8bb951"
+  },
+  "nedlastinger/innsyn-infoflyt.pdf": {
+    "bytes": 42405,
+    "sha256": "c8c8f777efa6d022232701b0803e5c00d03e0b5849d6b56b9627d3d682135e84"
+  },
+  "nedlastinger/innsyn-infoflyt.txt": {
+    "bytes": 1690,
+    "sha256": "aeeedccc2773ea725a068ada13a52717335441a91ba58a62accb22b23363c1af"
+  },
+  "nedlastinger/innsyn-offentlige-dokumenter-en.docx": {
+    "bytes": 39124,
+    "sha256": "bfeaba21bf6cad965aa92167c0b49ea39de3890a1468e7aa746c0c4b779c6813"
+  },
+  "nedlastinger/innsyn-offentlige-dokumenter-en.pdf": {
+    "bytes": 49097,
+    "sha256": "9b5da35998a7201fe16a9a9e8ba4300fec4aa5d1d72d14bf2797291f838160f2"
+  },
+  "nedlastinger/innsyn-offentlige-dokumenter-en.txt": {
+    "bytes": 3412,
+    "sha256": "fc71745eee74f8cd7352fdc6d1e344bda5f4a0b0e15baedb973883f1ff6b51e3"
+  },
+  "nedlastinger/innsyn-offentlige-dokumenter.docx": {
+    "bytes": 38993,
+    "sha256": "2103cd5edacf441fa0c221d8120de47e31415a08ff7678ce618881f84b2e108a"
+  },
+  "nedlastinger/innsyn-offentlige-dokumenter.pdf": {
+    "bytes": 47007,
+    "sha256": "a6ffe4549cb3b961d7d7a47dcd736b03695295f8ae709ab69039aa8fe85a3178"
+  },
+  "nedlastinger/innsyn-offentlige-dokumenter.txt": {
+    "bytes": 3020,
+    "sha256": "84f485179cbfb62c5d0ad57fc04e7942e6d6c82e02ff474b30137c513555d948"
+  },
+  "nedlastinger/innsyn-oppfolging-og-klage-en.docx": {
+    "bytes": 38246,
+    "sha256": "358cf69141f607b5ab510d48e22bdd88b080d3ab4bc91c2bfcac6e3d6b50069d"
+  },
+  "nedlastinger/innsyn-oppfolging-og-klage-en.pdf": {
+    "bytes": 42450,
+    "sha256": "1bd0aacd4644b74d7224195501a48d05411cb2e927df1d0eb1f279b022e7ec7c"
+  },
+  "nedlastinger/innsyn-oppfolging-og-klage-en.txt": {
+    "bytes": 1519,
+    "sha256": "23d5cc9d0170b780429ee9179e153e8e6228cbad8374fe0259dce02419129864"
+  },
+  "nedlastinger/innsyn-oppfolging-og-klage.docx": {
+    "bytes": 38150,
+    "sha256": "1c38b4d48514bbff8920028ff3460c84ce10fada22eee2f5208bcb64b1e5603e"
+  },
+  "nedlastinger/innsyn-oppfolging-og-klage.pdf": {
+    "bytes": 41925,
+    "sha256": "6b0881c2ca83be1efdc8aa40f6314124a9198bd513f90e88a43991ec9e6d47bf"
+  },
+  "nedlastinger/innsyn-oppfolging-og-klage.txt": {
+    "bytes": 1297,
+    "sha256": "fde1ebc1d78ac09be85aa30f0f146fda0724f5b6c6b2102362c55843cff92697"
+  },
+  "nedlastinger/innsyn-utleveringskjede-en.docx": {
+    "bytes": 38410,
+    "sha256": "f02c6efdf1065feff6fce78cb688be942932d5c3dde4a027a36a25670ae87dc4"
+  },
+  "nedlastinger/innsyn-utleveringskjede-en.pdf": {
+    "bytes": 4902,
+    "sha256": "c1740b4c66e0863699f7ee3d185a9de5e7576b4b99cdc001f4b7df300d78c5ec"
+  },
+  "nedlastinger/innsyn-utleveringskjede-en.txt": {
+    "bytes": 4021,
+    "sha256": "d8343d833853068c36276812863caba923c291cf8b2078c1ee502e6d12a5fd14"
+  },
+  "nedlastinger/innsyn-utleveringskjede.docx": {
+    "bytes": 38485,
+    "sha256": "ea7ecac2f496031789f328fbf4735b05de65e5f2742d57214fb83d50b00c2457"
+  },
+  "nedlastinger/innsyn-utleveringskjede.pdf": {
+    "bytes": 5000,
+    "sha256": "25c691e550ec15324702ba19d3353a88d7c7f78f0a84321116096ca7d4ae1b8b"
+  },
+  "nedlastinger/innsyn-utleveringskjede.txt": {
+    "bytes": 4157,
+    "sha256": "261e385bad3d2d3108f7657e4cc5844f6731cf7e021ebed8a7f1a4143da8728d"
+  },
+  "nedlastinger/les-forst-en.docx": {
+    "bytes": 39647,
+    "sha256": "7df2f060ea773ef2c5377d882c1a228c2ed8bf34e9cdc5659ae907e087037f02"
+  },
+  "nedlastinger/les-forst-en.pdf": {
+    "bytes": 58944,
+    "sha256": "dda1c0e0d32ad7cec4acf0ef7bfba43b0887b036ca72a203c43f025e52991ee7"
+  },
+  "nedlastinger/les-forst-en.txt": {
+    "bytes": 5195,
+    "sha256": "375dabcd91a32c5c14fc809029ed1f18eb8eb4b9ee36b7fb400b9a56cd931f44"
+  },
+  "nedlastinger/les-forst.txt": {
+    "bytes": 4354,
+    "sha256": "0b9a0ed782529aeb90600aaa0153d41fed3df96eff482327e565c8cf26781215"
+  },
+  "nedlastinger/musikkrom-oppslag-20260909-sladdet.pdf": {
+    "bytes": 1624397,
+    "sha256": "0aa7bc3b2b0a237358bc538ca02cf23368243b8077ae54962eeab83040ed02fa"
+  },
+  "nedlastinger/soningshjelp-offline.zip": {
+    "bytes": 136084,
+    "sha256": "4c8a7f8844d0c7ffbe91246ce8aee96b79790e3b7f8613dc9d06ef110d0eb822"
+  },
+  "nedlastinger/svar-til-regionen-20261112-sladdet.pdf": {
+    "bytes": 3003933,
+    "sha256": "d7eee3b46158ec62f4e72ea96a3ea585432b3bc897a3fc76d51067cf02741ef0"
+  },
+  "nytt/index.html": {
+    "bytes": 17903,
+    "sha256": "6e98d227603a4f692a36b6710326f1129fa6c89f62b0e42a52c6b9350f336e65"
+  },
+  "og-cover.png": {
+    "bytes": 19503,
+    "sha256": "709650d164aa57a66d826bbdf5284091689435cba99baf16890210fb7c1a5b0a"
+  },
+  "om-oss/index.html": {
+    "bytes": 1775,
+    "sha256": "2741f0cfff65092f9bf692005c4bcd30cb111aa9379178ea572b76ec631722ac"
+  },
+  "oppdateringer/facebook-forside-mobil.png": {
+    "bytes": 3269164,
+    "sha256": "b4dd617b360663ef1d012615775c3d7a28098d1ea193f410384b18a80bed45f0"
+  },
+  "oppdateringer/facebook-forside.png": {
+    "bytes": 3269164,
+    "sha256": "b4dd617b360663ef1d012615775c3d7a28098d1ea193f410384b18a80bed45f0"
+  },
+  "oppdateringer/facebook-profil.png": {
+    "bytes": 2629273,
+    "sha256": "f5ec18672be2757c891e436404afb352cf9c87f1bc95e581ef2395cda7c0ae56"
+  },
+  "oppdateringer/gjenbruk-original.png": {
+    "bytes": 3201523,
+    "sha256": "defb52e5436534767ce1d674790c610e495a445d0b9f16651d8a3c42c6f2f947"
+  },
+  "oppdateringer/nytt-2026-10-26.mp4": {
+    "bytes": 149253,
+    "sha256": "c3c6292a7c072661039fa107715d9723bc64164580b32362584b1e38ce272c00"
+  },
+  "oppdateringer/x-forside.png": {
+    "bytes": 3389022,
+    "sha256": "e681e71874c151bf3101c133fb5d277dd036d7460d3238ef8e12104fee5dbb63"
+  },
+  "original-sale-core.mjs": {
+    "bytes": 4567,
+    "sha256": "54b5b74392aa7d6fbdb4506170dd814b5b056f497acfcfb1983d0ea936924aec"
+  },
+  "original-sale-ui.css": {
+    "bytes": 4746,
+    "sha256": "d3fe6defe6c37e0548a3194efb0c8a4169bd666924d6d6187c41e61c5caff9c3"
+  },
+  "original-sale-ui.mjs": {
+    "bytes": 18562,
+    "sha256": "c73e4ce1b2b980e2ad1cd49ca574be8f0084cdcfc4cb80e024d7ee660f483ffc"
+  },
+  "originalverk/index.html": {
+    "bytes": 4614,
+    "sha256": "e171836a1ce360b1f2010b7dde739427ad64bb27fc7c235b1e1b2be0313a51d7"
+  },
+  "premium-experience.js": {
+    "bytes": 18445,
+    "sha256": "b4844f17779ca3702957345c5e071b591ca3dec80c90e98168086a5577199d38"
+  },
+  "premium-gallery.css": {
+    "bytes": 23532,
+    "sha256": "218c1db804b9e40413eff82e77539f6bc07ee89175fa6339e623a9f78601fe6c"
+  },
+  "premium-gallery.js": {
+    "bytes": 43678,
+    "sha256": "b0fe3bdc0df00d8dc24dcd8a0761d0cc516025357e577605f76f2b76f945b797"
+  },
+  "premium-init.js": {
+    "bytes": 3460,
+    "sha256": "13e0440147bd39726c6a0dadbe5b532339f38af3a5b8256ec32b234040567fc1"
+  },
+  "premium-reader.css": {
+    "bytes": 8414,
+    "sha256": "d9c6924db5c692c1bafcf3698eae77428afba03db1a07bd54ccb5344a49520ec"
+  },
+  "premium-reader.js": {
+    "bytes": 27198,
+    "sha256": "923ba6dadea9311a70d20ea66da66f129f89c2c1302b3e50e66f3460de86e5c7"
+  },
+  "premium-refinement.css": {
+    "bytes": 10503,
+    "sha256": "041fbe03c63e42273e90c005dccf94ab5724196667f957a74f8f17101361a34e"
+  },
+  "premium-tools.css": {
+    "bytes": 6239,
+    "sha256": "0e302ffc1401fd46f2407b61b54b33e292b3957308b6bf0e47f663c17e2a306f"
+  },
+  "premium-tools.js": {
+    "bytes": 15044,
+    "sha256": "05afb5e517472152fc1e077cfbb4d45b87b6a637c7dd22640e98916280f62f41"
+  },
+  "presse/index.html": {
+    "bytes": 18096,
+    "sha256": "8e656ca221440837bb1b697f905646560f5ecbb612d8962cb4bc93addbd18003"
+  },
+  "preview-portal.css": {
+    "bytes": 3313,
+    "sha256": "9e4e8026233964b3162bc9986c6f81dbf4c37befc80f6d8270f6b9d87d3ad130"
+  },
+  "reader-20261029.js": {
+    "bytes": 3951,
+    "sha256": "8459917a4788e4c24ab65df395c4d4313bab7db1539feffc6b6a2ca82e5733d7"
+  },
+  "reader-local-core.js": {
+    "bytes": 1548,
+    "sha256": "c0ad84319699402c7a32062d79118cb840bddcffa5f5567c58dafa09ee2b04e4"
+  },
+  "rettsspeil/index.html": {
+    "bytes": 24463,
+    "sha256": "488ce89a286f0b7bee678d20722effc9244e798f524b478d23c077ff5cfaa907"
+  },
+  "review-hub.css": {
+    "bytes": 2804,
+    "sha256": "59f7fabcbf444644e947b352eca31b7b67118509861411a6df4ad7cb80447562"
+  },
+  "review-hub.js": {
+    "bytes": 9086,
+    "sha256": "022cc8efd3398b2f4850e6a14b10a7cf16f58b665bed7aa66feb99ef947627a2"
+  },
+  "robots.txt": {
+    "bytes": 75,
+    "sha256": "36f29ceaed6f8de41100cfdf449fd20e4320c1bcfbaa066e0efae0e2bf02f899"
+  },
+  "samtaleregler/index.html": {
+    "bytes": 3071,
+    "sha256": "2224d0a87a656342f3b4938164c7218a64018f1a1e4ec6f2cc48be17ef6d13c3"
+  },
+  "sentence-planner.css": {
+    "bytes": 1848,
+    "sha256": "539a57ed52cf8f7bad87cbbfd5ccacc78b5a69fbdf2dc0b355c316e8ea0aba75"
+  },
+  "sentence-planner.mjs": {
+    "bytes": 6488,
+    "sha256": "ec7de4d34a23657783155158fb59e2476e74da9bd246720cf12a91a11da2ba8f"
+  },
+  "site-search-data.js": {
+    "bytes": 536886,
+    "sha256": "a251a6a18ae1d9c9f797769635e6eade2e014ea8f3d208bc781863568cc8af82"
+  },
+  "sitemap.xml": {
+    "bytes": 11452,
+    "sha256": "20bb3a95609998739eb5f7d9e84ff0648367af8d9d7405fc021b337b2b582d9f"
+  },
+  "soningshjelp-catalog.mjs": {
+    "bytes": 22374,
+    "sha256": "2dbb23833c1eeb0824f330c2755716f2b2f67d23d006daa7891f043a3af77273"
+  },
+  "soningshjelp-resources.mjs": {
+    "bytes": 12136,
+    "sha256": "27db8ffd21d876ab18bb7e9533b8b3f9aee0c296a45e83b18f0009c1b69dad86"
+  },
+  "soningshjelp.css": {
+    "bytes": 4729,
+    "sha256": "ce035feead46338bc4ffb819d7a5a748d41a4f9478728bcaa106c310effd7587"
+  },
+  "soningshjelp.mjs": {
+    "bytes": 21438,
+    "sha256": "4abab8d46fddc4cb60b30b1d11193875f13f3912889a400d1a4024ccd199e893"
+  },
+  "soningshjelp/index.html": {
+    "bytes": 2082,
+    "sha256": "0876d8b4e5839d23ab78a99ceeb7bd59afe80dbed30272ae0475110d1211282a"
+  },
+  "soningsplanlegger/index.html": {
+    "bytes": 4094,
+    "sha256": "c58bd4de0c7c685cf70588fa0547c59e37ee4d9c5288df3ecfc85e7b1c368153"
+  },
+  "statistikk/index.html": {
+    "bytes": 14210,
+    "sha256": "0c0fd0178d5b1b0c550ce4f6e4f606058af5c65932be9c5520f5e56f7a5c401a"
+  },
+  "stemmer/index.html": {
+    "bytes": 7679,
+    "sha256": "10a4812996a28ef93605c73a98470da573df121fef0d69f22c14f30a306d8f15"
+  },
+  "unified-experience.css": {
+    "bytes": 16768,
+    "sha256": "470e21af25634d43c9f2b83b38689a7651dcfce9af4109d457f839475a26755e"
+  },
+  "unified-experience.js": {
+    "bytes": 19459,
+    "sha256": "389de7bb5554bdc79f683cba70c6f3311c439503ec9900fb33f57edb715358b3"
+  },
+  "unified-scene.js": {
+    "bytes": 26849,
+    "sha256": "e89795e29318dc69c4c9c35f5de6705c640c7040e40cc8f04e05f8da01ce7217"
+  },
+  "unified-workshop.css": {
+    "bytes": 9377,
+    "sha256": "bd514cfbd50efd6b0eac99bfe16602bb9ad4fb97256322ddbf9f16575fd6740c"
+  },
+  "unified-workshop.js": {
+    "bytes": 53408,
+    "sha256": "6350127ae6cebac39d524fc5107cbca05d303e3b601a7d450bf995ffd9d6f978"
+  },
+  "vendor/three/BufferGeometryUtils.js": {
+    "bytes": 31780,
+    "sha256": "3de832095679e56578beddf70f3e90846a47ec8a886fa8eb21c973cdaef88922"
+  },
+  "vendor/three/GLTFLoader.js": {
+    "bytes": 110278,
+    "sha256": "458b025b12213713958b07012b48aa5e84aebb562c92cfe53ea82d41bda2fd42"
+  },
+  "vendor/three/LICENSE": {
+    "bytes": 1081,
+    "sha256": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454"
+  },
+  "vendor/three/three.module.js": {
+    "bytes": 1314681,
+    "sha256": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb"
+  },
+  "verksted/fellesskap/index.html": {
+    "bytes": 4440,
+    "sha256": "f1b4a341fc01df8f7d2d37bd172e41b04ec604c9fbf9c72d6e08aff247317c5f"
+  },
+  "verksted/index.html": {
+    "bytes": 8048,
+    "sha256": "f485c0060423f2bbb875a610fd3592c1a7e41b89ea524a5573988874092a4af3"
+  },
+  "witness-ledger-core.mjs": {
+    "bytes": 4573,
+    "sha256": "553b231da1976c668a306548a80731ddafca355b3ee251ff1e1c6c72c2297b61"
+  },
+  "witness-ledger.css": {
+    "bytes": 1845,
+    "sha256": "0e6607cadf20d790984daa2845a6223f45d6c066614a08b700acbb046c60ed87"
+  },
+  "witness-ledger.js": {
+    "bytes": 22595,
+    "sha256": "cc576a62045d5704be62ca8520f3fb78117cc31997c5c139b8dd9d2415a2553d"
+  },
+  "workshop-backup.js": {
+    "bytes": 7915,
+    "sha256": "fe974b771c9e11924f0ec5646a0a21859c13f5af55e9e0d4934c1a9211954060"
+  },
+  "workshop-community.css": {
+    "bytes": 8544,
+    "sha256": "675df12c0878f81b0f1785a3a92e11fc1d65bb745b518fb67f2367e5b1c46e72"
+  },
+  "workshop-community.js": {
+    "bytes": 35809,
+    "sha256": "1ce564b1865d7280ea69a27f2eced1d2a20775548c77b45887f0f8a4a2fd7ad8"
+  },
+  "workshop-core.js": {
+    "bytes": 15256,
+    "sha256": "f0e0d490b5fe9c90060bbc1c94e0ebbc1a2a83fb4b86d67deb0f778f2ecf78e3"
+  },
+  "workshop-entry.css": {
+    "bytes": 2579,
+    "sha256": "0020dc970c841c18647f73e7ffabc0d90e90650ce16bd9c31331d8def23bffeb"
+  },
+  "workshop-entry.js": {
+    "bytes": 608,
+    "sha256": "32d3e9065a1683e5aedfc39319802189e26784c54b11340a744940b36630ffff"
+  },
+  "workshop-review.css": {
+    "bytes": 394,
+    "sha256": "b07c587279328317bcaf71a959a801fcfcb7dd078cfe9575e7abb06465784817"
+  }
+}

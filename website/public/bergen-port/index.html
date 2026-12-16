@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="nb" data-integrated="true">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#15191a">
+<title>Dagbok fra innsiden · Bergen fengsel</title>
+<link rel="stylesheet" href="gate.css">
+<script defer src="entries.js"></script>
+<script defer src="live-entries.js"></script>
+<script defer src="atmosphere.js"></script>
+<script defer src="gate.js"></script>
+</head>
+<body>
+<main class="room" id="gate-room">
+ <div class="plate" aria-hidden="true"></div>
+ <div class="plate furniture">
+  <div class="aperture">
+   <div class="cord left"></div><div class="cord right"></div>
+   <div class="scroll">
+    <span class="spindle" aria-hidden="true"></span>
+    <div class="sheet">
+     <article id="diary" aria-labelledby="entry-title" tabindex="0" lang="nb">
+      <p class="byline" id="byline"></p>
+      <h2 id="entry-title">Dagbok fra innsiden</h2>
+      <div id="entry-body"></div>
+     </article>
+    </div>
+    <span class="bottom-roll" aria-hidden="true"></span>
+   </div>
+   <div class="doors" aria-hidden="true"><i class="leaf left"></i><i class="leaf right"></i></div>
+  </div>
+ </div>
+ <div class="weather" aria-hidden="true"></div>
+ <header>
+  <div class="identity"><a id="back" class="back" href="/#bergen-port-valg"><b aria-hidden="true">←</b> <span>Tilbake til inngangene</span></a>
+  <h1>Dagbok fra innsiden</h1></div>
+  <div class="controls"><button type="button" id="weather" aria-pressed="true">Værbevegelse</button><button type="button" id="sound" aria-pressed="false">Tordenlyd</button></div>
+ </header>
+ <footer>
+  <div id="load-error" hidden><span id="load-message" role="status"></span> <button type="button" id="retry"></button></div>
+  <form id="chooser"><label><span id="number-label">Innsattnummer</span><select id="number"></select></label><label><span id="entry-label">Innlegg</span><select id="entry"></select></label></form>
+  <a href="/dagbok/" id="read">Åpne lesesiden <span aria-hidden="true">↗</span></a>
+ </footer>
+ <small class="credit" id="credit">Bergen fengsel · dramatisert portmotiv</small>
+ <p id="announce" aria-live="polite" class="sr"></p>
+</main>
+<noscript><a href="/dagbok/">Åpne dagbokregisteret</a></noscript>
+</body></html>

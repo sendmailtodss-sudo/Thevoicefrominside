@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+<title>Sentence planner · The Voice from Inside</title>
+<meta name="description" content="Make a personal plan for the time before, during and after custody. Add dates and the tasks you want to follow up.">
+<link rel="canonical" href="https://thevoicefrominside.dev/en/sentence-planner/">
+<link rel="alternate" hreflang="nb" href="https://thevoicefrominside.dev/soningsplanlegger/">
+<link rel="alternate" hreflang="en" href="https://thevoicefrominside.dev/en/sentence-planner/">
+<link rel="stylesheet" href="/soningshjelp.css">
+<link rel="stylesheet" href="/sentence-planner.css">
+<script type="module" src="/sentence-planner.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#planner">Skip to the plan</a>
+<header><div class="mast"><a href="/en/">The Voice from Inside</a><a href="/soningsplanlegger/" hreflang="nb" lang="nb">Norsk</a></div></header>
+<main>
+<div class="intro"><a href="/en/juridisk-motvekt/">← Legal tools</a><h1>Sentence planner</h1><p>Make a personal plan for the time before, during and after custody. Add dates and the tasks you want to follow up.</p></div>
+<div class="layout">
+<section id="planner" tabindex="-1" aria-labelledby="period-title">
+<noscript><p>You can print the blank plan and fill it in by hand. Enable JavaScript to edit it here.</p></noscript>
+<h2 id="period-title">My dates</h2>
+<p>Enter dates you have had confirmed. You can leave both fields blank.</p>
+<div class="period">
+<label class="field"><span>Start date</span><input id="start" type="date" autocomplete="off"></label>
+<label class="field"><span>Confirmed end date</span><input id="end" type="date" autocomplete="off" aria-describedby="period-error"></label>
+</div>
+<p id="period-error" class="period-error" role="status"></p>
+
+<section class="planner-section" aria-labelledby="tasks-title"><h2 id="tasks-title">My tasks</h2>
+<p id="task-count" aria-live="polite"></p>
+<ul id="tasks" aria-labelledby="tasks-title"></ul>
+<form id="task-form" autocomplete="off">
+<label class="field"><span>What would you like to follow up?</span><input id="task-name" type="text" list="suggestions" maxlength="160" required placeholder="Write your own or pick a suggestion"></label>
+<datalist id="suggestions"><option value="Prepare a meeting with my contact person"></option><option value="Arrange housing for after release"></option><option value="Follow up with children and family"></option><option value="Review income and bills"></option><option value="Arrange follow-up with a care provider"></option><option value="Discuss work or education"></option><option value="Check a deadline in a decision"></option></datalist>
+<label class="field"><span>Task date (optional)</span><input id="task-date" type="date"></label>
+<div class="planner-actions"><button type="submit" id="save-task" class="primary">Add task</button><button type="button" id="cancel-edit" hidden>Cancel edit</button></div>
+</form>
+</section>
+<p class="sr-only" role="status" id="planner-status"></p>
+</section>
+<aside><h2>Keep your plan</h2>
+<p>Your information stays in this tab. Print or save a PDF before switching languages, closing or reloading the page.</p>
+<p>Use short tasks without names or identity numbers. Check official deadlines in your decision or with your contact person.</p>
+<button id="print-plan" class="primary" type="button">Print plan / PDF</button>
+<p><a href="/en/custody-support/">Draft a letter in Custody support</a></p>
+<p><a href="/en/inmaite/#complaint">Open complaint help</a></p></aside>
+</div>
+<section id="printout" aria-label="Sentence planner"><h1>Sentence planner</h1><p>Start date __________　 End date __________</p><h2>My tasks</h2><p>________________________________________</p></section>
+</main>
+</body>
+</html>

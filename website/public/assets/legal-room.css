@@ -1,0 +1,167 @@
+body.legal-room[data-site-direction="story"] {
+  --legal-ink: #162c43;
+  --legal-muted: #40566a;
+  --legal-link: #214f75;
+  --legal-line: #c0cdd8;
+  --legal-paper: #f2f5f7;
+  background: var(--legal-paper);
+  color: var(--legal-ink);
+}
+
+body.legal-room[data-site-direction="story"]::before {
+  display: none;
+}
+
+body.legal-room[data-site-direction="story"] .hub-main {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.legal-room .legal-shell {
+  box-sizing: border-box;
+  width: min(100%, 1120px);
+  margin-inline: auto;
+  padding-inline: clamp(20px, 5vw, 56px);
+}
+
+.legal-room .legal-intro {
+  padding-block: clamp(26px, 4.5vw, 62px);
+  border-bottom: 3px solid #7892a8;
+  background: #172e46;
+  color: #fbfcfd;
+}
+
+.legal-room .legal-intro .legal-shell {
+  display: grid;
+  justify-items: start;
+}
+
+body.legal-room[data-site-direction="story"] .legal-intro .hub-kicker {
+  margin-block: 0 14px;
+  color: #cfdfeb;
+  letter-spacing: .14em;
+}
+
+body.legal-room[data-site-direction="story"] .legal-intro h1 {
+  max-width: 24ch;
+  margin-block: 0;
+  font-size: clamp(2rem, 5vw, 4.625rem);
+  line-height: 1.12;
+}
+
+body.legal-room[data-site-direction="story"] .legal-intro .hub-lead {
+  max-width: 56ch;
+  margin-block: 12px 0;
+  color: #e0e8ef;
+  font-size: clamp(1rem, 1.8vw, 1.375rem);
+  line-height: 1.5;
+}
+
+.legal-room .legal-intro .sfi-rg {
+  order: 1;
+  margin-top: 18px;
+}
+
+.legal-room .legal-intro .sfi-rg button {
+  border-color: #7892a8;
+  background: #233d55;
+}
+
+.legal-room .legal-content {
+  padding-block: clamp(22px, 4vw, 46px) clamp(48px, 7vw, 80px);
+}
+
+body.legal-room[data-site-direction="story"] .hub-main .hub-tools {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 0;
+  border: 0;
+}
+
+body.legal-room[data-site-direction="story"] .hub-main .hub-tools li {
+  padding: 12px 18px 18px;
+  border: 1px solid var(--legal-line);
+  border-top: 2px solid #7892a8;
+  background: #fff;
+  color: var(--legal-muted);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+body.legal-room[data-site-direction="story"] .hub-main .hub-tools a {
+  color: var(--legal-link);
+  font-size: 1.0625rem;
+}
+
+.legal-room .legal-tool-description {
+  display: block;
+}
+
+body.legal-room[data-site-direction="story"] .hub-main .hub-note {
+  max-width: none;
+  margin-block: 18px 24px;
+  padding: 13px 16px;
+  border-color: #7892a8;
+  background: #e5ebf1;
+  color: var(--legal-ink);
+  line-height: 1.6;
+}
+
+body.legal-room[data-site-direction="story"] .hub-main details.ss-support {
+  margin: 0;
+  padding-inline: 16px;
+  border-color: var(--legal-line);
+  background: #fff;
+  color: var(--legal-ink);
+}
+
+body.legal-room[data-site-direction="story"] .hub-main details.ss-support > summary,
+body.legal-room[data-site-direction="story"] .ss-support h2 {
+  color: var(--legal-ink);
+}
+
+body.legal-room[data-site-direction="story"] .hub-main .ss-support :is(.ss-support-kicker, figcaption, .ss-support-note, .ss-support-steps span) {
+  color: var(--legal-muted);
+}
+
+body.legal-room[data-site-direction="story"] .hub-main .ss-support-steps li {
+  border-color: var(--legal-line);
+  background: var(--legal-paper);
+}
+
+body.legal-room[data-site-direction="story"] .hub-main .ss-support-steps strong {
+  color: var(--legal-ink);
+}
+
+body.legal-room[data-site-direction="story"] .legal-content :focus-visible {
+  outline: 3px solid var(--legal-link);
+  outline-offset: 3px;
+}
+
+body.legal-room[data-site-direction="story"] > footer {
+  border-color: var(--legal-line);
+  color: var(--legal-muted);
+}
+
+body.legal-room[data-site-direction="story"] > footer a {
+  color: var(--legal-link);
+}
+
+@media (max-width: 620px) {
+  body.legal-room[data-site-direction="story"] .hub-main .hub-tools {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  body.legal-room[data-site-direction="story"] .hub-main .hub-tools li {
+    padding: 3px 13px 11px;
+    border-top: 1px solid var(--legal-line);
+  }
+
+  body.legal-room[data-site-direction="story"] .hub-main .hub-tools li + li {
+    border-top: 0;
+  }
+}

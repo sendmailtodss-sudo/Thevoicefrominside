@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+<title>Soningsplanlegger · Stemmen fra innsiden</title>
+<meta name="description" content="Lag din egen plan for tiden før, under og etter soning. Legg inn datoer og det du trenger å følge opp.">
+<link rel="canonical" href="https://thevoicefrominside.dev/soningsplanlegger/">
+<link rel="alternate" hreflang="nb" href="https://thevoicefrominside.dev/soningsplanlegger/">
+<link rel="alternate" hreflang="en" href="https://thevoicefrominside.dev/en/sentence-planner/">
+<link rel="stylesheet" href="/soningshjelp.css">
+<link rel="stylesheet" href="/sentence-planner.css">
+<script type="module" src="/sentence-planner.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#planner">Hopp til planen</a>
+<header><div class="mast"><a href="/">Stemmen fra innsiden</a><a href="/en/sentence-planner/" hreflang="en" lang="en">English</a></div></header>
+<main>
+<div class="intro"><a href="/juridisk-motvekt/">← Juridisk motvekt</a><h1>Soningsplanlegger</h1><p>Lag din egen plan for tiden før, under og etter soning. Legg inn datoer og det du trenger å følge opp.</p></div>
+<div class="layout">
+<section id="planner" tabindex="-1" aria-labelledby="period-title">
+<noscript><p>Du kan skrive ut den tomme planen og fylle den ut for hånd. Slå på JavaScript for å redigere den her.</p></noscript>
+<h2 id="period-title">Mine datoer</h2>
+<p>Bruk datoene du selv har fått bekreftet. Du kan la feltene stå tomme.</p>
+<div class="period">
+<label class="field"><span>Startdato</span><input id="start" type="date" autocomplete="off"></label>
+<label class="field"><span>Oppgitt sluttdato</span><input id="end" type="date" autocomplete="off" aria-describedby="period-error"></label>
+</div>
+<p id="period-error" class="period-error" role="status"></p>
+
+<section class="planner-section" aria-labelledby="tasks-title"><h2 id="tasks-title">Mine oppgaver</h2>
+<p id="task-count" aria-live="polite"></p>
+<ul id="tasks" aria-labelledby="tasks-title"></ul>
+<form id="task-form" autocomplete="off">
+<label class="field"><span>Hva vil du følge opp?</span><input id="task-name" type="text" list="suggestions" maxlength="160" required placeholder="Skriv selv eller velg et forslag"></label>
+<datalist id="suggestions"><option value="Forberede møte med kontaktperson"></option><option value="Avklare bolig etter løslatelse"></option><option value="Følge opp barn og familie"></option><option value="Gå gjennom inntekt og regninger"></option><option value="Avtale oppfølging med behandler"></option><option value="Avklare arbeid eller utdanning"></option><option value="Sjekke en frist i et vedtak"></option></datalist>
+<label class="field"><span>Dato for oppgaven (valgfritt)</span><input id="task-date" type="date"></label>
+<div class="planner-actions"><button type="submit" id="save-task" class="primary">Legg til oppgave</button><button type="button" id="cancel-edit" hidden>Avbryt endring</button></div>
+</form>
+</section>
+<p class="sr-only" role="status" id="planner-status"></p>
+</section>
+<aside><h2>Behold planen</h2>
+<p>Opplysningene blir i denne fanen. Skriv ut eller lagre som PDF før du bytter språk, lukker eller laster inn siden på nytt.</p>
+<p>Bruk korte oppgaver uten navn eller fødselsnummer. Sjekk formelle frister i vedtaket eller med kontaktpersonen din.</p>
+<button id="print-plan" class="primary" type="button">Skriv ut plan / PDF</button>
+<p><a href="/soningshjelp/">Lag et brev i Soningshjelp</a></p>
+<p><a href="/inmaite/#complaint">Åpne Klagehjelp</a></p></aside>
+</div>
+<section id="printout" aria-label="Soningsplanlegger"><h1>Soningsplanlegger</h1><p>Startdato __________　 Sluttdato __________</p><h2>Mine oppgaver</h2><p>________________________________________</p></section>
+</main>
+</body>
+</html>

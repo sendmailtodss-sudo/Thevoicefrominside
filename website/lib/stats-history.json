@@ -1,0 +1,1094 @@
+{
+  "status": "historical_snapshot",
+  "currentMeasurement": "disabled",
+  "totals": {
+    "pageviews": 1098,
+    "visits": 663,
+    "shares": 51
+  },
+  "channels": {
+    "x": 2,
+    "copy": 44,
+    "telegram": 1,
+    "facebook": 2,
+    "native": 2
+  },
+  "sources": {
+    "direct": 558,
+    "facebook": 66,
+    "other": 39
+  },
+  "daily": [
+    {
+      "day": "2026-10-26",
+      "pageviews": 126,
+      "visits": 105,
+      "shares": 0,
+      "channels": {},
+      "sources": {
+        "direct": 97,
+        "facebook": 7,
+        "other": 1
+      },
+      "directions": {
+        "shared": {
+          "pageviews": 57,
+          "visits": 53,
+          "shares": 0
+        },
+        "art": {
+          "pageviews": 8,
+          "visits": 6,
+          "shares": 0
+        },
+        "story": {
+          "pageviews": 61,
+          "visits": 46,
+          "shares": 0
+        }
+      },
+      "rooms": {
+        "other": {
+          "pageviews": 57,
+          "visits": 53,
+          "shares": 0
+        },
+        "art": {
+          "pageviews": 8,
+          "visits": 6,
+          "shares": 0
+        },
+        "legal": {
+          "pageviews": 19,
+          "visits": 16,
+          "shares": 0
+        },
+        "book": {
+          "pageviews": 42,
+          "visits": 30,
+          "shares": 0
+        }
+      }
+    },
+    {
+      "day": "2026-10-27",
+      "pageviews": 124,
+      "visits": 49,
+      "shares": 20,
+      "channels": {
+        "x": 2,
+        "copy": 16,
+        "telegram": 1,
+        "facebook": 1
+      },
+      "sources": {
+        "direct": 49
+      },
+      "directions": {
+        "shared": {
+          "pageviews": 66,
+          "visits": 40,
+          "shares": 17
+        },
+        "art": {
+          "pageviews": 11,
+          "visits": 2,
+          "shares": 0
+        },
+        "story": {
+          "pageviews": 47,
+          "visits": 7,
+          "shares": 3
+        }
+      },
+      "rooms": {
+        "other": {
+          "pageviews": 66,
+          "visits": 40,
+          "shares": 17
+        },
+        "art": {
+          "pageviews": 11,
+          "visits": 2,
+          "shares": 0
+        },
+        "book": {
+          "pageviews": 28,
+          "visits": 7,
+          "shares": 2
+        },
+        "legal": {
+          "pageviews": 19,
+          "visits": 0,
+          "shares": 1
+        }
+      }
+    },
+    {
+      "day": "2026-10-28",
+      "pageviews": 53,
+      "visits": 26,
+      "shares": 29,
+      "channels": {
+        "copy": 28,
+        "native": 1
+      },
+      "sources": {
+        "direct": 26
+      },
+      "directions": {
+        "shared": {
+          "pageviews": 22,
+          "visits": 16,
+          "shares": 29
+        },
+        "art": {
+          "pageviews": 3,
+          "visits": 2,
+          "shares": 0
+        },
+        "story": {
+          "pageviews": 28,
+          "visits": 8,
+          "shares": 0
+        }
+      },
+      "rooms": {
+        "other": {
+          "pageviews": 22,
+          "visits": 16,
+          "shares": 29
+        },
+        "art": {
+          "pageviews": 3,
+          "visits": 2,
+          "shares": 0
+        },
+        "book": {
+          "pageviews": 22,
+          "visits": 8,
+          "shares": 0
+        },
+        "legal": {
+          "pageviews": 6,
+          "visits": 0,
+          "shares": 0
+        }
+      }
+    },
+    {
+      "day": "2026-10-29",
+      "pageviews": 28,
+      "visits": 10,
+      "shares": 0,
+      "channels": {},
+      "sources": {
+        "direct": 10
+      },
+      "directions": {
+        "shared": {
+          "pageviews": 13,
+          "visits": 10,
+          "shares": 0
+        },
+        "art": {
+          "pageviews": 1,
+          "visits": 0,
+          "shares": 0
+        },
+        "story": {
+          "pageviews": 14,
+          "visits": 0,
+          "shares": 0
+        }
+      },
+      "rooms": {
+        "other": {
+          "pageviews": 13,
+          "visits": 10,
+          "shares": 0
+        },
+        "art": {
+          "pageviews": 1,
+          "visits": 0,
+          "shares": 0
+        },
+        "book": {
+          "pageviews": 5,
+          "visits": 0,
+          "shares": 0
+        },
+        "legal": {
+          "pageviews": 9,
+          "visits": 0,
+          "shares": 0
+        }
+      }
+    },
+    {
+      "day": "2026-10-30",
+      "pageviews": 32,
+      "visits": 21,
+      "shares": 0,
+      "channels": {},
+      "sources": {
+        "direct": 18,
+        "facebook": 3
+      },
+      "directions": {
+        "shared": {
+          "pageviews": 17,
+          "visits": 14,
+          "shares": 0
+        },
+        "art": {
+          "pageviews": 4,
+          "visits": 1,
+          "shares": 0
+        },
+        "story": {
+          "pageviews": 11,
+          "visits": 6,
+          "shares": 0
+        }
+      },
+      "rooms": {
+        "other": {
+          "pageviews": 17,
+          "visits": 14,
+          "shares": 0
+        },
+        "art": {
+          "pageviews": 4,
+          "visits": 1,
+          "shares": 0
+        },
+        "legal": {
+          "pageviews": 3,
+          "visits": 2,
+          "shares": 0
+        },
+        "book": {
+          "pageviews": 8,
+          "visits": 4,
+          "shares": 0
+        }
+      }
+    },
+    {
+      "day": "2026-10-31",
+      "pageviews": 14,
+      "visits": 7,
+      "shares": 0,
+      "channels": {},
+      "sources": {
+        "direct": 7
+      },
+      "directions": {
+        "shared": {
+          "pageviews": 9,
+          "visits": 7,
+          "shares": 0
+        },
+        "art": {
+          "pageviews": 3,
+          "visits": 0,
+          "shares": 0
+        },
+        "story": {
+          "pageviews": 2,
+          "visits": 0,
+          "shares": 0
+        }
+      },
+      "rooms": {
+        "other": {
+          "pageviews": 9,
+          "visits": 7,
+          "shares": 0
+        },
+        "art": {
+          "pageviews": 3,
+          "visits": 0,
+          "shares": 0
+        },
+        "book": {
+          "pageviews": 2,
+          "visits": 0,
+          "shares": 0
+        }
+      }
+    },
+    {
+      "day": "2026-11-01",
+      "pageviews": 6,
+      "visits": 2,
+      "shares": 0,
+      "channels": {},
+      "sources": {
+        "direct": 2
+      },
+      "directions": {
+        "shared": {
+          "pageviews": 4,
+          "visits": 2,
+          "shares": 0
+        },
+        "art": {
+          "pageviews": 2,
+          "visits": 0,
+          "shares": 0
+        }
+      },
+      "rooms": {
+        "other": {
+          "pageviews": 4,
+          "visits": 2,
+          "shares": 0
+        },
+        "art": {
+          "pageviews": 2,
+          "visits": 0,
+          "shares": 0
+        }
+      }
+    },
+    {
+      "day": "2026-11-02",
+      "pageviews": 9,
+      "visits": 3,
+      "shares": 0,
+      "channels": {},
+      "sources": {
+        "direct": 3
+      },
+      "directions": {
+        "shared": {
+          "pageviews": 5,
+          "visits": 3,
+          "shares": 0
+        },
+        "art": {
+          "pageviews": 2,
+          "visits": 0,
+          "shares": 0
+        },
+        "story": {
+          "pageviews": 2,
+          "visits": 0,
+          "shares": 0
+        }
+      },
+      "rooms": {
+        "other": {
+          "pageviews": 5,
+          "visits": 3,
+          "shares": 0
+        },
+        "art": {
+          "pageviews": 2,
+          "visits": 0,
+          "shares": 0
+        },
+        "legal": {
+          "pageviews": 2,
+          "visits": 0,
+          "shares": 0
+        }
+      }
+    },
+    {
+      "day": "2026-11-03",
+      "pageviews": 291,
+      "visits": 157,
+      "shares": 0,
+      "channels": {},
+      "sources": {
+        "direct": 114,
+        "facebook": 42,
+        "other": 1
+      },
+      "directions": {
+        "shared": {
+          "pageviews": 87,
+          "visits": 63,
+          "shares": 0
+        },
+        "art": {
+          "pageviews": 72,
+          "visits": 20,
+          "shares": 0
+        },
+        "story": {
+          "pageviews": 132,
+          "visits": 74,
+          "shares": 0
+        }
+      },
+      "rooms": {
+        "other": {
+          "pageviews": 87,
+          "visits": 63,
+          "shares": 0
+        },
+        "art": {
+          "pageviews": 72,
+          "visits": 20,
+          "shares": 0
+        },
+        "book": {
+          "pageviews": 28,
+          "visits": 12,
+          "shares": 0
+        },
+        "diary": {
+          "pageviews": 82,
+          "visits": 51,
+          "shares": 0
+        },
+        "press": {
+          "pageviews": 8,
+          "visits": 0,
+          "shares": 0
+        },
+        "legal": {
+          "pageviews": 14,
+          "visits": 11,
+          "shares": 0
+        }
+      }
+    },
+    {
+      "day": "2026-11-04",
+      "pageviews": 41,
+      "visits": 37,
+      "shares": 0,
+      "channels": {},
+      "sources": {
+        "direct": 37
+      },
+      "directions": {
+        "shared": {
+          "pageviews": 27,
+          "visits": 25,
+          "shares": 0
+        },
+        "art": {
+          "pageviews": 4,
+          "visits": 2,
+          "shares": 0
+        },
+        "story": {
+          "pageviews": 10,
+          "visits": 10,
+          "shares": 0
+        }
+      },
+      "rooms": {
+        "other": {
+          "pageviews": 27,
+          "visits": 25,
+          "shares": 0
+        },
+        "art": {
+          "pageviews": 4,
+          "visits": 2,
+          "shares": 0
+        },
+        "book": {
+          "pageviews": 2,
+          "visits": 2,
+          "shares": 0
+        },
+        "diary": {
+          "pageviews": 6,
+          "visits": 6,
+          "shares": 0
+        },
+        "legal": {
+          "pageviews": 2,
+          "visits": 2,
+          "shares": 0
+        }
+      }
+    },
+    {
+      "day": "2026-11-05",
+      "pageviews": 170,
+      "visits": 115,
+      "shares": 0,
+      "channels": {},
+      "sources": {
+        "direct": 106,
+        "other": 3,
+        "facebook": 6
+      },
+      "directions": {
+        "shared": {
+          "pageviews": 64,
+          "visits": 61,
+          "shares": 0
+        },
+        "art": {
+          "pageviews": 17,
+          "visits": 12,
+          "shares": 0
+        },
+        "story": {
+          "pageviews": 89,
+          "visits": 42,
+          "shares": 0
+        }
+      },
+      "rooms": {
+        "other": {
+          "pageviews": 64,
+          "visits": 61,
+          "shares": 0
+        },
+        "art": {
+          "pageviews": 16,
+          "visits": 12,
+          "shares": 0
+        },
+        "book": {
+          "pageviews": 40,
+          "visits": 24,
+          "shares": 0
+        },
+        "diary": {
+          "pageviews": 35,
+          "visits": 12,
+          "shares": 0
+        },
+        "music": {
+          "pageviews": 1,
+          "visits": 0,
+          "shares": 0
+        },
+        "press": {
+          "pageviews": 14,
+          "visits": 6,
+          "shares": 0
+        }
+      }
+    },
+    {
+      "day": "2026-11-06",
+      "pageviews": 44,
+      "visits": 18,
+      "shares": 1,
+      "channels": {
+        "facebook": 1
+      },
+      "sources": {
+        "direct": 18
+      },
+      "directions": {
+        "shared": {
+          "pageviews": 19,
+          "visits": 17,
+          "shares": 0
+        },
+        "story": {
+          "pageviews": 21,
+          "visits": 1,
+          "shares": 1
+        },
+        "art": {
+          "pageviews": 4,
+          "visits": 0,
+          "shares": 0
+        }
+      },
+      "rooms": {
+        "other": {
+          "pageviews": 19,
+          "visits": 17,
+          "shares": 0
+        },
+        "book": {
+          "pageviews": 2,
+          "visits": 0,
+          "shares": 0
+        },
+        "diary": {
+          "pageviews": 13,
+          "visits": 1,
+          "shares": 1
+        },
+        "music": {
+          "pageviews": 2,
+          "visits": 0,
+          "shares": 0
+        },
+        "press": {
+          "pageviews": 5,
+          "visits": 0,
+          "shares": 0
+        },
+        "art": {
+          "pageviews": 2,
+          "visits": 0,
+          "shares": 0
+        },
+        "legal": {
+          "pageviews": 1,
+          "visits": 0,
+          "shares": 0
+        }
+      }
+    },
+    {
+      "day": "2026-11-08",
+      "pageviews": 73,
+      "visits": 70,
+      "shares": 0,
+      "channels": {},
+      "sources": {
+        "direct": 28,
+        "facebook": 8,
+        "other": 34
+      },
+      "directions": {
+        "shared": {
+          "pageviews": 20,
+          "visits": 20,
+          "shares": 0
+        },
+        "art": {
+          "pageviews": 4,
+          "visits": 4,
+          "shares": 0
+        },
+        "story": {
+          "pageviews": 49,
+          "visits": 46,
+          "shares": 0
+        }
+      },
+      "rooms": {
+        "other": {
+          "pageviews": 20,
+          "visits": 20,
+          "shares": 0
+        },
+        "art": {
+          "pageviews": 3,
+          "visits": 3,
+          "shares": 0
+        },
+        "book": {
+          "pageviews": 16,
+          "visits": 14,
+          "shares": 0
+        },
+        "diary": {
+          "pageviews": 33,
+          "visits": 32,
+          "shares": 0
+        },
+        "music": {
+          "pageviews": 1,
+          "visits": 1,
+          "shares": 0
+        }
+      }
+    },
+    {
+      "day": "2026-11-09",
+      "pageviews": 38,
+      "visits": 15,
+      "shares": 1,
+      "channels": {
+        "native": 1
+      },
+      "sources": {
+        "direct": 15
+      },
+      "directions": {
+        "shared": {
+          "pageviews": 17,
+          "visits": 13,
+          "shares": 0
+        },
+        "story": {
+          "pageviews": 20,
+          "visits": 2,
+          "shares": 1
+        },
+        "art": {
+          "pageviews": 1,
+          "visits": 0,
+          "shares": 0
+        }
+      },
+      "rooms": {
+        "other": {
+          "pageviews": 17,
+          "visits": 13,
+          "shares": 0
+        },
+        "book": {
+          "pageviews": 3,
+          "visits": 0,
+          "shares": 0
+        },
+        "diary": {
+          "pageviews": 15,
+          "visits": 2,
+          "shares": 1
+        },
+        "art": {
+          "pageviews": 1,
+          "visits": 0,
+          "shares": 0
+        },
+        "press": {
+          "pageviews": 2,
+          "visits": 0,
+          "shares": 0
+        }
+      }
+    },
+    {
+      "day": "2026-11-10",
+      "pageviews": 10,
+      "visits": 6,
+      "shares": 0,
+      "channels": {},
+      "sources": {
+        "direct": 6
+      },
+      "directions": {
+        "shared": {
+          "pageviews": 6,
+          "visits": 5,
+          "shares": 0
+        },
+        "story": {
+          "pageviews": 4,
+          "visits": 1,
+          "shares": 0
+        }
+      },
+      "rooms": {
+        "other": {
+          "pageviews": 6,
+          "visits": 5,
+          "shares": 0
+        },
+        "book": {
+          "pageviews": 2,
+          "visits": 1,
+          "shares": 0
+        },
+        "diary": {
+          "pageviews": 2,
+          "visits": 0,
+          "shares": 0
+        }
+      }
+    },
+    {
+      "day": "2026-11-11",
+      "pageviews": 14,
+      "visits": 9,
+      "shares": 0,
+      "channels": {},
+      "sources": {
+        "direct": 9
+      },
+      "directions": {
+        "shared": {
+          "pageviews": 8,
+          "visits": 8,
+          "shares": 0
+        },
+        "story": {
+          "pageviews": 5,
+          "visits": 1,
+          "shares": 0
+        },
+        "art": {
+          "pageviews": 1,
+          "visits": 0,
+          "shares": 0
+        }
+      },
+      "rooms": {
+        "other": {
+          "pageviews": 8,
+          "visits": 8,
+          "shares": 0
+        },
+        "book": {
+          "pageviews": 1,
+          "visits": 0,
+          "shares": 0
+        },
+        "diary": {
+          "pageviews": 3,
+          "visits": 1,
+          "shares": 0
+        },
+        "art": {
+          "pageviews": 1,
+          "visits": 0,
+          "shares": 0
+        },
+        "press": {
+          "pageviews": 1,
+          "visits": 0,
+          "shares": 0
+        }
+      }
+    },
+    {
+      "day": "2026-11-12",
+      "pageviews": 3,
+      "visits": 2,
+      "shares": 0,
+      "channels": {},
+      "sources": {
+        "direct": 2
+      },
+      "directions": {
+        "shared": {
+          "pageviews": 2,
+          "visits": 2,
+          "shares": 0
+        },
+        "story": {
+          "pageviews": 1,
+          "visits": 0,
+          "shares": 0
+        }
+      },
+      "rooms": {
+        "other": {
+          "pageviews": 2,
+          "visits": 2,
+          "shares": 0
+        },
+        "diary": {
+          "pageviews": 1,
+          "visits": 0,
+          "shares": 0
+        }
+      }
+    },
+    {
+      "day": "2026-11-13",
+      "pageviews": 4,
+      "visits": 1,
+      "shares": 0,
+      "channels": {},
+      "sources": {
+        "direct": 1
+      },
+      "directions": {
+        "shared": {
+          "pageviews": 1,
+          "visits": 1,
+          "shares": 0
+        },
+        "story": {
+          "pageviews": 3,
+          "visits": 0,
+          "shares": 0
+        }
+      },
+      "rooms": {
+        "other": {
+          "pageviews": 1,
+          "visits": 1,
+          "shares": 0
+        },
+        "diary": {
+          "pageviews": 3,
+          "visits": 0,
+          "shares": 0
+        }
+      }
+    },
+    {
+      "day": "2026-11-14",
+      "pageviews": 8,
+      "visits": 3,
+      "shares": 0,
+      "channels": {},
+      "sources": {
+        "direct": 3
+      },
+      "directions": {
+        "shared": {
+          "pageviews": 3,
+          "visits": 3,
+          "shares": 0
+        },
+        "story": {
+          "pageviews": 5,
+          "visits": 0,
+          "shares": 0
+        }
+      },
+      "rooms": {
+        "other": {
+          "pageviews": 3,
+          "visits": 3,
+          "shares": 0
+        },
+        "book": {
+          "pageviews": 1,
+          "visits": 0,
+          "shares": 0
+        },
+        "diary": {
+          "pageviews": 4,
+          "visits": 0,
+          "shares": 0
+        }
+      }
+    },
+    {
+      "day": "2026-11-15",
+      "pageviews": 3,
+      "visits": 1,
+      "shares": 0,
+      "channels": {},
+      "sources": {
+        "direct": 1
+      },
+      "directions": {
+        "shared": {
+          "pageviews": 1,
+          "visits": 1,
+          "shares": 0
+        },
+        "story": {
+          "pageviews": 2,
+          "visits": 0,
+          "shares": 0
+        }
+      },
+      "rooms": {
+        "other": {
+          "pageviews": 1,
+          "visits": 1,
+          "shares": 0
+        },
+        "diary": {
+          "pageviews": 2,
+          "visits": 0,
+          "shares": 0
+        }
+      }
+    },
+    {
+      "day": "2026-11-16",
+      "pageviews": 7,
+      "visits": 6,
+      "shares": 0,
+      "channels": {},
+      "sources": {
+        "direct": 6
+      },
+      "directions": {
+        "shared": {
+          "pageviews": 7,
+          "visits": 6,
+          "shares": 0
+        }
+      },
+      "rooms": {
+        "other": {
+          "pageviews": 7,
+          "visits": 6,
+          "shares": 0
+        }
+      }
+    }
+  ],
+  "directions": {
+    "shared": {
+      "pageviews": 455,
+      "visits": 370,
+      "shares": 46
+    },
+    "art": {
+      "pageviews": 137,
+      "visits": 49,
+      "shares": 0
+    },
+    "story": {
+      "pageviews": 506,
+      "visits": 244,
+      "shares": 5
+    }
+  },
+  "rooms": {
+    "other": {
+      "pageviews": 455,
+      "visits": 370,
+      "shares": 46
+    },
+    "art": {
+      "pageviews": 133,
+      "visits": 48,
+      "shares": 0
+    },
+    "legal": {
+      "pageviews": 75,
+      "visits": 31,
+      "shares": 1
+    },
+    "book": {
+      "pageviews": 202,
+      "visits": 102,
+      "shares": 2
+    },
+    "diary": {
+      "pageviews": 199,
+      "visits": 105,
+      "shares": 2
+    },
+    "press": {
+      "pageviews": 30,
+      "visits": 6,
+      "shares": 0
+    },
+    "music": {
+      "pageviews": 4,
+      "visits": 1,
+      "shares": 0
+    }
+  },
+  "since": "2026-10-26",
+  "lastRecordedDay": "2026-11-16",
+  "missingDays": [
+    "2026-11-07"
+  ],
+  "snapshotRetrievedAt": "2026-11-17T01:53:51.043821+00:00",
+  "updatedAt": null,
+  "period": "all",
+  "shareMetrics": {
+    "legacyActions": 51,
+    "copiedLinks": 44,
+    "shareButtonClicks": null,
+    "confirmedPublications": null
+  },
+  "source": {
+    "kind": "historical_daily_aggregates",
+    "rowCount": 338,
+    "atomicSnapshot": false,
+    "sourceSha256": "bfa5dd228f2dd817c412f2458b81e4dfe19011a04e5c9cca2d7f4ad8e30b114c"
+  },
+  "definitions": {
+    "visits": "Recorded browser-tab sessions, not verified individuals.",
+    "shares": "Legacy sharing actions combine channel-button openings, successful copies and completed native handoffs. No confirmed publications.",
+    "missingDays": "No aggregate row was returned. This is not proof of zero activity.",
+    "directions": "Historical paths grouped using explicit room mappings. Shared/unclassified paths are retained separately.",
+    "currentMeasurement": "Event collection on the Vercel domain is disabled; these figures are a retrieved historical snapshot, not live totals."
+  }
+}

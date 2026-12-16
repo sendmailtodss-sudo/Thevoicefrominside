@@ -1,0 +1,11 @@
+{
+  "repository_source": "vercel_immutable_deployment",
+  "deployment": "dpl_8G8iRHRHkdGP9ecEr1Ds44xm7DCK",
+  "domain": "thevoicefrominside.dev",
+  "manifest_sha256": "1d86c07bc59bfdb7e6061e19c2f953a55cfd3a975e4b8a2a21d1b43fc1cc3232",
+  "source_inputs_verified_sha1": 1140,
+  "built_files_verified_sha256": 1002,
+  "built_bytes": 1075620128,
+  "historical_release_evidence_newer_than_24h": false,
+  "live_mutation_performed": false
+}
