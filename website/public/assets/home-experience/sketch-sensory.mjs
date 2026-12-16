@@ -36,16 +36,34 @@ export function mountSensoryLighting(wall) {
       {duration:210,delay:Math.max(0,detail.delayMs),easing:'ease-out'});
   });
   let lastButton, lastTime=0;
+  function ringAt(item) {
+    const ring=document.createElement('span');ring.className='gallery-light-ring';ring.setAttribute('aria-hidden','true');
+    item.append(ring);
+    ring.animate([{transform:'translate(-50%,-50%) scale(.16)',opacity:.65},{transform:'translate(-50%,-50%) scale(1.68)',opacity:0}],
+      {duration:630,easing:'ease-out'}).finished.then(()=>ring.remove(),()=>ring.remove());
+  }
   function ripple(event) {
     const item=event.target.closest?.('.home-gallery__frame-actions > a, .home-gallery__frame-actions > button, .home-gallery__frame-actions > details > summary');
     if (!item || reduced.matches || !item.animate) return;
     if (item===lastButton && performance.now()-lastTime<190) return;
     if (event.relatedTarget && item.contains(event.relatedTarget)) return;
     lastButton=item;lastTime=performance.now();
-    const ring=document.createElement('span');ring.className='gallery-light-ring';ring.setAttribute('aria-hidden','true');
-    item.append(ring);
-    ring.animate([{transform:'translate(-50%,-50%) scale(.16)',opacity:.65},{transform:'translate(-50%,-50%) scale(1.68)',opacity:0}],
-      {duration:630,easing:'ease-out'}).finished.then(()=>ring.remove(),()=>ring.remove());
+    ringAt(item);
+  }
+  const labels='.home-gallery__frame-actions > a,.home-gallery__frame-actions > button,.home-gallery__frame-actions > details > summary';
+  for (const gallery of document.querySelectorAll('[data-home-gallery]')) {
+    let entered=false;
+    new MutationObserver(() => {
+      const engaged=gallery.dataset.engaged==='true' || gallery.dataset.pinned==='true';
+      if (engaged && !entered && !reduced.matches) {
+        let count=0;
+        for (const button of gallery.querySelectorAll(labels)) {
+          if (!button.getClientRects().length) continue;
+          setTimeout(()=>{if (entered && !reduced.matches && button.isConnected) ringAt(button);},280+count++*36);
+        }
+      }
+      entered=engaged;
+    }).observe(gallery,{attributes:true,attributeFilter:['data-engaged','data-pinned']});
   }
   for(const name of ['pointerover','pointerdown','focusin']) document.addEventListener(name,ripple,{passive:true});
 }

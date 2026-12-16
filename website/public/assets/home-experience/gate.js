@@ -58,6 +58,19 @@ void main(){gl_FragColor=texture2D(plate,uv);}`;function Qy(t=48,l=36){let e=[];
     window.addEventListener('stemmen:gate-turn',turnPage);
     return ()=>window.removeEventListener('stemmen:gate-turn',turnPage);
   },[]);
+(0,ut.useEffect)(()=>{
+    function advancePreview(event){
+      if(!A || r || s!==null || S!==null) return;
+      const dates=[...new Set(i.map(row=>row.published||row.date).filter(Boolean))].sort();
+      if(dates.length<2) return;
+      const earlier=dates.filter(date=>date<gl).at(-1)||dates.at(-1);
+      if(earlier===gl) return;
+      h(earlier);
+      event.preventDefault();
+    }
+    window.addEventListener("stemmen:advance-diary",advancePreview);
+    return ()=>window.removeEventListener("stemmen:advance-diary",advancePreview);
+  },[A,i,gl,r,s,S]);
 function ec(b,B){B&&(ea.current=B),lc(()=>{history.pushState(null,"",b?"#port-"+b:location.pathname+location.search),m(b),E(null),v(null)})}function xe(date,focusBook=false){
   if(focusBook) ea.current=null;
   lc(()=>{

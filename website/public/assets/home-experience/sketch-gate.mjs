@@ -29,7 +29,7 @@ function readParagraphs(html, maximum = 3) {
     .filter(p => !p.closest('figure, nav, footer, details, aside, .note, .metadata, .ppt-tools, .editorial-note'))
     .filter(p => !heading || Boolean(heading.compareDocumentPosition(p) & Node.DOCUMENT_POSITION_FOLLOWING))
     .filter(p => !p.querySelector('time, button, select'))
-    .filter(p => p.textContent.trim().length >= 20 && !/^\d{1,2}[./]\d{1,2}[./]\d{4}/.test(p.textContent.trim()))
+    .filter(p => p.textContent.trim().length > 0 && !/^\d{1,2}[./]\d{1,2}[./]\d{4}/.test(p.textContent.trim()))
     .slice(0, maximum)
     .map(p => ({
       text: p.textContent.trim(),
@@ -211,4 +211,138 @@ if (prison) {
     attributeFilter: ['href', 'hidden']
   });
   syncArchive();
+}
+
+// Only the opt-in preview turns the letters. The React archive supplies each
+// real publication date, groups its writers and leaves the browser history alone.
+function mountLetterCarousel(scene) {
+  const book = scene.querySelector('.prison-daybook');
+  if (!book || scene.querySelector('.sketch-orbit')) return;
+  const control = document.createElement('button');
+  control.type = 'button';
+  control.className = 'sketch-orbit';
+  const name = document.createElement('span');
+  const symbol = document.createElement('span');
+  symbol.setAttribute('aria-hidden', 'true');
+  control.append(symbol, name);
+  scene.append(control);
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const touch = matchMedia('(hover: none), (pointer: coarse)');
+  let enabled = false;
+  let away = false;
+  let visible = false;
+  let waiting;
+  let turning;
+  let arriving;
+
+  function label() {
+    control.setAttribute('aria-pressed', String(enabled));
+    name.textContent = enabled ? 'Pause' : (english ? 'Leaf through' : 'Bla i brev');
+    symbol.textContent = enabled ? 'Ⅱ' : '↶';
+    control.title = enabled
+      ? (english ? 'Pause automatic turns' : 'Sett automatisk blaing på pause')
+      : (english ? 'Start automatic turns while looking at the gallery or centre wall' : 'Start automatisk blaing ved galleriet eller midtmuren');
+    if (touch.matches || reduced.matches) {
+      control.removeAttribute('aria-pressed');
+      control.title = english ? 'Show the previous published diary date' : 'Vis forrige dato med publiserte brev';
+    }
+    control.setAttribute('aria-label', control.title);
+  }
+  function cancel() {
+    clearTimeout(waiting);
+    clearTimeout(turning);
+    clearTimeout(arriving);
+    waiting = turning = arriving = undefined;
+    delete book.dataset.letterOrbit;
+  }
+  function canTurn() {
+    const focused = document.activeElement;
+    return enabled && away && visible && !document.hidden && !reduced.matches &&
+      !prison.closest('[inert]') && !document.querySelector('dialog[open]') &&
+      scene.dataset.open === 'false' && scene.dataset.closing === 'false' &&
+      !scene.querySelector('.prison-wall-directory [aria-pressed=true]') &&
+      (!prison.contains(focused) || focused === control);
+  }
+  function schedule() {
+    if (!canTurn()) { cancel(); return; }
+    if (waiting || turning || arriving) return;
+    waiting = setTimeout(() => {
+      waiting = undefined;
+      if (!canTurn()) return;
+      book.dataset.letterOrbit = 'leaving';
+      turning = setTimeout(() => {
+        turning = undefined;
+        if (!canTurn()) { cancel(); return; }
+        const moved = !window.dispatchEvent(new Event('stemmen:advance-diary', { cancelable: true }));
+        if (!moved) { cancel(); return; }
+        book.dataset.letterOrbit = 'arriving';
+        arriving = setTimeout(() => {
+          arriving = undefined;
+          delete book.dataset.letterOrbit;
+          schedule();
+        }, 400);
+      }, 220);
+    }, 8500);
+  }
+  function disable() {
+    enabled = false;
+    cancel();
+    label();
+  }
+  control.addEventListener('click', event => {
+    if (!enabled && (touch.matches || reduced.matches || event.detail === 0)) {
+      window.dispatchEvent(new Event('stemmen:advance-diary', { cancelable: true }));
+      return;
+    }
+    if (enabled) { disable(); return; }
+    enabled = true;
+    label();
+    schedule();
+  });
+  // Reading or changing the manual archive always takes precedence.
+  prison.addEventListener('click', event => {
+    if (enabled && !control.contains(event.target)) disable();
+  });
+  document.addEventListener('pointermove', event => {
+    if (!enabled || event.pointerType === 'touch') return;
+    const bounds = prison.getBoundingClientRect();
+    const stage = prison.closest('.sketch-stage')?.getBoundingClientRect();
+    const onRight = event.clientY >= bounds.top && event.clientY <= bounds.bottom &&
+      event.clientX >= bounds.right && (!stage || event.clientX <= stage.right);
+    if (away !== onRight) { away = onRight; schedule(); }
+  }, { passive: true });
+  document.addEventListener('pointerout', event => {
+    if (!event.relatedTarget) { away = false; cancel(); }
+  });
+  document.addEventListener('focusin', schedule);
+  document.addEventListener('visibilitychange', schedule);
+  window.addEventListener('blur', () => { away = false; cancel(); });
+  window.addEventListener('stemmen:room-selected', event => {
+    away = event.detail?.room === 'gallery';
+    schedule();
+  });
+  new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    schedule();
+  }).observe(scene);
+  function motionPreference() {
+    if (reduced.matches || touch.matches) disable();
+    label();
+  }
+  reduced.addEventListener('change', motionPreference);
+  touch.addEventListener('change', motionPreference);
+  motionPreference();
+  label();
+}
+
+if (prison) {
+  const scene = prison.querySelector('.prison-archive');
+  if (scene) mountLetterCarousel(scene);
+  else {
+    const mounting = new MutationObserver(() => {
+      const mounted = prison.querySelector('.prison-archive');
+      if (mounted) { mountLetterCarousel(mounted); mounting.disconnect(); }
+    });
+    mounting.observe(prison, { childList: true, subtree: true });
+  }
 }

@@ -15,3 +15,22 @@
 .home-gallery .home-gallery__speaker > span {
   display: none;
 }
+.home-gallery[data-kind="music"] .home-gallery__frame .home-gallery__listen {
+  font-size: 0;
+}
+.home-gallery__listen::before {
+  content: "";
+  position: absolute;
+  inset: 50% auto auto 51%;
+  width: 1rem;
+  height: 1.05rem;
+  transform: translate(-43%, -50%);
+  background: currentColor;
+  clip-path: polygon(5% 0, 100% 50%, 5% 100%);
+}
+.home-gallery__listen[aria-label^="Stop"]::before {
+  width: .9rem;
+  height: .9rem;
+  transform: translate(-50%, -50%);
+  clip-path: inset(0 round 1px);
+}

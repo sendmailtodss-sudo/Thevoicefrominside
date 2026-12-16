@@ -722,3 +722,45 @@
 @media(prefers-reduced-motion:reduce) {
   #prison .prison-shutter i, #prison .prison-shutter i + i { transition: none; }
 }
+#prison .sketch-orbit {
+  position: absolute;
+  z-index: 3;
+  top: 61%;
+  right: .25%;
+  width: 10.05%;
+  min-height: 2.8rem;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: .08rem;
+  padding: .16rem .05rem;
+  border: 1px solid #a89b7d80;
+  border-radius: 1px;
+  background: #18201dda;
+  color: #fff0cc;
+  text-align: center;
+  font: 630 clamp(.54rem, 1.52cqw, .73rem)/1.08 system-ui,sans-serif;
+}
+#prison .sketch-orbit span:first-child { font-size: 1.2rem; line-height: .95; }
+#prison .sketch-orbit[aria-pressed=true] { border-color: #d5bb86; }
+#prison .sketch-orbit[hidden] { display: none; }
+#prison [data-letter-orbit] :is(.prison-entry-list,.sketch-letter) {
+  transform-origin: 12% 93%;
+  will-change: transform, opacity;
+}
+#prison [data-letter-orbit=leaving] :is(.prison-entry-list,.sketch-letter) {
+  animation: diary-turn-away .22s ease-in both;
+}
+#prison [data-letter-orbit=arriving] :is(.prison-entry-list,.sketch-letter) {
+  animation: diary-turn-in .40s ease-out both;
+}
+@keyframes diary-turn-away {
+  to { transform: perspective(70rem) rotate(-3deg) rotateY(-4deg) translateX(-2.5%); opacity: .10; }
+}
+@keyframes diary-turn-in {
+  from { transform: perspective(70rem) rotate(3deg) rotateY(4deg) translateX(2.5%); opacity: .10; }
+  to { transform: none; opacity: 1; }
+}
+@media(prefers-reduced-motion:reduce) {
+  #prison [data-letter-orbit] :is(.prison-entry-list,.sketch-letter) { animation: none; }
+}

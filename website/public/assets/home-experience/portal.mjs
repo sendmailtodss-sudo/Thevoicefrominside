@@ -65,9 +65,9 @@ function installPortal(wall) {
     gesture = {id:event.pointerId, x:event.clientX, y:event.clientY, axis:null, end:0, direction:0, lastX:event.clientX,lastY:event.clientY,lastTime:event.timeStamp};
     diamond.setPointerCapture(event.pointerId);
   });
-  diamond.addEventListener('pointermove', event => {
+  function sampleScratch(event) {
     const g = gesture;
-    if (!g || event.pointerId !== g.id) return;
+    if (!g || event.pointerId !== g.id || event.timeStamp < g.lastTime) return;
     const dx = event.clientX - g.x;
     const dy = event.clientY - g.y;
     const threshold = Math.max(10, Math.min(18, diamond.clientWidth * .19));
@@ -87,7 +87,14 @@ function installPortal(wall) {
     g.direction = direction;
     g.end = pos;
     tick(direction);
-  });
+  }
+  function readScratch(event) {
+    // Browsers can deliver several direction reversals in one rendered frame.
+    for (const sample of event.getCoalescedEvents?.() || []) sampleScratch(sample);
+    sampleScratch(event);
+  }
+  diamond.addEventListener('pointermove',readScratch);
+  if ('onpointerrawupdate' in window) diamond.addEventListener('pointerrawupdate',readScratch);
 
   function endGesture(event) {
     if (!gesture || gesture.id !== event.pointerId) return;
