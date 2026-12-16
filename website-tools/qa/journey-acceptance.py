@@ -290,7 +290,7 @@ async def desktop_wheel(browser, locale, origin, entry, first):
         await ctx.close()
 
 
-async def measure(engine, browser, locale, root, origin, outdir):
+async def measure(engine, browser, locale, root, origin, outdir, homepage=False):
     public = root / "public"
     mf = (root / "PUBLIC-SHA256.json").read_bytes()
     manifest = json.loads(mf)
@@ -382,8 +382,26 @@ async def measure(engine, browser, locale, root, origin, outdir):
             g = [await page.evaluate(GEOMETRY)]
             for w, h in sizes:
                 await page.set_viewport_size({"width": w, "height": h})
-                await page.wait_for_timeout(420)
-                g.append(await page.evaluate(GEOMETRY))
+                started = await page.evaluate("performance.now()")
+                # WebKit can expose the new dimensions before it presents the restored scroll.
+                # Record completion latency, and require the same position tolerance as before.
+                await page.wait_for_function(
+                    """([w,h,progress])=>{
+                        const r=document.querySelector('[data-journey]'),rect=r.getBoundingClientRect();
+                        const position=-rect.top/Math.max(1,r.offsetHeight-innerHeight);
+                        return innerWidth===w&&innerHeight===h&&Math.abs(position-progress)<=.00012;
+                    }""",
+                    arg=[w, h, g[0]["rootProgress"]],
+                    timeout=2500,
+                )
+                await page.evaluate(
+                    "new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))"
+                )
+                measured = await page.evaluate(GEOMETRY)
+                measured["settle_ms"] = round(
+                    await page.evaluate("performance.now()") - started, 1
+                )
+                g.append(measured)
             proof[label] = g
             passed = all(
                 abs(x["rootProgress"] - g[0]["rootProgress"]) <= 0.00012
@@ -491,6 +509,22 @@ async def measure(engine, browser, locale, root, origin, outdir):
                     await binary_range(page, origin, film, 1024, manifest, public)
                 )[1],
             }
+        if first == "gate-hero":
+            edition = story["filmEditions"]["film"]
+            media = [
+                {"id": "continuous-film", "src": film, "seconds": edition["duration"]}
+            ]
+            media.extend(
+                {"id": item["id"], "src": item["video"], "seconds": item["duration"]}
+                for item in story["scenes"]
+                if item.get("enabled") and item.get("video")
+            )
+            sequence = (QA / "film-sequence.js").read_text().strip().removesuffix(";")
+            proof["native_film_sequence"] = await page.evaluate(
+                sequence, {"media": media}
+            )
+            if len(proof["native_film_sequence"]) != len(media):
+                raise ValueError("Missing independently decoded scene")
         loader = importlib.util.spec_from_file_location(
             "editorial_regression", QA / "editorial-regression.py"
         )
@@ -506,6 +540,15 @@ async def measure(engine, browser, locale, root, origin, outdir):
                 Path(os.environ["JOURNEY_VERIFIED_BASELINE"]),
             )
         )
+        if homepage:
+            loader = importlib.util.spec_from_file_location(
+                "homepage_regression", QA / "homepage-regression.py"
+            )
+            homepage_module = importlib.util.module_from_spec(loader)
+            loader.loader.exec_module(homepage_module)
+            proof["homepage"] = await homepage_module.measure(
+                browser, engine, locale, origin, manifest, film, outdir
+            )
         await asyncio.gather(*tasks)
         require(
             set(proof["loaded_files"]) == ASSETS
@@ -553,7 +596,15 @@ async def main(args):
             results = []
             for locale in args.locales:
                 results.append(
-                    await measure(engine, browser, locale, root, origin, out)
+                    await measure(
+                        engine,
+                        browser,
+                        locale,
+                        root,
+                        origin,
+                        out,
+                        homepage=args.homepage,
+                    )
                 )
             return all(results)
         finally:
@@ -571,6 +622,11 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--root", required=True, type=Path)
     parser.add_argument("--out", required=True, type=Path)
+    parser.add_argument(
+        "--homepage",
+        action="store_true",
+        help="Measure both rooms, their controls and screenshots at three widths",
+    )
     parser.add_argument("--engines", nargs="+", default=["chromium", "webkit"])
     parser.add_argument("--locales", nargs="+", default=["nb", "en"])
     raise SystemExit(asyncio.run(main(parser.parse_args())))

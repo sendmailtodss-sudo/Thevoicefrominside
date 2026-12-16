@@ -33,6 +33,16 @@ async def measure(browser, page, root, origin, manifest, baseline):
             raise ValueError("Unverified archival source " + path)
         expected = old if original else old.replace(b"2601-46", b"260146")
         content = (root / "public" / path).read_bytes()
+        confirmed_byline = False
+        if not original and path == names[0]:
+            byline = '<div class="date" id="datolinje">03.12.2026 · Innsatt 260146</div>'.encode()
+            updated = byline.replace(b"</div>", " · Bergen fengsel</div>".encode())
+            # Only this exact byline may acquire its confirmed institution.
+            if expected.count(byline) == 1 and content == expected.replace(
+                byline, updated, 1
+            ):
+                expected = expected.replace(byline, updated, 1)
+                confirmed_byline = True
         checked = hash256(content)
         if checked != manifest[path]["sha256"] or content != expected:
             raise ValueError("Unapproved article-byte change " + path)
@@ -42,6 +52,7 @@ async def measure(browser, page, root, origin, manifest, baseline):
                 "archived_sha256": hash256(old),
                 "corrected_sha256": checked,
                 "exact_identifier_substitutions": old.count(b"2601-46"),
+                "approved_bergen_byline": confirmed_byline,
             }
     gates = {}
     if not original:

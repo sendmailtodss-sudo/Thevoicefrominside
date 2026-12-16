@@ -27,8 +27,8 @@ export JOURNEY_VERIFIED_BASELINE="$qa_archive/website"
 
 ```sh
 qa_receipts=$(mktemp -d)
-python website-tools/qa/journey-acceptance.py --root website --out "$qa_receipts"
-python website-tools/qa/certify-journey.py --root website --proofdir "$qa_receipts"
+python website-tools/qa/journey-acceptance.py --root website --out "$qa_receipts" --homepage
+python website-tools/qa/certify-journey.py --root website --proofdir "$qa_receipts" --homepage
 ```
 
 Alle fire målinger må gjelde samme manifest. Den siste kommandoen validerer filene med kandidatens egen `release-acceptance.mjs`. Legg til `--write` når de godkjente kvitteringene skal over i `website/release-evidence/` og `website/RELEASE-ACCEPTANCE.json`. Etter en endring i offentlige filer kreves nye målinger. Ingen av kommandoene publiserer til Vercel.
@@ -36,3 +36,5 @@ Alle fire målinger må gjelde samme manifest. Den siste kommandoen validerer fi
 Hver motor testes på norsk og engelsk. Mobilprøven måler visningsflate, rotasjon, scrollposisjon og inngangen til filmen. En egen skrivebordskontekst tester rulling frem og tilbake med musehjul og at bildet blir stående ved stopp. De viste bildene sammenlignes med en uavhengig videodekoder, FFprobe-tidsstempler og bilder dekodet av FFmpeg. Nettverkskontrollene sjekker innlastede JS- og CSS-filer samt reelle byteområdeforespørsler. WebKit kan rapportere en forskjøvet videotid, som i så fall føres som estimert i kvitteringen.
 
 Dagbokprøven kontrollerer norske og engelske artikkelfiler mot opprinnelig godkjente bytes med den dokumenterte rettingen av innsattnummer, og tester Bergen-filteret, datoene, forfatter- og tekstfiltrene, kildeankrene og mottakersiden. Kvitteringene dokumenterer mobilvisning på Linux. Fysisk iPhone, kunstnerisk vurdering av filmen og ekstern postlevering krever egne prøver.
+
+Med `--homepage` lagres også kontroll og skjermbilder ved 320, 390 og 1440 piksler i kvitteringsmappen. Hver JPEG verifiseres ved SHA-256 under attestering. Behold mappen som del av utgivelsens QA-arkiv.

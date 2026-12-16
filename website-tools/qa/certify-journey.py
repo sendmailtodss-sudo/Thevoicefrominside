@@ -13,7 +13,7 @@ def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 
-def verify(root, proofdir, write):
+def verify(root, proofdir, write, homepage=False):
     manifest_file = root / "PUBLIC-SHA256.json"
     manifest_bytes = manifest_file.read_bytes()
     digest = sha(manifest_bytes)
@@ -41,7 +41,10 @@ def verify(root, proofdir, write):
         "DAGBOK-20261203",
         "DAGBOK-20261203-STATUS",
     }
-    if scope != (set(original_measurements) - {current_id}):
+    if scope != (
+        set(original_measurements)
+        - {current_id, "SPLIT-HOMEPAGE", "FILM-MASTER-AND-CHAPTERS"}
+    ):
         raise ValueError("Traceable original requirements missing")
     acceptance = {
         "schema": 1,
@@ -74,6 +77,35 @@ def verify(root, proofdir, write):
                 req["change"] = (
                     "Den godkjente mottakerstatusen og dagbokteksten er verifisert mot de opprinnelige kildene med den autoriserte rettingen av innsattnummeret."
                 )
+    story = json.loads((root / "public/assets/journey/manifest.json").read_bytes())
+    if (
+        next(
+            (
+                scene["id"]
+                for scene in story["scenes"]
+                if scene.get("video") and scene.get("enabled")
+            ),
+            None,
+        )
+        == "gate-hero"
+    ):
+        acceptance["requirements"].append(
+            {
+                "id": "FILM-MASTER-AND-CHAPTERS",
+                "source": "Den oppdaterte filmreisen, desember 2026",
+                "change": "Begge nettlesermotorer dekoder den sammenhengende filmen og samtlige aktiverte skrollklipp.",
+                "checks": ["native_film_sequence", "film_entry", "hops", "new_entry"],
+            }
+        )
+    if homepage:
+        acceptance["requirements"].append(
+            {
+                "id": "SPLIT-HOMEPAGE",
+                "source": "Skisse for forsiden og oppdatering 16. desember 2026",
+                "change": "To rom, diamant, arkiv og kunstverk er kontrollert på mobil og skrivebord på begge språk.",
+                "checks": ["homepage"],
+            }
+        )
     with tempfile.TemporaryDirectory() as temp:
         staging = Path(temp)
         (staging / "release-evidence").mkdir()
@@ -90,6 +122,20 @@ def verify(root, proofdir, write):
                     or proof["manifest_sha256"] != digest
                 ):
                     raise ValueError("Wrong receipt " + name)
+                if homepage:
+                    home = proof.get("homepage", {})
+                    if set(home) != {"320", "390", "1440"}:
+                        raise ValueError("Missing responsive homepage coverage " + name)
+                    for width, sample in home.items():
+                        screenshot = f"home-{engine}-{lang}-{width}.jpg"
+                        if (
+                            sample["screenshot"] != screenshot
+                            or sha((proofdir / screenshot).read_bytes())
+                            != sample["screenshot_sha256"]
+                        ):
+                            raise ValueError(
+                                "Missing or altered screenshot " + screenshot
+                            )
                 keys = {k for r in acceptance["requirements"] for k in r["checks"]}
                 if not keys.issubset(proof):
                     raise ValueError("Missing checks " + str(keys - set(proof)))
@@ -131,5 +177,10 @@ if __name__ == "__main__":
     parser.add_argument("--root", type=Path, required=True)
     parser.add_argument("--proofdir", type=Path, required=True)
     parser.add_argument("--write", action="store_true")
+    parser.add_argument(
+        "--homepage",
+        action="store_true",
+        help="Require and verify the responsive homepage evidence.",
+    )
     a = parser.parse_args()
-    verify(a.root.resolve(), a.proofdir.resolve(), a.write)
+    verify(a.root.resolve(), a.proofdir.resolve(), a.write, a.homepage)
