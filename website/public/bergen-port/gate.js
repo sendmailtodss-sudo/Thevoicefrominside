@@ -90,7 +90,8 @@
  function populate(collection){
   items=collection.filter(i=>i.number&&safeSource(i.url));
   const prior=params.get('entry') || entry.value;
-  const priorNumber=params.get('number') || number.value;
+  const requested=params.get('number') || number.value;
+  const priorNumber=/^2601[-‐‑–]46$/.test(requested)?'260146':requested;
   number.replaceChildren(...[...new Set(items.map(i=>i.number))].map(n=>option(n,n)));
   if(items.some(i=>i.number===priorNumber))number.value=priorNumber;
   const item=entriesForNumber(prior); number.disabled=entry.disabled=!item;

@@ -93,3 +93,11 @@
 }
 
 .sj-film-transport select[data-sj-film-chapter] { max-width: min(17rem, 45vw); }
+
+.sj-film-ending-links:not([hidden]) {
+  position:absolute;z-index:4;bottom:13%;left:50%;transform:translateX(-50%);display:flex;align-items:center;
+  justify-content:center;gap:.65rem;width:min(94%,46rem);padding:1rem;box-sizing:border-box;flex-wrap:wrap;
+  border:1px solid #d4bd89;background:#121312f2;box-shadow:0 12px 44px #000b;
+}
+.sj-film-ending-links a {padding:.75rem 1rem;color:#f7e4b9;border:1px solid #88785e;text-decoration:none}
+.sj-film-ending-links a:hover,.sj-film-ending-links a:focus-visible {background:#edd9af;color:#121312}

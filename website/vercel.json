@@ -6,6 +6,14 @@
   "buildCommand": "node restore-media.mjs && node build.mjs",
   "rewrites": [
     {
+      "source": "/api/originals/config",
+      "destination": "/api/gallery-originals?galleryPath=config"
+    },
+    {
+      "source": "/api/originals/artworks/:id",
+      "destination": "/api/gallery-originals?galleryPath=artworks/:id"
+    },
+    {
       "source": "/api/stats",
       "destination": "/api/measurement-status"
     },

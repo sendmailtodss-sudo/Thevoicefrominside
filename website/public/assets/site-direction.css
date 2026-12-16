@@ -865,3 +865,99 @@ body[data-site-direction="art"].movement-workshop .card button {
     outline-offset: 3px;
   }
 }
+
+/* Photographic textures are drawn from the project's film and design assets.
+   The independent reading, evidence and input surfaces stay opaque. */
+@media screen {
+  body:is([data-site-direction="story"],[data-room-side="story"]) {
+    --room-photo: url('/inngang/media/prison-night-ai.webp');
+    --room-crop: 50% 47%;
+    --room-foil: #b8afa0;
+    --room-veil: linear-gradient(90deg,#141c1ef7 2%,#141b20ec 28%,#151b2038 72%,#11181b15);
+  }
+  body:is([data-site-direction="art"],[data-room-side="art"]) {
+    --room-photo: url('/assets/journey/finished/gallery-e4628a5769149a8a.webp');
+    --room-crop: 50% 48%;
+    --room-foil: #a58143;
+    --room-veil: linear-gradient(90deg,#fcf9effa 2%,#fcf8eeeb 28%,#fcf9ef32 72%,#fcf9ef12);
+  }
+  body[data-room-scene="legal"] {
+    --room-photo: url('/design-assets/saksbord.webp');
+    --room-crop: 50% 53%;
+  }
+  body[data-room-scene="diary"] {
+    --room-photo: url('/assets/journey/finished/c7-gjennom-doeren-372d5714df88e4a1.webp');
+    --room-crop: 55% 46%;
+  }
+  body[data-room-scene="music"] {
+    --room-photo: url('/assets/journey/finished/music-send-keys-ece802c057c8ad9c.webp');
+    --room-crop: 53% 54%;
+  }
+  body[data-room-scene="library"] {
+    --room-photo: url('/assets/journey/prison-letter-paper.webp');
+    --room-crop: center 42%;
+  }
+  body:is([data-site-direction="story"],[data-room-side="story"])::before {
+    background: linear-gradient(155deg,#12181be6 0%,#12161ce8 55%,#0c1013ed),
+      var(--room-photo) var(--room-crop) / cover no-repeat;
+  }
+  body:is([data-site-direction="art"],[data-room-side="art"])::before {
+    background: linear-gradient(155deg,#fffaf1ed,#f6f0e6e6 45%,#eee1cde8),
+      var(--room-photo) var(--room-crop) / cover no-repeat;
+  }
+  body:is([data-site-direction],[data-room-side]) .sfi-room-return {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: .68rem;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: clamp(3.9rem, 5.1vw, 5.6rem);
+    margin: 0;
+    padding: .7rem max(1.1rem, calc((100vw - 75rem) / 2));
+    border: 0;
+    border-bottom: 1px solid var(--room-foil);
+    border-radius: 0;
+    text-align: start;
+    text-decoration: none;
+    background: var(--room-veil), var(--room-photo) var(--room-crop) / cover no-repeat;
+    font: 600 .94rem/1.36 system-ui, sans-serif;
+  }
+  body:is([data-site-direction="story"],[data-room-side="story"]) .sfi-room-return { color: #fff9ec; background-color: #182022; }
+  body:is([data-site-direction="art"],[data-room-side="art"]) .sfi-room-return { color: #352509; background-color: #f5ede0; }
+  .sfi-room-return-arrow {
+    display: grid;
+    flex: 0 0 auto;
+    width: 2rem;
+    height: 2rem;
+    place-items: center;
+    border: 1px solid var(--room-foil);
+    border-radius: 50%;
+    font-size: 1.15rem;
+  }
+  body:is([data-site-direction],[data-room-side]) .sfi-room-return:is(:hover,:focus-visible) span:last-child {
+    text-decoration: underline;
+    text-underline-offset: .22em;
+  }
+  body:is([data-site-direction],[data-room-side]) .sfi-room-return:focus-visible {
+    outline: 3px solid currentColor !important;
+    outline-offset: -4px;
+  }
+  body:is([data-site-direction="story"],[data-room-side="story"]) .sfi-room-return .sfi-room-return-arrow {background: #182023dc;}
+  body:is([data-site-direction="art"],[data-room-side="art"]) .sfi-room-return .sfi-room-return-arrow {background: #fffaf0de;}
+  @media (max-width: 600px) {
+    body:is([data-site-direction],[data-room-side]) .sfi-room-return {
+      min-height: 3.25rem;
+      padding: .55rem 1rem;
+      font-size: .9rem;
+    }
+    body:is([data-site-direction="art"],[data-room-side="art"]) {--room-veil: linear-gradient(90deg,#fcf9effa,#fcf9eff0 43%,#fcf9ef30 82%);}
+    body:is([data-site-direction="story"],[data-room-side="story"]) {--room-veil: linear-gradient(90deg,#171c21f7,#171c21ed 49%,#171c2130 92%);}
+    .sfi-room-return-arrow { width: 1.8rem; height: 1.8rem; }
+  }
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .sfi-room-return-arrow { transition: transform 160ms ease; }
+    .sfi-room-return:hover .sfi-room-return-arrow { transform: translateX(-3px); }
+  }
+}
+@media print { .sfi-room-return { display: none !important; } }

@@ -17,7 +17,7 @@
         'Blar du nedover, starter en reise som viser hva som er mulig for deg som sitter med kreative evner. Mange er fulle av dem, men oppvekst og omgivelser har delt ut feil kort, og til nå er evnene kanalisert i en retning som verken tjener deg eller samfunnet. <small>Levekårsundersøkelsen blant innsatte (Friestad og Skog Hansen, Fafo 2004) fant at tre av ti hadde vært i kontakt med barnevernet før de fylte 16. En metaanalyse (Young mfl., Psychological Medicine 2015) fant ADHD hos om lag én av fire voksne innsatte.</small>',
         'Juridisk motvekt samler tre verktøy: Rettspeil lar deg undersøke et vedtak og gjennomgangsmetoden. inmAIte gir et arbeidsrom for dokumenter og klageutkast, mens Innsyn gir maler for å be om dokumenter. Verktøyene sender ikke klager eller innsynskrav. Eksternt saksmottak og betaling er ikke åpnet; frister og juridiske spørsmål krever menneskelig vurdering.',
         'Dette er en ny sjanse til å skape muligheter, til å bruke ADHD til det konstruktive, det kreative, levende og inspirerende – til å forandre retningen i livet. Til å forandre alt.'],
-      sig:'– Innsatt 2601-46',
+      sig:'– Innsatt 260146',
       tools:'<a href="/boken/">Boken</a><a href="/presse/">Fri presse</a><a href="/juridisk-motvekt/">Juridisk motvekt</a>',
       invite:'Scroll nedover og se hva som er mulig for deg.'},
     en:{left:'The Voice',right:'From Inside',leftHref:'/en/fengslene-vest-for-loven/',rightHref:'/en/forebygging-og-forum/',symbol:'Open the stone tablet: what The Voice from Inside is',tip:'Hover the symbol',tipTouch:'Tap the symbol',close:'Close the stone tablet',flags:'Choose language',h:'Written in stone',
@@ -31,7 +31,7 @@
         'Scroll down and a journey begins that shows what is possible for you who carry creative abilities. Many are full of them, but upbringing and surroundings dealt the wrong cards, and until now those abilities have been channelled in a direction that serves neither you nor society. <small>The Norwegian living-conditions survey of prisoners (Friestad and Skog Hansen, Fafo 2004) found that three in ten had been in contact with child welfare before age 16. A meta-analysis (Young et al., Psychological Medicine 2015) found ADHD in about one in four adult prisoners.</small>',
         'Legal Counterweight brings together three tools: Rettspeil lets you examine a decision and the review method. inmAIte provides a workspace for documents and complaint drafts, while Innsyn provides templates for requesting documents. The tools do not send complaints or access requests. External case intake and payments are not open; deadlines and legal questions require human review.',
         'This is a new chance to create opportunities, to use ADHD for what is constructive, creative, alive and inspiring – to change the direction of a life. To change everything.'],
-      sig:'– Inmate 2601-46',
+      sig:'– Inmate 260146',
       tools:'<a href="/en/boken/">The Book</a><a href="/en/presse/">Free Press</a><a href="/en/juridisk-motvekt/">Legal Counterweight</a>',
       invite:'Scroll down and see what is possible for you.'},
     zh:{left:'声音',right:'来自内部',leftHref:'/fengslene-vest-for-loven/',rightHref:'/forebygging-og-forum/',symbol:'打开石碑：了解“来自内部的声音”',tip:'将鼠标移到标志上',tipTouch:'点按标志',close:'关闭石碑',flags:'选择语言',h:'刻在石上',
@@ -45,7 +45,7 @@
         '向下滚动，一段旅程将展示拥有创造力的你可以做到什么。许多人充满创造力，但成长环境发错了牌，这些能力一直被引向既不利于你也不利于社会的方向。<small>挪威在押者生活状况调查（Friestad与Skog Hansen，Fafo 2004）发现，十分之三的人在16岁前接触过儿童福利机构。一项荟萃分析（Young等，Psychological Medicine 2015）发现约四分之一的成年在押者患有ADHD。</small>',
         '法律抗衡汇集三个工具：Rettspeil帮助你审查决定并了解审查方法；inmAIte提供处理文件和起草申诉的工作空间；Innsyn提供申请获取文件的模板。这些工具不会发送申诉或信息公开申请。外部案件受理和支付尚未开放；期限和法律问题需要由人进行审查。',
         '这是一次新的机会：创造可能，把ADHD用于建设性的、有创造力的、鲜活而鼓舞人心的事情，改变人生的方向。改变一切。'],
-      sig:'– 在押者 2601-46',
+      sig:'– 在押者 260146',
       tools:'<a href="/boken/">书</a><a href="/presse/">自由新闻</a><a href="/juridisk-motvekt/">法律抗衡</a>',
       invite:'向下滚动，看看你能创造怎样的可能。'}};
   const currentLang=()=>{const locale=new URLSearchParams(location.search).get('lang')||document.documentElement.lang||'';return locale.toLowerCase().startsWith('zh')?'zh':location.pathname.startsWith('/en')?'en':'no'};
@@ -106,7 +106,7 @@
   const readVision=el('a','sj-hero-read');readVision.href='#home-vision';
   const enterFilm=el('button','sj-gateway-film');enterFilm.type='button';enterFilm.disabled=true;
   const playFilm=el('a','sj-gateway-play');
-  playFilm.href='/assets/journey/filmreisen-27f6da27ae9388d9.mp4';
+  playFilm.href='/assets/journey/filmreisen-281082b28800544a.mp4';
   playFilm.setAttribute('aria-haspopup','dialog');
   const filmChoices=el('div','sj-film-actions');
   filmChoices.setAttribute('role','group');
@@ -114,9 +114,9 @@
   filmChoices.append(enterFilm,playFilm);
   const choices=[['scroll',enterFilm],['automatic',playFilm],['still',stillFilm]];
   const choiceLabels={
-    no:{choose:'Filmopplevelse',scroll:'Skrollreisen · tidligere utgave',automatic:'Spill av hele filmen',still:'Rolig visning'},
-    en:{choose:'Film experience',scroll:'Scroll journey · earlier edit',automatic:'Play the whole film',still:'Still images'},
-    zh:{choose:'观影方式',scroll:'滚动影片之旅 · 早期版本',automatic:'播放完整影片',still:'静态观看'}
+    no:{choose:'Filmopplevelse',scroll:'Skrollreisen',automatic:'Spill av hele filmen',still:'Rolig visning'},
+    en:{choose:'Film experience',scroll:'Scroll journey',automatic:'Play the whole film',still:'Still images'},
+    zh:{choose:'观影方式',scroll:'滚动影片之旅',automatic:'播放完整影片',still:'静态观看'}
   };
   const choiceKey='sfi:film-experience';
   let preference;

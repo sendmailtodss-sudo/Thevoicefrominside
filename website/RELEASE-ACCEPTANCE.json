@@ -1,25 +1,25 @@
 {
   "schema": 1,
   "status": "PASS",
-  "manifest_sha256": "1d86c07bc59bfdb7e6061e19c2f953a55cfd3a975e4b8a2a21d1b43fc1cc3232",
+  "manifest_sha256": "1c1775ed2d1743ea2b93e239c6dadde55336b419ec54fce87bcde0ce3076e1f0",
   "blockers": [],
   "physical_iPhone_verified": false,
   "proofs": [
     {
       "file": "release-evidence/chromium-nb.json",
-      "sha256": "da59d27dab4eaea06c9ba734f501eab43ad18e7c2c6c05a76c895e5a13cd92c2"
-    },
-    {
-      "file": "release-evidence/webkit-nb.json",
-      "sha256": "e4f9d9f8981ad4fe7b31e6fd6668b49461c700b0190d6faca2cbc6481e8f6f7c"
+      "sha256": "6fab6c74a20a831cf830149acf94742928e9801176f42d69a640a4f42ffa5a17"
     },
     {
       "file": "release-evidence/chromium-en.json",
-      "sha256": "83fdc88e6e6567585dd1bf2c94290717c653c22e86773193288b8d1e6162422b"
+      "sha256": "08a62ff7da9daed2ee256c912cf667c54e88737e432e5ce68910e50919df31e3"
+    },
+    {
+      "file": "release-evidence/webkit-nb.json",
+      "sha256": "5a2af96cd597bf63d3d524a53b390f498943760446e37cd1e1f19508dc0ca7da"
     },
     {
       "file": "release-evidence/webkit-en.json",
-      "sha256": "c2422ca6c71ccf66334b34d9d3d71da60006ce211f1ddb445180ee31cd6ef5fb"
+      "sha256": "e3cc3570a228e40d293afa3c3f0d836c128f9830113818022202b8cd884e9d8f"
     }
   ],
   "requirements": [
@@ -78,7 +78,7 @@
     {
       "id": "DAGBOK-20261203-STATUS",
       "source": "Redaksjonell publisering av Hit, men ikke lenger",
-      "change": "Oppdatert datert leserstatus fra avstemt sendelogg. Artikkelbytes og arkiv verifisert identiske.",
+      "change": "Den godkjente mottakerstatusen og dagbokteksten er verifisert mot de opprinnelige kildene med den autoriserte rettingen av innsattnummeret.",
       "checks": [
         "source_hashes",
         "entry_filter_mobile_desktop",
@@ -102,12 +102,39 @@
         "range",
         "legacy_full_film"
       ]
+    },
+    {
+      "id": "BERGEN-WRITERS-20261216",
+      "source": "Prosjekteiers bekreftelse 16. desember 2026",
+      "change": "Innsattnumrene 260146 og 250418 er tilknyttet Bergen fengsel. Tekster med det eldre nummerformatet er kontrollert etter den uttrykkelige rettingen.",
+      "checks": [
+        "approved_writer_number_correction",
+        "bergen_writer_assignments",
+        "source_hashes"
+      ]
+    },
+    {
+      "id": "FILM-MASTER-AND-CHAPTERS",
+      "source": "Den oppdaterte filmreisen, desember 2026",
+      "change": "Begge nettlesermotorer dekoder den sammenhengende filmen og samtlige aktiverte skrollklipp.",
+      "checks": [
+        "native_film_sequence",
+        "film_entry",
+        "hops",
+        "new_entry"
+      ]
+    },
+    {
+      "id": "SPLIT-HOMEPAGE",
+      "source": "Skisse for forsiden og oppdatering 16. desember 2026",
+      "change": "To rom, diamant, arkiv og kunstverk er kontrollert på mobil og skrivebord på begge språk.",
+      "checks": [
+        "homepage"
+      ]
     }
   ],
   "known_limitations": [
-    "Kontrollen gjelder den ordinære skrollreisen i to nettlesermotorer med mobile visningsflater.",
-    "Den fysiske iPhone-prøven og redaksjonell eller visuell godkjenning av hele reisen behandles separat.",
-    "These focused acceptance records do not certify every legal tool, room or editorial result. No device, publication or external data submission was tested here.",
-    "De nye filmprøvene gjelder den kildelåste programvarekandidaten. Utsending og mottak avgjøres av den separate private loggen."
+    "Ekte Chromium og WebKit på Linux, mobilberøring og visningsflate er emulert. Fysisk iPhone er ikke testet.",
+    "Kontrollen av de publiserte dagbokfilene verifiserer regresjon mot opprinnelig godkjente bytes. Individuelle utsendinger, juridiske tjenester og statistikkmottak inngår ikke."
   ]
 }

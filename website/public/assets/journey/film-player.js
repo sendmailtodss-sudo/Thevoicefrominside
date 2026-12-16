@@ -14,8 +14,8 @@
     zh: {saved:'上次观看至', resume:'从此处继续', restart:'从头开始', reset:'重置影片进度', confirm:'清除保存的进度并返回开头？', yes:'确定，从头开始', cancel:'取消'}
   };
   // This position belongs only to this edit of the complete MP4.
-  const positionKey = 'sfi:full-film:27f6da27ae9388d9';
-  const editionDuration = 226.042;
+  const positionKey = 'sfi:full-film:281082b28800544a';
+  const editionDuration = 148.333333;
   function readPosition() {
     try {
       const value = Number(localStorage.getItem(positionKey));
@@ -32,7 +32,6 @@
     const whole = Math.floor(seconds);
     return Math.floor(whole / 60) + ':' + String(whole % 60).padStart(2, '0');
   }
-  const archiveUrl = '/assets/journey/filmreisen-269f309b.mp4';
   const filmmakerUrl = '/assets/journey/filmmaker.mp4';
   let root, observer, dialog;
 
@@ -134,11 +133,6 @@
       download.href = opener.href;
       download.download = 'filmreisen.mp4';
       download.textContent = transportLabels.download;
-      const archive = document.createElement('a');
-      archive.href = archiveUrl;
-      archive.target = '_blank';
-      archive.rel = 'noopener';
-      archive.textContent = transportLabels.archive;
       const chapterLabel = document.createElement('label');
       chapterLabel.textContent = transportLabels.chapter;
       chapterLabel.hidden = true;
@@ -146,7 +140,7 @@
       chapter.dataset.sjFilmChapter = '';
       chapter.add(new Option('—', ''));
       chapterLabel.append(chapter);
-      transport.append(speedLabel, chapterLabel, download, archive);
+      transport.append(speedLabel, chapterLabel, download);
 
       chapter.addEventListener('change', () => {
         if (chapter.value !== '' && Number.isFinite(video.duration)) {
@@ -243,7 +237,35 @@
     video.addEventListener('timeupdate', () => remember());
     video.addEventListener('pause', () => remember(true));
     video.addEventListener('seeked', () => remember(true));
-    video.addEventListener('ended', () => remember(true));
+    if (wholeFilm) {
+      const endLinks = document.createElement('nav');
+      endLinks.className = 'sj-film-ending-links';
+      endLinks.hidden = true;
+      const copy = {
+        no: ['Velg veien videre', 'Les hele visjonen', 'Fengselsporten', 'Galleriet'],
+        en: ['Choose where to go next', 'Read the full vision', 'The prison gate', 'The gallery'],
+        zh: ['选择下一步', '阅读完整愿景', '监狱大门', '画廊']
+      }[language];
+      endLinks.setAttribute('aria-label', copy[0]);
+      const languageBase = language === 'en' ? '/en' : '';
+      const routes = [languageBase + '/filmreisen/#home-vision', languageBase + '/#prison', languageBase + '/galleri-3d/'];
+      routes.forEach((href, index) => {
+        const link = document.createElement('a');
+        link.href = href;
+        link.textContent = copy[index + 1];
+        link.addEventListener('click', close);
+        endLinks.append(link);
+      });
+      screenArea.append(endLinks);
+      video.addEventListener('ended', () => {
+        remember(true);
+        endLinks.hidden = false;
+        endLinks.firstElementChild.focus({preventScroll: true});
+      });
+      video.addEventListener('play', () => { endLinks.hidden = true; });
+    } else {
+      video.addEventListener('ended', () => remember(true));
+    }
 
     let beforeConfirm = null;
     function cancelReset() {

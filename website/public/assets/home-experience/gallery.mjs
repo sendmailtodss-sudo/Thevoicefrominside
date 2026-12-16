@@ -33,13 +33,13 @@ const labels = {
   no: {
     heading: 'Galleriet', collection: 'Redaksjonelt utvalg', carousel: 'karusell',
     previous: 'Forrige verk', next: 'Neste verk', pause: 'Hold bildet', resume: 'Fortsett visningen',
-    listen: 'Lytt til utdraget', sample: 'Lydprøve · 26 sekunder', soundError: 'Lydprøven kunne ikke spilles.',
-    gallery: 'Se hele kunstgalleriet', place: (n) => n + ' av 7', ranked: 'Mest viste verk',
+    listen: 'Spill av', sample: 'Lydavspiller', soundError: 'Lydprøven kunne ikke spilles.',
+    gallery: 'Se hele kunstgalleriet', place: (n, total) => n + ' av ' + total, ranked: 'Mest viste verk',
     share: 'Del verket', contact: 'Kontakt om verket', original: 'Se pris og reserver originalen',
     attribution: 'Kreditering', rotate: 'Drei skulpturen', model: 'Se skulpturen i 3D',
     modelError: '3D-visningen kunne ikke åpnes. Stillbildet vises fortsatt.',
     type: {
-      art: ['KI-assistert illustrasjon · Innsatt 2601-46', 'Se verket'],
+      art: ['KI-assistert illustrasjon · Innsatt 260146', 'Se verket'],
       film: ['Film · Stemmen fra innsiden', 'Åpne filmvisningen'],
       poem: ['Dikt', 'Les diktet'],
       sculpture: ['KI-generert skulptur · Microsoft TRELLIS.2', 'Åpne 3D-galleriet'],
@@ -49,13 +49,13 @@ const labels = {
   en: {
     heading: 'The gallery', collection: 'Editorial selection', carousel: 'carousel',
     previous: 'Previous work', next: 'Next work', pause: 'Hold this work', resume: 'Resume the display',
-    listen: 'Listen to the excerpt', sample: 'Audio sample · 26 seconds', soundError: 'The audio sample could not play.',
-    gallery: 'Explore the full gallery', place: (n) => n + ' of 7', ranked: 'Most viewed works',
+    listen: 'Play', sample: 'Audio player', soundError: 'The audio sample could not play.',
+    gallery: 'Explore the full gallery', place: (n, total) => n + ' of ' + total, ranked: 'Most viewed works',
     share: 'Share the work', contact: 'Contact about this work', original: 'View the price and reserve the original',
     attribution: 'Attribution', rotate: 'Turn the sculpture', model: 'View sculpture in 3D',
     modelError: 'The 3D view could not open. The still image remains available.',
     type: {
-      art: ['AI-assisted illustration · Innsatt 2601-46', 'View the work'],
+      art: ['AI-assisted illustration · Innsatt 260146', 'View the work'],
       film: ['Film · The Voice from Inside', 'Open the film screening'],
       poem: ['Poetry', 'Read the poem'],
       sculpture: ['AI-generated sculpture · Microsoft TRELLIS.2', 'Open the 3D gallery'],
@@ -63,12 +63,6 @@ const labels = {
     },
   },
 };
-
-// The five seconds are dwell time. The artwork motion and the empty frame are separate.
-const dwell = 5000;
-const withdrawal = 350;
-const empty = 260;
-const approach = 520;
 
 const catalogUrl = new URL('./gallery-catalog.json', import.meta.url);
 const homeOrigin = 'https://thevoicefrominside.dev';
@@ -133,12 +127,12 @@ async function loadSelection() {
     const response = await fetch(catalogUrl, { cache: 'no-cache', signal: AbortSignal.timeout(2400) });
     if (!response.ok || !response.headers.get('Content-Type')?.includes('application/json')) return null;
     const body = await response.text();
-    if (body.length > 16000) return null;
+    if (body.length > 64000) return null;
     const catalog = JSON.parse(body);
     if (catalog.schema !== 1 || !['editorial', 'audited-views'].includes(catalog.mode) ||
-        !Array.isArray(catalog.items) || catalog.items.length !== 7) return null;
+        !Array.isArray(catalog.items) || catalog.items.length < 1 || catalog.items.length > 40) return null;
     const works = catalog.items.map(approvedWork);
-    if (works.some(work => !work) || new Set(works.map(work => work.id)).size !== 7) return null;
+    if (works.some(work => !work) || new Set(works.map(work => work.id)).size !== works.length) return null;
     if (catalog.mode === 'editorial') return { works, audit: null };
     if (!auditPeriod(catalog.audit) || works.some(work => !Number.isSafeInteger(work.views) || work.views < 0)) return null;
     return { works: works.sort((a, b) => b.views - a.views || a.id.localeCompare(b.id)), audit: catalog.audit };
@@ -155,19 +149,23 @@ async function checkOriginal(workId) {
       return response.ok && response.headers.get('Content-Type')?.includes('application/json') ? response.json() : null;
     }));
     const item = listing?.artwork;
-    return config?.enabled === true && config.status === 'ready' && config.mode === 'live' &&
+    const available = config?.enabled === true && config.status === 'ready' && config.mode === 'live' &&
       config.inventory === 'one_physical_original' && config.reproductionRightsIncluded === false &&
       item?.id === workId && item.status === 'available' && item.quantity === 1 &&
       item.ownershipClaim === 'artist_declared' && item.reproductionRightsIncluded === false &&
       item.currency === 'NOK' && Number.isSafeInteger(item.priceMinor) && item.priceMinor >= 100 &&
       item.priceMinor <= 100000000;
+    return available ? { offersAllowed: item.offersAllowed === true } : null;
   } catch {
     return false;
   }
 }
 
-function workShare(links, index) {
-  const url = new URL(links[index], homeOrigin).href;
+function workShare(work, english) {
+  const page = new URL(english ? '/en/' : '/', homeOrigin);
+  page.searchParams.set('work', work.id);
+  page.hash = 'gallery';
+  const url = page.href;
   return {
     X: 'https://x.com/intent/tweet?url=' + encodeURIComponent(url),
     Facebook: 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url),
@@ -227,7 +225,47 @@ function mount(root, id, works = editorial, audit = null) {
   const mark = element('span', 'home-gallery__mark', '?');
   mark.setAttribute('aria-hidden', 'true');
   frame.append(workMedia, mark);
-  stage.append(frame);
+  function renderMedia(work, front = false) {
+    if (work.type === 'poem') {
+      const excerpt = element('blockquote', 'home-gallery__poem');
+      for (const line of work.excerpt[localeIndex]) excerpt.append(element('span', '', line));
+      return excerpt;
+    } else if (work.type === 'music') {
+      const speaker = element('div', 'home-gallery__speaker');
+      speaker.setAttribute('aria-hidden', 'true');
+      speaker.append(element('span', 'home-gallery__tweeter'), element('span', 'home-gallery__woofer'),
+        element('span', 'home-gallery__woofer'), element('span', 'home-gallery__speaker-light'));
+      return speaker;
+    } else {
+      const image = new Image();
+      image.alt = '';
+      image.decoding = 'async';
+      image.loading = front || work === works[0] ? 'eager' : 'lazy';
+      if (front) image.fetchPriority = 'high';
+      image.src = work.image;
+      return image;
+    }
+  }
+  const orbit = element('div', 'home-gallery__orbit');
+  const cards = works.map(work => {
+    const card = element('div', 'home-gallery__orbit-card');
+    const print = element('div', 'home-gallery__print');
+    print.setAttribute('aria-hidden', 'true');
+    const preview = renderMedia(work);
+    if (preview instanceof HTMLImageElement) {
+      card.dataset.framedPhoto = 'true';
+      const fit = () => {
+        if (preview.naturalHeight) card.style.setProperty('--art-ratio', String(preview.naturalWidth / preview.naturalHeight));
+      };
+      preview.addEventListener('load', fit, {once:true});
+      if (preview.complete) fit();
+    }
+    print.append(preview);
+    card.append(print);
+    return card;
+  });
+  orbit.append(...cards);
+  stage.append(orbit);
 
   const caption = element('div', 'home-gallery__caption');
   const title = element('h3', 'home-gallery__title');
@@ -250,10 +288,14 @@ function mount(root, id, works = editorial, audit = null) {
   const forSale = element('a', 'home-gallery__original', text.original);
   forSale.hidden = true;
   const related = element('div', 'home-gallery__related');
-  related.append(platforms, contact, forSale);
+  related.append(platforms);
   share.append(shareSummary, related);
   const stageActions = element('div', 'home-gallery__frame-actions');
-  stageActions.append(action, listen, share);
+  const artist = element('details', 'home-gallery__artist');
+  const artistLabel = element('summary');
+  const artistInfo = element('div', 'home-gallery__artist-info');
+  artist.append(artistLabel, artistInfo);
+  stageActions.append(action, listen, artist, share, contact, forSale);
   stage.append(stageActions);
   const player = element('audio', 'home-gallery__audio');
   player.controls = true;
@@ -278,14 +320,17 @@ function mount(root, id, works = editorial, audit = null) {
   root.classList.add('home-gallery');
   root.replaceChildren(intro, stage, caption, controls);
 
-  let index = 0;
+  const initialId = new URLSearchParams(location.search).get('work');
+  const initialIndex = works.findIndex(work => work.id === initialId);
+  let index = Math.max(0, initialIndex);
+  let position = index;
   let visible = false;
   let hovering = false;
-  let held = motion.matches;
-  let underway = false;
-  let remaining = dwell;
-  let deadline = 0;
-  let advanceTimer;
+  let held = motion.matches || initialIndex >= 0;
+  let animation = 0;
+  let previousTime = 0;
+  let stageWidth = 0;
+  let snap = null;
   let pointer;
   let announcedAudio = false;
   let previewRequested = false;
@@ -301,6 +346,12 @@ function mount(root, id, works = editorial, audit = null) {
     const playing = !player.paused && !player.ended;
     if (playing === announcedAudio) return;
     announcedAudio = playing;
+    if (works[index].audio) {
+      const label = playing ? (english ? 'Stop' : 'Stopp') : text.listen;
+      listen.textContent = playing ? '■' : '▶';
+      listen.title = label;
+      listen.setAttribute('aria-label', label + ' · ' + works[index].titles[localeIndex]);
+    }
     fire('stemmen:art-audio', { playing });
   }
 
@@ -319,38 +370,41 @@ function mount(root, id, works = editorial, audit = null) {
   function showWork() {
     const work = works[index];
     const name = work.titles[localeIndex];
-    const [medium, label] = text.type[work.type];
-    if (work.type === 'poem') {
-      const excerpt = element('blockquote', 'home-gallery__poem');
-      for (const line of work.excerpt[localeIndex]) excerpt.append(element('span', '', line));
-      workMedia.replaceChildren(excerpt);
-    } else if (work.type === 'music') {
-      const speaker = element('div', 'home-gallery__speaker');
-      speaker.setAttribute('aria-hidden', 'true');
-      speaker.append(element('span', 'home-gallery__tweeter'), element('span', 'home-gallery__woofer'),
-        element('span', 'home-gallery__woofer'), element('span', 'home-gallery__speaker-light'));
-      workMedia.replaceChildren(speaker);
-    } else {
-      const image = new Image();
-      image.alt = '';
-      image.decoding = 'async';
-      image.loading = 'lazy';
-      image.src = work.image;
-      workMedia.replaceChildren(image);
-    }
+    const [medium] = text.type[work.type];
+    if (frame.parentElement) delete frame.parentElement.dataset.current;
+    const card = cards[index];
+    card.dataset.current = 'true';
+    card.append(frame);
+    workMedia.replaceChildren(renderMedia(work, true));
     root.dataset.work = work.id;
     root.dataset.kind = work.type;
     title.textContent = name;
     credit.textContent = (Array.isArray(work.credit) ? work.credit[localeIndex] : work.credit) || medium;
     action.href = work.links[localeIndex];
-    action.textContent = label;
-    action.setAttribute('aria-label', label + ' · ' + name);
+    const names = {
+      art: ['Kunsten', 'The artwork', 'Kunstneren', 'The artist'],
+      sculpture: ['Skulpturen', 'The sculpture', 'Kunstneren', 'The artist'],
+      poem: ['Diktet', 'The poem', 'Sjelen', 'The poet'],
+      music: ['Musikken', 'The music', 'Artisten', 'The artist'],
+      film: ['Filmen', 'The film', 'Om filmen', 'Film credits'],
+    }[work.type];
+    action.textContent = names[localeIndex];
+    artistLabel.textContent = names[2 + localeIndex];
+    artistInfo.textContent = credit.textContent;
+    artist.open = false;
+    action.setAttribute('aria-label', names[localeIndex] + ' · ' + name);
     listen.hidden = !work.audio;
+    if (work.audio) {
+      frame.append(listen);
+      listen.textContent = '▶';
+      listen.setAttribute('aria-label', text.listen + ' · ' + name);
+      listen.title = text.listen;
+    }
     modelButton.hidden = !work.model;
     turn.hidden = true;
     attribution.hidden = !work.model;
     share.open = false;
-    platforms.replaceChildren(...Object.entries(workShare(work.links, localeIndex)).map(([platform, url]) => {
+    platforms.replaceChildren(...Object.entries(workShare(work, english)).map(([platform, url]) => {
       const item = element('a');
       item.append(platformLogo(platform));
       item.href = url;
@@ -360,43 +414,105 @@ function mount(root, id, works = editorial, audit = null) {
       item.title = platform;
       return item;
     }));
-    const subject = encodeURIComponent(name + ' · ' + (english ? 'The Voice from Inside' : 'Stemmen fra innsiden'));
-    const context = encodeURIComponent(new URL(work.links[localeIndex], homeOrigin).href);
-    contact.href = 'mailto:sendmailtodss@gmail.com?subject=' + subject + '&body=' + context;
+    const message = new URL(english ? '/en/collaborate/' : '/collaborate/', location.origin);
+    if (work.type === 'art') message.searchParams.set('artwork', work.links[localeIndex]);
+    contact.href = message.pathname + message.search;
+    contact.textContent = work.type === 'music' ? (english ? 'Collaborate' : 'Samarbeid') : (english ? 'Contact' : 'Kontakt');
     contact.setAttribute('aria-label', text.contact + ' · ' + name);
     forSale.hidden = true;
     forSale.removeAttribute('href');
     if (work.original) {
       checkOriginal(work.original).then(available => {
         if (available && work === works[index]) {
+          forSale.textContent = available.offersAllowed ?
+            (english ? 'Buy, bid or reserve for 10 days' : 'Kjøp, by eller reserver i 10 dager') :
+            (english ? 'Buy or reserve for 10 days' : 'Kjøp eller reserver i 10 dager');
           forSale.href = (english ? '/en/original-art/?art=' : '/originalverk/?art=') + encodeURIComponent(work.original);
           forSale.hidden = false;
         }
       });
     }
-    place.textContent = text.place(index + 1);
+    place.textContent = text.place(index + 1, works.length);
   }
 
-  function clearDwell() {
-    if (!advanceTimer) return;
-    clearTimeout(advanceTimer);
-    advanceTimer = null;
-    remaining = Math.max(0, deadline - performance.now());
+  // Position is measured in works on a continuous orbit. Rounding chooses the
+  // nearest work on either side of the visual centre, including across the seam.
+  function wrap(value) {
+    return ((value % works.length) + works.length) % works.length;
+  }
+
+  function paint() {
+    for (let slot = 0; slot < cards.length; slot++) {
+      const angle = (slot - position) * 2 * Math.PI / cards.length;
+      const side = Math.sin(angle);
+      const depth = (1 + Math.cos(angle)) / 2;
+      const scale = .23 + .77 * Math.pow(depth, 2.6);
+      const card = cards[slot];
+      card.style.setProperty('--sketch-depth', depth.toFixed(3));
+      card.style.transform = 'translate(-50%, -50%) translate(' +
+        (side * stageWidth * .40).toFixed(2) + 'px,' + ((1 - depth) * -32).toFixed(2) +
+        'px) perspective(780px) rotateY(' + (-side * 68).toFixed(2) +
+        'deg) scale(' + scale.toFixed(4) + ')';
+      card.style.zIndex = String(Math.round(depth * 100));
+    }
+  }
+
+  function updateWork(destination, source) {
+    const next = wrap(destination);
+    if (next === index) return;
+    const previous = works[index].id;
+    clearPreview();
+    clearModel();
+    index = next;
+    showWork();
+    if (source !== 'automatic') status.textContent = place.textContent + ' · ' + title.textContent;
+    fire('stemmen:carousel', { from: previous, to: works[index].id, source });
+  }
+
+  function moving() {
+    return visible && !document.hidden && !motion.matches && !held && !hovering &&
+      !previewRequested && !announcedAudio && works.length > 1;
+  }
+
+  function tick(now) {
+    animation = 0;
+    if (snap) {
+      const progress = Math.min(1, (now - snap.start) / 180);
+      position = snap.from + (snap.to - snap.from) * (1 - Math.pow(1 - progress, 3));
+      if (progress === 1) { position = snap.to; snap = null; }
+    } else if (moving()) {
+      if (previousTime) position = wrap(position + Math.min(64, now - previousTime) / 6500);
+      updateWork(Math.round(position), 'automatic');
+    }
+    paint();
+    previousTime = now;
+    if (snap || moving()) animation = requestAnimationFrame(tick);
   }
 
   function arm() {
-    clearDwell();
-    if (held || hovering || !visible || underway || document.hidden || motion.matches ||
-        previewRequested || announcedAudio) return;
-    deadline = performance.now() + remaining;
-    advanceTimer = setTimeout(() => {
-      advanceTimer = null;
-      select(index + 1, 'automatic');
-    }, remaining);
+    if (animation) cancelAnimationFrame(animation);
+    animation = 0;
+    previousTime = 0;
+    if (!visible || document.hidden) {
+      snap = null;
+      return;
+    }
+    if (!moving() && !snap) {
+      const nearest = Math.round(position);
+      updateWork(nearest, 'focus');
+      if (!motion.matches && Math.abs(nearest - position) > .001) {
+        snap = { from: position, to: nearest, start: performance.now() };
+      } else {
+        position = nearest;
+        paint();
+      }
+    }
+    if (snap || moving()) animation = requestAnimationFrame(tick);
   }
 
   function setHeld(next) {
     held = next;
+    root.dataset.pinned = String(next);
     const label = held ? text.resume : text.pause;
     hold.textContent = label;
     hold.setAttribute('aria-label', label);
@@ -405,43 +521,21 @@ function mount(root, id, works = editorial, audit = null) {
     arm();
   }
 
-  function phase(name) {
-    root.dataset.phase = name;
-  }
-
-  function wait(ms) {
-    return new Promise(resolve => setTimeout(resolve, ms));
-  }
-
-  async function select(destination, source) {
-    if (underway) return;
-    const next = (destination + works.length) % works.length;
-    if (next === index) return;
-    if (source !== 'automatic') setHeld(true);
-    const previous = works[index].id;
-    underway = true;
-    clearDwell();
-    clearPreview();
-    clearModel();
-    status.textContent = '';
-    if (!motion.matches) {
-      phase('withdraw');
-      await wait(withdrawal);
-      phase('empty');
-      await wait(empty);
+  function select(destination, source) {
+    const next = wrap(destination);
+    const current = wrap(position);
+    let distance = next - current;
+    if (distance > works.length / 2) distance -= works.length;
+    if (distance < -works.length / 2) distance += works.length;
+    updateWork(next, source);
+    if (motion.matches || !visible) {
+      snap = null;
+      position = next;
+      paint();
+    } else {
+      snap = { from: position, to: position + distance, start: performance.now() };
     }
-    index = next;
-    showWork();
-    fire('stemmen:carousel', { from: previous, to: works[index].id, source });
-    if (!motion.matches) {
-      phase('approach');
-      await wait(approach);
-    }
-    if (source !== 'automatic') status.textContent = place.textContent + ' · ' + title.textContent;
-    phase('rest');
-    remaining = dwell;
-    underway = false;
-    arm();
+    setHeld(true);
   }
 
   function clearModel() {
@@ -453,7 +547,7 @@ function mount(root, id, works = editorial, audit = null) {
 
   async function openModel() {
     const work = works[index];
-    if (!work.model || underway || model) return;
+    if (!work.model || model) return;
     setHeld(true);
     const version = ++modelVersion;
     modelButton.disabled = true;
@@ -479,7 +573,7 @@ function mount(root, id, works = editorial, audit = null) {
 
   async function playExcerpt() {
     const work = works[index];
-    if (!work.audio || underway) return;
+    if (!work.audio) return;
     if (previewRequested || announcedAudio) {
       clearPreview();
       arm();
@@ -508,7 +602,12 @@ function mount(root, id, works = editorial, audit = null) {
   listen.addEventListener('click', playExcerpt);
   modelButton.addEventListener('click', openModel);
   turn.addEventListener('click', () => model?.rotate());
-  share.addEventListener('toggle', () => { if (share.open) setHeld(true); });
+  share.addEventListener('toggle', () => {
+    if (share.open) { artist.open = false; setHeld(true); }
+  });
+  artist.addEventListener('toggle', () => {
+    if (artist.open) { share.open = false; setHeld(true); }
+  });
   player.addEventListener('play', syncAudio);
   player.addEventListener('pause', syncAudio);
   player.addEventListener('ended', () => {
@@ -519,16 +618,26 @@ function mount(root, id, works = editorial, audit = null) {
   root.addEventListener('focusin', event => {
     if (!root.contains(event.relatedTarget) && event.target.matches(':focus-visible')) setHeld(true);
   });
-  root.addEventListener('pointerenter', event => {
-    if (event.pointerType === 'mouse') { hovering = true; arm(); }
-  });
-  root.addEventListener('pointerleave', event => {
-    if (event.pointerType === 'mouse') { hovering = false; arm(); }
+  function trackHover(event) {
+    if (event.pointerType !== 'mouse' && event.pointerType !== 'pen') return;
+    const front = cards[index];
+    const rect = front.getBoundingClientRect();
+    const nearFrame = event.clientX >= rect.left && event.clientX <= rect.right &&
+      event.clientY >= rect.top && event.clientY <= rect.bottom;
+    const inside = nearFrame || !!event.target.closest('.home-gallery__frame-actions');
+    if (inside !== hovering) { hovering = inside; root.dataset.engaged = String(inside); arm(); }
+  }
+  stage.addEventListener('pointermove', trackHover);
+  stage.addEventListener('pointerenter', trackHover);
+  stage.addEventListener('pointerleave', () => {
+    if (hovering) { hovering = false; root.dataset.engaged = 'false'; arm(); }
   });
   root.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && share.open && share.contains(event.target)) {
+    if (event.key === 'Escape' && (share.open || artist.open)) {
       share.open = false;
-      shareSummary.focus();
+      const target = artist.open ? artistLabel : shareSummary;
+      artist.open = false;
+      target.focus();
       return;
     }
     if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || event.target === player) return;
@@ -539,6 +648,7 @@ function mount(root, id, works = editorial, audit = null) {
 
   stage.addEventListener('pointerdown', event => {
     if (!event.isPrimary || event.pointerType === 'mouse' || event.target.closest('a,button,summary,audio')) return;
+    setHeld(true);
     pointer = { id: event.pointerId, x: event.clientX, y: event.clientY };
     stage.setPointerCapture(event.pointerId);
   });
@@ -568,7 +678,10 @@ function mount(root, id, works = editorial, audit = null) {
   }, { threshold: .36 }).observe(stage);
 
   showWork();
-  phase('rest');
+  root.dataset.phase = 'rest';
+  const updateSize = () => { stageWidth = stage.clientWidth; paint(); };
+  updateSize();
+  new ResizeObserver(updateSize).observe(stage);
   setHeld(held);
 }
 

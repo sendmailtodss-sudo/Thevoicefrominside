@@ -16,8 +16,27 @@
       ],
       "approved": true,
       "credit": [
-        "KI-assistert illustrasjon · Innsatt 2601-46",
-        "AI-assisted illustration · Innsatt 2601-46"
+        "KI-assistert illustrasjon · Innsatt 260146",
+        "AI-assisted illustration · Innsatt 260146"
+      ]
+    },
+    {
+      "id": "rico",
+      "titles": [
+        "R.I.C.O.",
+        "R.I.C.O."
+      ],
+      "type": "music",
+      "image": "/assets/journey/finished/music-send-keys-ece802c057c8ad9c.webp",
+      "links": [
+        "/musikk/",
+        "/en/music/"
+      ],
+      "audio": "/assets/romlyd/rico.mp3",
+      "approved": true,
+      "credit": [
+        "DJ Advanze · Bergen fengsel, 2025 · FL Studio 2020",
+        "DJ Advanze · Bergen Prison, 2025 · FL Studio 2020"
       ]
     },
     {
@@ -34,8 +53,8 @@
       ],
       "approved": true,
       "credit": [
-        "KI-assistert illustrasjon · Innsatt 2601-46",
-        "AI-assisted illustration · Innsatt 2601-46"
+        "KI-assistert illustrasjon · Innsatt 260146",
+        "AI-assisted illustration · Innsatt 260146"
       ]
     },
     {
@@ -108,8 +127,8 @@
       ],
       "approved": true,
       "credit": [
-        "KI-assistert illustrasjon · Innsatt 2601-46",
-        "AI-assisted illustration · Innsatt 2601-46"
+        "KI-assistert illustrasjon · Innsatt 260146",
+        "AI-assisted illustration · Innsatt 260146"
       ]
     },
     {
@@ -126,8 +145,8 @@
       ],
       "approved": true,
       "credit": [
-        "KI-assistert illustrasjon · Innsatt 2601-46",
-        "AI-assisted illustration · Innsatt 2601-46"
+        "KI-assistert illustrasjon · Innsatt 260146",
+        "AI-assisted illustration · Innsatt 260146"
       ]
     }
   ]
