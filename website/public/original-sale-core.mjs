@@ -10,3 +10,12 @@ export function parseOrder(raw,expectedId){if(!raw||typeof raw.id!=='string'||!O
 export function canCheckout(order,config,now=Date.now()){const o=parseOrder(order);if(!o)return false;if(['creating','pending'].includes(o.status))return true;return o.status==='held'&&config?.enabled===true&&config.termsVersion===o.termsVersion&&Number.isFinite(now)&&Date.parse(o.holdExpiresAt)>now;}
 export function orderLabel(status,language='no'){const labels={held:['Originalen er reservert til deg','The original is reserved for you'],creating:['Betaling klargjøres – resultatet er ikke bekreftet','Checkout is being prepared — outcome is not confirmed'],pending:['Venter på betalingsbekreftelse','Awaiting payment confirmation'],paid:['Betalingen er bekreftet','Payment is confirmed'],expired:['Reservasjonen eller betalingsøkten er utløpt','The reservation or checkout session has expired'],cancelled:['Reservasjonen er avbrutt','The reservation is cancelled'],payment_failed:['Betalingen ble ikke fullført','Payment was not completed'],needs_review:['Betalingen krever oppfølging hos selger','The payment requires follow-up with the seller'],partially_refunded:['Betalingen er delvis refundert','The payment is partially refunded'],refunded:['Betalingen er refundert','The payment is refunded']};return labels[status]?.[language==='en'?1:0]||(language==='en'?'Status is not confirmed':'Status er ikke bekreftet');}
 export function formatMoney(n,language='no'){if(!money(n))throw Error('amount');return new Intl.NumberFormat(language==='en'?'en-GB':'nb-NO',{style:'currency',currency:'NOK'}).format(n/100);}
+
+// Currency is parsed as integer øre throughout the transaction.
+export function offerMinor(value) {
+ if(typeof value!=='string')return null;
+ const match=/^(\d{1,7})(?:[.,](\d{1,2}))?$/.exec(value.trim());
+ if(!match)return null;
+ const minor=Number(match[1])*100+Number((match[2]||'').padEnd(2,'0'));
+ return money(minor)&&minor>=100?minor:null;
+}

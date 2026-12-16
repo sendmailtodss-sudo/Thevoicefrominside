@@ -3952,16 +3952,16 @@
     "sha256": "e681e71874c151bf3101c133fb5d277dd036d7460d3238ef8e12104fee5dbb63"
   },
   "original-sale-core.mjs": {
-    "bytes": 4567,
-    "sha256": "54b5b74392aa7d6fbdb4506170dd814b5b056f497acfcfb1983d0ea936924aec"
+    "bytes": 4919,
+    "sha256": "02b69bf3db3303245d24378c2a78d75035fbfb02acbac37cb7822464b53c6f4b"
   },
   "original-sale-ui.css": {
-    "bytes": 4746,
-    "sha256": "d3fe6defe6c37e0548a3194efb0c8a4169bd666924d6d6187c41e61c5caff9c3"
+    "bytes": 5202,
+    "sha256": "0729c073cd538aef0ad1b448df28f424122d31cd7dfc540b34dc7bdfcd3564f9"
   },
   "original-sale-ui.mjs": {
-    "bytes": 18562,
-    "sha256": "c73e4ce1b2b980e2ad1cd49ca574be8f0084cdcfc4cb80e024d7ee660f483ffc"
+    "bytes": 23672,
+    "sha256": "2f674d9175ecb0e38e04ad8a40e5262377e829fbd0a84c7ccb5aee6ef6cc7f06"
   },
   "originalverk/index.html": {
     "bytes": 4614,
