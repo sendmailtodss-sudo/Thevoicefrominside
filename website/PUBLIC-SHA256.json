@@ -84,8 +84,8 @@
     "sha256": "84a4c4d2e2bab2b33fd0d48267d6bfa3a54f17c7ccfc17c7ee09364bd5a32648"
   },
   "assets/complaints.js": {
-    "bytes": 24305,
-    "sha256": "d022fc6a0181dce31d28be4626ba76d002f1de301c67594c09df5b65e0b31ddb"
+    "bytes": 25886,
+    "sha256": "fda4fd1a206f8922ae95fd7b48a234a7a394da2761e0c6dcdabb395c62114604"
   },
   "assets/contact-draft.js": {
     "bytes": 11711,
@@ -442,6 +442,150 @@
   "assets/inmaite.css": {
     "bytes": 493,
     "sha256": "3b1905bcc2411571c85a10db165fb520bd15e2075f4eb2fe9342f46fd084a08c"
+  },
+  "assets/inmaite/appeal-en.mp4": {
+    "bytes": 334276,
+    "sha256": "98e5fc1879804777befee22494e6d604f00b6874ad9e09c8c8ea5f268e9e8074"
+  },
+  "assets/inmaite/appeal-en.vtt": {
+    "bytes": 409,
+    "sha256": "c7ddcac12a1d55b07a0e07b659e04c5b7c9d935d29db51213a39b80beb70571d"
+  },
+  "assets/inmaite/appeal-nb.mp4": {
+    "bytes": 352514,
+    "sha256": "26413612b4d598dd610a33d58b510a04eae0e64bfa113ee23d574d32f0395628"
+  },
+  "assets/inmaite/appeal-nb.vtt": {
+    "bytes": 402,
+    "sha256": "ede01cc3f8a535cce561be16e07eab5bfc319ea48d7aa9f857546672a44f676b"
+  },
+  "assets/inmaite/custody-en.mp4": {
+    "bytes": 373782,
+    "sha256": "5c86a3ca21ae7e4414deffe04eb5ea355f21f2f33a632d4dd38fa972ffc46145"
+  },
+  "assets/inmaite/custody-en.vtt": {
+    "bytes": 440,
+    "sha256": "91650262c878831a3a9cc91fde53a9de19d6c92f2d6d1955e6fd1021aa7798e1"
+  },
+  "assets/inmaite/custody-nb.mp4": {
+    "bytes": 381244,
+    "sha256": "27107b7e07d6f6f86ec3e5c392ad792585e1e47b9354973f54235ce84127ffe7"
+  },
+  "assets/inmaite/custody-nb.vtt": {
+    "bytes": 416,
+    "sha256": "54b17da9288a00c7c1a48d23428364ba1f7d1b13aaf7beeb3f9557de8778698f"
+  },
+  "assets/inmaite/dictation.mjs": {
+    "bytes": 3562,
+    "sha256": "eab3a396de9df5e16c557d409b6c6b8b5e3b840d04a66cbe918dac27a1852f89"
+  },
+  "assets/inmaite/letters.mjs": {
+    "bytes": 2458,
+    "sha256": "1ce3c9fb57abf509852e81ec584213cbaa89f46287e9ef2f9913b08cdfe2f2df"
+  },
+  "assets/inmaite/pdfjs-6.5.438/LICENSE": {
+    "bytes": 10174,
+    "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+  },
+  "assets/inmaite/pdfjs-6.5.438/pdf.min.mjs": {
+    "bytes": 474284,
+    "sha256": "3a88402882cfa3e7e72c2c9b5149f52f0f88baf1c5b62aa11a41abdbc2072440"
+  },
+  "assets/inmaite/pdfjs-6.5.438/pdf.worker.min.mjs": {
+    "bytes": 1271915,
+    "sha256": "1e64c8240e54735ec5913b37acd5134747799cb8c6bb3777c70adbc01232d2aa"
+  },
+  "assets/inmaite/pdfjs-6.5.438/standard_fonts/FoxitDingbats.pfb": {
+    "bytes": 29513,
+    "sha256": "845c752392b6c914fb989c75a08b7792b88f542d2499042ef2889f8c814a16ed"
+  },
+  "assets/inmaite/pdfjs-6.5.438/standard_fonts/FoxitFixed.pfb": {
+    "bytes": 17597,
+    "sha256": "b6c8fe53f134b8b6d4578cd2d544df4cee9624c4efa8d51a560fb40ea296101b"
+  },
+  "assets/inmaite/pdfjs-6.5.438/standard_fonts/FoxitFixedBold.pfb": {
+    "bytes": 18055,
+    "sha256": "f1b7159702973f54fc86254ea38bcf3712b2a736eb3a0995751e9f4bb45ad603"
+  },
+  "assets/inmaite/pdfjs-6.5.438/standard_fonts/FoxitFixedBoldItalic.pfb": {
+    "bytes": 19151,
+    "sha256": "8a000945843bd31add06aee63bf9fd41b7578b4f3242a4b7cd46349ad9d24d4d"
+  },
+  "assets/inmaite/pdfjs-6.5.438/standard_fonts/FoxitFixedItalic.pfb": {
+    "bytes": 18746,
+    "sha256": "5007faf8320fa1fcc08b8894b356ad976f60b992ba29ee5272578bbdebaf3876"
+  },
+  "assets/inmaite/pdfjs-6.5.438/standard_fonts/FoxitSerif.pfb": {
+    "bytes": 19469,
+    "sha256": "4f57d2b9d884af8f907bf22df6019b52d86cbf6214fdbd02b1ae05472a543f35"
+  },
+  "assets/inmaite/pdfjs-6.5.438/standard_fonts/FoxitSerifBold.pfb": {
+    "bytes": 19395,
+    "sha256": "0bdf4b04e964139818d51eda03d566ba999fc3ba2421b1c6c51f9dc969022e80"
+  },
+  "assets/inmaite/pdfjs-6.5.438/standard_fonts/FoxitSerifBoldItalic.pfb": {
+    "bytes": 20733,
+    "sha256": "a406cac82583bf98175cb62c87ed5e95c45fbb34eece63a10b0a13e793cb2e10"
+  },
+  "assets/inmaite/pdfjs-6.5.438/standard_fonts/FoxitSerifItalic.pfb": {
+    "bytes": 21227,
+    "sha256": "610ae0687198045c4db5d1a6650fd5e92536631706382eb8b72e38df578d0ae9"
+  },
+  "assets/inmaite/pdfjs-6.5.438/standard_fonts/FoxitSymbol.pfb": {
+    "bytes": 16729,
+    "sha256": "47967d055530e7357088a08403115425643ec2cdfd6201ba8af0fbd7116c1539"
+  },
+  "assets/inmaite/pdfjs-6.5.438/standard_fonts/LICENSE_FOXIT": {
+    "bytes": 1553,
+    "sha256": "b578cdd2345840ada550bd12519533812320d5f1d21cf4c1c7e1b1b0a31c98b7"
+  },
+  "assets/inmaite/pdfjs-6.5.438/standard_fonts/LICENSE_LIBERATION": {
+    "bytes": 22154,
+    "sha256": "d2c4d5b3e115a519cb58eb691aa64538397e2611f9ebe801392cf9667997e7dc"
+  },
+  "assets/inmaite/pdfjs-6.5.438/standard_fonts/LiberationSans-Bold.ttf": {
+    "bytes": 137052,
+    "sha256": "361c61b82d575c5c35fd9157fda8b0194bcfcd0d88ea8521a4fb5dd53d33dddc"
+  },
+  "assets/inmaite/pdfjs-6.5.438/standard_fonts/LiberationSans-BoldItalic.ttf": {
+    "bytes": 135124,
+    "sha256": "a224075ac17495ad0a3af3bc0a419ac0704a8b3fd1095456201fb9b095fc281d"
+  },
+  "assets/inmaite/pdfjs-6.5.438/standard_fonts/LiberationSans-Italic.ttf": {
+    "bytes": 162036,
+    "sha256": "832b4406dbef23628800d3aaad21048534ac84d7e3ad955be83b8172ed8ef512"
+  },
+  "assets/inmaite/pdfjs-6.5.438/standard_fonts/LiberationSans-Regular.ttf": {
+    "bytes": 139512,
+    "sha256": "f8ace1f892b2bd9dc1792ba7f097fa7588f84fed48321480e04de5390828221f"
+  },
+  "assets/inmaite/pdfmake-0.3.16/LICENSE": {
+    "bytes": 1113,
+    "sha256": "ab919430421c2e244dbb8694d70916eae16235b75c0ea07e9a6c67cd4265c954"
+  },
+  "assets/inmaite/pdfmake-0.3.16/Roboto-LICENSE.txt": {
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "assets/inmaite/pdfmake-0.3.16/pdfmake.min.js": {
+    "bytes": 896120,
+    "sha256": "28badb36711234eadc7b7e02fbf645de1a33ded496db18fb975fd82d888a35e4"
+  },
+  "assets/inmaite/pdfmake-0.3.16/vfs_fonts.js": {
+    "bytes": 854773,
+    "sha256": "f3db5ac36ce8c9a6a3f55d5d00c2a0e21a3d7698db149dff22f4e670ffcfd5c4"
+  },
+  "assets/inmaite/read-pdf.mjs": {
+    "bytes": 1441,
+    "sha256": "20c6387df56d8a79374aeaf2957c0a1e10ddf5a846e8036ee32651901e35ca72"
+  },
+  "assets/inmaite/room.css": {
+    "bytes": 5172,
+    "sha256": "eff9d1caff71c9213c0ccdc162362fe0843bb710accbbcf6d26753017096f71b"
+  },
+  "assets/inmaite/room.mjs": {
+    "bytes": 4860,
+    "sha256": "204f10e0709e8c6d1244199da2183a4fd31d67a2ccb3ca977f3eb32c150204f4"
   },
   "assets/journey/ai.mp4": {
     "bytes": 770016,
@@ -2816,8 +2960,8 @@
     "sha256": "7442088581b48630fea8a51011775bcd65558ddc245b78af1683c063d8b21403"
   },
   "en/custody-support/index.html": {
-    "bytes": 2080,
-    "sha256": "1c63cc2d156b69a7e64b9818418a94ea61151d696e80db10fdc7694e30668e47"
+    "bytes": 2202,
+    "sha256": "497af510410916c6150ddcf9dacc3cf7d37e72042537f4b7f54a3927326b1cbf"
   },
   "en/dagbok/2026-11-07-gi-joe/index.html": {
     "bytes": 19694,
@@ -2928,8 +3072,8 @@
     "sha256": "e3eb96f5380b6460cb3a19b3d653cb48142eb0864d68cfd332200624b0063d21"
   },
   "en/inmaite/index.html": {
-    "bytes": 41776,
-    "sha256": "1552624bb658adc0e4ed0c65f2f4bc61fd88fb39ce017f3e9f1f90884738493d"
+    "bytes": 41402,
+    "sha256": "fccb7a01ddce1876993ca652c4c860bff9a33ccb5c4561ae97cf2c9c66c362a9"
   },
   "en/innsyn-i-makt/index.html": {
     "bytes": 4342,
@@ -3216,8 +3360,8 @@
     "sha256": "228379ffbc2436d351059c1ec41e050a33754faf8d6b99af2b186ccbdce641f2"
   },
   "inmaite/index.html": {
-    "bytes": 40786,
-    "sha256": "066804ff256486e88a7e6b01e48ae5ca61bfc6b0e7c948f166b6b46ce7b5f7b4"
+    "bytes": 40484,
+    "sha256": "27d7584964ccbe418cc86c08c2b1fd551ceca09d95563c083c4aa8bd84c8cb5c"
   },
   "inngang/_next/static/QTM7_CfAqMXDBOweXpQAp/_buildManifest.js": {
     "bytes": 219,
@@ -3924,12 +4068,12 @@
     "sha256": "ce035feead46338bc4ffb819d7a5a748d41a4f9478728bcaa106c310effd7587"
   },
   "soningshjelp.mjs": {
-    "bytes": 21438,
-    "sha256": "4abab8d46fddc4cb60b30b1d11193875f13f3912889a400d1a4024ccd199e893"
+    "bytes": 25442,
+    "sha256": "c6db8f028578366c264743c7db1620e698751bf9e181a33edbfabe582611aebb"
   },
   "soningshjelp/index.html": {
-    "bytes": 2082,
-    "sha256": "0876d8b4e5839d23ab78a99ceeb7bd59afe80dbed30272ae0475110d1211282a"
+    "bytes": 2207,
+    "sha256": "f26181cc0c75733c1a0fcaed188de093833f61bdd75fcc15ec428882d3a998f8"
   },
   "soningsplanlegger/index.html": {
     "bytes": 4231,

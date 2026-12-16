@@ -159,6 +159,30 @@
   $('complaint-decision').addEventListener('input',()=>{fileReadVersion++;});
   $('complaint-file').addEventListener('change',async e=>{
     const version=++fileReadVersion,file=e.target.files[0];if(!file)return;
+    const isPdf = Boolean(e.target.accept?.includes('.pdf') && /\.pdf$/i.test(file.name));
+    if (isPdf) {
+      if (file.size > 8 * 1024 * 1024) {
+        setStatus(t('Velg en PDF under 8 MB.', 'Choose a PDF under 8 MB.'));
+        return;
+      }
+      setStatus(t('Leser PDF på denne enheten …', 'Reading the PDF on this device…'));
+      try {
+        const {readDecisionPdf} = await import('./inmaite/read-pdf.mjs');
+        const document = await readDecisionPdf(file, limit, () => version === fileReadVersion);
+        if (!document || version !== fileReadVersion) return;
+        $('complaint-decision').value = document.text;
+        setStatus(document.partial
+          ? t('Teksten er lest. Noen sider manglet lesbar tekst. Kontroller og fyll inn det som mangler.', 'Text extracted. Some pages had no selectable text. Check the result and add any missing text.')
+          : t('PDF-teksten er lest lokalt. Kontroller rekkefølge, datoer og tall.', 'The PDF was read locally. Check the order, dates and numbers.'));
+      } catch (error) {
+        if (version !== fileReadVersion) return;
+        const reason = error.message === 'image-only' ? t('Denne PDF-en inneholder bare bilder.', 'This PDF contains only images.')
+          : error.message === 'too-long' ? t('PDF-en er for lang.', 'This PDF is too long.') :
+            t('PDF-en kunne ikke leses. Den kan være låst.', 'This PDF could not be read and may be locked.');
+        setStatus(reason + t(' Lim inn eller skriv vedtaksteksten.', ' Paste or type the decision text.'));
+      }
+      return;
+    }
     if(!/\.txt$/i.test(file.name)||file.size>1024*1024){setStatus(t('Velg en .txt-fil under 1 MB. PDF må kopieres til tekst først.','Choose a .txt file under 1 MB. Copy text from a PDF first.'));e.target.value='';return;}
     try{
       const content=await file.text();if(version!==fileReadVersion)return;

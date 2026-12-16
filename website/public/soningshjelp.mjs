@@ -1,3 +1,5 @@
+import {pdfButton} from './assets/inmaite/letters.mjs';
+import {addDictation} from './assets/inmaite/dictation.mjs';
 import { topics, interpretSituation, makeDraft } from './soningshjelp-catalog.mjs';
 import { getSoningshjelpResources } from './soningshjelp-resources.mjs';
 
@@ -107,6 +109,8 @@ function situation() {
   title(t('Hva trenger du å ordne?', 'What do you need to sort out?'));
   view.append(node('p', t('Skriv noen ord for å få forslag til temaer og opplysninger du kan bekrefte. Du kan også gå rett til temalisten.', 'Write a few words to get suggestions for topics and details you can confirm. You can also go straight to the topic list.')));
   const input = field(view, t('Situasjonen min (valgfritt)', 'My situation (optional)'), answers.situation, v => answers.situation = v, true);
+  input.maxLength = 12000;
+  addDictation(input, view);
   input.placeholder = t('For eksempel: Jeg sitter i varetekt, har barn og har fått lavere inntekt.', 'For example: I am on remand, have children and my income has fallen.');
   const group = choices(view, t('Hva beskriver situasjonen din nå? (valgfritt)', 'Which describes your situation now? (optional)'));
   for (const [id, label] of contexts) option(group, 'context', id, label, answers.context === id, () => answers.context = id, true);
@@ -311,7 +315,9 @@ function drafts() {
     if (letter.recipient === letter.defaultRecipient) letter.recipient = defaultRecipient;
     letter.defaultRecipient = defaultRecipient;
     field(block, t('Mottaker og postadresse', 'Recipient and postal address'), letter.recipient, v => letter.recipient = v, true);
-    field(block, t('Brevtekst', 'Letter text'), letter.body, v => letter.body = v, true).className = 'letter-body';
+    const bodyField = field(block, t('Brevtekst', 'Letter text'), letter.body, value => letter.body = value, true);
+    bodyField.className = 'letter-body';
+    if (action.id === 'authorisation') addAuthorisationFields(block, letter, bodyField);
     if (action.copies?.length) {
       const group = choices(block, t('Kopi av dette brevet (valgfritt)', 'Copy of this letter (optional)'));
       for (const copy of action.copies) {
@@ -340,10 +346,61 @@ function drafts() {
       block.append(guides);
     }
     block.append(button(t('Skriv ut dette brevet / PDF', 'Print this letter / PDF'), () => printLetters([action])));
+    block.append(pdfButton(t('Last ned brevet som PDF', 'Download letter as PDF'), () => asPages([action]), action.id));
     view.append(block);
   }
+  if (actions.length > 1) view.append(pdfButton(t('Last ned alle brevene i én PDF', 'Download all letters in one PDF'),
+    () => asPages(relevantActions().filter(a => actions.includes(a.id))), en ? 'letters' : 'brev'));
   nav(actions.length > 1 ? t('Skriv ut alle brevene / PDF', 'Print all letters / PDF') : null,
     () => printLetters(relevantActions().filter(a => actions.includes(a.id))));
+}
+function addAuthorisationFields(block, letter, bodyField) {
+  const fields = node('details', '', 'letter-guides');
+  fields.append(node('summary', t('Fyll ut navn og velg hva fullmakten gjelder', 'Enter names and choose the scope')));
+  const form = letter.authorisation ||= {grantor:'', delegate:'', reference:'', until:'', scope:[]};
+  for (const [key, label] of [
+    ['grantor', t('Ditt navn', 'Your name')], ['delegate', t('Navn på fullmektigen', 'Name of representative')],
+    ['reference', t('Saken det gjelder', 'Case reference')], ['until', t('Fullmakten utløper', 'Valid until')]
+  ]) {
+    const input = field(fields, label, form[key], value => form[key] = value);
+    if (key === 'until') input.type = 'date';
+    else input.maxLength = 240;
+  }
+  const group = choices(fields, t('Hva kan fullmektigen gjøre?', 'What may the representative do?'));
+  const permissions = [
+    ['deliver', t('Levere dette brevet', 'Deliver this letter')],
+    ['receive', t('Motta svar på dette brevet', 'Receive the reply to this letter')],
+    ['records', t('Be om innsyn i den oppgitte saken', 'Request access to records in this case')]
+  ];
+  for (const [id, label] of permissions) option(group, 'authorisation-scope', id, label, form.scope.includes(id),
+    checked => form.scope = toggle(form.scope, id, checked));
+  fields.append(button(t('Sett inn fullmakten i brevteksten', 'Insert the authorisation into the letter'), () => {
+    const blank = '________________';
+    const scope = permissions.filter(([id]) => form.scope.includes(id)).map(([,label]) => label);
+    const until = form.until ? new Intl.DateTimeFormat(en ? 'en-GB' : 'nb-NO', {timeZone:'UTC'}).format(new Date(form.until+'T12:00:00Z')) : blank;
+    const name = form.grantor.trim() || blank;
+    const delegate = form.delegate.trim() || blank;
+    const ref = form.reference.trim() || blank;
+    const recipient = letter.recipient.trim() || blank;
+    const body = [t('Jeg, ', 'I, ')+name+t(', gir ', ', authorise ')+delegate+t(' avgrenset fullmakt i saken ', ' to act in the case ')+ref+t(' hos ', ' with ')+recipient+'.',
+      t('Fullmakten omfatter bare disse handlingene:', 'This authorisation is limited to the following actions:')+'\n'+(scope.length ? scope.map(item => '• '+item).join('\n') : blank),
+      t('Fullmakten gjelder fra signering til ', 'Valid from signature until ')+until+'.',
+      t('Sted og dato: ', 'Place and date: ')+blank, t('Fullmaktsgivers underskrift: ', 'Signature of the person granting authorisation: ')+blank].join('\n\n');
+    bodyField.value=body; letter.body=body; bodyField.focus();
+  }));
+  fields.append(node('p', t('Knappen erstatter brevteksten med valgene dine. Kontroller om tjenesten har eget skjema.',
+    'The button replaces the letter text with your choices. Check whether the service requires its own form.')));
+  bodyField.closest('label').before(fields);
+}
+function asPages(selected) {
+  preparePrint(selected);
+  const printout = document.querySelector('#printout');
+  const pages = Array.from(printout.children, article => ({
+    title: article.querySelector('h2').textContent,
+    paragraphs: Array.from(article.querySelectorAll('p'), p => p.textContent)
+  }));
+  printout.replaceChildren();
+  return pages;
 }
 function printLetters(selected) {
   preparePrint(selected);
@@ -387,4 +444,9 @@ reset.addEventListener('click', () => {
   if (window.confirm(t('Tøm alle svar og brevutkast i denne fanen?', 'Clear all answers and draft letters in this tab?'))) clear();
 });
 window.addEventListener('pageshow', event => { if (event.persisted) clear(); });
+if (location.hash === '#fullmakt') {
+  answers.topics = ['access'];
+  actions = ['authorisation'];
+  stage = 4;
+}
 render();

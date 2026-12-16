@@ -1,0 +1,58 @@
+/* The tools and their forms stay in the same private tab. */
+body .help-room {--ink:#182822;--paper:#f7f6ee;--line:#c7c9bd;--forest:#213f32;--accent:#ce7549;max-width:1120px;margin:0 auto;padding:clamp(1.25rem,4.5vw,4.25rem);color:var(--ink)}
+.help-room [hidden] {display:none!important}
+.help-room .room-heading {border:0;margin:0 0 2rem;padding:0}
+.help-room h1,.help-room #complaint>h2 {font:normal clamp(2.5rem,6vw,5rem)/1.04 Georgia,serif;color:var(--ink);letter-spacing:-.045em;text-transform:none;margin:.35rem 0 1rem}
+.help-room .room-heading p {max-width:50ch;font-size:1.1rem;line-height:1.55}
+.help-room .room-name {font-size:1.05rem;font-weight:700;color:#53665b;letter-spacing:.045em}
+.tool-doors {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem}
+.tool-door {margin:0;min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:6px;overflow:hidden;box-shadow:0 12px 32px -23px #162b24}
+.tool-door .door-copy {padding:1.35rem 1.5rem 1.5rem}
+.tool-door h2 {font:normal clamp(1.7rem,3vw,2.3rem)/1.1 Georgia,serif;color:var(--ink);letter-spacing:-.035em;margin:0 0 .65rem;border:0}
+.tool-door .door-copy p {margin:0 0 1.2rem;line-height:1.55}
+.tool-door video {width:100%;aspect-ratio:16/9;display:block;background:#182b25;object-fit:cover}
+.help-room .door-link,.help-room .room-back {color:var(--ink);font-weight:650;text-decoration:underline;text-underline-offset:.25em}
+.help-room .door-link,.help-room .form-next {background:var(--forest);padding:.85rem 1.1rem;color:#fff;border-radius:3px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none;gap:1rem;border:1px solid var(--forest)}
+.help-room .door-link:hover,.help-room .form-next:hover {background:#315c48}
+.help-room a:focus-visible,.help-room button:focus-visible,.help-room summary:focus-visible {outline:3px solid #a74821;outline-offset:3px}
+.help-room #complaint {background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--forest);border-radius:5px;padding:clamp(1.2rem,4vw,3rem);margin:0;max-width:none;color:var(--ink)}
+.help-room #complaint>.room-back {display:inline-block;margin-bottom:1.25rem}
+.help-room fieldset {min-width:0}
+.help-room .complaint-form {margin-top:1.3rem}
+.help-room .complaint-form fieldset {background:#fff;border:1px solid var(--line);padding:1.2rem;margin:1rem 0;border-radius:4px}
+.help-room .complaint-form legend {font-weight:700;color:var(--ink);background:var(--paper);padding:.2rem .5rem}
+.help-room input:not([type=checkbox]),.help-room textarea,.help-room select {max-width:100%;font-size:1rem}
+.help-room .form-actions {display:flex;flex-wrap:wrap;gap:.75rem;margin:1rem 0}
+.help-room .tool-stage {font-size:.93rem;font-weight:600;color:#485a50;margin:.8rem 0}
+.help-room .room-note {color:#394d41;max-width:65ch;font-size:1rem}
+.help-room .case-files {margin:2rem 0;border:1px solid var(--line);padding:1.25rem}
+.help-room .case-files>summary {cursor:pointer;font-weight:650}
+.help-room .print-actions {margin:.8rem 0}
+.help-room .legal-data-tip {border:1px solid var(--line);margin-top:1.25rem;padding:1rem}
+.help-room summary {cursor:pointer}
+@media(max-width:650px){.tool-doors{grid-template-columns:1fr;gap:1rem}.help-room .door-link {width:100%;justify-content:space-between;box-sizing:border-box}.tool-door .door-copy{padding:1.2rem}.help-room .complaint-form fieldset{padding:.75rem}}
+@media print{.help-room #help-home,.help-room .case-files,.help-room .form-actions,.help-room .room-back{display:none!important}}
+.help-room .lesson{position:relative;background:#203b32}
+.help-room .play-lesson{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);border:1px solid #fff;border-radius:50%;background:#173d31e8;color:#fff;width:52px;height:52px;font-size:20px;line-height:1;padding:0;display:grid;place-items:center;animation:help-breathe 4s ease-in-out infinite}
+@keyframes help-breathe{50%{box-shadow:0 0 0 9px #fff2}}
+@media(prefers-reduced-motion:reduce){.help-room .play-lesson{animation:none}}
+.help-room .room-heading .sfi-rg{display:none}
+.help-room .play-lesson span{font-family:Arial,sans-serif;line-height:1}
+.help-room .room-heading h1{max-width:19ch}
+@media(max-width:650px){
+  .help-room .room-heading {margin-bottom:1.35rem}
+  .help-room .tool-door{display:grid;grid-template-columns:7rem minmax(0,1fr);align-items:stretch}
+  .help-room .lesson {min-height:9rem}
+  .help-room .lesson video{height:100%;width:100%;object-fit:cover}
+  .help-room .lesson:not(.is-playing) video::-webkit-media-controls{display:none}
+  .help-room .play-lesson{width:46px;height:46px}
+  .help-room .door-copy{padding:1rem}
+  .help-room .door-copy p{margin-bottom:.75rem;font-size:1rem}
+  .help-room .door-link{width:auto;padding:.7rem .85rem}
+  .help-room .tool-door:has(.is-playing){grid-template-columns:minmax(0,1fr)}
+  .help-room .is-playing{aspect-ratio:16/9;min-height:0}
+  .help-room .is-playing video{object-fit:contain}
+}
+@media(max-width:350px){.help-room .tool-door{grid-template-columns:5rem minmax(0,1fr)}}
+.help-room #complaint fieldset>details{padding:.8rem 0;margin:.8rem 0}
+.help-room #complaint fieldset>details>summary{font-weight:650}
