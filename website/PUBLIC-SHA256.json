@@ -1568,12 +1568,12 @@
     "sha256": "cf9924746bf09879ba28d9b6aba997de24d3f828491c029fddf619866d2cee46"
   },
   "assets/site-direction.css": {
-    "bytes": 37206,
-    "sha256": "55bb4ea3f2eea1ce951512fd2e6c6d644143a230bdc7fad7bc050815d47f270e"
+    "bytes": 41430,
+    "sha256": "13520ac8bb046c63ad1513e13534527a9d6a63deec05e4762dffa5bd77223cc1"
   },
   "assets/site-direction.js": {
-    "bytes": 2878,
-    "sha256": "ec27cdf6168c65fadfbba3a7dec1f27df16488f46adbc5734734dcef1c1cdd38"
+    "bytes": 4786,
+    "sha256": "ade63b4968ca1eff685bf8cafa98f6d1ce7d6d8e3ed0a4b3204cb21f597d0d58"
   },
   "assets/site-navigation.css": {
     "bytes": 8194,
@@ -2556,8 +2556,8 @@
     "sha256": "34c3f71cbb25a8658f0b1f5dc1295ac37b4d39d653dce0f53e67bd5f41cb40de"
   },
   "en/about/index.html": {
-    "bytes": 1867,
-    "sha256": "88f8533c93d07e3a8de1f064d85a680dc49bbb04f83e85100ec97e9581682e32"
+    "bytes": 2004,
+    "sha256": "cd636a48da6cc72f0ebccc161356b5b2cf9924ea0a589d648a292b5320fbfc8d"
   },
   "en/analyseverksted/index.html": {
     "bytes": 5557,
@@ -2925,7 +2925,7 @@
   },
   "en/index.html": {
     "bytes": 11563,
-    "sha256": "49dd8c2a48fb0c23896d05bf72eefe33e64222e1351c8cd32c686d83f0d86543"
+    "sha256": "e3eb96f5380b6460cb3a19b3d653cb48142eb0864d68cfd332200624b0063d21"
   },
   "en/inmaite/index.html": {
     "bytes": 41776,
@@ -3008,8 +3008,8 @@
     "sha256": "9d4f752e0a144231887fb740c8afe8c02de786000520817b30f5efb233e8e39b"
   },
   "en/sentence-planner/index.html": {
-    "bytes": 4095,
-    "sha256": "8b8b2777f9634d142be8ff8316a0200209b9f38a4785a063fe1d5be03ad11813"
+    "bytes": 4232,
+    "sha256": "fc8182512bf7c0add9d7a78b339ffb552ac986c13a5d273fd3e0923bd3495527"
   },
   "en/shop/index.html": {
     "bytes": 4755,
@@ -3213,7 +3213,7 @@
   },
   "index.html": {
     "bytes": 11510,
-    "sha256": "f51ff4e019f61dbf403b34d2940e1497f31f2b0f8179b4b4d286be1051531fad"
+    "sha256": "228379ffbc2436d351059c1ec41e050a33754faf8d6b99af2b186ccbdce641f2"
   },
   "inmaite/index.html": {
     "bytes": 40786,
@@ -3780,8 +3780,8 @@
     "sha256": "709650d164aa57a66d826bbdf5284091689435cba99baf16890210fb7c1a5b0a"
   },
   "om-oss/index.html": {
-    "bytes": 1775,
-    "sha256": "2741f0cfff65092f9bf692005c4bcd30cb111aa9379178ea572b76ec631722ac"
+    "bytes": 1912,
+    "sha256": "e50e36c9ed8b74e2fbbae75f58d40fcd9fba8d2913224158c67a369c2fbc3baa"
   },
   "oppdateringer/facebook-forside-mobil.png": {
     "bytes": 3269164,
@@ -3932,8 +3932,8 @@
     "sha256": "0876d8b4e5839d23ab78a99ceeb7bd59afe80dbed30272ae0475110d1211282a"
   },
   "soningsplanlegger/index.html": {
-    "bytes": 4094,
-    "sha256": "c58bd4de0c7c685cf70588fa0547c59e37ee4d9c5288df3ecfc85e7b1c368153"
+    "bytes": 4231,
+    "sha256": "f0037efb0d843b7cdd99a652cde20769de26c66bc5bfe435fa35fdf142aadfc5"
   },
   "statistikk/index.html": {
     "bytes": 14210,

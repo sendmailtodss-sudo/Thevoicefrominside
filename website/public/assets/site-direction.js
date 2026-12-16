@@ -45,3 +45,40 @@ paint();
  addEventListener('pagehide',()=>{cancelAnimationFrame(frame);frame=0});
  addEventListener('pageshow',()=>{previous=Math.max(0,scrollY);sign=0;reveal()});
 })();
+
+/* Return to the same side of the home page, including its mobile pane. */
+(() => {
+  const body = document.body;
+  const side = body?.dataset.roomSide || body?.dataset.siteDirection;
+  const main = document.querySelector('main');
+  if (!main || !['story', 'art'].includes(side) || document.querySelector('.sfi-room-return')) return;
+
+  const segments = location.pathname.split('/').filter(Boolean);
+  const english = segments[0] === 'en';
+  if (english) segments.shift();
+  const section = segments[0] || '';
+  const legal = /^(inmaite|maite|klagehjelp|appeal-help|soningshjelp|custody-support|soningsplanlegger|sentence-planner|juridisk-motvekt|legal-counterweight|rettsspeil|advokatvalg|advokatkonto|analyseverksted)$/;
+  const diary = /^(dagbok|diary|presse|press|boken|the-book|stemmer|voices)$/;
+  const music = /^(musikk|music|studio)$/;
+  const literature = /^(litteratur|literature)$/;
+  const room = side === 'story' ? (legal.test(section) ? 'legal' : diary.test(section) ? 'diary' : 'prison') :
+    (music.test(section) ? 'music' : literature.test(section) ? 'library' : 'gallery');
+  body.dataset.roomScene = room;
+
+  const link = document.createElement('a');
+  link.className = 'sfi-room-return';
+  const art = side === 'art';
+  const zh = new URLSearchParams(location.search).get('lang') === 'zh-Hans';
+  link.href = (english ? '/en/' : '/') + (zh ? '?lang=zh-Hans' : '') + (art ? '#gallery' : '#prison');
+
+  const arrow = document.createElement('span');
+  arrow.className = 'sfi-room-return-arrow';
+  arrow.setAttribute('aria-hidden', 'true');
+  arrow.textContent = '←';
+  const label = document.createElement('span');
+  label.textContent = zh ? (art ? '返回画廊' : '返回监狱大门') :
+    english ? (art ? 'Back to the gallery' : 'Back to the prison gate') :
+    art ? 'Tilbake til galleriet' : 'Tilbake til fengselsporten';
+  link.append(arrow, label);
+  main.before(link);
+})();
