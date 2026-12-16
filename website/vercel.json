@@ -1,0 +1,73 @@
+{
+  "version": 2,
+  "framework": null,
+  "outputDirectory": "dist/public",
+  "installCommand": "",
+  "buildCommand": "node restore-media.mjs && node build.mjs",
+  "rewrites": [
+    {
+      "source": "/api/stats",
+      "destination": "/api/measurement-status"
+    },
+    {
+      "source": "/api/forum",
+      "destination": "/api/forum-closed"
+    },
+    {
+      "source": "/api/forum/:path*",
+      "destination": "/api/forum-closed"
+    },
+    {
+      "source": "/api",
+      "destination": "/api/unavailable"
+    },
+    {
+      "source": "/api/:path*",
+      "destination": "/api/unavailable"
+    },
+    {
+      "source": "/signin-with-chatgpt",
+      "destination": "/api/auth-unavailable"
+    },
+    {
+      "source": "/signout-with-chatgpt",
+      "destination": "/api/auth-unavailable"
+    },
+    {
+      "source": "/bidrag/:id",
+      "destination": "/api/unavailable"
+    },
+    {
+      "source": "/en/bidrag/:id",
+      "destination": "/api/unavailable"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    },
+    {
+      "source": "/nedlastinger/(.*)",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "attachment"
+        }
+      ]
+    }
+  ],
+  "cleanUrls": true,
+  "regions": [
+    "fra1"
+  ]
+}

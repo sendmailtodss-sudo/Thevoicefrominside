@@ -1,0 +1,14 @@
+aar,omraade,rettsinstans,kjonn,maal,antall,enhet,tidsreferanse,kilde_id,begrensning
+2019,Norge,Lagmannsrett,alle/ikke tilgjengelig,registrerte straffereaksjoner,1054,reaksjon,registreringsår,S2,ikke frifinnelsesnevner; ingen kjønnskrysstabell
+2020,Norge,Lagmannsrett,alle/ikke tilgjengelig,registrerte straffereaksjoner,944,reaksjon,registreringsår,S2,ikke frifinnelsesnevner; ingen kjønnskrysstabell
+2021,Norge,Lagmannsrett,alle/ikke tilgjengelig,registrerte straffereaksjoner,985,reaksjon,registreringsår,S2,ikke frifinnelsesnevner; ingen kjønnskrysstabell
+2022,Norge,Lagmannsrett,alle/ikke tilgjengelig,registrerte straffereaksjoner,977,reaksjon,registreringsår,S2,ikke frifinnelsesnevner; ingen kjønnskrysstabell
+2023,Norge,Lagmannsrett,alle/ikke tilgjengelig,registrerte straffereaksjoner,911,reaksjon,registreringsår,S2,ikke frifinnelsesnevner; ingen kjønnskrysstabell
+2024,Norge,Lagmannsrett,alle/ikke tilgjengelig,registrerte straffereaksjoner,895,reaksjon,registreringsår,S2,ikke frifinnelsesnevner; ingen kjønnskrysstabell
+2025,Norge,Lagmannsrett,alle/ikke tilgjengelig,registrerte straffereaksjoner,946,reaksjon,registreringsår,S2,ikke frifinnelsesnevner; ingen kjønnskrysstabell
+2025,Norge,Lagmannsrett,ikke tilgjengelig,innkomne: ankeprøvingskrav i straffesaker,2533,sak,saksavviklingsår,S4,ikke person-sak; ingen skyldutfall eller kjønn; stadier skal ikke summeres
+2025,Norge,Lagmannsrett,ikke tilgjengelig,avgjorte: ankeprøvingskrav i straffesaker,2509,sak,saksavviklingsår,S4,ikke person-sak; ingen skyldutfall eller kjønn; stadier skal ikke summeres
+2025,Norge,Lagmannsrett,ikke tilgjengelig,innkomne: bevisanke strafferamme 6 år og lavere,378,sak,saksavviklingsår,S4,ikke person-sak; ingen skyldutfall eller kjønn; stadier skal ikke summeres
+2025,Norge,Lagmannsrett,ikke tilgjengelig,avgjorte: bevisanke strafferamme 6 år og lavere,427,sak,saksavviklingsår,S4,ikke person-sak; ingen skyldutfall eller kjønn; stadier skal ikke summeres
+2025,Norge,Lagmannsrett,ikke tilgjengelig,innkomne: bevisanke strafferamme over 6 år,220,sak,saksavviklingsår,S4,ikke person-sak; ingen skyldutfall eller kjønn; stadier skal ikke summeres
+2025,Norge,Lagmannsrett,ikke tilgjengelig,avgjorte: bevisanke strafferamme over 6 år,253,sak,saksavviklingsår,S4,ikke person-sak; ingen skyldutfall eller kjønn; stadier skal ikke summeres

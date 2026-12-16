@@ -1,0 +1,196 @@
+/* Keep the artwork in its own part of the light gallery entrance. */
+.sj-gateway-art {
+  background-color: #eee7d9;
+  background-image: linear-gradient(90deg, rgba(252,249,241,.94), rgba(251,247,237,.77) 47%, rgba(247,239,219,.34)), url('/assets/journey/finished/gallery-e4628a5769149a8a.webp');
+  background-position: center;
+  background-size: cover;
+  color: #28231e;
+}
+.sj-gateway-art .sj-gateway-recess { display: none; }
+.sj-gateway-art .sfi-gallery-float {
+  --gallery-picture-height: clamp(140px, 37vh, 390px);
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+  width: 100%;
+}
+.sfi-gallery-viewport {
+  position: relative;
+  perspective: 780px;
+}
+.sfi-gallery-piece {
+  position: relative;
+  padding: 5px;
+  border: 3px solid #9f783e;
+  background: #fffdf8;
+  box-shadow: 0 14px 30px #49351f45;
+}
+.sfi-gallery-work {
+  display: block;
+  color: #34291e;
+  text-decoration: none;
+}
+.sj-gateway-art .sfi-gallery-art-image {
+  display: block;
+  width: 100%;
+  height: var(--gallery-picture-height);
+  background: #ede4d3 url('/assets/journey/gallery-float/gjenbruk-preview.webp') center / contain no-repeat;
+}
+.sfi-gallery-work[data-kind=music] .sfi-gallery-art-image {
+  background-color: #ede1c8;
+  background-image: radial-gradient(circle closest-side at center, #342b25 0 19%, #c7aa77 20% 29%, #372f27 30% 57%, #514237 58% 59%, #372f27 60% 78%, transparent 79%), linear-gradient(135deg, #d5c29f, #fffdf7);
+  background-size: cover;
+}
+.sfi-gallery-work-name, .sfi-gallery-work-note {
+  display: block;
+  padding: 4px 3px 0;
+  font: 650 14px/1.25 system-ui, sans-serif;
+}
+.sfi-gallery-work-note {
+  color: #665b4d;
+  font-size: 11px;
+  font-weight: 400;
+}
+.sfi-gallery-controls {
+  display: flex;
+  justify-content: center;
+  gap: 2px;
+  padding-top: 5px;
+}
+.sfi-gallery-controls button, .sfi-gallery-share button, .sfi-gallery-share a {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 4px;
+  border: 1px solid #9f783e;
+  border-radius: 2px;
+  background: #fffaf1;
+  color: #332619;
+  font: 650 12px/1.2 system-ui, sans-serif;
+  text-align: center;
+  cursor: pointer;
+}
+.sfi-gallery-controls [data-previous], .sfi-gallery-controls [data-next] { font-size: 24px; }
+.sfi-gallery-controls [data-gallery-share] { padding-inline: 8px; }
+.sfi-gallery-controls :focus-visible, .sfi-gallery-work:focus-visible, .sfi-gallery-share :focus-visible {
+  outline: 3px solid #5b3f22;
+  outline-offset: 2px;
+}
+.sfi-gallery-share {
+  position: absolute;
+  z-index: 1;
+  inset: auto 7px 7px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px;
+  padding: 5px;
+  background: #fffbf1;
+  border: 1px solid #9f783e;
+  box-shadow: 0 4px 16px #35251a52;
+}
+.sfi-gallery-share[hidden], .sfi-gallery-share [hidden], .sfi-gallery-feedback:empty { display: none; }
+.sfi-gallery-share a {
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+}
+.sfi-gallery-share [data-gallery-native], .sfi-gallery-share [data-gallery-manual], .sfi-gallery-feedback {
+  grid-column: 1 / -1;
+}
+.sfi-gallery-share [data-gallery-manual] {
+  min-width: 0;
+  width: 100%;
+  color: #332619;
+  font: 12px/1.4 system-ui, sans-serif;
+}
+.sfi-gallery-feedback { margin: 0; font: 12px/1.4 system-ui, sans-serif; }
+
+@media (min-width: 701px) {
+  .sj-gateway-art:has(.sfi-gallery-float) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.13fr);
+    grid-template-rows: repeat(5, auto);
+    align-content: center;
+    align-items: start;
+    column-gap: clamp(10px, 1.6vw, 28px);
+    padding-inline: clamp(18px, 3vw, 56px);
+  }
+  .sj-gateway-art .sfi-gallery-float { grid-column: 2; grid-row: 1 / -1; align-self: center; }
+  .sj-gateway-art .sj-gateway-eyebrow { grid-column: 1; grid-row: 1; }
+  .sj-gateway-art .sj-gateway-title {
+    grid-column: 1;
+    grid-row: 2;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    font-size: clamp(25px, 3.3vw, 59px);
+  }
+  .sj-gateway-art .sj-gateway-description { grid-column: 1; grid-row: 3; }
+  .sj-gateway-art .sj-gateway-enter {
+    grid-column: 1;
+    grid-row: 4;
+    justify-self: start;
+    max-width: 100%;
+    gap: 13px;
+  }
+  .sj-gateway-art .sj-gateway-links {
+    position: static;
+    grid-column: 1;
+    grid-row: 5;
+    max-width: 100%;
+    gap: 0 12px;
+  }
+  .sj-gateway-art .sj-gateway-number { position: absolute; }
+}
+@media (max-width: 700px) {
+  .sj-gateway-art .sfi-gallery-float {
+    --gallery-picture-height: clamp(80px, 21vh, 175px);
+    top: auto;
+    right: auto;
+    width: 100%;
+    max-width: 230px;
+    margin: 0 auto 6px;
+  }
+  .sfi-gallery-work-name { font-size: 12px; }
+  .sfi-gallery-work-note { font-size: 10px; }
+  .sfi-gallery-controls [data-gallery-share] { padding-inline: 3px; }
+}
+@media (max-width: 700px) and (max-height: 700px) {
+  .sj-gateway-art:has(.sfi-gallery-float) {
+    justify-content: safe center !important;
+    overflow-y: auto;
+  }
+  .sj-gateway-art .sfi-gallery-float {
+    --gallery-picture-height: clamp(60px, 12vh, 92px);
+    flex-shrink: 0;
+    margin-bottom: 3px;
+  }
+  .sj-gateway-art .sj-gateway-number { display: none; }
+  .sj-gateway-art .sj-gateway-eyebrow { flex-shrink: 0; margin: 0 0 2px; font-size: 9px; }
+  .sj-gateway-art .sj-gateway-title { flex-shrink: 0; margin-bottom: 4px !important; }
+  .sj-gateway-art .sj-gateway-links { margin-top: 0; }
+  .sj-gateway-art .sj-gateway-links a { font-size: 11px; }
+}
+@media (min-width: 701px) and (max-height: 550px) and (orientation: landscape) {
+  .sj-gateway-art .sfi-gallery-float { --gallery-picture-height: clamp(76px, 30vh, 157px); }
+  .sj-gateway-art .sj-gateway-title { font-size: clamp(22px, 3vw, 34px); }
+  .sj-gateway-art .sj-gateway-links a { min-height: 32px; }
+}
+
+/* Warm-white reflection sweeping across the gallery wall behind the artwork. */
+.sj-gateway-art::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0 -35%;
+  pointer-events: none;
+  background: linear-gradient(110deg, transparent 23%, #fffff423 34%, #fffef3bd 49%, #fffff445 61%, transparent 75%);
+  opacity: .55;
+  transform: translateX(9%);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .sj[data-origin=true] .sj-gateway-art::before { animation: sfi-gallery-milk-light 8s ease-in-out infinite !important; }
+}
+@keyframes sfi-gallery-milk-light {
+  0%, 100% { opacity: .32; transform: translateX(-19%); }
+  45% { opacity: .88; transform: translateX(14%); }
+  66% { opacity: .64; transform: translateX(28%); }
+}

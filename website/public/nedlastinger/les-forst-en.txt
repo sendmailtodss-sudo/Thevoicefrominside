@@ -1,0 +1,33 @@
+Access to information held by the Norwegian Correctional Service
+
+Prepared on 26 October 2026. These are general templates for you to adapt and send yourself. Downloading a template does not send a request. The English versions translate requests intended for Norwegian correctional authorities.
+
+Choose the right template
+
+1. Everything about me: A broad request for your personal data and the documents in cases to which you are a party. It also covers reports, assessments, attachments, disclosures and available logs. Enter your name, the relevant units and the period concerned.
+2. Infoflyt: A separate request for information in the Infoflyt system. Special rules apply, and certain responses may lawfully be worded without confirming a registration.
+3. Public access: For procedures, practices, statistics, budgets, procurement, inspections and other public case documents. Specify the subject, unit and period. An unspecified request for "everything in the Correctional Service" does not automatically entitle you to all the agency's documents.
+4. Follow up the response: Request missing documents and specific reasons, or appeal a refusal.
+
+The recipient must assess the right of access in the particular case. Confidentiality obligations and lawful exceptions may restrict disclosure. Request partial access where only some information may be withheld.
+
+How to use the templates
+
+- Replace the text in square brackets and delete options that do not apply. If you do not know the case numbers, consider requesting a document list first.
+- Send the request to the prison, probation office or unit handling the case. Requests for your own personal data are generally processed at local level. If several units are involved, identify them and ask for guidance on how the request should be distributed.
+- Find the current recipient and postal address on the Norwegian Correctional Service website (https://www.kriminalomsorgen.no/). Do not send a copy of your identity document, your full national identity number or sensitive documents by ordinary email. Ask for a secure channel for identity verification and the response.
+- State the date of an upcoming deadline or court hearing if this explains why particular documents are urgent. An access request does not automatically extend other deadlines.
+- Keep the request you sent, confirmation of receipt and the response. Check the appeal deadline and appeal authority stated in the decision; deadlines differ between the various access procedures.
+- A patient record held by the municipal prison health service or a hospital must normally be requested from the health service. Template 1 also requests health information actually held by the Correctional Service, but does not replace a separate request to the healthcare provider.
+
+Sources and limitations
+
+The sources were consulted on 26 October 2026. The templates make requests; they do not promise a right to every type of information listed. Use must be based on the Norwegian statutory text and the decision in the individual case.
+
+- Execution of Sentences Act (straffegjennomføringsloven), Chapters 1 A and 1 B and section 7 (https://lovdata.no/lov/2001-05-18-21). Chapter 1 B contains special rules on Infoflyt; section 7 contains special rules on administrative procedure and access.
+- Regulations on the Processing of Personal Data in the Correctional Service (forskrift om behandling av personopplysninger i kriminalomsorgen) (https://lovdata.no/forskrift/2013-09-20-1099). See in particular sections 4-6 on unverified information, disclosure and correction, and sections 8-9 on handling access requests and appeals.
+- Transitional rules on the processing of personal data (https://lovdata.no/forskrift/2018-06-15-877). Section 1 continues the Personal Data Act of 2000 for processing under Chapters 1 A and 1 B of straffegjennomføringsloven. GDPR Article 15 should therefore not be presented as the sole legal basis for all access requests concerning the Correctional Service.
+- Public Administration Act (forvaltningsloven) (https://lovdata.no/lov/1967-02-10). A party's access follows the Act's rules, subject to the special rules in straffegjennomføringsloven. A new Public Administration Act has been adopted, but the source text states that repeal takes effect at the time determined by the King; section references should be checked again when the templates are updated later.
+- Freedom of Information Act (offentleglova) (https://lovdata.no/lov/2006-05-19-16). In particular sections 3, 9, 11 and 28-32. Five working days is the threshold after which the absence of a response can normally be appealed under section 32; it is not a general response deadline for every type of access request.
+- Legal Affairs Department opinion on access logs under the Personal Data Act of 2000 (https://www.regjeringen.no/no/dokumenter/personopplysningsloven--18/id2358131/). The opinion explains why access to logs and staff identities should not be promised as an unconditional consequence of access to one's own personal data.
+- Official Norwegian Correctional Service website (https://www.kriminalomsorgen.no/). Use the unit's current contact page when submitting a request.

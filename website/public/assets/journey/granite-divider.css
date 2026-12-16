@@ -1,0 +1,27 @@
+/* The two worlds meet at a visible cut through rough grey stone. */
+.sj-hero[data-gateway]{padding:0}
+.sj-gateway-shell{width:100%;max-height:none;border:0}
+.sj-gateway-portals{position:relative}
+.sj-gateway-portals::after{content:"";position:absolute;z-index:2;pointer-events:none;top:0;bottom:0;left:50%;width:clamp(8px,1.1vw,18px);transform:translateX(-50%);border-inline:1px solid #20272a;background-color:#565b59;background-image:url('/assets/journey/granite-cross-section.svg');background-size:36px 54px;box-shadow:0 0 8px #0008}
+@media(max-width:700px){.sj-gateway-portals::after{top:50%;bottom:auto;left:0;right:0;width:auto;height:9px;transform:translateY(-50%);border-inline:0;border-block:1px solid #20272a}.sj[data-quiet=true][data-origin=true] .sj-gateway-shell{height:100svh}}
+/* Keep the two entrances side by side on narrow screens as well. */
+@media(max-width:700px){
+ .sj-gateway-portals{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+ .sj-gateway-portals::after{top:0;bottom:0;left:50%;right:auto;width:9px;height:auto;transform:translateX(-50%);border-inline:1px solid #20272a;border-block:0}
+ .sj-gateway-story,.sj-gateway-art{display:flex!important;flex-direction:column;align-items:stretch!important;justify-content:center!important;padding:10px!important}
+ .sj-gateway-art{border-top:0}
+ .sj-gateway-portal .sj-gateway-title{font-size:24px!important;margin:0 0 8px!important;overflow-wrap:anywhere}
+ .sj-gateway-story .sj-gateway-enter,.sj-gateway-art .sj-gateway-enter{min-height:44px;align-self:flex-start}
+ .sj-gateway-story .sj-gateway-links,.sj-gateway-art .sj-gateway-links{display:flex;flex-wrap:wrap;gap:0 6px}
+ .sj-gateway-story .sj-prison-authors{position:relative;max-width:100%;margin:4px 0}
+ .sj-prison-authors-body{position:fixed;left:12px;top:90px;bottom:auto;width:calc(100vw - 24px);max-height:65vh}
+ .sj-prison-diary{width:100%}.sj-prison-diary-excerpt{-webkit-line-clamp:4}
+ .sfi-gallery-float{position:relative;top:auto;right:auto;width:85px;margin:0 0 8px auto}
+ .sfi-gallery-art-image{height:45px}
+ .sj-gateway-art .sj-gateway-description{font-size:11px}
+ .sj-gateway-footer{padding:4px 12px}
+}
+@media(max-width:700px) and (max-height:700px){.sj-gateway-portal .sj-gateway-title{font-size:20px!important}.sfi-gallery-float{width:68px;margin-bottom:2px}.sfi-gallery-art-image{height:27px}.sj-gateway-art .sj-gateway-description{display:none}.sj-gateway-footer{font-size:11px}}
+@media(max-width:700px){.sfi-gallery-float{width:100px;max-width:100%}.sfi-gallery-controls button{min-width:44px;min-height:44px}}
+/* Allow the open author picker to sit above the adjoining gallery. */
+@media(max-width:700px){.sj-gateway-story:has(.sj-prison-authors[open]){z-index:10;overflow:visible}}

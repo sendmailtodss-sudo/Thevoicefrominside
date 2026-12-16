@@ -1,0 +1,58 @@
+.home-room-audio {
+  display: grid;
+  grid-template-columns: max-content minmax(6.8rem, 15rem) max-content;
+  align-items: start;
+  align-self: start;
+  width: fit-content;
+  max-width: 100%;
+  column-gap: .65rem;
+  row-gap: .3rem;
+  color: var(--home-ink, #f5ece1);
+  font: .82rem/1.35 system-ui, sans-serif;
+}
+.home-room-audio button {
+  min-height: 44px;
+  border: 1px solid #9b8a74;
+  border-radius: .25rem;
+  padding: .5rem .65rem;
+  background: #252e2b;
+  color: #fff3e1;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 650;
+}
+.home-room-audio button:hover { background: #444b40; }
+.home-room-audio :is(button, input):focus-visible {
+  outline: 3px solid #d2ad7b;
+  outline-offset: 3px;
+}
+.home-room-audio-fader { min-width: 0; }
+.home-room-audio input[type="range"] {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  margin: 0;
+  accent-color: #b59364;
+}
+.home-room-audio-scale {
+  display: flex;
+  justify-content: space-between;
+  gap: .5rem;
+  margin-block-start: -.22rem;
+  font-size: .72rem;
+}
+.home-room-audio-status {
+  grid-column: 1 / -1;
+  margin: 0;
+  font: inherit;
+}
+.home-room-audio-status:empty { display: none; }
+@media (max-width: 440px) {
+  .home-room-audio {
+    grid-template-columns: max-content minmax(0, 1fr);
+    width: min(100%, 22rem);
+  }
+  .home-room-audio-fader { grid-column: 1 / -1; grid-row: 2; }
+  .home-room-audio button:last-of-type { justify-self: end; }
+}

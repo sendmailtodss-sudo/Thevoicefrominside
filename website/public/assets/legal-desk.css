@@ -1,0 +1,50 @@
+.legal-desk { max-width: 74rem; padding: clamp(1.25rem, 4vw, 3.5rem) clamp(1.1rem, 4vw, 3.75rem); }
+.desk-intro { display: grid; grid-template-columns: 1fr .95fr; align-items: center; gap: clamp(1rem, 4vw, 3rem); padding-block: .6rem 2rem; }
+.desk-intro-copy { min-width: 0; }
+.legal-desk h1 { margin: 0; font-size: clamp(2.4rem, 5vw, 4.75rem); line-height: 1.05; }
+.desk-intro p { margin: .85rem 0 1.25rem; max-width: 35ch; color: #d5dcda; line-height: 1.55; }
+.desk-intro figure { margin: 0; }
+.desk-intro img { display: block; width: 100%; height: auto; border-radius: 2px; }
+.desk-start { display: inline-flex; min-height: 46px; align-items: center; justify-content: space-between; gap: 1rem; padding: .55rem 1rem; background: #e2bd91; color: #1d211e; text-decoration: none; font-weight: 650; }
+.desk-start:hover { background: #f0cfa7; text-decoration: underline; }
+.desk-tools { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); list-style: none; padding: 0; margin: 0; border-top: 1px solid #738987; }
+.desk-tools li { border-bottom: 1px solid #556b6c; }
+.desk-tools a { display: flex; align-items: baseline; justify-content: space-between; gap: .7rem; color: #f1eee6; text-decoration: none; padding: 1.05rem .8rem; }
+.desk-tools span { font-weight: 650; }.desk-tools small { color: #d0c0a8; font-size: .84rem; }
+.desk-tools a:hover, .desk-tools a:focus-visible { background: #202e30; text-decoration: underline; }
+.desk-note { margin: 1.4rem 0 0; max-width: 68ch; font-size: .92rem; line-height: 1.55; color: #c5d0cf; }
+@media(max-width: 43rem) {
+  .desk-intro { grid-template-columns: 1fr; gap: 1rem; padding-block: .3rem 1rem; }
+  .desk-intro img { height: clamp(5rem, 22vw, 8.5rem); object-fit: cover; object-position: 50% 58%; }
+  .desk-tools { grid-template-columns: 1fr; }
+  .desk-tools a { padding: .7rem .15rem; min-height: 44px; box-sizing: border-box; flex-wrap: wrap; }
+}
+
+/* The current production desk has its own legal-room stylesheet. */
+body.legal-room[data-site-direction="story"] {
+  color: #f1eee6;
+  background: #10191b;
+}
+body.legal-room[data-site-direction="story"] .hub-main.legal-desk {
+  box-sizing: border-box;
+  max-width: 74rem;
+  margin-inline: auto;
+  padding: clamp(1.2rem, 4vw, 3.5rem) clamp(1.1rem, 4vw, 3.75rem);
+  color: #f1eee6;
+}
+body.legal-room[data-site-direction="story"] .desk-intro h1 { color: #f1eee6; }
+body.legal-room[data-site-direction="story"] .desk-tools a { color: #f1eee6; }
+body.legal-room[data-site-direction="story"] .desk-start { color: #1d211e; }
+body.legal-room[data-site-direction="story"] .legal-desk :focus-visible {
+  outline: 3px solid #f1cf9a;
+  outline-offset: 4px;
+}
+body.legal-room[data-site-direction="story"] .hub-main.legal-desk details.ss-support {
+  color: #162c43;
+  margin-top: 1.4rem;
+}
+body.legal-room[data-site-direction="story"] .legal-desk details.ss-support :focus-visible {
+  outline-color: #214f75;
+}
+body.legal-room[data-site-direction="story"] > footer,
+body.legal-room[data-site-direction="story"] > footer a { color: #c5d0cf; }

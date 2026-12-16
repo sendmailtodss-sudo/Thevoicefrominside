@@ -1,0 +1,33 @@
+# Innsyn i kriminalomsorgen - maler og veiledning
+
+Utarbeidet 26. oktober 2026. Dette er generelle maler du tilpasser og sender selv. Ingen forespørsel sendes når du laster ned en mal.
+
+## Velg riktig mal
+
+1. Alt om meg: Et bredt krav om egne personopplysninger og dokumentene i saker der du er part. Omfatter også rapporter, vurderinger, vedlegg, utleveringer og tilgjengelige logger. Fyll inn navn, relevante enheter og tidsrom.
+2. Infoflyt: Et eget krav om opplysninger i Infoflyt-systemet. Her gjelder særregler, og enkelte svar kan lovlig utformes uten å bekrefte en registrering.
+3. Offentlig innsyn: For rutiner, praksis, statistikk, budsjetter, anskaffelser, tilsyn og andre offentlige saksdokumenter. Velg tema, enhet og periode. Et ubestemt krav om «alt i kriminalomsorgen» gir ikke automatisk rett til alle etatens dokumenter.
+4. Følg opp svaret: Be om manglende dokumenter og konkrete begrunnelser, eller klag på et avslag.
+
+Mottakeren skal vurdere retten til innsyn konkret. Taushetsplikt og lovlige unntak kan begrense utleveringen. Be om delvis innsyn der bare enkelte opplysninger kan holdes tilbake.
+
+## Slik bruker du malene
+
+- Bytt ut tekst i hakeparentes og slett valg som ikke passer. Be gjerne om dokumentoversikt først hvis du ikke kjenner saksnumrene.
+- Send til fengselet, friomsorgskontoret eller den enheten som har saken. Begjæringer om egne personopplysninger behandles som utgangspunkt på lokalt nivå. Hvis flere enheter er berørt, oppgi dem og be om veiledning om fordeling av kravet.
+- Finn oppdatert mottaker og postadresse på Kriminalomsorgens nettsted (https://www.kriminalomsorgen.no/). Ikke send identitetskopi, fullstendig fødselsnummer eller sensitive dokumenter i vanlig e-post. Be om sikker kanal for identitetskontroll og svar.
+- Skriv tidspunktet for en kommende frist eller et rettsmøte dersom det forklarer hvorfor enkelte dokumenter haster. Kravet om innsyn forlenger ikke automatisk andre frister.
+- Ta vare på innsendt krav, mottakskvittering og svaret. Kontroller klagefrist og klageinstans i avgjørelsen; fristene er ikke like for alle innsynsspor.
+- En pasientjournal som oppbevares av kommunens fengselshelsetjeneste eller et sykehus må normalt etterspørres hos helsetjenesten. Mal 1 ber også om helseopplysninger som faktisk finnes hos kriminalomsorgen, men erstatter ikke et eget krav til helsevesenet.
+
+Kilder og rettslig grunnlag
+
+Kildene ble lest 26. oktober 2026. Malene fremsetter forespørsler; de lover ikke rett til alle opplysningstyper i listen. Den norske lovteksten og den konkrete avgjørelsen må legges til grunn ved bruk.
+
+- Straffegjennomføringsloven - kapittel 1 A, kapittel 1 B og § 7 (https://lovdata.no/lov/2001-05-18-21). Kapittel 1 B har egne regler om Infoflyt; § 7 har særregler om saksbehandling og innsyn.
+- Forskrift om behandling av personopplysninger i kriminalomsorgen (https://lovdata.no/forskrift/2013-09-20-1099). Se særlig §§ 4-6 om uverifiserte opplysninger, utlevering og retting, samt §§ 8-9 om behandling av innsyn og klage.
+- Overgangsregler om behandling av personopplysninger (https://lovdata.no/forskrift/2018-06-15-877). § 1 viderefører personopplysningsloven av 2000 for behandling etter straffegjennomføringsloven kapittel 1 A og 1 B. GDPR artikkel 15 skal derfor ikke presenteres som eneste hjemmel for alt innsyn i kriminalomsorgen.
+- Forvaltningsloven (https://lovdata.no/lov/1967-02-10). Partsinnsyn følger lovens regler, med særreglene i straffegjennomføringsloven. Ny forvaltningslov er vedtatt, men kildeteksten angir opphevelse fra tidspunktet Kongen bestemmer; paragrafhenvisninger bør kontrolleres på nytt ved senere oppdateringer av malene.
+- Offentleglova (https://lovdata.no/lov/2006-05-19-16). Særlig §§ 3, 9, 11 og 28-32. Fem arbeidsdager er grensen for når manglende svar normalt kan påklages etter § 32; dette er ikke en generell svarfrist for alle typer innsyn.
+- Lovavdelingens uttalelse om innsynslogger etter personopplysningsloven av 2000 (https://www.regjeringen.no/no/dokumenter/personopplysningsloven--18/id2358131/). Uttalelsen viser hvorfor innsyn i logger og ansattidentitet ikke bør loves som en ubetinget følge av innsyn i egne personopplysninger.
+- Kriminalomsorgens offisielle nettsted (https://www.kriminalomsorgen.no/). Bruk enhetens oppdaterte kontaktside ved innsending.
