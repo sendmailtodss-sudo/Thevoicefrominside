@@ -34,6 +34,9 @@
   .wing-gallery .home-gallery__frame-actions > details > summary {
     animation:marble-breath 3.8s ease-in-out infinite alternate;
   }
+  .wing-gallery .home-gallery:is([data-engaged=true],[data-pinned=true]) .home-gallery__frame-actions > :is(a,button):not([hidden]) {
+    animation:gallery-arrive .35s ease-out both, marble-breath 3.8s ease-in-out .35s infinite alternate;
+  }
   @keyframes gallery-arrive {from{opacity:0;transform:perspective(450px) translateZ(-160px) translateY(-4px);}to{opacity:1;transform:none;}}
   @keyframes marble-breath {from{outline:1px solid #bc994728;outline-offset:0;}to{outline:1px solid #d5ad4f9c;outline-offset:2px;}}
 }
