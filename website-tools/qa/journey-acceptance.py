@@ -256,12 +256,20 @@ async def desktop_wheel(browser, locale, origin, entry, first):
         await page.mouse.move(600, 320)
         for delta in (180, -80):
             await page.mouse.wheel(0, delta)
-            await page.wait_for_function(
-                """([old,sign,scene])=>{const d=document.querySelector('[data-journey]').dataset;
-                return d.pending==='false'&&d.frameScenes===scene&&(Number(d.frameIndices)-old)*sign>0;}""",
-                arg=[indices[-1], 1 if delta > 0 else -1, first],
-                timeout=12000,
-            )
+            try:
+                await page.wait_for_function(
+                    """([old,sign,scene])=>{const d=document.querySelector('[data-journey]').dataset;
+                    return d.pending==='false'&&d.frameScenes===scene&&(Number(d.frameIndices)-old)*sign>0;}""",
+                    arg=[indices[-1], 1 if delta > 0 else -1, first],
+                    timeout=12000,
+                )
+            except Exception as error:
+                state = await page.evaluate(STATE)
+                position = await page.evaluate("scrollY")
+                raise ValueError(
+                    f"Wheel {delta} from positions {positions} and frames {indices} "
+                    f"reached scrollY={position}, state={state}."
+                ) from error
             await page.wait_for_timeout(320)
             positions.append(await page.evaluate("scrollY"))
             indices.append(await frame())
@@ -612,7 +620,11 @@ async def main(args):
 
     try:
         async with async_playwright() as p:
-            ok = all(await asyncio.gather(*(run(p, e) for e in args.engines)))
+            if args.sequential_engines:
+                results = [await run(p, engine) for engine in args.engines]
+            else:
+                results = await asyncio.gather(*(run(p, e) for e in args.engines))
+            ok = all(results)
         return 0 if ok else 1
     finally:
         await runner.cleanup()
@@ -628,5 +640,7 @@ if __name__ == "__main__":
         help="Measure both rooms, their controls and screenshots at three widths",
     )
     parser.add_argument("--engines", nargs="+", default=["chromium", "webkit"])
+    parser.add_argument("--sequential-engines", action="store_true",
+                        help="Run complete engine suites successively on a shared QA machine.")
     parser.add_argument("--locales", nargs="+", default=["nb", "en"])
     raise SystemExit(asyncio.run(main(parser.parse_args())))

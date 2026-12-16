@@ -37,4 +37,4 @@ Hver motor testes på norsk og engelsk. Mobilprøven måler visningsflate, rotas
 
 Dagbokprøven kontrollerer norske og engelske artikkelfiler mot opprinnelig godkjente bytes med den dokumenterte rettingen av innsattnummer, og tester Bergen-filteret, datoene, forfatter- og tekstfiltrene, kildeankrene og mottakersiden. Kvitteringene dokumenterer mobilvisning på Linux. Fysisk iPhone, kunstnerisk vurdering av filmen og ekstern postlevering krever egne prøver.
 
-Med `--homepage` lagres også kontroll og skjermbilder ved 320, 390 og 1440 piksler i kvitteringsmappen. Hver JPEG verifiseres ved SHA-256 under attestering. Behold mappen som del av utgivelsens QA-arkiv.
+Med `--homepage` lagres også kontroll og skjermbilder ved 320, 390 og 1440 piksler i kvitteringsmappen. Kontrollen måler portbladenes vannrette bevegelse ved datobytte, henter pikselprøver fra det dekodede verket i gullrammen og sjekker kildefilen mot manifestet. Den åpner diamantvalgene med mus, berøring i Chromium og tastatur. Alle JPEG-filer verifiseres ved SHA-256 under attestering. Behold mappen som del av utgivelsens QA-arkiv.

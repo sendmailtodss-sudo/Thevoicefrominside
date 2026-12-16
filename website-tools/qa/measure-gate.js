@@ -21,6 +21,7 @@
       };
     });
     return {
+      t: performance.now(),
       closed: gate.dataset.closing === "true",
       left: values[0],
       right: values[1],
@@ -32,13 +33,31 @@
   // Capture the real CSS transforms in the animation caused by the user's click.
   const finished = new Promise((resolve, reject) => {
     const start = () => {
-      const observe = () => {
-        points.push(sample());
-        raf = requestAnimationFrame(observe);
+      // A compositor can finish a transition between two main-thread RAFs.
+      // Sample its actual transform at the state change and native end event as well.
+      let closedSeen = false, done = false;
+      const captureBoundary = () => {
+        if (done) return;
+        const p = sample();
+        points.push(p);
+        closedSeen ||= Math.abs(p.left.x) <= 2 && Math.abs(p.right.x) <= 2;
+        if (closedSeen && !p.closed && Math.abs(p.left.x - open.left.x) <= 2 &&
+            Math.abs(p.right.x - open.right.x) <= 2) finish();
       };
-      observe();
-      watch = setTimeout(() => {
+      const observer = new MutationObserver(captureBoundary);
+      observer.observe(gate, { attributes: true, attributeFilter: ["data-closing"] });
+      leaves.forEach((leaf) => leaf.addEventListener("transitionend", captureBoundary));
+      const observe = () => {
+        captureBoundary();
+        if (!done) raf = requestAnimationFrame(observe);
+      };
+      function finish() {
+        if (done) return;
+        done = true;
+        clearTimeout(watch);
         cancelAnimationFrame(raf);
+        observer.disconnect();
+        leaves.forEach((leaf) => leaf.removeEventListener("transitionend", captureBoundary));
         const closing = points.filter((p) => p.closed),
           reopened = points.at(-1);
         const flat = points.every((p) =>
@@ -49,7 +68,7 @@
                 0.01,
           ),
         );
-        const closest = closing.reduce(
+        const closest = points.reduce(
           (best, p) =>
             !best ||
             Math.abs(p.left.x) + Math.abs(p.right.x) <
@@ -61,11 +80,12 @@
         if (
           !closest ||
           !reopened ||
+          !closing.length ||
           !flat ||
           open.left.x >= -5 ||
           open.right.x <= 5 ||
-          closest.left.x <= open.left.x + Math.abs(open.left.x) * 0.5 ||
-          closest.right.x >= open.right.x - Math.abs(open.right.x) * 0.5 ||
+          Math.abs(closest.left.x) > 2 ||
+          Math.abs(closest.right.x) > 2 ||
           reopened.closed ||
           Math.abs(reopened.left.x - open.left.x) > 2 ||
           Math.abs(reopened.right.x - open.right.x) > 2
@@ -84,7 +104,9 @@
           );
         } else
           resolve({ open, closest, reopened, flat, samples: points.length });
-      }, 1600);
+      }
+      watch = setTimeout(finish, 4600);
+      observe();
     };
     button.addEventListener("click", start, { once: true, capture: true });
   });

@@ -136,6 +136,13 @@ def verify(root, proofdir, write, homepage=False):
                             raise ValueError(
                                 "Missing or altered screenshot " + screenshot
                             )
+                        if width in {"320", "390"}:
+                            gallery_file = f"gallery-{engine}-{lang}-{width}.jpg"
+                            if sample.get("gallery_screenshot") != gallery_file or (
+                                sha((proofdir / gallery_file).read_bytes())
+                                != sample.get("gallery_screenshot_sha256")
+                            ):
+                                raise ValueError("Missing or altered gallery screenshot " + gallery_file)
                 keys = {k for r in acceptance["requirements"] for k in r["checks"]}
                 if not keys.issubset(proof):
                     raise ValueError("Missing checks " + str(keys - set(proof)))

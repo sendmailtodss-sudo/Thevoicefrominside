@@ -187,9 +187,23 @@ async def measure(browser, engine, locale, origin, manifest, film, outdir):
                     )
             await pg.keyboard.press("Escape")
             await expect(choices).to_be_hidden()
+            gallery_capture = {}
             if mobile:
                 await pg.locator('[data-room-link="gallery"]').first.tap()
                 art = await opening_artwork(pg, manifest)
+                await pg.wait_for_function(
+                    """() => {
+                      const r = document.querySelector('.home-gallery__frame').getBoundingClientRect();
+                      return r.x >= -1 && r.right <= visualViewport.width + 1;
+                    }"""
+                )
+                gallery_jpeg = await pg.screenshot(type="jpeg", quality=82, animations="disabled")
+                gallery_file = f"gallery-{engine}-{locale}-{width}.jpg"
+                (outdir / gallery_file).write_bytes(gallery_jpeg)
+                gallery_capture = {
+                    "gallery_screenshot": gallery_file,
+                    "gallery_screenshot_sha256": hashlib.sha256(gallery_jpeg).hexdigest(),
+                }
             gallery = pg.locator("[data-home-gallery]")
             stage = gallery.locator(".home-gallery__stage")
             await stage.scroll_into_view_if_needed()
@@ -235,6 +249,7 @@ async def measure(browser, engine, locale, origin, manifest, film, outdir):
                 "source_sha256": source_hash,
                 "screenshot": screenshot,
                 "screenshot_sha256": hashlib.sha256(capture).hexdigest(),
+                **gallery_capture,
                 "physical_iPhone": False,
             }
         finally:
