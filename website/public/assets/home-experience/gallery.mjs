@@ -149,12 +149,13 @@ async function checkOriginal(workId) {
       return response.ok && response.headers.get('Content-Type')?.includes('application/json') ? response.json() : null;
     }));
     const item = listing?.artwork;
-    return config?.enabled === true && config.status === 'ready' && config.mode === 'live' &&
+    const available = config?.enabled === true && config.status === 'ready' && config.mode === 'live' &&
       config.inventory === 'one_physical_original' && config.reproductionRightsIncluded === false &&
       item?.id === workId && item.status === 'available' && item.quantity === 1 &&
       item.ownershipClaim === 'artist_declared' && item.reproductionRightsIncluded === false &&
       item.currency === 'NOK' && Number.isSafeInteger(item.priceMinor) && item.priceMinor >= 100 &&
       item.priceMinor <= 100000000;
+    return available ? { offersAllowed: item.offersAllowed === true } : null;
   } catch {
     return false;
   }
@@ -413,6 +414,9 @@ function mount(root, id, works = editorial, audit = null) {
     if (work.original) {
       checkOriginal(work.original).then(available => {
         if (available && work === works[index]) {
+          forSale.textContent = available.offersAllowed ?
+            (english ? 'Buy, bid or reserve for 10 days' : 'Kjøp, by eller reserver i 10 dager') :
+            (english ? 'Buy or reserve for 10 days' : 'Kjøp eller reserver i 10 dager');
           forSale.href = (english ? '/en/original-art/?art=' : '/originalverk/?art=') + encodeURIComponent(work.original);
           forSale.hidden = false;
         }
