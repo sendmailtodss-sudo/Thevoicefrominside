@@ -669,3 +669,56 @@
   #prison .prison-foot, #prison .prison-foot :is(a, button) { min-height: 1.2rem; }
   #prison .prison-daybook .sketch-letter-text p { line-height: 1.4; }
 }
+/* The open sliding gate in the new 1254px plate runs from x=137 to 1116,
+   y=175 to 1056. Reframe just the upper concrete and lower wet pavement. */
+#prison .prison-wing {
+  --aperture-left: 10.95%;
+  --aperture-right: 10.95%;
+  --photo-width: 100%;
+  --photo-left: 0%;
+}
+#prison .prison-archive .prison-photo {
+  inset: -4.92% 0 auto;
+  width: 100%;
+  height: 112.02%;
+  filter: brightness(1.04) saturate(.95);
+}
+#prison .prison-archive .prison-shutter {
+  inset: var(--aperture-top) var(--aperture-right) var(--aperture-bottom) var(--aperture-left);
+  overflow: hidden;
+  transform-style: flat;
+  perspective: none;
+}
+#prison .prison-shutter i, #prison .prison-shutter i + i {
+  box-sizing: border-box;
+  width: 50%;
+  border: 2px solid #383e40;
+  opacity: 1;
+  background: repeating-linear-gradient(90deg, #252b2c, #495356 3px, #6c7272 5px, #444b4c 7px, #293033 15px, #22292b 18px);
+  filter: drop-shadow(0 2px 3px #07090a);
+  transform: translateX(-102%);
+  transition: transform 345ms cubic-bezier(.4,0,.2,1);
+}
+#prison .prison-shutter i + i { transform: translateX(102%); }
+#prison .prison-archive[data-closing=true] .prison-shutter i,
+#prison .prison-archive[data-closing=true] .prison-shutter i + i { transform: translateX(0); }
+#prison .prison-daybook .sketch-letter-continue {
+  display: block;
+  margin: .35rem 0;
+  min-height: 2.5rem;
+  padding: .3rem .5rem;
+  color: #f4e2bc;
+  border-color: #a18e6e;
+  background: #222824;
+  font-size: .86rem;
+}
+#prison .fallback-gate {
+  position: relative;
+  background-image: url("/assets/home-experience/sliding-prison-gate.webp");
+  background-size: 100% 112.02%;
+  background-position: 50% 41%;
+}
+#prison .fallback-gate > div { width: 76%; margin: 0; }
+@media(prefers-reduced-motion:reduce) {
+  #prison .prison-shutter i, #prison .prison-shutter i + i { transition: none; }
+}

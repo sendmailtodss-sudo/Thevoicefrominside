@@ -1,14 +1,17 @@
-/* The shaft uses Siim Sepp's credited kimberlite photograph. The registered
-   macro cutouts show the same brilliant first in its matrix, then freed. */
+/* Shaft texture: interior crop mirrored vertically from Kimberlite.jpg by Siim Sepp,
+   CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Kimberlite.jpg .
+   The two original generated macro cutouts register the embedded and released brilliant. */
 .sketch-stage .diamond-seat {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
   background-color: #292b27;
   background-image:
     linear-gradient(90deg, #091219bf 0%, #18252a40 28%, transparent 53%, #e5ca9d30 80%, #493e2d72 100%),
     radial-gradient(ellipse 78% 3.8rem at 51% calc(50% + .7rem), #111411ab, transparent 100%),
-    var(--rock);
-  background-position: center, center, 52% 49%;
-  background-size: cover, cover, auto 155%;
-  background-repeat: no-repeat;
+    url("spine-kimberlite.webp");
+  background-position: center, center, 50% 43%;
+  background-size: cover, cover, max(9.5rem, 110%) auto;
+  background-repeat: no-repeat, no-repeat, repeat-y;
 }
 .diamond-seat #portal-diamond {
   --has-photographic-diamond: 1;
@@ -21,7 +24,8 @@
   place-items: center;
   align-self: center;
   justify-self: center;
-  width: clamp(46px, 106%, 9rem);
+  grid-area: 1 / 1;
+  width: clamp(52px, 106%, 9rem);
   height: auto;
   min-height: 48px;
   max-height: none;
@@ -44,6 +48,9 @@
   transform-origin: 51% 72%;
   transform: perspective(19rem) rotateY(var(--diamond-turn)) rotate(calc(var(--diamond-turn) * .18));
   filter: brightness(var(--diamond-exposure)) drop-shadow(-1px 2px 1px #080b0a94);
+}
+.portal-wall[data-diamond-state="embedded"] #portal-diamond::before {
+  transform: none;
 }
 .portal-wall:is([data-diamond-state="free"], [data-diamond-state="open"]) #portal-diamond {
   --diamond-photo: url("spine-diamond-free.webp");

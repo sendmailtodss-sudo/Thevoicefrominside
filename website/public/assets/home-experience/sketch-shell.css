@@ -62,3 +62,14 @@
  .sketch-stage .room-sills .sill-dark { grid-column:1/3 }
  .sketch-stage .room-sills a {font-size:clamp(.64rem,2.4vw,.83rem)}
 }
+/* Fit the gilded moulding to the artwork; keep the original in full. */
+@media(min-width:761px) {
+ .sketch-stage .sketch-gallery .home-gallery__stage { container-type:size }
+ .sketch-stage .sketch-gallery:not([data-engaged=true]):not([data-pinned=true]) { --gallery-center:50% }
+ .sketch-stage .sketch-gallery .home-gallery__orbit-card[data-framed-photo] {
+   --max-frame-width:74cqw;
+   width:min(var(--max-frame-width),calc(69cqh * var(--art-ratio,1.45)));
+   height:auto;aspect-ratio:var(--art-ratio,1.45);
+ }
+ .sketch-stage .sketch-gallery:not([data-engaged=true]):not([data-pinned=true]) .home-gallery__orbit-card[data-framed-photo] { --max-frame-width:84cqw }
+}

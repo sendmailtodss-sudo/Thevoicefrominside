@@ -388,16 +388,16 @@
     "sha256": "eed3ee05672a4af9fbd365c80ba797c08fb1210dfdb7a9ce546bb398e715f068"
   },
   "assets/home-experience/gallery.mjs": {
-    "bytes": 28969,
-    "sha256": "8a136727a8abc9a5c1b62cc8f2b256245f5827c4e7558cd5aa4f28a41e0afbac"
+    "bytes": 29410,
+    "sha256": "6f10073163b882f474db77ac38bc904c83a4f4943ba52d45dbb28fc0afc78d90"
   },
   "assets/home-experience/gate.css": {
     "bytes": 19454,
     "sha256": "a1644f296987f539b7455472251959843e35ef85a4e09ac9af810e0264732000"
   },
   "assets/home-experience/gate.js": {
-    "bytes": 246863,
-    "sha256": "86ba9b82eae67f4b76166090542df5859c7ee22e0920700c9d62780581a19d44"
+    "bytes": 247072,
+    "sha256": "136454cec4a9861e22d7b8b252dd08a727b603758e2cc536f5bb7cc75a076646"
   },
   "assets/home-experience/home.css": {
     "bytes": 10037,
@@ -432,16 +432,16 @@
     "sha256": "5fc96e61020e7fd04e694eca2aef9a68ce90d246097d91841365f2a96270bbbb"
   },
   "assets/home-experience/sketch-gate.css": {
-    "bytes": 20155,
-    "sha256": "59f1943f5765f1924bedc737bb9bfa5261bbcb85c443b417058b2c72a478fe88"
+    "bytes": 21987,
+    "sha256": "61e8866324eac8e2e1350cf1bd43fa719cee39a9d03b3817044d570c6515301b"
   },
   "assets/home-experience/sketch-gate.mjs": {
-    "bytes": 6449,
-    "sha256": "6e988a261722488e85518229174f90aaf1d0f90d61c227ddf47b21f7b87aa9d2"
+    "bytes": 8432,
+    "sha256": "9ba72433a3533cab68f122a5854adc39b80ac7a1c02b5052b06481a56f1edcb9"
   },
   "assets/home-experience/sketch-gem.css": {
-    "bytes": 2523,
-    "sha256": "80fecbd4c39a1d51813af30b8975f7e6999e84c14b56b8f7f4c1f9f2aa05adab"
+    "bytes": 2871,
+    "sha256": "28120c6069e8c8caa0a0ff956f1494174e865aca3fa50841087b118b84a8ba7b"
   },
   "assets/home-experience/sketch-gilt-frame.webp": {
     "bytes": 127438,
@@ -456,12 +456,16 @@
     "sha256": "3e6b9948a7c01a7275491f05706a625ed99fb26ed1740ee614276ce60c512d2c"
   },
   "assets/home-experience/sketch-shell.css": {
-    "bytes": 5867,
-    "sha256": "6f12fa62853ef8cfa486e960bc17b6f0cd65006c087a2597bdeb90e8825c4149"
+    "bytes": 6536,
+    "sha256": "19bc1244d69a812a66c2adf0b02f5a53d13a571d7c82912571582b2373ea5f68"
   },
   "assets/home-experience/sketch-vinyl.mjs": {
     "bytes": 2847,
     "sha256": "e618812b10fe844b23000a6517a956fcf6dbc96a06e8b946be860f67551512ca"
+  },
+  "assets/home-experience/sliding-prison-gate.webp": {
+    "bytes": 201364,
+    "sha256": "2ababfa5744268d69d869fa1bc3de7e2508848326adcb0e2426d5da144bf3b74"
   },
   "assets/home-experience/spine-diamond-free.webp": {
     "bytes": 91114,
@@ -470,6 +474,10 @@
   "assets/home-experience/spine-diamond.webp": {
     "bytes": 162408,
     "sha256": "69ae5401810c5c814f5ce4ed2114ce8b030d74ddb15b1ca70a1fb7ea24ec8a9a"
+  },
+  "assets/home-experience/spine-kimberlite.webp": {
+    "bytes": 48708,
+    "sha256": "f6ad1ded82dce6b2553edbe5da56353c34335eb16861dce035539b1ae6c217ba"
   },
   "assets/home-reader-path.css": {
     "bytes": 1068,
@@ -3116,8 +3124,8 @@
     "sha256": "f2a51309ce6cc7943221ac154f84e172d7dab2ad45eb90b9a721645142d9afbd"
   },
   "en/index.html": {
-    "bytes": 14756,
-    "sha256": "617c5688ae5a9fe00093ec8f0d0903895f791a075285959742b848b92ee3cf1a"
+    "bytes": 14824,
+    "sha256": "044bc0790dfb01439528f540670b7bbac0ee276875e466b0fcd782e578215e12"
   },
   "en/inmaite/index.html": {
     "bytes": 41401,
@@ -3404,8 +3412,8 @@
     "sha256": "eb5c85b64002d005c4d57befd3f56f39039eb9e60884deb111250a705baa734c"
   },
   "index.html": {
-    "bytes": 14652,
-    "sha256": "e96ba23013ec2fb8cefc0993e14307b8bee0e6fd8d8e0f091ef088ec7ac51f73"
+    "bytes": 14720,
+    "sha256": "fe5ad469a3fc5ba3e739916501c6bba33b5e6d26c429c093faa82085625cd8ae"
   },
   "inmaite/index.html": {
     "bytes": 40483,

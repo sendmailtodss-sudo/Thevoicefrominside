@@ -225,7 +225,7 @@ function mount(root, id, works = editorial, audit = null) {
   const mark = element('span', 'home-gallery__mark', '?');
   mark.setAttribute('aria-hidden', 'true');
   frame.append(workMedia, mark);
-  function renderMedia(work) {
+  function renderMedia(work, front = false) {
     if (work.type === 'poem') {
       const excerpt = element('blockquote', 'home-gallery__poem');
       for (const line of work.excerpt[localeIndex]) excerpt.append(element('span', '', line));
@@ -240,7 +240,8 @@ function mount(root, id, works = editorial, audit = null) {
       const image = new Image();
       image.alt = '';
       image.decoding = 'async';
-      image.loading = 'lazy';
+      image.loading = front || work === works[0] ? 'eager' : 'lazy';
+      if (front) image.fetchPriority = 'high';
       image.src = work.image;
       return image;
     }
@@ -250,7 +251,16 @@ function mount(root, id, works = editorial, audit = null) {
     const card = element('div', 'home-gallery__orbit-card');
     const print = element('div', 'home-gallery__print');
     print.setAttribute('aria-hidden', 'true');
-    print.append(renderMedia(work));
+    const preview = renderMedia(work);
+    if (preview instanceof HTMLImageElement) {
+      card.dataset.framedPhoto = 'true';
+      const fit = () => {
+        if (preview.naturalHeight) card.style.setProperty('--art-ratio', String(preview.naturalWidth / preview.naturalHeight));
+      };
+      preview.addEventListener('load', fit, {once:true});
+      if (preview.complete) fit();
+    }
+    print.append(preview);
     card.append(print);
     return card;
   });
@@ -365,7 +375,7 @@ function mount(root, id, works = editorial, audit = null) {
     const card = cards[index];
     card.dataset.current = 'true';
     card.append(frame);
-    workMedia.replaceChildren(renderMedia(work));
+    workMedia.replaceChildren(renderMedia(work, true));
     root.dataset.work = work.id;
     root.dataset.kind = work.type;
     title.textContent = name;
@@ -611,9 +621,9 @@ function mount(root, id, works = editorial, audit = null) {
   function trackHover(event) {
     if (event.pointerType !== 'mouse' && event.pointerType !== 'pen') return;
     const front = cards[index];
-    const rect = stage.getBoundingClientRect();
-    const nearFrame = Math.abs(event.clientX - (rect.left + rect.width / 2)) <= front.offsetWidth / 2 &&
-      Math.abs(event.clientY - (rect.top + front.offsetTop)) <= front.offsetHeight / 2;
+    const rect = front.getBoundingClientRect();
+    const nearFrame = event.clientX >= rect.left && event.clientX <= rect.right &&
+      event.clientY >= rect.top && event.clientY <= rect.bottom;
     const inside = nearFrame || !!event.target.closest('.home-gallery__frame-actions');
     if (inside !== hovering) { hovering = inside; root.dataset.engaged = String(inside); arm(); }
   }
