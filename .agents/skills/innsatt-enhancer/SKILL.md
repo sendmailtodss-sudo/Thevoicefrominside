@@ -19,6 +19,17 @@ Read `AGENTS.md` and `.agents/skills/site-direction/SKILL.md` first. Public iden
 **Innsatt 2601-46**; other entries are signed by their own inmate number (e.g. 250418). Keep private
 personal data, real names, case files and credentials out of the public repo and out of published text.
 
+## Settled boundaries (owner-confirmed 17 December 2026)
+
+Grilled and confirmed by the owner; do not re-ask these:
+1. **Naming:** critique practice/policy/role/documented decisions hard; do NOT publish undocumented
+   accusations of crime/misconduct against a named or identifiable private person.
+2. **Self-protection:** hold back self-incriminating content and list it in a protection note — never
+   silently remove, never publish it.
+3. **Publishing:** produce drafts for owner approval; never auto-publish, auto-post or auto-send.
+4. **Meme intensity:** raw-but-true — show the full human consequence uncompromisingly, but stay true
+   to the text and aimed at the practice/system, never exaggerated past what the writer described.
+
 ## When it runs
 
 The trigger phrase is **"innsatt enhancer"** on a supplied item. The item can be:
