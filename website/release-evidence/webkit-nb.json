@@ -4,7 +4,7 @@
   "engine": "webkit",
   "synthetic": false,
   "file_overrides": false,
-  "manifest_sha256": "1c1775ed2d1743ea2b93e239c6dadde55336b419ec54fce87bcde0ce3076e1f0",
+  "manifest_sha256": "f5a141ef86c609e33302cab23f42fb57df9b4f3887600abbad162d9add0ea7da",
   "entry": "/filmreisen/",
   "browser_version": "26.5",
   "geometry": [
@@ -58,7 +58,7 @@
       ],
       "runtime_evidence": "presented-frame+seeked-estimate",
       "reference_decode": "independent HTMLVideoElement from original HTTP source",
-      "reference_media_time": 0.010416,
+      "reference_media_time": 0,
       "source_dimensions": [
         1280,
         720
@@ -77,8 +77,8 @@
       "ffmpeg_pts": 0.0,
       "pts_matches": false,
       "ffmpeg_pixels": {
-        "rgb_mae": 2.8941936728395063,
-        "luma_correlation": 0.998262039853403
+        "rgb_mae": 0.37808641975308643,
+        "luma_correlation": 0.9999623548777
       },
       "picture_matches": true
     },
@@ -97,7 +97,7 @@
       ],
       "runtime_evidence": "presented-frame+seeked-estimate",
       "reference_decode": "independent HTMLVideoElement from original HTTP source",
-      "reference_media_time": 0.010416,
+      "reference_media_time": 0,
       "source_dimensions": [
         1280,
         720
@@ -116,8 +116,8 @@
       "ffmpeg_pts": 0.0,
       "pts_matches": false,
       "ffmpeg_pixels": {
-        "rgb_mae": 2.7109375,
-        "luma_correlation": 0.9992054495500348
+        "rgb_mae": 0.3973524305555556,
+        "luma_correlation": 0.999981465478061
       },
       "picture_matches": true
     }
@@ -128,8 +128,8 @@
     "assets/journey/journey.js": "01ecbca4434a5378f3cd1f5a344902ad2cb8de3768ed3702f7e5eef3c467f53a",
     "assets/journey/hero.js": "55fbe5f0f45dfc01eef28a7f3f916d9f47bbf15ad539616561b47a671a667f69",
     "assets/journey/hero.css": "d9819f72db6cfb5b2368bc84a2a86e012bfd43f3728a57d65102170721fcc9f6",
-    "assets/journey/timeline.mjs": "c1c9b862290c19164f13a9fc78dbd51fe65abd195ec6324b6cf53ed58c5f4a7c",
-    "assets/journey/frame-runtime.mjs": "b5828e5cb1300771ba311176b6741b7de9ac644337b0f005149bc52a5422e6ed"
+    "assets/journey/frame-runtime.mjs": "b5828e5cb1300771ba311176b6741b7de9ac644337b0f005149bc52a5422e6ed",
+    "assets/journey/timeline.mjs": "c1c9b862290c19164f13a9fc78dbd51fe65abd195ec6324b6cf53ed58c5f4a7c"
   },
   "environment": "Headless Linux, 390 x 844 mobile viewport, touch emulation and DPR 1. No physical device.",
   "unavailable_backend": [
@@ -167,7 +167,7 @@
       "rootProgress": 0.0008277060250442536,
       "rootHeight": 15983,
       "actualTop": 0,
-      "settle_ms": 101
+      "settle_ms": 91
     },
     {
       "hero_width": 390,
@@ -179,7 +179,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 83
+      "settle_ms": 86
     }
   ],
   "viewport_resize_preserved": true,
@@ -205,7 +205,7 @@
       "rootProgress": 0.0008129831881212419,
       "rootHeight": 8539,
       "actualTop": 0,
-      "settle_ms": 128
+      "settle_ms": 195
     },
     {
       "hero_width": 390,
@@ -217,7 +217,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 77
+      "settle_ms": 97
     }
   ],
   "orientation_preserved": true,
@@ -241,7 +241,7 @@
     ],
     "runtime_evidence": "presented-frame+seeked-estimate",
     "reference_decode": "independent HTMLVideoElement from original HTTP source",
-    "reference_media_time": 0,
+    "reference_media_time": 0.302083,
     "source_dimensions": [
       1280,
       720
@@ -787,7 +787,7 @@
       },
       "horizontal_gate_slide": {
         "open": {
-          "t": 2549,
+          "t": 2421,
           "closed": false,
           "left": {
             "x": -271.304077,
@@ -809,7 +809,7 @@
           }
         },
         "closest": {
-          "t": 3758,
+          "t": 4869,
           "closed": true,
           "left": {
             "x": 0,
@@ -831,7 +831,7 @@
           }
         },
         "reopened": {
-          "t": 4853,
+          "t": 6763,
           "closed": false,
           "left": {
             "x": -271.304077,
@@ -853,7 +853,7 @@
           }
         },
         "flat": true,
-        "samples": 11
+        "samples": 10
       },
       "latest_published": "2026-12-02",
       "choice_film": "/assets/journey/filmreisen-281082b28800544a.mp4",
@@ -871,7 +871,7 @@
       "share_platform_count": 3,
       "source_sha256": "79575fff730c90dbc3fcb2df6ef4e3f2f558a7636549cf677cb564e967864b13",
       "screenshot": "home-webkit-nb-1440.jpg",
-      "screenshot_sha256": "696442672f5744fa759764d77957b2f4a824916f58a52605ca95a8c0490001af",
+      "screenshot_sha256": "6fefbd4e63e203b6afe795fb32506c3f7013886d566cf71aba474b7f0aff14f5",
       "physical_iPhone": false
     },
     "390": {
@@ -908,7 +908,7 @@
       },
       "horizontal_gate_slide": {
         "open": {
-          "t": 1650,
+          "t": 1203,
           "closed": false,
           "left": {
             "x": -155.342819,
@@ -930,7 +930,7 @@
           }
         },
         "closest": {
-          "t": 2071,
+          "t": 1624,
           "closed": true,
           "left": {
             "x": 0,
@@ -952,7 +952,7 @@
           }
         },
         "reopened": {
-          "t": 2485,
+          "t": 2057,
           "closed": false,
           "left": {
             "x": -154.327728,
@@ -974,7 +974,7 @@
           }
         },
         "flat": true,
-        "samples": 32
+        "samples": 37
       },
       "latest_published": "2026-12-02",
       "choice_film": "/assets/journey/filmreisen-281082b28800544a.mp4",
@@ -992,9 +992,9 @@
       "share_platform_count": 3,
       "source_sha256": "79575fff730c90dbc3fcb2df6ef4e3f2f558a7636549cf677cb564e967864b13",
       "screenshot": "home-webkit-nb-390.jpg",
-      "screenshot_sha256": "293f0ec34a6d48d23d11419e2b134fb68ebae84db5dac204e97ec65e647534db",
+      "screenshot_sha256": "45607ad6e5d68e0e5e100a55bcbcab4e507c175534aa2c54ffa211cc50febfb3",
       "gallery_screenshot": "gallery-webkit-nb-390.jpg",
-      "gallery_screenshot_sha256": "93d0bc4fd83ab54aceac2cccd1b20005437d899c37d5a8f72bf3569e9cd69dff",
+      "gallery_screenshot_sha256": "da957b1f93dec46de5bdb67c65dae075b3f9acbef9292190e93962f889d4e51c",
       "physical_iPhone": false
     },
     "320": {
@@ -1031,7 +1031,7 @@
       },
       "horizontal_gate_slide": {
         "open": {
-          "t": 1404,
+          "t": 965,
           "closed": false,
           "left": {
             "x": -127.468124,
@@ -1053,7 +1053,7 @@
           }
         },
         "closest": {
-          "t": 1820,
+          "t": 1388,
           "closed": true,
           "left": {
             "x": 0,
@@ -1075,10 +1075,10 @@
           }
         },
         "reopened": {
-          "t": 2244,
+          "t": 1794,
           "closed": false,
           "left": {
-            "x": -125.540253,
+            "x": -125.895721,
             "y": 0,
             "z": 0,
             "xx": 1,
@@ -1087,7 +1087,7 @@
             "width": 124.96875
           },
           "right": {
-            "x": 125.614655,
+            "x": 125.895721,
             "y": 0,
             "z": 0,
             "xx": 1,
@@ -1097,7 +1097,7 @@
           }
         },
         "flat": true,
-        "samples": 36
+        "samples": 43
       },
       "latest_published": "2026-12-02",
       "choice_film": "/assets/journey/filmreisen-281082b28800544a.mp4",
@@ -1115,11 +1115,11 @@
       "share_platform_count": 3,
       "source_sha256": "79575fff730c90dbc3fcb2df6ef4e3f2f558a7636549cf677cb564e967864b13",
       "screenshot": "home-webkit-nb-320.jpg",
-      "screenshot_sha256": "b874b342d2ec75fd550f8b4ab97363e9b23a4570bc2f73f5a4ce7111a2a1e9f5",
+      "screenshot_sha256": "4cfcf8040470c5ad565ac1ae9a83dabb0cdd139ffbadb91b95c611ec98cd10cd",
       "gallery_screenshot": "gallery-webkit-nb-320.jpg",
-      "gallery_screenshot_sha256": "b505a21f353c6a11a06152da846ed1f2979a629f1af026cabd2ff6dc0eec896e",
+      "gallery_screenshot_sha256": "4df6cbfd496a2612ff0e94473605e61d0b7874f610c1208ffc41a01ebcba7e88",
       "physical_iPhone": false
     }
   },
-  "at": "2026-12-16T14:35:12.020449+00:00"
+  "at": "2026-12-20T22:36:31.149519+00:00"
 }
