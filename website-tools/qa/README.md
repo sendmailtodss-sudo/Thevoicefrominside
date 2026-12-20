@@ -23,6 +23,18 @@ git archive d6d4cc594f8327439845ab19cf9e2db1f20d4906 \
 export JOURNEY_VERIFIED_BASELINE="$qa_archive/website"
 ```
 
+## Avgrenset regresjon for fellesromstatus
+
+Etter installasjon av Playwright kan denne prøven kjøres uten Vercel-tilgang eller hydrering av mediefiler:
+
+```sh
+python website-tools/qa/community-status-regression.py
+# Med eksisterende Chromium på Linux:
+QA_CHROMIUM=/usr/bin/chromium python website-tools/qa/community-status-regression.py
+```
+
+Prøven kjører kandidatens `workshop-community.js` i Chromium, med syntetiske HTTP-svar og alle eksterne forespørsler blokkert. Den kontrollerer norsk og engelsk: én tilgjengelig statusmelding ved 503, nytt mislykket forsøk og overgang til eksplisitt stengt tjeneste. Den tester ikke den separate kreative tjenesten og erstatter ikke full release-attestering.
+
 ## Kjøring
 
 ```sh

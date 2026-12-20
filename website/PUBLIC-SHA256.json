@@ -4372,8 +4372,8 @@
     "sha256": "675df12c0878f81b0f1785a3a92e11fc1d65bb745b518fb67f2367e5b1c46e72"
   },
   "workshop-community.js": {
-    "bytes": 35809,
-    "sha256": "1ce564b1865d7280ea69a27f2eced1d2a20775548c77b45887f0f8a4a2fd7ad8"
+    "bytes": 35783,
+    "sha256": "1dc7ff2ddc62511324bc1bb85aa01543ed5898c080d3f637379ab9f532ec9514"
   },
   "workshop-core.js": {
     "bytes": 15256,
