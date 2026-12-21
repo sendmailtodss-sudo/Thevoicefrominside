@@ -2,7 +2,7 @@ name: Release acceptance for the front page
 on:
   push:
     branches: ['website/forside-20261221']
-    paths: ['website/public/**', 'website/PUBLIC-SHA256.json', '.github/workflows/release-acceptance.yml']
+    paths: ['website/public/**', 'website/PUBLIC-SHA256.json', 'website-tools/qa/**', '.github/workflows/release-acceptance.yml']
 permissions:
   contents: write
 jobs:
@@ -30,6 +30,8 @@ jobs:
           mkdir "$RUNNER_TEMP/baseline" "$RUNNER_TEMP/receipts"
           git archive d6d4cc594f8327439845ab19cf9e2db1f20d4906 website/PUBLIC-SHA256.json website/public/dagbok website/public/en/dagbok | tar -x -C "$RUNNER_TEMP/baseline"
           export JOURNEY_VERIFIED_BASELINE="$RUNNER_TEMP/baseline/website"
+          # Google Chrome can decode the H.264 film; the bundled Chromium cannot.
+          export QA_CHROMIUM=/usr/bin/google-chrome
           "$RUNNER_TEMP/venv/bin/python" website-tools/qa/journey-acceptance.py --root website --out "$RUNNER_TEMP/receipts"
           "$RUNNER_TEMP/venv/bin/python" website-tools/qa/certify-journey.py --root website --proofdir "$RUNNER_TEMP/receipts" --write
       - name: Save the measured evidence on this branch

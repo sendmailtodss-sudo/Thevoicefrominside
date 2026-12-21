@@ -77,8 +77,20 @@ async def measure(browser, page, root, origin, manifest, baseline):
             try:
                 pg = await ctx.new_page()
                 await pg.goto(origin + route, wait_until="domcontentloaded")
-                await pg.locator('button[data-prison="bergen"]').first.click()
                 directions = {}
+                if await pg.locator("body.front-home").count():
+                    # The new front page lists every entry inside the gate, without a picker.
+                    rows = pg.locator(".gate-feed-item")
+                    await rows.first.wait_for()
+                    for number in ("260146", "250418"):
+                        directions[number] = await rows.filter(has_text=number).count()
+                        if not directions[number]:
+                            raise ValueError("Writer missing from the gate: " + number)
+                    if await rows.filter(has_text="2601-46").count():
+                        raise ValueError("Duplicate writer alias in wall")
+                    gates[lang] = directions
+                    continue
+                await pg.locator('button[data-prison="bergen"]').first.click()
                 for number in ("260146", "250418"):
                     btn = pg.locator(f'button[data-writer="{number}"]')
                     await btn.first.click()
