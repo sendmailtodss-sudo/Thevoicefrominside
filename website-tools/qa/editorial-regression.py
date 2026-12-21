@@ -78,29 +78,15 @@ async def measure(browser, page, root, origin, manifest, baseline):
                 pg = await ctx.new_page()
                 await pg.goto(origin + route, wait_until="domcontentloaded")
                 directions = {}
-                if await pg.locator("body.front-home").count():
-                    # The new front page lists every entry inside the gate, without a picker.
-                    rows = pg.locator(".gate-feed-item")
-                    await rows.first.wait_for()
-                    for number in ("260146", "250418"):
-                        directions[number] = await rows.filter(has_text=number).count()
-                        if not directions[number]:
-                            raise ValueError("Writer missing from the gate: " + number)
-                    if await rows.filter(has_text="2601-46").count():
-                        raise ValueError("Duplicate writer alias in wall")
-                    gates[lang] = directions
-                    continue
-                await pg.locator('button[data-prison="bergen"]').first.click()
+                # Both front pages now list every entry inside the gate, without a picker.
+                await pg.locator(".gate-feed").wait_for(state="attached")
+                rows = pg.locator(".gate-feed-item")
+                await rows.first.wait_for()
                 for number in ("260146", "250418"):
-                    btn = pg.locator(f'button[data-writer="{number}"]')
-                    await btn.first.click()
-                    await expect(btn.first).to_have_attribute(
-                        "aria-pressed", "true", timeout=5000
-                    )
-                    rows = pg.locator(".prison-entry-list li")
-                    await rows.first.wait_for()
-                    directions[number] = await rows.count()
-                if await pg.locator('button[data-writer="2601-46"]').count():
+                    directions[number] = await rows.filter(has_text=number).count()
+                    if not directions[number]:
+                        raise ValueError("Writer missing from the gate: " + number)
+                if await rows.filter(has_text="2601-46").count():
                     raise ValueError("Duplicate writer alias in wall")
                 gates[lang] = directions
             finally:
