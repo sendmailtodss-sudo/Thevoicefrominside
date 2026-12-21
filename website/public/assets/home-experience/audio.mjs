@@ -101,7 +101,7 @@ export function mountHomeRoomAudio(root) {
   fader.append(balance, sides);
   root.classList.add('home-room-audio');
   root.setAttribute('aria-label', copy.region);
-  root.replaceChildren(play, fader, center, status);
+  root.replaceChildren(play, status);
 
   let context, manifest, original, run;
   let offset = 0;

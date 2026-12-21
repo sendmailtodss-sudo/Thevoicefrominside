@@ -65,20 +65,4 @@ paint();
     (music.test(section) ? 'music' : literature.test(section) ? 'library' : 'gallery');
   body.dataset.roomScene = room;
 
-  const link = document.createElement('a');
-  link.className = 'sfi-room-return';
-  const art = side === 'art';
-  const zh = new URLSearchParams(location.search).get('lang') === 'zh-Hans';
-  link.href = (english ? '/en/' : '/') + (zh ? '?lang=zh-Hans' : '') + (art ? '#gallery' : '#prison');
-
-  const arrow = document.createElement('span');
-  arrow.className = 'sfi-room-return-arrow';
-  arrow.setAttribute('aria-hidden', 'true');
-  arrow.textContent = '←';
-  const label = document.createElement('span');
-  label.textContent = zh ? (art ? '返回画廊' : '返回监狱大门') :
-    english ? (art ? 'Back to the gallery' : 'Back to the prison gate') :
-    art ? 'Tilbake til galleriet' : 'Tilbake til fengselsporten';
-  link.append(arrow, label);
-  main.before(link);
 })();

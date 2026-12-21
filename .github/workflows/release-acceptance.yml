@@ -1,0 +1,41 @@
+name: Release acceptance for the front page
+on:
+  push:
+    branches: ['website/forside-20261221']
+    paths: ['website/public/**', 'website/PUBLIC-SHA256.json', '.github/workflows/release-acceptance.yml']
+permissions:
+  contents: write
+jobs:
+  accept:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - name: Fetch media and verify every public file
+        working-directory: website
+        run: node fetch-live-media.mjs && node restore-media.mjs && node build.mjs
+      - name: Install browsers
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install -r website-tools/qa/requirements.txt
+          "$RUNNER_TEMP/venv/bin/python" -m playwright install --with-deps chromium webkit
+      - name: Run the project's own release tests
+        run: |
+          mkdir "$RUNNER_TEMP/baseline" "$RUNNER_TEMP/receipts"
+          git archive d6d4cc594f8327439845ab19cf9e2db1f20d4906 website/PUBLIC-SHA256.json website/public/dagbok website/public/en/dagbok | tar -x -C "$RUNNER_TEMP/baseline"
+          export JOURNEY_VERIFIED_BASELINE="$RUNNER_TEMP/baseline/website"
+          "$RUNNER_TEMP/venv/bin/python" website-tools/qa/journey-acceptance.py --root website --out "$RUNNER_TEMP/receipts"
+          "$RUNNER_TEMP/venv/bin/python" website-tools/qa/certify-journey.py --root website --proofdir "$RUNNER_TEMP/receipts" --write
+      - name: Save the measured evidence on this branch
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add website/RELEASE-ACCEPTANCE.json website/release-evidence
+          git commit -m "Release evidence measured in CI"
+          git push

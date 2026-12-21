@@ -764,3 +764,24 @@
 @media(prefers-reduced-motion:reduce) {
   #prison [data-letter-orbit] :is(.prison-entry-list,.sketch-letter) { animation: none; }
 }
+
+/* The front page shows the gate and the title, never a whole post */
+.prison-daybook .sketch-letter,.prison-daybook [data-sketch-letter-toggle]{display:none!important}
+.prison-scene .prison-daybook{height:auto!important;bottom:auto!important;overflow:visible;box-shadow:0 8px 24px #0008}
+.prison-scene .prison-daybook~*[class*=letter],.prison-scene [class*=sketch-letter],.prison-scene [class*=letter-toggle]{display:none!important}
+.sketch-orbit{display:none!important}
+.has-gate-feed .prison-daybook,.has-gate-feed .prison-wall-directory{display:none!important}
+.gate-feed{position:absolute;z-index:6;left:10.5%;right:10.5%;top:11%;bottom:9%;display:flex;flex-direction:column;background:#0b0e10e8;color:#f3efe6}
+.gate-feed h3{margin:0;padding:10px 16px;font:400 22px/1.2 Georgia,serif;border-bottom:1px solid #977442}
+.gate-feed ol{list-style:none;margin:0;padding:0;overflow-y:auto;overscroll-behavior:contain}
+.gate-feed-item{border-bottom:1px solid #ffffff26}
+.gate-feed-entry{display:block;padding:14px 16px 8px;color:inherit;text-decoration:none}
+.gate-feed-entry strong{display:block;margin-top:4px;font:400 21px/1.25 Georgia,serif}
+.gate-feed-meta{font-size:13px;color:#d9c29a}
+.gate-feed-facebook{display:flex;flex-wrap:wrap;gap:14px;margin:0;padding:7px 16px 9px;border-top:1px solid #ffffff14;font-size:12px;color:#a9c2f0;text-decoration:none}
+.gate-feed-facebook span:last-child{margin-left:auto}
+.gate-feed-facebook.is-missing{color:#8d9396;justify-content:flex-end}
+.gate-feed a:focus-visible{outline:2px solid #e0b889;outline-offset:-3px}
+.has-gate-feed .prison-latest{display:none!important}
+.prison-wing:has(.gate-feed) .prison-latest{display:none!important}
+html [data-latest-published]{display:none!important}

@@ -187,6 +187,62 @@
     "bytes": 2024,
     "sha256": "63d993cca419e6e05867c64a38f29b3e5b4f944d4f2394b34c7a222864db520c"
   },
+  "assets/front/diamant.png": {
+    "bytes": 31903,
+    "sha256": "b29aa065f18f96d4e7c946b40d40ff7c5e2a48d904fbb16cc283652c408f924d"
+  },
+  "assets/front/fengsel.webp": {
+    "bytes": 235046,
+    "sha256": "e27df2c002129e666be5f31bc80161ae601467d8262d97d15f3e6b02f0a0d2be"
+  },
+  "assets/front/front.css": {
+    "bytes": 6179,
+    "sha256": "9f93af3f168302f10ef2733cd39b7bcf11c51e3772339cee9138af71900627fc"
+  },
+  "assets/front/front.mjs": {
+    "bytes": 2723,
+    "sha256": "6a815162f5e7e6e92ac89a14fd598c6b1278ec0a8dff2ea94b0d21e38ba1459e"
+  },
+  "assets/front/galleri.webp": {
+    "bytes": 145104,
+    "sha256": "65391b9c266fa1526fef255110f6655dfb96c8b3062fc6c575961235e10d66af"
+  },
+  "assets/front/mur-topp.webp": {
+    "bytes": 6270,
+    "sha256": "8fcd8aa1e6c04e1d5c992cebbf99f31ca545aca2edf7798aafecd6b441af847a"
+  },
+  "assets/front/plate-gull.webp": {
+    "bytes": 4410,
+    "sha256": "b3f55c2b63da37e818b4af68f3a2dfcdf7c9e7c292afc4fb9ed9a5c4798925c3"
+  },
+  "assets/front/plate-panser.webp": {
+    "bytes": 26466,
+    "sha256": "a97b63afcd28ed4b137f4fa82966ad4f81fb936bbaf8e7370ed094000213c983"
+  },
+  "assets/front/port-h.webp": {
+    "bytes": 26102,
+    "sha256": "4cc0b5742e957f1d7ca8a51424eabe60fa6d2a77651214f0871e0bb0ff30d5db"
+  },
+  "assets/front/port-v.webp": {
+    "bytes": 25688,
+    "sha256": "0d3ac8c16941cf4949fe5cf6c0441f2d456e1deb873cf77554b423d2576b844f"
+  },
+  "assets/front/sporsmal.png": {
+    "bytes": 25894,
+    "sha256": "764c90f1071d254bb7f4ed0777d124e3bfb0c65efd943b32692e49a47f8c73ac"
+  },
+  "assets/front/verk-gjenbruk.webp": {
+    "bytes": 43896,
+    "sha256": "1a9b37050e8cf1dd13f803416090ea03b6bf24dff2f3bae6c5f830bd0c30c3d0"
+  },
+  "assets/front/verk-lar.webp": {
+    "bytes": 46514,
+    "sha256": "da589dcf88190827aa02f57809beb2514ac0412b9960de7cff9537373d0770b0"
+  },
+  "assets/front/verk-presse.webp": {
+    "bytes": 52954,
+    "sha256": "d8b915aa4c59754b0e54a35792fd98b55607fc5ffce03e4cfe58596f5610c292"
+  },
   "assets/garments/bergen-lar.webp": {
     "bytes": 170284,
     "sha256": "1c4eeb7bdb8f08e6ce878d536c61431c445b445538f93d33361d12e56ed15388"
@@ -200,8 +256,8 @@
     "sha256": "f987a07fbef192329d9dc8d1c897ea6447042af8bda75371071b5acde2d15ccd"
   },
   "assets/home-experience/audio.mjs": {
-    "bytes": 25324,
-    "sha256": "da810624ee9a56ba5c6e1e6daf614666193da9b249286487a7abb8c1cb390fda"
+    "bytes": 25309,
+    "sha256": "88ea76374287fdf5b89c83c31d70613d7bea067c626549637721e167a0575246"
   },
   "assets/home-experience/debussy/drums-00.m4a": {
     "bytes": 221068,
@@ -375,6 +431,10 @@
     "bytes": 394,
     "sha256": "606da5bfe6c983560cf7e4e143fdfb47cc47b50b80e3eaa0cf693c1a4ee1881d"
   },
+  "assets/home-experience/facebook-posts.json": {
+    "bytes": 812,
+    "sha256": "58375baa4fc125475bf88e4ececaa3008835822c4f09a32ef80eaaf2be8926f5"
+  },
   "assets/home-experience/gallery-catalog.json": {
     "bytes": 4131,
     "sha256": "a95639c7d420aa0da561a49236c494c7f24b67a1102115e332a8522a511f5e7d"
@@ -391,13 +451,17 @@
     "bytes": 29410,
     "sha256": "6f10073163b882f474db77ac38bc904c83a4f4943ba52d45dbb28fc0afc78d90"
   },
+  "assets/home-experience/gate-feed.mjs": {
+    "bytes": 3669,
+    "sha256": "4b4a81ee0f48a694cff341ca43a5b8a4f2b3d83273fed5c36525e71fa13fa3d8"
+  },
   "assets/home-experience/gate.css": {
     "bytes": 19454,
     "sha256": "a1644f296987f539b7455472251959843e35ef85a4e09ac9af810e0264732000"
   },
   "assets/home-experience/gate.js": {
-    "bytes": 250491,
-    "sha256": "fec80d3ac4262dbf51851bc5495c5eb493c7eca66a0797c3fba55a58ce8efe81"
+    "bytes": 249954,
+    "sha256": "21c41523cb9dffc936ce71a2c8fbb49bae7b8c7ed2964a5961285c11d49f76a5"
   },
   "assets/home-experience/home.css": {
     "bytes": 10037,
@@ -432,8 +496,8 @@
     "sha256": "5fc96e61020e7fd04e694eca2aef9a68ce90d246097d91841365f2a96270bbbb"
   },
   "assets/home-experience/sketch-gate.css": {
-    "bytes": 23428,
-    "sha256": "a4e63b66332dea4e9d98a8864c568fa7a3e71ccec918f3b2269b696e93a16f29"
+    "bytes": 25161,
+    "sha256": "52b576c0fdfb11305e75da2daf42fe80598d96dc3cc3996ffd98a0fd8c6992bc"
   },
   "assets/home-experience/sketch-gate.mjs": {
     "bytes": 13670,
@@ -1928,12 +1992,12 @@
     "sha256": "13520ac8bb046c63ad1513e13534527a9d6a63deec05e4762dffa5bd77223cc1"
   },
   "assets/site-direction.js": {
-    "bytes": 4786,
-    "sha256": "ade63b4968ca1eff685bf8cafa98f6d1ce7d6d8e3ed0a4b3204cb21f597d0d58"
+    "bytes": 4013,
+    "sha256": "dd6dc1a50b61ade0391de90ca0add538ace91b86b7abf74efc753f5cc479b279"
   },
   "assets/site-navigation.css": {
-    "bytes": 8194,
-    "sha256": "21397727a1870d2665123f997361247f7a10dde0565684bbe9a182c430b3467f"
+    "bytes": 8543,
+    "sha256": "49c5690f9fa14c241451d1a241de9e079b2ec76e5261f8d2bd1ef6de3e4f1462"
   },
   "assets/site-navigation.js": {
     "bytes": 43315,
@@ -2164,8 +2228,8 @@
     "sha256": "22ef7d4c5beeae5d6aabeb00ac39495669c693beabce1c62dc4c62597b80d3a1"
   },
   "assets/split-navigation.js": {
-    "bytes": 33006,
-    "sha256": "c854f9f66989da6bd6c50e9f69dbc6cfa5e90981d6d094582e8a9355af333840"
+    "bytes": 32050,
+    "sha256": "fa05b49d72b7eafbfc17547063772dd7583261c34277253401d91ec852f12eea"
   },
   "assets/study-app.mjs": {
     "bytes": 41438,
@@ -2912,8 +2976,8 @@
     "sha256": "34c3f71cbb25a8658f0b1f5dc1295ac37b4d39d653dce0f53e67bd5f41cb40de"
   },
   "en/about/index.html": {
-    "bytes": 2004,
-    "sha256": "cd636a48da6cc72f0ebccc161356b5b2cf9924ea0a589d648a292b5320fbfc8d"
+    "bytes": 3756,
+    "sha256": "506a7aa66ad7a7b6523d6f9ba76a6bf3eab79961b75ecb16a6be23d30c044541"
   },
   "en/analyseverksted/index.html": {
     "bytes": 5556,
@@ -3280,8 +3344,8 @@
     "sha256": "f2a51309ce6cc7943221ac154f84e172d7dab2ad45eb90b9a721645142d9afbd"
   },
   "en/index.html": {
-    "bytes": 14979,
-    "sha256": "c1e7b7f01f4c13ebe714b45441451b36be83ddd12843695183887c268e54971a"
+    "bytes": 15054,
+    "sha256": "b198fa594e25d75b89452826edb9559ab788d86767b020a8440d4768fe0bb136"
   },
   "en/inmaite/index.html": {
     "bytes": 41401,
@@ -3356,8 +3420,8 @@
     "sha256": "424cb76f1be3cc02da2ce3d4c2ec2540501a1579235792b72fecfdf4818ee320"
   },
   "en/rettsspeil/index.html": {
-    "bytes": 24870,
-    "sha256": "0b091e4e8fd042bb6d352b09656da22ac3144d481eaf824738746c5265227559"
+    "bytes": 23141,
+    "sha256": "5148d6ed26c8aa23a015214bee3decd979a67d1eb7e740eefa6bbbc31d96d9d5"
   },
   "en/review/index.html": {
     "bytes": 5816,
@@ -3568,8 +3632,8 @@
     "sha256": "eb5c85b64002d005c4d57befd3f56f39039eb9e60884deb111250a705baa734c"
   },
   "index.html": {
-    "bytes": 14877,
-    "sha256": "79575fff730c90dbc3fcb2df6ef4e3f2f558a7636549cf677cb564e967864b13"
+    "bytes": 21476,
+    "sha256": "66979e62bab827a6376c3569d849d533922fb2a96f0df8c1af749a64899b0225"
   },
   "inmaite/index.html": {
     "bytes": 40483,
@@ -4144,8 +4208,8 @@
     "sha256": "709650d164aa57a66d826bbdf5284091689435cba99baf16890210fb7c1a5b0a"
   },
   "om-oss/index.html": {
-    "bytes": 1912,
-    "sha256": "e50e36c9ed8b74e2fbbae75f58d40fcd9fba8d2913224158c67a369c2fbc3baa"
+    "bytes": 3660,
+    "sha256": "37033b58084f75f29a4c8e37fb4be7d4a53621efa39c18c4e4fd185935398db6"
   },
   "oppdateringer/facebook-forside-mobil.png": {
     "bytes": 3269164,
@@ -4240,8 +4304,8 @@
     "sha256": "c0ad84319699402c7a32062d79118cb840bddcffa5f5567c58dafa09ee2b04e4"
   },
   "rettsspeil/index.html": {
-    "bytes": 24462,
-    "sha256": "b1b4d3f8a4bc4b61a4aed0505dae53f45733e39e1b35fce16fb9705b567d6cdb"
+    "bytes": 22895,
+    "sha256": "d52e9f7cd6a4db38dc73966e9503867e6abd312fcc5178abc9e669055b4527a1"
   },
   "review-hub.css": {
     "bytes": 2804,
