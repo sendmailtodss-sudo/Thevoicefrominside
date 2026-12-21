@@ -7,8 +7,6 @@
  function placeDirectionMenu(){if(header)document.documentElement.style.setProperty('--direction-panel-top',Math.max(8,Math.min(header.getBoundingClientRect().bottom+8,innerHeight-240))+'px')}
  document.querySelectorAll('[data-direction-menu]').forEach(d=>d.addEventListener('toggle',placeDirectionMenu));addEventListener('resize',placeDirectionMenu);placeDirectionMenu();
  const direction=window.SFIDirection?.current||document.body.dataset.siteDirection;
- header?.querySelector('nav')?.remove();
- return;
  if(header&&!['story','art','main'].includes(direction)){
   const nav=header.querySelector('nav');if(nav){const home=document.createElement('a');home.href=window.SFIDirection?.home()||(en?'/en/#top':'/#top');home.textContent=window.SFIDirection?.homeLabel()||(en?'Home · choose direction':'Hovedside · velg retning');home.dataset.changeDirection='home';nav.replaceChildren(home);}
  }
@@ -159,4 +157,23 @@
 
  paintNavigation();document.addEventListener('change',e=>{if(e.target.matches('[data-sj-language],[data-opening-language]'))queueMicrotask(paintNavigation)});new MutationObserver(paintNavigation).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
  document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('#sfi-navigation details[open]').forEach(d=>d.removeAttribute('open'))});
+})();
+
+/* Load the public-source Roomguide pilot only in content rooms, never over film. */
+(()=>{
+ 'use strict';
+ function start(){
+  if(!['story','art'].includes(document.body?.dataset.siteDirection)){
+   window.SFIRoomGuide?.destroy();return;
+  }
+  if(window.SFIRoomGuide){window.SFIRoomGuide.destroy();window.SFIRoomGuide.init();return}
+  if(window.__sfiRoomGuideLoading)return;
+  window.__sfiRoomGuideLoading=true;
+  const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/room-guide.css';document.head.append(css);
+  const script=document.createElement('script');script.src='/assets/room-guide.js';
+  script.onload=()=>{window.__sfiRoomGuideLoading=false;window.SFIRoomGuide?.init()};
+  script.onerror=()=>{window.__sfiRoomGuideLoading=false};document.head.append(script);
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
+ addEventListener('routechange',start);addEventListener('premium:routechange',start);
 })();

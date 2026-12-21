@@ -71,7 +71,3 @@ body:is([data-site-direction="story"],[data-site-direction="art"]) .sfi-brand-ma
 @keyframes sfi-home-turn{0%,100%{transform:rotateY(-17deg) rotateZ(-4deg)}50%{transform:rotateY(17deg) rotateZ(4deg)}}
 @media(max-width:390px){.sfi-header .sfi-brand-mark{display:grid;width:36px;height:36px;min-width:36px;flex-basis:36px}.sfi-header .sfi-brand{gap:8px;min-width:0;flex-shrink:1}.sfi-header .sfi-top{gap:6px}.sfi-header .sfi-brand>span:last-child{min-width:0;overflow-wrap:anywhere}}
 @media(prefers-reduced-motion:reduce){.sfi-brand-mark svg{animation:none!important;transform:none!important}}
-
-.sfi-header .sfi-brand-mark{font-size:0!important;border:0;background:url(/assets/home-experience/spine-diamond-free.webp) center/contain no-repeat}
-.sfi-header .sfi-top>a:not(.sfi-brand),.sfi-header .sfi-quick a{display:none!important}
-.sfi-header select{color:#f3efe6;background:#14181b;border:1px solid #977442;min-height:40px;padding:4px 10px}
