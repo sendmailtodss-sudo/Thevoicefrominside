@@ -30,9 +30,9 @@ works.forEach(work => work.querySelector('button').addEventListener('click', eve
 }));
 addEventListener('click', event => { if (!event.target.closest('.actions')) show(null); });
 addEventListener('keydown', event => { if (event.key === 'Escape') show(null); });
-// The paintings float slowly around the room; they stop while you look at one.
+// The paintings float around the room. Each one rests in the middle before the next; they stop while you look at one.
 const room = document.querySelector('[data-carousel]');
-let turn = 0, last = 0, held = false;
+let turn = 0, elapsed = 0, last = 0, held = false;
 room.addEventListener('pointerover', () => { held = true; });
 room.addEventListener('pointerout', () => { held = false; });
 const place = now => {
@@ -45,8 +45,12 @@ const place = now => {
     node.style.zIndex = String(1 + Math.round(depth * 30));
   });
 };
+const REST = 2600, MOVE = 1400;
 const tick = now => {
-  if (!held && last && !works.some(work => work.matches('.on, :focus-within'))) turn += (now - last) * .00016;
+  if (!held && last && !works.some(work => work.matches('.on, :focus-within'))) elapsed += now - last;
+  const part = Math.max(0, elapsed % (REST + MOVE) - REST) / MOVE;
+  const eased = part * part * (3 - 2 * part);
+  turn = (Math.floor(elapsed / (REST + MOVE)) + eased) * Math.PI * 2 / works.length;
   last = now; place(now); requestAnimationFrame(tick);
 };
 if (still) { place(0); addEventListener('resize', () => place(0)); } else requestAnimationFrame(tick);

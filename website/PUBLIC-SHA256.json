@@ -196,12 +196,12 @@
     "sha256": "e27df2c002129e666be5f31bc80161ae601467d8262d97d15f3e6b02f0a0d2be"
   },
   "assets/front/front.css": {
-    "bytes": 6179,
-    "sha256": "9f93af3f168302f10ef2733cd39b7bcf11c51e3772339cee9138af71900627fc"
+    "bytes": 6650,
+    "sha256": "1c688c7eff1ec03a6e6d23dcc518a771bd693f811bdc7418bcfc0f4648075a81"
   },
   "assets/front/front.mjs": {
-    "bytes": 2723,
-    "sha256": "6a815162f5e7e6e92ac89a14fd598c6b1278ec0a8dff2ea94b0d21e38ba1459e"
+    "bytes": 2997,
+    "sha256": "0a7f9046f0de778d3c57f804b549d6c70d8dbe646a69114daffc105e33525815"
   },
   "assets/front/galleri.webp": {
     "bytes": 145104,
@@ -3633,7 +3633,7 @@
   },
   "index.html": {
     "bytes": 21476,
-    "sha256": "66979e62bab827a6376c3569d849d533922fb2a96f0df8c1af749a64899b0225"
+    "sha256": "d90e617825c94bf3e8749f5974869f4a681413cbd45f7aee6cea78f63b08c035"
   },
   "inmaite/index.html": {
     "bytes": 40483,
