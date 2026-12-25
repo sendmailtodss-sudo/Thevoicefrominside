@@ -38,13 +38,13 @@
   ],
   "inmaite": [
     "law",
-    "Vil du klage på et vedtak, skrive et brev eller forstå en tekst? Velg det du trenger hjelp med.",
+    "Trenger du hjelp mens du sitter i fengsel? Her kan du skrive brev, få hjelp med en klage eller prøve Rettsspeil.",
     "Do you want to appeal a decision, write a letter or understand a document? Choose what you need help with.",
     "想对决定提出申诉、写信，或看懂文件吗？请选择你需要的帮助。"
   ],
   "complaint": [
     "letter",
-    "Bruk en sladdet kopi av vedtaket. Les gjennom utkastet og sjekk klagefristen før du sender noe.",
+    "Har du fått et vedtak du er uenig i? Husk å fjerne personopplysninger før du legger inn teksten.",
     "Use a redacted copy of the decision. Check the draft and the deadline before sending your appeal.",
     "请使用已隐去身份信息的决定书副本。寄出申诉信前，请核对草稿和申诉期限。"
   ],
@@ -80,7 +80,7 @@
   ],
   "plan": [
     "letter",
-    "Legg inn datoer og oppgaver du vil huske. Ta vare på planen før du lukker siden.",
+    "Når skal du møte opp, og hva må du huske? Legg det inn i planen din. Husk å lagre den før du går.",
     "Add dates and tasks you want to remember. Save your plan before you leave the page.",
     "记下重要日期和待办事项。离开页面前，请保存你的计划。"
   ],
