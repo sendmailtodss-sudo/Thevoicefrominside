@@ -300,8 +300,8 @@
     "sha256": "7fc29089d6d73a1a73da18011afdad43bc0aafbeb2ba353733f653ed7d9f8cfe"
   },
   "assets/front/v4/sprak.mjs": {
-    "bytes": 12967,
-    "sha256": "e6433ae54292f8405c9899928a7769cbe48dbcf2e980eff8ab60ee2f08f8e5d6"
+    "bytes": 13451,
+    "sha256": "372632b24ddb929946d9371d071247d51df9989772456dc2c6647c9c6fd79c21"
   },
   "assets/front/v4/steel.webp": {
     "bytes": 42426,
@@ -4408,8 +4408,8 @@
     "sha256": "36f29ceaed6f8de41100cfdf449fd20e4320c1bcfbaa066e0efae0e2bf02f899"
   },
   "rom/99-problemer/index.html": {
-    "bytes": 12131,
-    "sha256": "4c6fdc7de12bd747302b7872a5869d1b34d8dc27172d1a60cc4934743946fc80"
+    "bytes": 12313,
+    "sha256": "a7b51473f2c31407b815c755661e7227b82d4925a4d93afbbd7c8fca3013704f"
   },
   "rom/inmaite/index.html": {
     "bytes": 12472,

@@ -263,9 +263,9 @@ const WORDS = {
   "and 1 Assistant Director",
   "和1个副所长"
  ],
- "Ufiltrerte historier fra innsatte i norske fengsler. 99 innlegg fra Dagbok fra innsiden blir én bok.": [
-  "Unfiltered stories from inmates in Norwegian prisons. 99 posts from Diary from the inside become one book.",
-  "挪威监狱囚犯未经过滤的故事。《来自内部的日记》中的99篇文章将汇成一本书。"
+ "Ufiltrerte historier fra innsatte i norske fengsler. Vi vil samle 99 innlegg fra Dagbok fra innsiden i én bok.": [
+  "Unfiltered stories from people in Norwegian prisons. We want to bring 99 posts from Diary from the Inside together in one book.",
+  "挪威监狱里服刑者的真实讲述。我们希望把《来自内部的日记》中的99篇文章汇编成书。"
  ],
  "Planlagt 2027": [
   "Planned for 2027",
@@ -291,21 +291,21 @@ const WORDS = {
   "The stories are published in Diary from the inside, raw and unfiltered.",
   "故事原汁原味地发表在《来自内部的日记》中。"
  ],
- "Forlaget velger": [
-  "The publisher selects",
-  "出版社挑选"
+ "En kurator velger": [
+  "A curator selects the stories",
+  "编选人选稿"
  ],
- "En kurator fra forlaget velger ut 99 innlegg.": [
-  "A curator from the publisher selects 99 posts.",
-  "出版社的编选人挑选99篇文章。"
+ "Får vi en bokavtale, velger en kurator ut 99 innlegg til boken.": [
+  "If we secure a book deal, a curator will select 99 posts for the book.",
+  "如果签订出版合同，编选人将选出99篇文章收入书中。"
  ],
- "Alle får betalt": [
-  "Everyone gets paid",
-  "人人获得报酬"
+ "80 % til skribentene": [
+  "80% for the writers",
+  "作者共享80%的收入"
  ],
- "Alle som har bidratt til boken, får sin del.": [
-  "Everyone who has contributed to the book gets their share.",
-  "每位为本书供稿的人都会得到自己的一份。"
+ "Får vi en bokavtale, deler vi 80 % av bokinntektene mellom alle som har skrevet innlegg. Du får to andeler for hvert innlegg som blir valgt, og én for hvert av de andre.": [
+  "If we secure a book deal, we’ll share 80% of the book’s income among everyone who wrote a post. You’ll receive two shares for each post selected and one for each of your other posts.",
+  "如果签订出版合同，我们会将本书收入的80%分给所有投稿人。每篇入选文章分得两份，每篇未入选文章分得一份。"
  ],
  "Les fra boken": [
   "Read from the book",
