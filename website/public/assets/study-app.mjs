@@ -409,3 +409,46 @@ byId('fund-reset').addEventListener('click', resetFund); resetFund();
 
 const gateLabels = { adult_only_pilot_eligibility: t('Første pilot begrenset til personer over 18 år, med kontrollert deltakervilkår og håndtering av tredjepersoners opplysninger'), voluntary_participation_without_penalty: t('Reell frivillighet uten press, fordeler i soningen eller negative følger ved å avslå eller trekke seg'), accountable_controller: t('Navngitt behandlingsansvarlig og tydelig kontaktpunkt'), lawful_basis_articles_6_9_10: t('Vurdert rettslig grunnlag, også for helse- og straffesaksopplysninger'), dpia_and_security_review: t('Personvernkonsekvensvurdering og uavhengig sikkerhetsgjennomgang'), processor_contracts_and_regions: t('Databehandleravtaler, behandlingsregioner og underleverandører'), legal_method_validation: t('Versjonerte rettskilder og validert analysemetode'), independent_human_review: t('Metodekontroll og rutine for faglig oppfølging; advokatvurdering av en mulig sak kommer etter innsamling og foreløpig analyse'), contact_custodian_and_key_management: t('Separat kontaktforvalter, tilgangsstyring og nøkkelforvaltning'), withdrawal_and_retention_process: t('Uttak, oppbevaringsfrister, innsyn og sletting'), abuse_and_duplicate_case_controls: t('Kontroll av duplikater, falske bidrag og skadelige opplastinger'), lawyer_account_mandate_and_bank_authority: t('Avtale om kontohold, bidragsvilkår og bankfullmakt der bare kontoansvarlig advokat disponerer midlene; et senere rettslig oppdrag avtales særskilt'), refund_and_reconciliation_operations: t('Testet avstemming, advokatstyrt refusjon, kostnadsfordeling og rapportering'), user_publication_approval: t('Prosjekteierens uttrykkelige publiseringsgodkjenning') };
 for (const key of productionReadiness().missing) byId('study-gates').append(element('li', gateLabels[key]));
+
+// Only invented cases. Never derive the examples from a visitor's input.
+{
+  const background = byId('study-background');
+  if (langIndex === 2) {
+    byId('local-intro').textContent = '仅在此浏览器中检查已隐去身份信息的文本。暂不接受提交，也无法联系律师。';
+    background.querySelector('summary').textContent = '研究与法律援助 · 演示数据';
+  }
+  const reveal = () => {
+    const section = document.getElementById(location.hash.slice(1));
+    if (section && background.contains(section)) {
+      background.open = true;
+      section.scrollIntoView();
+    }
+  };
+  addEventListener('hashchange', reveal);
+  reveal();
+  const demo = byId('two-examples');
+  demo.querySelector('summary').textContent = words('Prøv med to oppdiktede saker','Try two fictional cases','查看两个虚构案例');
+  const labels = {
+    appeal: words('Klage og frist','Appeal and deadline','申诉与期限'),
+    notification: words('Mottak av vedtak','Receipt of decision','收到决定书'),
+    impartiality: words('Habilitet','Impartiality','公正性')
+  };
+  const samples = [
+    ['A', 'Klagefrist etter mottatt vedtak.'],
+    ['B', 'Klage og spørsmål om habilitet.']
+  ];
+  const matches = samples.map(([key, text]) => {
+    const codes = topicCodes(text);
+    demo.append(element('p', key + ' · ' + codes.map(code => labels[code] || code).join(' · ')));
+    return codes;
+  });
+  const common = matches[0].filter(code => matches[1].includes(code));
+  demo.append(element('p', words('Felles tema', 'Shared topic', '共同主题') + ' — ' + common.map(code => labels[code]).join(', ')));
+  demo.append(element('p', words('Ordtreff sier ikke om det er gjort feil. Ingen virkelige saker er med.', 'Keyword matches do not establish wrongdoing. No real cases are included.', '关键词匹配不能证明存在错误。示例不包含真实案件。')));
+}
+
+const languageSelect = document.querySelector('[data-primary-language]');
+languageSelect.setAttribute('aria-label', words('Språk','Language','语言'));
+languageSelect.addEventListener('change', () => {
+  try { localStorage.setItem('tvfi-lang', {no:'nb',en:'en','zh-Hans':'zh'}[languageSelect.value]); } catch {}
+});

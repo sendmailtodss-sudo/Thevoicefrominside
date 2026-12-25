@@ -8,32 +8,38 @@
   <title>Rettsspeil – privat prototype | Stemmen fra innsiden</title>
   <link rel="stylesheet" href="/assets/study.css">
   <script type="module" src="/assets/study-app.mjs"></script>
-<link rel="stylesheet" href="/assets/i18n.css"><script defer src="/assets/i18n.js"></script><link rel="stylesheet" href="/assets/site-navigation.css"><script defer src="/assets/site-navigation.js"></script><link rel="stylesheet" href="/assets/editorial-design-system.css">
-<link rel="stylesheet" href="/assets/split-navigation.css">
-<link rel="stylesheet" href="/assets/site-direction.css">
-</head>
-<body class="sfi-navigation-ready sfi-editorial sfi-editorial-tool" data-site-direction="story">
-<!-- site-navigation-start -->
-<a class="sfi-skip" href="#main">Hopp til innholdet</a>
-<header class="sfi-header" data-site-navigation>
- <div class="sfi-top"><a class="sfi-brand" href="/"><span class="sfi-brand-mark" aria-hidden="true">✦</span><span>STEMMEN FRA INNSIDEN<small>THE VOICE FROM INSIDE</small></span></a>
- <div class="sfi-quick"><a data-language-link href="/en/rettsspeil/" lang="en">English</a></div>
- <button class="sfi-menu-button" data-menu-toggle aria-controls="sfi-navigation" aria-expanded="true" type="button">Meny</button></div>
- <nav class="sfi-navigation" id="sfi-navigation" aria-label="Hovedmeny"><ul><li class="sfi-section"><a href="/#top" data-return-main><span data-nav-no="Tilbake til hovedmenyen" data-nav-en="Back to the main menu" data-nav-zh="返回主菜单">Tilbake til hovedmenyen</span></a></li><li class="sfi-section"><a href="/dagbok/" ><span data-nav-no="Dagbok fra innsiden" data-nav-en="Diary from Inside" data-nav-zh="来自内部的日记">Dagbok fra innsiden</span></a><details data-diary-menu><summary aria-label="Dagbok fra innsiden">⌄</summary><ul class="sfi-submenu"><li><a data-diary-entry href="/dagbok/2026-11-12-svar-til-regionen/">12.11.2026 · Innsatt 260146</a></li><li><a data-diary-entry href="/dagbok/2026-11-11-o-dog/">11.11.2026 · Innsatt 260146</a></li><li><a data-diary-entry href="/dagbok/2026-11-09-vi-krever-svar/">09.11.2026 · Innsatt 260146</a></li><li><a data-diary-entry href="/dagbok/2026-11-07-gi-joe/">07.11.2026 · Innsatt 260146</a></li><li><a data-diary-entry href="/dagbok/fem-minutter-i-skolegangen/">04.11.2026 · Innsatt 250418</a></li><li><a data-diary-entry href="/dagbok/trening/">01.11.2026 · Innsatt 260146</a></li><li><a data-diary-entry href="/dagbok/nar-dorene-til-kunnskapen-stenges/">23.10.2026 · Innsatt 260146</a></li><li><a data-diary-entry href="/dagbok/skoleplassen/">22.10.2026 · Innsatt 260146</a></li><li><a data-diary-entry href="/dagbok/treningsbeltet/">21.10.2026 · Innsatt 260146</a></li><li><a data-diary-entry href="/dagbok/lar-bak-murene/">11.08.2026 · Innsatt 260146</a></li></ul></details></li><li class="sfi-section"><a href="/presse/" ><span data-nav-no="Fri presse" data-nav-en="Free press" data-nav-zh="新闻自由">Fri presse</span></a></li><li class="sfi-section"><a href="/juridisk-motvekt/" ><span data-nav-no="Juridisk verktøy" data-nav-en="Legal tools" data-nav-zh="法律工具">Juridisk verktøy</span></a></li><li class="sfi-section"><a href="/rettsspeil/" ><span data-nav-no="Rettspeil" data-nav-en="Justice Mirror" data-nav-zh="正义之镜">Rettspeil</span></a></li><li class="sfi-section"><a href="/boken/" ><span data-nav-no="Boken" data-nav-en="The Book" data-nav-zh="书籍">Boken</span></a></li></ul></nav>
+<link rel="stylesheet" href="/assets/i18n.css"><script defer src="/assets/i18n.js"></script></head>
+<body>
+<header class="masthead" data-study-head>
+<a href="/rom/inmaite/" translate="no">← InmAIte</a>
+<select data-primary-language aria-label="Språk"><option value="no">Norsk</option><option value="en">English</option><option value="zh-Hans">简体中文</option></select>
 </header>
-<!-- site-navigation-end -->
-<div class="review-banner">Lokale verktøy og prototyper. Reell innsending og betaling er ikke åpnet.</div>
-<header class="masthead"><a href="/">STEMMEN FRA INNSIDEN</a><span>Lokal prototype · ingen ekstern saksinnsending</span><nav aria-label="Språk"><a href="/rettsspeil/" lang="nb" aria-current="page">🇳🇴 Norsk</a> · <a href="/en/rettsspeil/" lang="en">🇬🇧 English</a></nav></header>
 <main id="main">
-  <section class="hero" aria-labelledby="hero-title">
-    <p class="eyebrow">Dokumentasjon · fellesskap · uavhengig gjennomgang</p>
-    <h1 id="hero-title">Rettsspeil</h1>
-    <p class="lead">Når flere stiller de samme spørsmålene, kan vi undersøke dem sammen.</p>
-    <p>Et arbeidsrom for å forstå vedtak og undersøke mønstre i saksbehandling. Målet er et etterprøvbart grunnlag for faglig gjennomgang, innsyn og eventuell rettslig hjelp.</p>
-    <div class="notice"><strong>Dette er en prototype.</strong> Du kan teste lokal tekstgjennomgang og en simulert undersøkelse. Ekte forskningsbidrag, kontaktregistrering, ekstern KI-analyse og betaling er stengt. Analyseeksemplene og kontodemonstrasjonen bruker oppdiktede testdata. Et eget felt viser bare en eventuell bekreftet kontorapport fra serveren.</div>
-    <nav class="section-nav" aria-label="På denne siden"><a href="#path">Tre faser mot juridisk vurdering</a><a href="#progress">Følg fremdriften</a><a href="#local">1. Forstå et vedtak</a><a href="#study">2. Se undersøkelsen</a><a href="#fund">3. Se advokatkontoen</a><a href="#participation">Før deltakelse åpnes</a></nav>
-  </section>
+  <section class="hero" aria-labelledby="hero-title"><h1 id="hero-title">Rettsspeil</h1><p id="local-intro" translate="no">Sjekk en sladdet tekst i nettleseren. Innsending og kontakt med advokat er stengt.</p></section>
 
+
+  <section id="local" class="panel" aria-labelledby="local-title">
+    
+    <h2 id="local-title">Forstå et vedtak</h2>
+    <p>Faste søkeregler finner mulige relevante utdrag og spørsmål. Dette er <strong>ikke en KI- eller advokatanalyse</strong>, og manglende treff betyr ikke manglende lovoppfyllelse. Verktøyet avgjør ikke skyld, motiv, klagefrist eller erstatningskrav.</p>
+    <details id="two-examples" translate="no"><summary></summary></details>
+    <form id="study-local-form" autocomplete="off">
+      <p>Bruk bare en sladdet tekstkopi. Originalen blir hos deg. Analysen skjer i fanen. Den sender ingenting til Rettsspeil eller advokat.</p>
+      <label class="check"><input id="study-redacted" type="checkbox" required autocomplete="off"><span id="study-redacted-label" translate="no"></span></label>
+      <div class="field-row"><label for="study-authority">Hvilket organ gjelder teksten?<select id="study-authority"><option value="kriminalomsorg">Kriminalomsorgen: fengsel, region eller KDI</option><option value="nav">NAV</option><option value="barnevern">Barnevernet</option><option value="statsforvalteren">Statsforvalteren</option><option value="tilsynsradet">Tilsynsrådet</option><option value="sivilombudet">Sivilombudet</option></select></label><label for="study-file">Åpne en lokal tekstfil (.txt, maks 1 MB)<input id="study-file" disabled type="file" accept=".txt,text/plain"></label></div>
+      <p class="small">Har du flere dokumenter, en PDF eller et skannet brev? <a href="/maite/">Åpne det nye MAITE-saksarbeidsrommet</a> for dokumentregister, lokal OCR, mottaksdato, kronologi og utkast. Denne enkle tekstgjennomgangen beholder sin egen arbeidsflate.</p>
+      <label for="study-source">Vedtakstekst<textarea id="study-source" disabled rows="10" maxlength="160000" spellcheck="false" placeholder="Du kan bruke eksempelteksten nedenfor. Ved egen tekst: fjern unødvendige navn, fødselsnumre og andre identifikatorer først."></textarea></label>
+      <label class="check"><input id="study-verified" type="checkbox" required disabled autocomplete="off"><span id="study-verified-label" translate="no"></span></label>
+      <label class="check"><input id="study-complete" type="checkbox"> Jeg har også sett på relevante vedlegg og tidligere avgjørelser. Dette er min egen opplysning, ikke verifisert av systemet.</label>
+      <div class="actions"><button type="button" id="study-example" class="secondary">Sett inn syntetisk eksempel</button><button type="button" id="study-analyze" disabled>Gå gjennom teksten lokalt</button><button type="button" id="study-clear" class="secondary">Tøm dette arbeidsrommet</button></div>
+      <p class="small">Teksten sendes ikke til server eller KI-leverandør, og denne siden bruker ingen analysetjeneste eller nettleserlagring for saksinnhold. «Tøm» fjerner innhold fra grensesnittet og programmets referanser. Sikker sletting fra enheten, nettleserminnet, utvidelser eller dine originalfiler kan ikke garanteres.</p>
+    </form>
+    <p id="study-status" class="status" role="status" aria-live="polite"></p>
+    <div id="study-review" hidden></div>
+    <div id="study-export-wrap" hidden><button id="study-export" type="button">Last ned privat arbeidsnotat</button><p class="small">Notatet kan inneholde dine tekstutdrag og merknader. Det er ikke anonymisert og skal ikke publiseres. Ingenting blir sendt ved nedlasting.</p></div>
+    <details><summary>Hva med automatisk KI-analyse?</summary><p><a href="/analyseverksted/">Åpne analyseverkstedet</a> for flere dokumenter, daterte regeltekster og kontroll av strukturerte modellresultater mot nøyaktige sitater. En separat lokal kjører er laget for en valgt KI-leverandør, men krever API-nøkkel og uttrykkelig godkjenning av innholdet før sending. Ingen ekte saker er sendt eller modellkonto koblet til. Foreløpig maskinanalyse krever ikke advokatvurdering. Kildekontrollen bekrefter ikke rettslig riktighet, og private resultater går ikke automatisk inn i offentlig statistikk. «Maks innsats» eller lang behandlingstid garanterer ikke et riktig svar.</p></details>
+  </section>
+  <details id="study-background" class="panel"><summary translate="no">Om undersøkelsen og advokathjelp · testdata</summary>
   <section id="path" class="panel" aria-labelledby="path-title">
     <p class="eyebrow">Dokumentgrunnlag og finansiering utvikles parallelt</p>
     <h2 id="path-title">Tre faser – advokatvurdering når grunnlaget er klart</h2>
@@ -65,26 +71,7 @@
     <details><summary>Hvordan oppdateringene skal kontrolleres</summary><p>En offentlig rapport skal bygge på et kontrollert underlag og få en synlig dato. Små grupper og små endringer skjules når de kan røpe hvem som deltar. Tall for prioriterte eller advokatvurderte spørsmål trenger underlag fra minst ti ulike personer før de kan vises; også sammenhengen med tidligere rapporter må kontrolleres. Dette er ikke en garanti for anonymitet.</p><p>Dublettkontrollen her er demonstrert med testnøkler. Reell kontroll av unike personer og vedtak, analyseproveniens og sentral rapportgodkjenning gjenstår før ekte innsending. En lokal tekstgjennomgang eller et MAITE-utkast havner ikke automatisk i oversikten.</p><p>Dette eksemplet har sitt eget underlag. Institusjonsfordelingen og advokatkontoen lenger ned er separate demonstrasjoner, med andre enheter og testtall.</p><p><a href="/gjennomgang/fremdrift/">Les definisjonene og planen for fremdriftsoversikten</a>.</p></details>
   </section>
 
-  <section id="local" class="panel" aria-labelledby="local-title">
-    <p class="eyebrow">Trinn 1 · i denne nettleserfanen</p>
-    <h2 id="local-title">Forstå et vedtak</h2>
-    <p>Faste søkeregler finner mulige relevante utdrag og spørsmål. Dette er <strong>ikke en KI- eller advokatanalyse</strong>, og manglende treff betyr ikke manglende lovoppfyllelse. Verktøyet avgjør ikke skyld, motiv, klagefrist eller erstatningskrav.</p>
-    <form id="study-local-form" autocomplete="off">
-      <p>Bruk bare en sladdet tekstkopi. Originalen blir hos deg. Analysen skjer i fanen. Den sender ingenting til Rettsspeil eller advokat.</p>
-      <label class="check"><input id="study-redacted" type="checkbox" required autocomplete="off"><span id="study-redacted-label" translate="no"></span></label>
-      <div class="field-row"><label for="study-authority">Hvilket organ gjelder teksten?<select id="study-authority"><option value="kriminalomsorg">Kriminalomsorgen: fengsel, region eller KDI</option><option value="nav">NAV</option><option value="barnevern">Barnevernet</option><option value="statsforvalteren">Statsforvalteren</option><option value="tilsynsradet">Tilsynsrådet</option><option value="sivilombudet">Sivilombudet</option></select></label><label for="study-file">Åpne en lokal tekstfil (.txt, maks 1 MB)<input id="study-file" disabled type="file" accept=".txt,text/plain"></label></div>
-      <p class="small">Har du flere dokumenter, en PDF eller et skannet brev? <a href="/maite/">Åpne det nye MAITE-saksarbeidsrommet</a> for dokumentregister, lokal OCR, mottaksdato, kronologi og utkast. Denne enkle tekstgjennomgangen beholder sin egen arbeidsflate.</p>
-      <label for="study-source">Vedtakstekst<textarea id="study-source" disabled rows="10" maxlength="160000" spellcheck="false" placeholder="Du kan bruke eksempelteksten nedenfor. Ved egen tekst: fjern unødvendige navn, fødselsnumre og andre identifikatorer først."></textarea></label>
-      <label class="check"><input id="study-verified" type="checkbox" required disabled autocomplete="off"><span id="study-verified-label" translate="no"></span></label>
-      <label class="check"><input id="study-complete" type="checkbox"> Jeg har også sett på relevante vedlegg og tidligere avgjørelser. Dette er min egen opplysning, ikke verifisert av systemet.</label>
-      <div class="actions"><button type="button" id="study-example" class="secondary">Sett inn syntetisk eksempel</button><button type="button" id="study-analyze" disabled>Gå gjennom teksten lokalt</button><button type="button" id="study-clear" class="secondary">Tøm dette arbeidsrommet</button></div>
-      <p class="small">Teksten sendes ikke til server eller KI-leverandør, og denne siden bruker ingen analysetjeneste eller nettleserlagring for saksinnhold. «Tøm» fjerner innhold fra grensesnittet og programmets referanser. Sikker sletting fra enheten, nettleserminnet, utvidelser eller dine originalfiler kan ikke garanteres.</p>
-    </form>
-    <p id="study-status" class="status" role="status" aria-live="polite"></p>
-    <div id="study-review" hidden></div>
-    <div id="study-export-wrap" hidden><button id="study-export" type="button">Last ned privat arbeidsnotat</button><p class="small">Notatet kan inneholde dine tekstutdrag og merknader. Det er ikke anonymisert og skal ikke publiseres. Ingenting blir sendt ved nedlasting.</p></div>
-    <details><summary>Hva med automatisk KI-analyse?</summary><p><a href="/analyseverksted/">Åpne analyseverkstedet</a> for flere dokumenter, daterte regeltekster og kontroll av strukturerte modellresultater mot nøyaktige sitater. En separat lokal kjører er laget for en valgt KI-leverandør, men krever API-nøkkel og uttrykkelig godkjenning av innholdet før sending. Ingen ekte saker er sendt eller modellkonto koblet til. Foreløpig maskinanalyse krever ikke advokatvurdering. Kildekontrollen bekrefter ikke rettslig riktighet, og private resultater går ikke automatisk inn i offentlig statistikk. «Maks innsats» eller lang behandlingstid garanterer ikke et riktig svar.</p></details>
-  </section>
+  
 
   <section id="study" class="panel" aria-labelledby="study-title">
     <p class="eyebrow">Trinn 2 · bare syntetiske testdata</p>
@@ -125,8 +112,7 @@
     <div class="notice"><strong>Deltakelse er ikke åpnet.</strong> Ingen avkryssing på denne siden aktiverer ekte innsamling. Behandlingsgrunnlag for opplysninger om blant annet helse og straffbare forhold må vurderes særskilt. Samtykke alene løser ikke alle krav.</div>
     <details><summary>Før en offentlig lansering</summary><ul id="study-gates"></ul><p>Arbeidsutgaven må godkjennes av prosjektets eier. En etterprøvbar metode, sikkerhetsgjennomgang og avklart driftsansvar må komme før reell innsamling.</p></details>
   </section>
+</details>
 </main>
 <footer><p>Rettsspeil · Stemmen fra innsiden · Privat prototype</p><p>Analyseeksemplene er oppdiktede. Eventuelle bekreftede kontobeløp vises kun i det særskilte rapportfeltet, uten giveropplysninger.</p><a href="/klagehjelp/">Åpne eksisterende klagehjelp</a> · <a href="/innsyn/">Finn innsynsmaler</a></footer>
-<footer class="clean-section-footer"><a href="/#top" data-return-main><span data-nav-no="Tilbake til hovedmenyen" data-nav-en="Back to the main menu" data-nav-zh="返回主菜单">Tilbake til hovedmenyen</span></a></footer><script defer src="/assets/split-navigation.js"></script>
-<script defer src="/assets/site-direction.js"></script>
 </body></html>
