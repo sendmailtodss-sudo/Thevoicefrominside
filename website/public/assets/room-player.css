@@ -32,3 +32,8 @@ body .listen-film audio{display:block;position:static;width:100%;height:48px;min
 .wall-options>div{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr))}
 .ig-page .gallery-wall-rail .wall-options select{width:100%;height:auto;min-height:48px;line-height:1.45;padding:10px}
 .ig-page .gallery-wall-rail .gw-collection-count{grid-column:1/-1}
+
+body button.listen-room{display:grid;place-items:center;border-radius:50%;padding:0;margin-block:5px;width:44px;height:44px;min-height:44px;box-shadow:none;background:transparent;color:inherit;border:1px solid #93836596}
+body button.listen-room:hover{background:#253135;color:#fff}
+body .five-tools button.listen-room{margin:0;color:#f1d7a2}
+body.b button.listen-room{color:#ebc792}

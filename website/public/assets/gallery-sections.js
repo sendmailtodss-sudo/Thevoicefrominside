@@ -42,9 +42,17 @@
   };
   addEventListener('pageshow', showFilters);
   showFilters();
+  const heading = document.querySelector('#gallery-title');
+  const galleryTitle = heading.textContent;
+  const originalTitle = document.title;
+  const communityTitle = chinese ? '互助社区' : location.pathname.startsWith('/en/') ? 'Community' : 'Fellesskapet';
   const refresh = () => {
     if (location.hash === '#musikk') return location.replace(studio.href);
     const active = panels.find(panel => '#' + panel.id === location.hash);
+    const community = active?.id === 'forum';
+    heading.textContent = community ? communityTitle : galleryTitle;
+    document.title = community ? communityTitle : originalTitle;
+    nav.hidden = community;
     for (const panel of panels) panel.hidden = panel !== active;
     document.querySelector('.art-list').hidden = !!active;
     document.querySelector('.focus-bottom').hidden = !!active && active.id !== 'delta' && active.id !== 'shop';
@@ -55,7 +63,7 @@
       else link.removeAttribute('aria-current');
     }
 
-    if (active) nav.scrollIntoView({block:'nearest'});
+    if (active && !community) nav.scrollIntoView({block:'nearest'});
   };
   addEventListener('hashchange',refresh);
   refresh();

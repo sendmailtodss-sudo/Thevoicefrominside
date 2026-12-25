@@ -108,7 +108,10 @@
   const t = (...texts) => texts[lang()];
   const current = () => key === 'galleri' && Object.hasOwn(rooms,location.hash.slice(1)) && ['delta','shop','forum','samarbeid'].includes(location.hash.slice(1)) ? location.hash.slice(1) : key;
   const place = () => {
-    trigger.textContent = '▷  ' + t('Hør forklaringen','Listen to the guide','收听介绍');
+    const label = t('Hør forklaringen','Listen to the guide','收听介绍');
+    trigger.setAttribute('aria-label',label);
+    trigger.title = label;
+    trigger.innerHTML = '<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8M19 5q7 7 0 14"/></svg>';
     const target = document.querySelector(script.dataset.place);
     if (target && target.nextElementSibling !== trigger) target.after(trigger);
   };
@@ -149,7 +152,7 @@
     find('button').textContent = t('Lukk','Close','关闭') + ' ×';
     find('p').textContent = info[lang()+1];
     find('small').textContent = t('KI-stemme og illustrasjon','AI voice and illustration','人工智能配音与插图');
-    voice.setAttribute('aria-label',trigger.textContent);
+    voice.setAttribute('aria-label',trigger.title);
     dialog.showModal();
     film.hidden = still.matches || !!navigator.connection?.saveData;
     if (!film.hidden) {

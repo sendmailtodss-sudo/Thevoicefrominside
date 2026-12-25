@@ -20,37 +20,19 @@
 <link rel="alternate" hreflang="en" href="https://thevoicefrominside.dev/en/">
 <link rel="alternate" hreflang="x-default" href="https://thevoicefrominside.dev/">
 <link rel="preload" href="/assets/front/v4/fonts/big-shoulders-display-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/journey/film-player.css?v=34db9e3be5cd"><link rel="stylesheet" href="/assets/front/v4/forside.css"><script src="/assets/journey/film-player.js?v=d0aa9bf96b4e" defer></script><script type="module" src="/assets/front/v4/forside.mjs"></script><link rel="stylesheet" href="/assets/room-player.css"><script defer data-room-guide="home" data-place="#quick header" src="/assets/room-player.js"></script></head>
+<link rel="stylesheet" href="/assets/journey/film-player.css?v=34db9e3be5cd"><link rel="stylesheet" href="/assets/front/v4/forside.css"><script src="/assets/journey/film-player.js?v=d0aa9bf96b4e" defer></script><script type="module" src="/assets/front/v4/forside.mjs"></script><link rel="stylesheet" href="/assets/room-player.css"><script defer data-room-guide="home" data-place=".five .lang" src="/assets/room-player.js"></script></head>
 <body id="top" class="front-home alt"><a class="skip" href="#main">Hopp til innholdet</a>
 <main class="page" id="main">
   <h1 class="sr">Dagbok fra innsiden</h1>
-  <div class="lang" role="group" aria-label="Språk" hidden><button type="button" aria-pressed="true" lang="nb">NO</button><button type="button" aria-pressed="false" lang="en">EN</button><button type="button" aria-pressed="false" lang="zh" aria-label="中文 (kinesisk)">中文</button></div>
-  <button type="button" class="quick-open" aria-haspopup="dialog" aria-controls="quick"><span aria-hidden="true">☰</span> Meny</button>
-  <dialog id="quick" aria-labelledby="quick-title">
-    <header><h2 id="quick-title">Meny</h2><form method="dialog"><button>Lukk</button></form></header>
-    <nav>
-      <a href="/dagbok/" data-no="/dagbok/" data-en="/en/dagbok/">Dagboken</a>
-      <a href="/rom/99-problemer/">99 problemer</a>
-      <a href="/rom/inmaite/">InmAIte</a>
-      <a href="/rom/stott-fengselet/">Støtt prosjektet</a>
-      <a href="/kunstfellesskap/" data-no="/kunstfellesskap/" data-en="/en/creative-community/" data-zh="/kunstfellesskap/?lang=zh-Hans">Kunst</a>
-      <a href="/musikk/" data-no="/musikk/" data-en="/en/music/" data-zh="/musikk/?lang=zh-Hans">Musikk</a>
-      <a href="/kunstfellesskap/#delta" data-no="/kunstfellesskap/#delta" data-en="/en/creative-community/#delta" data-zh="/kunstfellesskap/?lang=zh-Hans#delta">Send inn</a>
-      <a href="/kunstfellesskap/#shop" data-no="/kunstfellesskap/#shop" data-en="/en/creative-community/#shop" data-zh="/kunstfellesskap/?lang=zh-Hans#shop">Nettbutikk</a>
-      <a href="/kunstfellesskap/#forum" data-no="/kunstfellesskap/#forum" data-en="/en/creative-community/#forum" data-zh="/kunstfellesskap/?lang=zh-Hans#forum">Forum</a>
-      <a href="/kunstfellesskap/#samarbeid" data-no="/kunstfellesskap/#samarbeid" data-en="/en/creative-community/#samarbeid" data-zh="/kunstfellesskap/?lang=zh-Hans#samarbeid">Støtt</a>
-      <a href="/om-oss/" data-no="/om-oss/" data-en="/en/about/">Om oss</a>
-      <a href="/collaborate/" data-no="/collaborate/" data-en="/en/collaborate/">Kontakt</a>
-    </nav>
-  </dialog>
+  <header class="five">
+    <nav aria-label="Hovedmeny"><a href="/dagbok/" data-no="/dagbok/" data-en="/en/dagbok/">Dagboken</a>
+      <a href="/kunstfellesskap/" data-no="/kunstfellesskap/" data-en="/en/creative-community/" data-zh="/kunstfellesskap/?lang=zh-Hans">Galleriet</a>
+      <a href="/rom/inmaite/" data-no="/rom/inmaite/" data-en="/rom/inmaite/?lang=en" data-zh="/rom/inmaite/?lang=zh-Hans">InmAIte</a>
+      <a href="/kunstfellesskap/#forum" data-no="/kunstfellesskap/#forum" data-en="/en/creative-community/#forum" data-zh="/kunstfellesskap/?lang=zh-Hans#forum">Fellesskapet</a>
+      <a href="/rom/99-problemer/" data-no="/rom/99-problemer/" data-en="/rom/99-problemer/?lang=en" data-zh="/rom/99-problemer/?lang=zh-Hans">Boken</a></nav>
+    <div class="five-tools"><div class="lang" role="group" aria-label="Språk" hidden><button type="button" aria-pressed="true" lang="nb">NO</button><button type="button" aria-pressed="false" lang="en">EN</button><button type="button" aria-pressed="false" lang="zh" aria-label="中文 (kinesisk)">中文</button></div></div>
+  </header>
   <section class="half prison" aria-label="Fengselet">
-    <nav class="bar top" aria-label="Hovedmeny fengselet">
-      <ul>
-        <li><a class="plate " href="/rom/inmaite/" aria-label="InmAIte"><span aria-hidden="true">Inm<span class="ai">AI</span>te</span></a></li>
-        <li><a class="plate " href="/rom/99-problemer/" title="Boken: 99 problemer og 1 ass. direktør">99 problemer</a></li>
-        <li><a class="plate " href="/rom/stott-fengselet/">Støtt prosjektet</a></li>
-      </ul>
-    </nav>
     <div class="gate">
       <img src="/assets/front/v4/port-2000.webp" srcset="/assets/front/v4/port-2000.webp 2000w, /assets/front/v4/port.webp 3976w" sizes="(max-width:960px) 100vw, 50vw" width="3976" height="4036" fetchpriority="high" alt="Fengselsporten med krone, skjold med diamant og stålbokstavene KriminalSorgen og Dagbok fra innsiden">
       <img class="pillar" src="/assets/front/v4/soyle.webp" width="655" height="2009" alt="">
@@ -77,35 +59,13 @@
       <div class="slot t" aria-hidden="true"></div><div class="slot b" aria-hidden="true"></div><span class="grip" aria-hidden="true"></span>
       <a class="play" href="/assets/journey/filmreisen-281082b28800544a.mp4" data-film aria-label="Spill av filmen"></a>
     </div>
-    <nav class="bar bottom" aria-label="Fengselet: følg oss og mer">
-      <ul class="soc">
-        <li><a class="plate icon b-facebook" href="https://facebook.com/1419948764543987" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg class="ico" aria-hidden="true" viewBox="0 0 512 512"><path d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256C0 376 82.7 476.8 194.2 504.5l0-170.3-52.8 0 0-78.2 52.8 0 0-33.7c0-87.1 39.4-127.5 125-127.5 16.2 0 44.2 3.2 55.7 6.4l0 70.8c-6-.6-16.5-1-29.6-1-42 0-58.2 15.9-58.2 57.2l0 27.8 83.6 0-14.4 78.2-69.3 0 0 175.9C413.8 494.8 512 386.9 512 256z"/></svg></a></li>
-        <li><a class="plate icon b-x" href="https://x.com/innsatt260146" target="_blank" rel="noopener noreferrer" aria-label="X"><svg class="ico" aria-hidden="true" viewBox="0 0 448 512"><path d="M357.2 48L427.8 48 273.6 224.2 455 464 313 464 201.7 318.6 74.5 464 3.8 464 168.7 275.5-5.2 48 140.4 48 240.9 180.9 357.2 48zM332.4 421.8l39.1 0-252.4-333.8-42 0 255.3 333.8z"/></svg></a></li>
-        <li><a class="plate txt" href="/om-oss/" data-no="/om-oss/" data-en="/en/about/">Om oss</a></li>
-        <li><a class="plate txt" href="/collaborate/" data-no="/collaborate/" data-en="/en/collaborate/">Kontakt</a></li>
-      </ul>
-    </nav>
   </section>
   <section class="half gallery" aria-label="Galleriet">
-    <nav class="bar top" aria-label="Hovedmeny galleriet">
-      <ul>
-        <li><a class="plate gold" href="/kunstfellesskap/" data-no="/kunstfellesskap/" data-en="/en/creative-community/" data-zh="/kunstfellesskap/?lang=zh-Hans">Kunst</a></li>
-        <li><a class="plate gold" href="/musikk/" data-no="/musikk/" data-en="/en/music/" data-zh="/musikk/?lang=zh-Hans">Musikk</a></li>
-        <li><a class="plate gold" href="/kunstfellesskap/#shop" data-no="/kunstfellesskap/#shop" data-en="/en/creative-community/#shop" data-zh="/kunstfellesskap/?lang=zh-Hans#shop">Nettbutikk</a></li>
-        <li><a class="plate gold" href="/kunstfellesskap/#forum" data-no="/kunstfellesskap/#forum" data-en="/en/creative-community/#forum" data-zh="/kunstfellesskap/?lang=zh-Hans#forum">Forum</a></li>
-        <li><a class="plate gold" href="/kunstfellesskap/#samarbeid" data-no="/kunstfellesskap/#samarbeid" data-en="/en/creative-community/#samarbeid" data-zh="/kunstfellesskap/?lang=zh-Hans#samarbeid">Støtt</a></li>
-      </ul>
-    </nav>
     <div class="hall">
       <img src="/assets/front/v4/galleri.webp" width="4096" height="4096" alt="Galleriet fra filmen: en lys hvit hall med gullrammer, spørsmålstegn og en gyllen dør i enden">
       <div class="belt" id="belt" aria-hidden="true"></div>
       <div class="cap" id="cap" role="group" aria-label="Kunstverk fra innsiden"><a class="name" href="/kunstfellesskap/verk/gjenbruk/"><span data-title>GJENBRUK</span><small>Innsatt 260146</small></a><span class="more"><a data-work href="/kunstfellesskap/verk/gjenbruk/">Se verket</a><a href="/kunstner/" data-no="/kunstner/" data-en="/en/artist/">Kunstneren</a><a data-share href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fthevoicefrominside.dev%2Fkunstfellesskap%2Fverk%2Fgjenbruk%2F" target="_blank" rel="noopener noreferrer">Del på Facebook</a></span></div>
     </div>
-    <nav class="bar bottom" aria-label="Galleriet: følg oss og mer">
-      <ul class="soc">
-        <li><a class="plate gold txt" href="/om-oss/" data-no="/om-oss/" data-en="/en/about/">Om oss</a></li>
-        <li><a class="plate gold txt" href="/collaborate/" data-no="/collaborate/" data-en="/en/collaborate/">Kontakt</a></li>
-      </ul>
-    </nav>
   </section>
+  <footer class="five-foot"><a href="/om-oss/" data-no="/om-oss/" data-en="/en/about/">Om oss</a> <a href="/collaborate/" data-no="/collaborate/" data-en="/en/collaborate/">Kontakt</a> <a href="/rom/stott-fengselet/" data-no="/rom/stott-fengselet/" data-en="/rom/stott-fengselet/?lang=en" data-zh="/rom/stott-fengselet/?lang=zh-Hans">Støtt prosjektet</a><div class="five-social"><a class="plate icon b-facebook" href="https://facebook.com/1419948764543987" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg class="ico" aria-hidden="true" viewBox="0 0 512 512"><path d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256C0 376 82.7 476.8 194.2 504.5l0-170.3-52.8 0 0-78.2 52.8 0 0-33.7c0-87.1 39.4-127.5 125-127.5 16.2 0 44.2 3.2 55.7 6.4l0 70.8c-6-.6-16.5-1-29.6-1-42 0-58.2 15.9-58.2 57.2l0 27.8 83.6 0-14.4 78.2-69.3 0 0 175.9C413.8 494.8 512 386.9 512 256z"/></svg></a><a class="plate icon b-x" href="https://x.com/innsatt260146" target="_blank" rel="noopener noreferrer" aria-label="X"><svg class="ico" aria-hidden="true" viewBox="0 0 448 512"><path d="M357.2 48L427.8 48 273.6 224.2 455 464 313 464 201.7 318.6 74.5 464 3.8 464 168.7 275.5-5.2 48 140.4 48 240.9 180.9 357.2 48zM332.4 421.8l39.1 0-252.4-333.8-42 0 255.3 333.8z"/></svg></a></div></footer>
 </main></body></html>

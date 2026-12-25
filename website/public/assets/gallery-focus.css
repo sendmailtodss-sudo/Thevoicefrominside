@@ -63,3 +63,8 @@
 .edition div{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14px}
 .edition button{background:none;border:0;color:#efcf9c;cursor:pointer;min-height:48px;white-space:nowrap}
 .edition img{display:block;max-width:87vw;max-height:calc(94dvh - 84px);width:auto;margin:auto;cursor:zoom-in}
+
+.focus-page .gallery-links[hidden]{display:none}
+@media(max-width:680px){
+ .focus-page .gallery-links{display:flex;flex-wrap:wrap;justify-content:center;column-gap:16px}
+}

@@ -98,9 +98,3 @@ const loop = now => {
 if (still) { draw(0); new ResizeObserver(() => draw(0)).observe(belt); } else requestAnimationFrame(loop);
 
 startLanguage(caption);
-
-const quick = document.querySelector('#quick');
-document.querySelector('.quick-open').addEventListener('click', () => quick.showModal());
-quick.addEventListener('click', event => {
-  if (event.target.closest('a')) quick.close();
-});

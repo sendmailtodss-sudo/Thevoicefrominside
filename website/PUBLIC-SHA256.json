@@ -260,12 +260,12 @@
     "sha256": "088f423f09136bc96b5a7cc7232d671a1ad06a5ff1cf90cd1e24a8d9809d471c"
   },
   "assets/front/v4/forside.css": {
-    "bytes": 21619,
-    "sha256": "549ab997b9eae57e34eb973f682a2c7aa2a806361886cccf5294dcd157acad68"
+    "bytes": 22324,
+    "sha256": "101a3ea4a17f2f9ea4420a30dcf04f3804b73e896ad75de270640c346cc39a85"
   },
   "assets/front/v4/forside.mjs": {
-    "bytes": 6323,
-    "sha256": "b32ac865b441dbfb5d6c1835c5151e65ae0261d9578f0c1c5807bd85bb34b6fe"
+    "bytes": 6089,
+    "sha256": "01005d55b6601dbfd1c730b35bafa05e61241286430ff2305414419f587f3764"
   },
   "assets/front/v4/galleri.webp": {
     "bytes": 525410,
@@ -300,8 +300,8 @@
     "sha256": "7fc29089d6d73a1a73da18011afdad43bc0aafbeb2ba353733f653ed7d9f8cfe"
   },
   "assets/front/v4/sprak.mjs": {
-    "bytes": 15998,
-    "sha256": "78426ce3eb3c6e7406a4d680ddbf503e0c11cbdb3cc6fa95af093f1411cd0efc"
+    "bytes": 16115,
+    "sha256": "13048467110ccfdff9b5cb32e8d07733aaa0e021e49476b59fdb6dc8f2eadccd"
   },
   "assets/front/v4/steel.webp": {
     "bytes": 42426,
@@ -332,12 +332,12 @@
     "sha256": "d8b915aa4c59754b0e54a35792fd98b55607fc5ffce03e4cfe58596f5610c292"
   },
   "assets/gallery-focus.css": {
-    "bytes": 4614,
-    "sha256": "6d0d305d90fc9a409304317a0549eb1a1a4667ec5f689da58f1a4b420218a76d"
+    "bytes": 4787,
+    "sha256": "74f68946f0955b269b20675d168829803b098d50b3dd7a67c8a42f9e8849fffe"
   },
   "assets/gallery-sections.js": {
-    "bytes": 3243,
-    "sha256": "227435ffd583c625cd0bb4bcd257b2996d04aa839dbaffbecb0a34bef21b0c96"
+    "bytes": 3730,
+    "sha256": "a6507eec7201c2cacf1aadbc9f244b404e60cbfa3e73be5c7c29c6b1fea3f3dd"
   },
   "assets/garments/bergen-lar.webp": {
     "bytes": 170284,
@@ -2280,12 +2280,12 @@
     "sha256": "0e6dea286ca1014a27b444a03ebfe63a0b61b4be8ac4c67e417bb25bea61bf83"
   },
   "assets/room-player.css": {
-    "bytes": 2841,
-    "sha256": "661d4eee8fdb074ddab65c4cd84442fc9bcc5b9a546563be52f9adfbb65a7f70"
+    "bytes": 3225,
+    "sha256": "0b94452dcc875aaa80e73aa69a801444d7b5a2d6aae791613fb5bbcd5bfb66cd"
   },
   "assets/room-player.js": {
-    "bytes": 10107,
-    "sha256": "fc7b54684c65f945b258e879ed678338e19c9ae80a97fa776202df3e1ab3a24b"
+    "bytes": 10417,
+    "sha256": "ba15c9cf6de005711e23800c6dcab6484c0d05dfd710ba3ede08c6f89897aa3c"
   },
   "assets/section-motion/story-motion.css": {
     "bytes": 7209,
@@ -3584,8 +3584,8 @@
     "sha256": "3e50d504e8361452ead372a082292b238232758609c50f6bbc29cb86c256efa1"
   },
   "en/creative-community/index.html": {
-    "bytes": 29477,
-    "sha256": "e7aa0f7144f2d57e9d1cf664c65c29e1280ffb31ba11071ce68d94563ef957a3"
+    "bytes": 29392,
+    "sha256": "8ad4e2ab4ff42214032215241597be6ca06b37c21c58fd223fff01af16a89efc"
   },
   "en/custody-support/index.html": {
     "bytes": 2423,
@@ -3984,8 +3984,8 @@
     "sha256": "eb5c85b64002d005c4d57befd3f56f39039eb9e60884deb111250a705baa734c"
   },
   "index.html": {
-    "bytes": 19672,
-    "sha256": "ef116efe24aed21df32cbbc575577cad2917aefdfa28862ad61c8a7c8001ccd6"
+    "bytes": 16964,
+    "sha256": "ae4c62df9bdd7c7a00429649f73012d105ba0e1700797ee29da66bd59c8c3162"
   },
   "inmaite/index.html": {
     "bytes": 40644,
@@ -4120,8 +4120,8 @@
     "sha256": "fb5a02554ae0743c80bc01ae3c6814359847a4c392319ca98b637bc87ec7312c"
   },
   "kunstfellesskap/index.html": {
-    "bytes": 29228,
-    "sha256": "4c1a2a3b606fb0a7eb67c62e5fbba0684238dd5b79b8300b483a48b056f05c64"
+    "bytes": 29143,
+    "sha256": "1232e73130d320d082580554834bd0216c86ca2bf4232eb1845d4d4d86ff0c36"
   },
   "kunstfellesskap/verk/book-page-12/index.html": {
     "bytes": 4738,

@@ -3,6 +3,9 @@ export const language = () => { const l = document.documentElement.lang; return 
 
 // Språk: originalteksten huskes, så man kan bytte fram og tilbake. [engelsk, kinesisk]
 const WORDS = {
+ "Hovedmeny": ["Main menu","主菜单"],
+ "Fellesskapet": ["Community","互助社区"],
+ "Boken": ["Book","书籍"],
  "Hva skulle du ønske folk visste om livet i fengsel?": ["What do you wish people knew about life in prison?", "关于狱中生活，您最希望大家了解什么？"],
  "Vi vil samle 99 innlegg fra Dagbok fra innsiden i én bok.": ["We want to collect 99 posts from Diary from the Inside in one book.", "我们想把《来自内部的日记》中的99篇文章汇编成书。"],
  "Vi trenger jurister til å lese klageutkast og fagfolk som kan vurdere personvernet i Rettsspeil.": ["We need lawyers to review draft complaints and specialists to assess privacy in Rettsspeil.", "我们需要法律专业人士审阅申诉草稿，也需要专家评估 Rettsspeil 的隐私保护。"],
