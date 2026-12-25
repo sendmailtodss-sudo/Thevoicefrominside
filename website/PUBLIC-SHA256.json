@@ -88,8 +88,8 @@
     "sha256": "fda4fd1a206f8922ae95fd7b48a234a7a394da2761e0c6dcdabb395c62114604"
   },
   "assets/contact-draft.js": {
-    "bytes": 11711,
-    "sha256": "310ce82b6b4bda8d8b6aa333f2f6d229e967bb627273cb9dfd204e8ef1515cf7"
+    "bytes": 11976,
+    "sha256": "a5caf2c22f92908d906048f9e17ea24af08bbe239337e761a44a677bd497443b"
   },
   "assets/contribution-draft.css": {
     "bytes": 4431,
@@ -288,8 +288,8 @@
     "sha256": "b0ab7e463e5327a5b93a2739eef64a45840c4876331aa35502da4181cc2051b6"
   },
   "assets/front/v4/rom.css": {
-    "bytes": 9511,
-    "sha256": "9bc3139568c0c742c7093fecbae882ad0a0b72674fc61c113d11e4cf58899458"
+    "bytes": 10651,
+    "sha256": "cb8902c5367b3e46404f82d31a9b45cab2a4deba66a9a1f1ab3fe1fdb510372b"
   },
   "assets/front/v4/rom.mjs": {
     "bytes": 647,
@@ -300,8 +300,8 @@
     "sha256": "7fc29089d6d73a1a73da18011afdad43bc0aafbeb2ba353733f653ed7d9f8cfe"
   },
   "assets/front/v4/sprak.mjs": {
-    "bytes": 16484,
-    "sha256": "5310bbaebfa74ba7a9a37debca494466318efd0a0d3013945cba80308fc8eefb"
+    "bytes": 16999,
+    "sha256": "16cc1581e2e956e5ca76e828c830d75fd3c5da7214865a0ae36fb3e9c3b24b74"
   },
   "assets/front/v4/steel.webp": {
     "bytes": 42426,
@@ -332,12 +332,12 @@
     "sha256": "d8b915aa4c59754b0e54a35792fd98b55607fc5ffce03e4cfe58596f5610c292"
   },
   "assets/gallery-focus.css": {
-    "bytes": 5872,
-    "sha256": "d4707c0bc37b672b057deb2fd13a50259cd0a9f58ca3dfdeb28cdc1761ab1f07"
+    "bytes": 6323,
+    "sha256": "8eff69880c3566f760d87eb24c862adbaf6abf4bcf53e70166be00694e786f55"
   },
   "assets/gallery-sections.js": {
-    "bytes": 3730,
-    "sha256": "a6507eec7201c2cacf1aadbc9f244b404e60cbfa3e73be5c7c29c6b1fea3f3dd"
+    "bytes": 3921,
+    "sha256": "94151a10466c9c4a0a62a95add1ee355388dfa5dd6f0aab4bccec22811d5950d"
   },
   "assets/garments/bergen-lar.webp": {
     "bytes": 170284,
@@ -928,12 +928,12 @@
     "sha256": "f6b8d7b9c4d43a2c7bd18ed44b113e2748a278ab1d7f98339a6d350996251093"
   },
   "assets/inmaite/room.css": {
-    "bytes": 5172,
-    "sha256": "eff9d1caff71c9213c0ccdc162362fe0843bb710accbbcf6d26753017096f71b"
+    "bytes": 5422,
+    "sha256": "0bf7b78c0ff8b730cf5b96b5a991a698a650a8b256c0916ef2a2b3a0b25765bc"
   },
   "assets/inmaite/room.mjs": {
-    "bytes": 5928,
-    "sha256": "5b86c5ac2f903d36c933e84db6725ea3ca77887893fb015fb36e647c112efb9b"
+    "bytes": 6465,
+    "sha256": "b10df62669be5fa10fb1799460a638e0288b10e807b9f1f407ffc63ad1d62a1a"
   },
   "assets/inmaite/startcase-en.mp4": {
     "bytes": 822149,
@@ -1180,8 +1180,8 @@
     "sha256": "34db9e3be5cd6d5c70924c8bce873f756d95899b69275b6a2900eb2488736c64"
   },
   "assets/journey/film-player.js": {
-    "bytes": 19122,
-    "sha256": "d0aa9bf96b4e21099ed25ed1ba998cd899b9ba50d2f00cb41869964d28ed537e"
+    "bytes": 19077,
+    "sha256": "11d7f20798e626bfd9e3df8786d8098739db9fd28eb7297e858374b3e6b814d6"
   },
   "assets/journey/filmmaker.mp4": {
     "bytes": 466130,
@@ -2456,8 +2456,8 @@
     "sha256": "0b94452dcc875aaa80e73aa69a801444d7b5a2d6aae791613fb5bbcd5bfb66cd"
   },
   "assets/room-player.js": {
-    "bytes": 10417,
-    "sha256": "ba15c9cf6de005711e23800c6dcab6484c0d05dfd710ba3ede08c6f89897aa3c"
+    "bytes": 10331,
+    "sha256": "31dc64bfb1e58a83d78597d4638a53f123437be325b77982c72de7144c77439f"
   },
   "assets/section-motion/story-motion.css": {
     "bytes": 7209,
@@ -2724,8 +2724,8 @@
     "sha256": "667b5b03cd85f353a53a3a0e9c8a69788705ba4c87ea2458d723da180bc98a64"
   },
   "assets/split-navigation.js": {
-    "bytes": 34878,
-    "sha256": "fc717d4cf9ec9d62e8023d8c2e2db6714d1981c1aa3870ad5da0f02b9b510743"
+    "bytes": 34908,
+    "sha256": "c17839799a5d8f0696c660f29635ea4c52469c36ef80c8eae8c630db99dfec62"
   },
   "assets/studio.css": {
     "bytes": 3844,
@@ -2880,8 +2880,8 @@
     "sha256": "2123a6013c34779d347000ffdbd059b979791262bbb556ce891cb966f2c7ac5c"
   },
   "collaborate/index.html": {
-    "bytes": 5595,
-    "sha256": "4bae264fc57cfb1d4c0e3c33fb5673cd7a5a04d8c7a73e318e6aa3a2e330f83d"
+    "bytes": 5126,
+    "sha256": "42ed3c56e623eb1467bd71ae33d44f30d83b79ec79ba9cf0f8b8f82f8ce42388"
   },
   "counsel-choice.css": {
     "bytes": 2965,
@@ -3500,8 +3500,8 @@
     "sha256": "34c3f71cbb25a8658f0b1f5dc1295ac37b4d39d653dce0f53e67bd5f41cb40de"
   },
   "en/about/index.html": {
-    "bytes": 2004,
-    "sha256": "cd636a48da6cc72f0ebccc161356b5b2cf9924ea0a589d648a292b5320fbfc8d"
+    "bytes": 2152,
+    "sha256": "e93d2f20006f19693e156f5f428b4fd13fcf2f3369895edc68ebf17f6bd6c9aa"
   },
   "en/analyseverksted/index.html": {
     "bytes": 5556,
@@ -3640,8 +3640,8 @@
     "sha256": "f24abb6d4f6cb9823b23c3a9727f751aae794fd1be7dc5f9b06bc09573c20480"
   },
   "en/collaborate/index.html": {
-    "bytes": 5664,
-    "sha256": "718ee30c86c95eed449b2df7eea08e37c602bd9da95b75ade11c90a211919648"
+    "bytes": 5119,
+    "sha256": "20063db34d16c275706dd9fd1faf09322d0106ff4f0a1b0f70ca9824aaa0c0b4"
   },
   "en/counsel-choice/index.html": {
     "bytes": 7683,
@@ -3756,8 +3756,8 @@
     "sha256": "3e50d504e8361452ead372a082292b238232758609c50f6bbc29cb86c256efa1"
   },
   "en/creative-community/index.html": {
-    "bytes": 29392,
-    "sha256": "8ad4e2ab4ff42214032215241597be6ca06b37c21c58fd223fff01af16a89efc"
+    "bytes": 27747,
+    "sha256": "7cfc814c810299d1d8e39b4d1dcd822bf199ecf1103ea3a90d49b582131645ac"
   },
   "en/custody-support/index.html": {
     "bytes": 2423,
@@ -3872,8 +3872,8 @@
     "sha256": "0f8a22db99aeeff4b900c0fc3009e10938d021ec755af5fa1a3843ee6116233c"
   },
   "en/inmaite/index.html": {
-    "bytes": 41637,
-    "sha256": "963d36b256cd3e3ce6cd6e380a33a0c4fefda7f4526950824be55fa81cce406d"
+    "bytes": 41575,
+    "sha256": "1bebad4b18e6a2aad1f3990f14be0834956eb44168578c8c102152c177a98103"
   },
   "en/innsyn-i-makt/index.html": {
     "bytes": 4341,
@@ -3904,8 +3904,8 @@
     "sha256": "96e8864bab371d133fca5144311c28c80ac57da1ab921cc19ab45813e1555640"
   },
   "en/klagehjelp/index.html": {
-    "bytes": 6576,
-    "sha256": "bd4297ebd65350d158acafa9be002e7bb1eaf5a545781ca114b2784ed9dd2266"
+    "bytes": 6472,
+    "sha256": "f763ad9afba45138f6e8c9365df97766ca9713054fd96cd12fc0ebe527641dac"
   },
   "en/lawyer-account/index.html": {
     "bytes": 6255,
@@ -3944,8 +3944,8 @@
     "sha256": "424cb76f1be3cc02da2ce3d4c2ec2540501a1579235792b72fecfdf4818ee320"
   },
   "en/rettsspeil/index.html": {
-    "bytes": 21033,
-    "sha256": "8beca27982f349d633d5c8e75b34339957eeabe99ae8565a896bb29abd144d22"
+    "bytes": 20599,
+    "sha256": "37075ab7f2fcab8714eebedb8dc3c71a30946b913691fe42baed28bd3a209925"
   },
   "en/review/index.html": {
     "bytes": 5816,
@@ -4160,8 +4160,8 @@
     "sha256": "4260d665a9875e964c1b4ce170cea4356d6593586f0fe754d463b47ca6c5ffe4"
   },
   "inmaite/index.html": {
-    "bytes": 40720,
-    "sha256": "b37dc81f9bced5e6702464bca2a2e8052bf4e58295d9a55248976ea875d82aa3"
+    "bytes": 40657,
+    "sha256": "1073cdfa36f80b288fb1ded1a7fdcbb57e254191cc4f647b01fffcc3232bbcf0"
   },
   "inngang/_next/static/QTM7_CfAqMXDBOweXpQAp/_buildManifest.js": {
     "bytes": 219,
@@ -4288,12 +4288,12 @@
     "sha256": "f579aacef2aefd5d7b3ac3baff8925c9df017b0c7ae8aa5b1612e2f0b8d40baa"
   },
   "klagehjelp/index.html": {
-    "bytes": 6443,
-    "sha256": "fb5a02554ae0743c80bc01ae3c6814359847a4c392319ca98b637bc87ec7312c"
+    "bytes": 6327,
+    "sha256": "4307482df58cefea45bb61653298389ed785a916005c41be11b3a22a77692484"
   },
   "kunstfellesskap/index.html": {
-    "bytes": 29143,
-    "sha256": "1232e73130d320d082580554834bd0216c86ca2bf4232eb1845d4d4d86ff0c36"
+    "bytes": 27442,
+    "sha256": "772b9ed52d6ceb5064034cc305bffd4a229fc06f5af4f5b27f91438e5ea6c95d"
   },
   "kunstfellesskap/verk/book-page-12/index.html": {
     "bytes": 4738,
@@ -4732,8 +4732,8 @@
     "sha256": "709650d164aa57a66d826bbdf5284091689435cba99baf16890210fb7c1a5b0a"
   },
   "om-oss/index.html": {
-    "bytes": 1912,
-    "sha256": "e50e36c9ed8b74e2fbbae75f58d40fcd9fba8d2913224158c67a369c2fbc3baa"
+    "bytes": 2074,
+    "sha256": "f6c85989f8f2356b50b0df2f5af7bfc4425bc17f95fc16ee3d21ce4239087fe9"
   },
   "oppdateringer/facebook-forside-mobil.png": {
     "bytes": 3269164,
@@ -4828,8 +4828,8 @@
     "sha256": "c0ad84319699402c7a32062d79118cb840bddcffa5f5567c58dafa09ee2b04e4"
   },
   "rettsspeil/index.html": {
-    "bytes": 20718,
-    "sha256": "71ac1ab482f7f18014966a1eb512ed2820cb8641a60cc92b6a5060c57bb70be6"
+    "bytes": 20363,
+    "sha256": "d0ac8aa88ba2f35ce22e37273f62305b775e092d19a8c9d55d37d74878a330f7"
   },
   "review-hub.css": {
     "bytes": 2804,
@@ -4848,16 +4848,16 @@
     "sha256": "5673edd21074abcf012bf069fba2dbbec307c2f092fdd3a233674e2a0a3204c0"
   },
   "rom/inmaite/index.html": {
-    "bytes": 12591,
-    "sha256": "2a0319d9616f546c80b047cf7b6d3a098954555c3a9d87f9cd71a09f2f78d2ab"
+    "bytes": 12519,
+    "sha256": "37ed3f57f1989361ff1c50b7c0a9431611787c10af153f70837712c4040e7854"
   },
   "rom/stott-fengselet/index.html": {
-    "bytes": 10809,
-    "sha256": "1356f6a202d6cc2583884f2488b023f2698cd2ac423a5e06bab1348500a27ff2"
+    "bytes": 10778,
+    "sha256": "b16329e9d915c41c0ed91ec0294b29cc3b66fb9757911072e48e8b2fe67a0d68"
   },
   "rom/stott-galleriet/index.html": {
-    "bytes": 6846,
-    "sha256": "c9ab57a2cd806347b7230bc2ea6fa2bf905fca2bc0ae13f0cf2654571896cc07"
+    "bytes": 5906,
+    "sha256": "ecd00ae85e1b25dc2cb187ae3c3e6819a0e9cf3d06fa8b3300fd55345a93eccb"
   },
   "samtaleregler/index.html": {
     "bytes": 3071,

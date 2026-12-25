@@ -3,6 +3,11 @@
  'use strict';
  const host=document.querySelector('[data-contact-draft]');if(!host)return;
  const en=location.pathname.startsWith('/en/'),zh=new URLSearchParams(location.search).get('lang')==='zh-Hans';
+ if(zh) for(const node of document.querySelectorAll('.hub-main [data-gallery-zh]')){
+   node.textContent=node.dataset.galleryZh;
+   const a=node.closest('a[href^="/"]');
+   if(a){const url=new URL(a.href);url.searchParams.set('lang','zh-Hans');a.href=url.href;}
+ }
  const t=(no,english,chinese)=>zh?chinese:en?english:no;
  const make=(tag,value)=>{const n=document.createElement(tag);if(value)n.textContent=value;return n};
  const recipient='sendmailtodss@gmail.com',KEY='sfi:contact-draft:v1';

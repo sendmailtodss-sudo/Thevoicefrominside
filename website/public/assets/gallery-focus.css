@@ -86,3 +86,9 @@
 .focus-page .ac-detail .ac-detail-copy .ac-text-link{margin-top:0}
 .focus-page .ac-detail .ac-detail-copy .ac-share-actions button{min-height:44px}
 .focus-page .gallery-links + .listen-room{margin-inline:auto}
+
+.collection-credit{font:normal 0.93rem/1.5 system-ui,sans-serif;color:#35434b}
+.collection-credit summary{display:list-item;width:fit-content;padding:.5rem 0;cursor:pointer;text-decoration:underline;text-underline-offset:.2em}
+.collection-credit p{margin:.15rem 0 .7rem}
+
+.help-now a::after{content:"";display:inline-block;width:.45em;height:.45em;border-top:1.5px solid currentColor;border-right:1.5px solid currentColor;margin:0 .25em .12em .45em}

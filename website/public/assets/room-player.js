@@ -151,7 +151,7 @@
     find('#listen-caption').textContent = t('Kort forklart','Quick guide','简要介绍');
     find('button').textContent = t('Lukk','Close','关闭') + ' ×';
     find('p').textContent = info[lang()+1];
-    find('small').textContent = t('KI-stemme og illustrasjon','AI voice and illustration','人工智能配音与插图');
+    find('small').textContent = '';
     voice.setAttribute('aria-label',trigger.title);
     dialog.showModal();
     film.hidden = still.matches || !!navigator.connection?.saveData;

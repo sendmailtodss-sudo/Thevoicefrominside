@@ -4,9 +4,9 @@
   if (window.SJFilmPlayer) return;
 
   const labels = {
-    no: { open: 'Se filmskaperen ▶', filmmaker: 'Filmskaperen', journey: 'Filmreisen · arbeidsklipp', close: 'Lukk', retry: 'Prøv igjen', error: 'Filmen kunne ikke lastes. Prøv igjen.', manual: 'Velg spill av i videospilleren.' },
-    en: { open: 'Watch the filmmaker ▶', filmmaker: 'The filmmaker', journey: 'The film journey · workprint', close: 'Close', retry: 'Try again', error: 'The film could not be loaded. Try again.', manual: 'Press play in the video player.' },
-    zh: { open: '观看电影创作者 ▶', filmmaker: '电影创作者', journey: '电影之旅 · 工作剪辑', close: '关闭', retry: '重试', error: '影片无法加载，请重试。', manual: '请在播放器中点击播放。' }
+    no: { open: 'Se filmskaperen ▶', filmmaker: 'Filmskaperen', journey: 'Filmreisen', close: 'Lukk', retry: 'Prøv igjen', error: 'Filmen kunne ikke lastes. Prøv igjen.', manual: 'Velg spill av i videospilleren.' },
+    en: { open: 'Watch the filmmaker ▶', filmmaker: 'The filmmaker', journey: 'The film journey', close: 'Close', retry: 'Try again', error: 'The film could not be loaded. Try again.', manual: 'Press play in the video player.' },
+    zh: { open: '观看电影创作者 ▶', filmmaker: '电影创作者', journey: '电影之旅', close: '关闭', retry: '重试', error: '影片无法加载，请重试。', manual: '请在播放器中点击播放。' }
   };
   const memoryLabels = {
     no: {saved:'Sist sett', resume:'Fortsett fra', restart:'Start på nytt', reset:'Nullstill filmpunkt', confirm:'Slette det lagrede punktet og gå til begynnelsen?', yes:'Ja, start på nytt', cancel:'Avbryt'},

@@ -8,7 +8,7 @@
  document.querySelectorAll('[data-direction-menu]').forEach(d=>d.addEventListener('toggle',placeDirectionMenu));addEventListener('resize',placeDirectionMenu);placeDirectionMenu();
  const direction=window.SFIDirection?.current||document.body.dataset.siteDirection;
  // The public reading pages use the same five direct links as the homepage.
- if(header && /^\/(?:en\/)?(?:dagbok|boken|kunstner|artist|collaborate|om-oss|about)(?:\/|$)/.test(location.pathname)){
+ if(header && /^\/(?:en\/)?(?:dagbok|boken|kunstner|artist|collaborate|om-oss|about|inmaite|klagehjelp|rettsspeil)(?:\/|$)/.test(location.pathname)){
   const nav = header.querySelector('nav');
   if(!nav) return;
   const language = locale();

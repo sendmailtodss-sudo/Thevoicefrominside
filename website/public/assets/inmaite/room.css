@@ -56,3 +56,6 @@ body .help-room {--ink:#182822;--paper:#f7f6ee;--line:#c7c9bd;--forest:#213f32;-
 @media(max-width:350px){.help-room .tool-door{grid-template-columns:5rem minmax(0,1fr)}}
 .help-room #complaint fieldset>details{padding:.8rem 0;margin:.8rem 0}
 .help-room #complaint fieldset>details>summary{font-weight:650}
+
+body .help-room #complaint a.room-back,body .help-room #case-files a.room-back{color:#182822!important;background:#f7f6ee;padding:.65rem .35rem;line-height:1.5}
+body .help-room a.room-back:focus-visible{outline:3px solid #754709;outline-offset:2px}
