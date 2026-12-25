@@ -108,8 +108,8 @@
     "sha256": "d215666456e349f6b6ee729f0fe2b5994375962db8554ca42ad6d81b37699d0b"
   },
   "assets/diary/2026-11-12-svar-til-regionen/page-02.webp": {
-    "bytes": 103842,
-    "sha256": "2e5b63d1ac7f57758e181cb1dd8c9bb8d7469ea781996c3893efb3a2614e8c59"
+    "bytes": 617442,
+    "sha256": "7c16a282e1134931b0e32450b77be5c8f8f3f65eb47fd7b4c08e60ce35cfcd00"
   },
   "assets/diary/2026-11-12-svar-til-regionen/page-03.webp": {
     "bytes": 45846,
@@ -124,8 +124,8 @@
     "sha256": "4d9e6d2d5c9ae2ae30c5bac9c2678853c0b1d41249acce808d93e88f721abce4"
   },
   "assets/diary/2026-11-12-svar-til-regionen/page-06.webp": {
-    "bytes": 101524,
-    "sha256": "b7b78d3d85aae01573acb45bf77a7fda94241eb14384699297049702544b9b14"
+    "bytes": 617618,
+    "sha256": "9925749af02635fbf4d99f93fff16f7255e6a2b098fac51b4d7528e9824a8aca"
   },
   "assets/diary/2026-11-12-svar-til-regionen/page-07.webp": {
     "bytes": 9618,
@@ -4284,8 +4284,8 @@
     "sha256": "4c8a7f8844d0c7ffbe91246ce8aee96b79790e3b7f8613dc9d06ef110d0eb822"
   },
   "nedlastinger/svar-til-regionen-20261112-sladdet.pdf": {
-    "bytes": 3003933,
-    "sha256": "d7eee3b46158ec62f4e72ea96a3ea585432b3bc897a3fc76d51067cf02741ef0"
+    "bytes": 4202328,
+    "sha256": "d76752ef46c0344b53d46c0a29cabae7f70dfe35066f09a371eb31151baf48ab"
   },
   "nytt/index.html": {
     "bytes": 17900,
