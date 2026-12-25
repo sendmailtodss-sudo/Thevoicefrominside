@@ -2,6 +2,8 @@
 
 [Norsk](#norsk) · [English](#english) · [简体中文](#简体中文) · [thevoicefrominside.dev](https://thevoicefrominside.dev/)
 
+[Bidra med kode · Contribute · 参与开发](BIDRA.md) · [Nettsted · Website · 网站源码](website/README.md) · [Pull requests](https://github.com/sendmailtodss-sudo/thevoicefrominside/pulls)
+
 ## Norsk
 
 **Et aktivistisk prosjekt for innsatte, tidligere innsatte og alle som ønsker å forandre samfunnet.**
