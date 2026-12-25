@@ -12,9 +12,9 @@ def hash256(data):
 
 async def measure(browser, page, root, origin, manifest, baseline):
     baseline_bytes = (baseline / "PUBLIC-SHA256.json").read_bytes()
-    pinned = "1d86c07bc59bfdb7e6061e19c2f953a55cfd3a975e4b8a2a21d1b43fc1cc3232"
+    pinned = "bcc781a9818c30ec804b6c4d428b587e0c3927bf14b09c06e4493f476eba98e0"
     if hash256(baseline_bytes) != pinned:
-        raise ValueError("Wrong archival Vercel release")
+        raise ValueError("Wrong anonymized reference manifest")
     base = json.loads(baseline_bytes)
     original = hash256((root / "PUBLIC-SHA256.json").read_bytes()) == pinned
     stem = "dagbok/hit-men-ikke-lenger/"

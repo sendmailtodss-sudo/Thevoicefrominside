@@ -56,10 +56,10 @@ def verify(root, proofdir, write, homepage=False):
         "requirements": [r for r in previous["requirements"] if r["id"] in scope],
         "known_limitations": [
             "Ekte Chromium og WebKit på Linux, mobilberøring og visningsflate er emulert. Fysisk iPhone er ikke testet.",
-            "Kontrollen av de publiserte dagbokfilene verifiserer regresjon mot opprinnelig godkjente bytes. Individuelle utsendinger, juridiske tjenester og statistikkmottak inngår ikke.",
+            "Kontrollen av de publiserte dagbokfilene verifiserer regresjon mot anonymisert referanse. Individuelle utsendinger, juridiske tjenester og statistikkmottak inngår ikke.",
         ],
     }
-    if digest != "1d86c07bc59bfdb7e6061e19c2f953a55cfd3a975e4b8a2a21d1b43fc1cc3232":
+    if digest != "bcc781a9818c30ec804b6c4d428b587e0c3927bf14b09c06e4493f476eba98e0":
         acceptance["requirements"].append(
             {
                 "id": current_id,

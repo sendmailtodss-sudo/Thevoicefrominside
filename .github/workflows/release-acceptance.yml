@@ -4,7 +4,7 @@ on:
     branches: ['website/forside-20261221']
     paths: ['website/public/**', 'website/PUBLIC-SHA256.json', 'website-tools/qa/**', '.github/workflows/release-acceptance.yml']
 permissions:
-  contents: write
+  contents: read
 jobs:
   accept:
     runs-on: ubuntu-latest
@@ -25,26 +25,16 @@ jobs:
           python3 -m venv "$RUNNER_TEMP/venv"
           "$RUNNER_TEMP/venv/bin/pip" install -r website-tools/qa/requirements.txt
           "$RUNNER_TEMP/venv/bin/python" -m playwright install --with-deps chromium webkit
-      - name: Which browser and deploy access do we have
-        env:
-          HAS_TOKEN: ${{ secrets.VERCEL_TOKEN != '' }}
+      - name: Install Chrome Beta
         run: |
           "$RUNNER_TEMP/venv/bin/python" -m playwright install chrome-beta
-          echo "DEPLOY_SECRET_PRESENT=$HAS_TOKEN"
           google-chrome-beta --version
       - name: Run the project's own release tests
         run: |
           mkdir "$RUNNER_TEMP/baseline" "$RUNNER_TEMP/receipts"
-          git archive d6d4cc594f8327439845ab19cf9e2db1f20d4906 website/PUBLIC-SHA256.json website/public/dagbok website/public/en/dagbok | tar -x -C "$RUNNER_TEMP/baseline"
+          git archive fa918eafa2ed2a1155c7d1bdb75979ea67d14b97 website/PUBLIC-SHA256.json website/public/dagbok website/public/en/dagbok | tar -x -C "$RUNNER_TEMP/baseline"
           export JOURNEY_VERIFIED_BASELINE="$RUNNER_TEMP/baseline/website"
           # Google Chrome can decode the H.264 film; the bundled Chromium cannot.
           export QA_CHROMIUM=/usr/bin/google-chrome-beta
           "$RUNNER_TEMP/venv/bin/python" website-tools/qa/journey-acceptance.py --root website --out "$RUNNER_TEMP/receipts"
           "$RUNNER_TEMP/venv/bin/python" website-tools/qa/certify-journey.py --root website --proofdir "$RUNNER_TEMP/receipts" --write
-      - name: Save the measured evidence on this branch
-        run: |
-          git config user.name "github-actions"
-          git config user.email "github-actions@users.noreply.github.com"
-          git add website/RELEASE-ACCEPTANCE.json website/release-evidence
-          git commit -m "Release evidence measured in CI"
-          git push

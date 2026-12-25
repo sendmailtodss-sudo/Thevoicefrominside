@@ -1,6 +1,6 @@
 # Nettleserprøver for filmreisen
 
-Kjør fra roten av det private repoet, etter at kandidatens `website/public/` er hydrert etter oppskriften i [website-tools/README.md](../README.md). En kjøring bruker kandidatens egne sider, mediefiler, funksjon for hendelser og integritetsmanifest, og skriver nye kvitteringer til en separat mappe.
+Kjør fra roten av repoet, etter at kandidatens `website/public/` er hydrert etter oppskriften i [website-tools/README.md](../README.md). En kjøring bruker kandidatens egne sider, mediefiler, funksjon for hendelser og integritetsmanifest, og skriver nye kvitteringer til en separat mappe.
 
 ## Oppsett
 
@@ -13,11 +13,11 @@ python -m pip install -r website-tools/qa/requirements.txt
 python -m playwright install --with-deps chromium webkit
 ```
 
-Dagbokprøven bruker et eget, uendret utdrag av den historiske produksjonsversjonen. Blant annet inngår den opprinnelig publiserte artikkelen, datofeltene og mottakersiden. Kommandoene henter utdraget fra den SHA-låste Git-versjonen.
+Dagbokprøven bruker et eget, anonymisert utdrag av den historiske produksjonsversjonen. Blant annet inngår den anonymiserte artikkelen, datofeltene og mottakersiden. Kommandoene henter utdraget fra den SHA-låste Git-versjonen.
 
 ```sh
 qa_archive=$(mktemp -d)
-git archive d6d4cc594f8327439845ab19cf9e2db1f20d4906 \
+git archive fa918eafa2ed2a1155c7d1bdb75979ea67d14b97 \
   website/PUBLIC-SHA256.json website/public/dagbok website/public/en/dagbok \
   | tar -x -C "$qa_archive"
 export JOURNEY_VERIFIED_BASELINE="$qa_archive/website"
@@ -47,6 +47,6 @@ Alle fire målinger må gjelde samme manifest. Den siste kommandoen validerer fi
 
 Hver motor testes på norsk og engelsk. Mobilprøven måler visningsflate, rotasjon, scrollposisjon og inngangen til filmen. En egen skrivebordskontekst tester rulling frem og tilbake med musehjul og at bildet blir stående ved stopp. De viste bildene sammenlignes med en uavhengig videodekoder, FFprobe-tidsstempler og bilder dekodet av FFmpeg. Nettverkskontrollene sjekker innlastede JS- og CSS-filer samt reelle byteområdeforespørsler. WebKit kan rapportere en forskjøvet videotid, som i så fall føres som estimert i kvitteringen.
 
-Dagbokprøven kontrollerer norske og engelske artikkelfiler mot opprinnelig godkjente bytes med den dokumenterte rettingen av innsattnummer, og tester Bergen-filteret, datoene, forfatter- og tekstfiltrene, kildeankrene og mottakersiden. Kvitteringene dokumenterer mobilvisning på Linux. Fysisk iPhone, kunstnerisk vurdering av filmen og ekstern postlevering krever egne prøver.
+Dagbokprøven kontrollerer norske og engelske artikkelfiler mot anonymisert referanse med den dokumenterte rettingen av innsattnummer, og tester Bergen-filteret, datoene, forfatter- og tekstfiltrene, kildeankrene og mottakersiden. Kvitteringene dokumenterer mobilvisning på Linux. Fysisk iPhone, kunstnerisk vurdering av filmen og ekstern postlevering krever egne prøver.
 
 Med `--homepage` lagres også kontroll og skjermbilder ved 320, 390 og 1440 piksler i kvitteringsmappen. Kontrollen måler portbladenes vannrette bevegelse ved datobytte, henter pikselprøver fra det dekodede verket i gullrammen og sjekker kildefilen mot manifestet. Den åpner diamantvalgene med mus, berøring i Chromium og tastatur. Alle JPEG-filer verifiseres ved SHA-256 under attestering. Behold mappen som del av utgivelsens QA-arkiv.

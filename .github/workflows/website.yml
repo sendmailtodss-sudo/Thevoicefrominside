@@ -2,9 +2,9 @@ name: Website source and tests
 on:
   push:
     branches: [main, 'website/**']
-    paths: ['website/**', 'website-tools/**', 'private-forum/**', '.github/workflows/website.yml']
+    paths: ['website/**', 'website-tools/**', '.github/workflows/website.yml']
   pull_request:
-    paths: ['website/**', 'website-tools/**', 'private-forum/**', '.github/workflows/website.yml']
+    paths: ['website/**', 'website-tools/**', '.github/workflows/website.yml']
 permissions:
   contents: read
 jobs:
@@ -19,6 +19,3 @@ jobs:
       - name: Run website tests
         working-directory: website
         run: node --test tests/*.test.mjs
-      - name: Test private forum permissions
-        working-directory: private-forum
-        run: node --test tests/forum-api.test.mjs
