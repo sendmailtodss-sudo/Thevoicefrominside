@@ -4,7 +4,7 @@
   "engine": "chromium",
   "synthetic": false,
   "file_overrides": false,
-  "manifest_sha256": "5302fe6cc3d9b77f928e26d1fecbae3e06292c898968b4fd5e1e14ba6dd387f5",
+  "manifest_sha256": "00ea12cabd9f7d92da1684cfb1d091bb99a8f66ef994668bd9f99c8c4144a8d4",
   "entry": "/en/filmreisen/",
   "browser_version": "159.0.4402.78",
   "geometry": [
@@ -167,7 +167,7 @@
       "rootProgress": 0.0008277060250442536,
       "rootHeight": 15983,
       "actualTop": 0,
-      "settle_ms": 72.5
+      "settle_ms": 214.9
     },
     {
       "hero_width": 390,
@@ -179,7 +179,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 28.4
+      "settle_ms": 59.1
     }
   ],
   "viewport_resize_preserved": true,
@@ -205,7 +205,7 @@
       "rootProgress": 0.0008129831881212419,
       "rootHeight": 8539,
       "actualTop": 0,
-      "settle_ms": 34.3
+      "settle_ms": 47.2
     },
     {
       "hero_width": 390,
@@ -217,7 +217,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 38.9
+      "settle_ms": 41.9
     }
   ],
   "orientation_preserved": true,
@@ -239,7 +239,7 @@
       390,
       844
     ],
-    "runtime_evidence": "video-frame-callback+seeked",
+    "runtime_evidence": "video-frame-callback",
     "reference_decode": "independent HTMLVideoElement from original HTTP source",
     "reference_media_time": 0.291667,
     "source_dimensions": [
@@ -456,7 +456,7 @@
       "src": "/assets/journey/cuts/penthouse-e77151ee1523.mp4",
       "duration": 16.166667,
       "expected_duration": 16.166666666666668,
-      "ready_state": 3,
+      "ready_state": 4,
       "width": 1280,
       "height": 720,
       "media_error": null
@@ -752,5 +752,194 @@
     "publication_date": "2026-12-02",
     "public_status_updated": "2026-12-08T10:08:51+01:00"
   },
-  "at": "2026-12-25T04:15:06.990684+00:00"
+  "homepage": {
+    "1440": {
+      "geometry": {
+        "viewport": [
+          1440,
+          900
+        ],
+        "page_width": 1440,
+        "gate": {
+          "x": 0,
+          "y": 71,
+          "w": 720,
+          "h": 730.859375
+        },
+        "gallery": {
+          "x": 720,
+          "y": 71,
+          "w": 720,
+          "h": 730.859375
+        },
+        "diamond": {
+          "x": 321.109375,
+          "y": 148.46875,
+          "w": 82.078125,
+          "h": 70.15625
+        },
+        "letter": {
+          "x": 146.875,
+          "y": 336.296875,
+          "w": 436.3125,
+          "h": 413.65625
+        }
+      },
+      "latest_published": "2026-12-03",
+      "diary_scroll": 597,
+      "navigation": [
+        "/en/dagbok/",
+        "/en/creative-community/",
+        "/rom/inmaite/?lang=en",
+        "/en/creative-community/#forum",
+        "/rom/99-problemer/?lang=en"
+      ],
+      "opening_art": {
+        "width": 675,
+        "height": 900,
+        "painted_width": 250.433349609375,
+        "painted_height": 333.9058837890625,
+        "sampled_colors": 256,
+        "path": "/assets/front/v4/verk-gjenbruk.webp",
+        "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
+      },
+      "source_sha256": "0f8a22db99aeeff4b900c0fc3009e10938d021ec755af5fa1a3843ee6116233c",
+      "screenshot": "home-chromium-en-1440.jpg",
+      "screenshot_sha256": "65e94468b5c64c5042323fbabb2540a1a6ac8e44ff5f9490198a7f70e7f7770a",
+      "physical_iPhone": false,
+      "gallery_work": "/en/creative-community/?motiv=gjenbruk",
+      "gallery_title": "REUSE",
+      "share_platform_count": 1,
+      "carousel_paused": true,
+      "choice_film": "/assets/journey/filmreisen-281082b28800544a.mp4",
+      "diamond_input": "Enter, Escape, click"
+    },
+    "390": {
+      "geometry": {
+        "viewport": [
+          390,
+          844
+        ],
+        "page_width": 390,
+        "gate": {
+          "x": 0,
+          "y": 104,
+          "w": 390,
+          "h": 395.875
+        },
+        "gallery": {
+          "x": 0,
+          "y": 577.875,
+          "w": 390,
+          "h": 395.875
+        },
+        "diamond": {
+          "x": 173.9375,
+          "y": 145.953125,
+          "w": 44.453125,
+          "h": 38
+        },
+        "letter": {
+          "x": 79.546875,
+          "y": 247.6875,
+          "w": 236.328125,
+          "h": 224.0625
+        }
+      },
+      "latest_published": "2026-12-03",
+      "diary_scroll": 2,
+      "navigation": [
+        "/en/dagbok/",
+        "/en/creative-community/",
+        "/rom/inmaite/?lang=en",
+        "/en/creative-community/#forum",
+        "/rom/99-problemer/?lang=en"
+      ],
+      "opening_art": {
+        "width": 675,
+        "height": 900,
+        "painted_width": 135.64878845214844,
+        "painted_height": 180.85980224609375,
+        "sampled_colors": 256,
+        "path": "/assets/front/v4/verk-gjenbruk.webp",
+        "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
+      },
+      "source_sha256": "0f8a22db99aeeff4b900c0fc3009e10938d021ec755af5fa1a3843ee6116233c",
+      "screenshot": "home-chromium-en-390.jpg",
+      "screenshot_sha256": "065eb77751f8f9dcdc54e6613bb946aeeb6e48ba513f4747e9b24691eb175097",
+      "physical_iPhone": false,
+      "gallery_screenshot": "gallery-chromium-en-390.jpg",
+      "gallery_screenshot_sha256": "2462da3036f94caf5bd1150baf8f30183a018fca7b528c3aa928cf7620e3ea34",
+      "gallery_work": "/en/creative-community/?motiv=gjenbruk",
+      "gallery_title": "REUSE",
+      "share_platform_count": 1,
+      "carousel_paused": true,
+      "choice_film": "/assets/journey/filmreisen-281082b28800544a.mp4",
+      "diamond_input": "Enter, Escape, tap"
+    },
+    "320": {
+      "geometry": {
+        "viewport": [
+          320,
+          640
+        ],
+        "page_width": 320,
+        "gate": {
+          "x": 0,
+          "y": 104,
+          "w": 320,
+          "h": 324.828125
+        },
+        "gallery": {
+          "x": 0,
+          "y": 506.828125,
+          "w": 320,
+          "h": 324.828125
+        },
+        "diamond": {
+          "x": 142.71875,
+          "y": 138.421875,
+          "w": 36.46875,
+          "h": 31.171875
+        },
+        "letter": {
+          "x": 65.265625,
+          "y": 221.90625,
+          "w": 193.90625,
+          "h": 183.84375
+        }
+      },
+      "latest_published": "2026-12-03",
+      "diary_scroll": 2,
+      "navigation": [
+        "/en/dagbok/",
+        "/en/creative-community/",
+        "/rom/inmaite/?lang=en",
+        "/en/creative-community/#forum",
+        "/rom/99-problemer/?lang=en"
+      ],
+      "opening_art": {
+        "width": 675,
+        "height": 900,
+        "painted_width": 111.31755065917969,
+        "painted_height": 148.42340087890625,
+        "sampled_colors": 256,
+        "path": "/assets/front/v4/verk-gjenbruk.webp",
+        "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
+      },
+      "source_sha256": "0f8a22db99aeeff4b900c0fc3009e10938d021ec755af5fa1a3843ee6116233c",
+      "screenshot": "home-chromium-en-320.jpg",
+      "screenshot_sha256": "3fbeb6a6d4d6d3a8df17ae2bc10c8efe95e028b4252b28f6158a50008c016c4f",
+      "physical_iPhone": false,
+      "gallery_screenshot": "gallery-chromium-en-320.jpg",
+      "gallery_screenshot_sha256": "65faeb1398e5d55ea3d8e1f0ac912174b09d11ec2316a864873efff8ded97dfa",
+      "gallery_work": "/en/creative-community/?motiv=gjenbruk",
+      "gallery_title": "REUSE",
+      "share_platform_count": 1,
+      "carousel_paused": true,
+      "choice_film": "/assets/journey/filmreisen-281082b28800544a.mp4",
+      "diamond_input": "Enter, Escape, tap"
+    }
+  },
+  "at": "2026-12-25T05:48:44.334624+00:00"
 }

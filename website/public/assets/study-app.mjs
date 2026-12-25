@@ -1,3 +1,4 @@
+import {hasRisk, topicCodes} from './study-privacy.mjs';
 import { t, uiLabel, translateWorkNote, translateProgressReport, translateCohortReport, locale, chinese } from './study-i18n.mjs';
 import { CATEGORIES, STATE_LABELS, REVIEW_STATES, MAX_TEXT, reviewLocally, makePrivateWorkNote, aggregateSyntheticCohorts, syntheticCases, productionReadiness } from './study-core.mjs';
 import { DemoLawyerAccountFund, sixCalendarMonthsAfter } from './study-funding.mjs';
@@ -13,41 +14,96 @@ function download(name, data) {
   const link = element('a'); link.href = url; link.download = name; document.body.append(link); link.click(); link.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
+const redacted = byId('study-redacted');
+const verified = byId('study-verified');
+const picker = byId('study-file');
+const analyze = byId('study-analyze');
+const langIndex = new URLSearchParams(location.search).get('lang') === 'zh-Hans' ? 2 : document.documentElement.lang === 'en' ? 1 : 0;
+const words = (no,en,zh) => [no,en,zh][langIndex];
+const warning = words('Mulig personopplysning. Fjern den før du fortsetter. Kontrollen finner ikke alt.', 'Possible personal data. Remove it before continuing. The check cannot detect everything.', '可能含有个人信息。请先删除。自动检查无法发现所有信息。');
+const checkLabel = words('Jeg har sladdet navn, kontaktopplysninger, identifikasjonsnumre og detaljer som kan røpe hvem saken gjelder, også for andre personer.', 'I have redacted names, contact details, identifiers and details that could identify anyone, including other people in the document.', '我已遮盖姓名、联系方式、身份号码和其他可能识别当事人或第三方的信息。');
+const verifyLabel = words('Jeg har kontrollert akkurat denne teksten på nytt før lokal analyse.', 'I have checked this exact text again before local analysis.', '我已在本地分析前重新核对这段文字。');
+byId('study-redacted-label').textContent = checkLabel;
+byId('study-verified-label').textContent = verifyLabel;
+function updateGate() {
+  picker.disabled = source.disabled = !redacted.checked;
+  verified.disabled = !redacted.checked || !source.value.trim() || hasRisk(source.value);
+  analyze.disabled = verified.disabled || !verified.checked;
+}
+function resetGate() {
+  verified.checked = false;
+  updateGate();
+}
+redacted.addEventListener('change', () => {
+  if (!redacted.checked) clearLocal();
+  resetGate();
+});
+verified.addEventListener('change', () => { invalidateReview(); updateGate(); });
+function checkEdits() {
+  readRevision++;
+  invalidateReview();
+  resetGate();
+  localStatus(hasRisk(source.value) ? warning : '', hasRisk(source.value));
+}
+
 function invalidateReview() {
   localReview = null;
   reviewBox.replaceChildren(); reviewBox.hidden = true; byId('study-export-wrap').hidden = true;
 }
 function clearLocal() {
+  redacted.checked = false;
   readRevision++; source.value = ''; byId('study-file').value = ''; byId('study-complete').checked = false;
-  invalidateReview();
+  invalidateReview(); resetGate(); localStatus('');
 }
+clearLocal();
 byId('study-local-form').addEventListener('submit', event => event.preventDefault());
-source.addEventListener('input', () => { readRevision++; invalidateReview(); });
+source.addEventListener('input', checkEdits);
 byId('study-authority').addEventListener('change', invalidateReview);
 byId('study-complete').addEventListener('change', invalidateReview);
 byId('study-example').addEventListener('click', () => {
   clearLocal();
   source.value = 'SYNTETISK EKSEMPEL — ingen virkelig person eller sak.\nDato: 2026-10-01.\nSøknaden om en aktivitet avslås. Vi viser til sikkerhet og interne regler. Vi har lagt vekt på rapporten av 25.09.2026. Parten opplyser at rapporten inneholder en feil.\nDet kan klages på avgjørelsen. Dokumentene som omtales, følger ikke med i denne testteksten.\nTesten fastslår ikke om avgjørelsen er et enkeltvedtak eller om en lovregel er brutt.';
-  localStatus(t('Et oppdiktet eksempel er satt inn. Trykk «Gå gjennom teksten lokalt».'));
+  updateGate();
+  localStatus(words('Dette er et oppdiktet eksempel. Les gjennom teksten og kryss av for begge kontrollene.', 'This is a fictional example. Review the text and confirm both checks.', '这是虚构示例。请阅读文本并勾选两项检查。'));
 });
 byId('study-file').addEventListener('change', async event => {
-  const version = ++readRevision, file = event.target.files?.[0]; invalidateReview(); if (!file) return;
+  const file = event.target.files?.[0];
+  picker.value = '';
+  if (!redacted.checked || !file) return;
+  const version = ++readRevision;
+  source.value = '';
+  byId('study-complete').checked = false;
+  invalidateReview();
+  resetGate();
   if (!/\.txt$/i.test(file.name) || file.size > 1024 * 1024) { event.target.value = ''; localStatus(t('Velg en .txt-fil på høyst 1 MB. PDF/OCR er ikke aktivert.'), true); return; }
   try {
     const text = await file.text(); if (version !== readRevision) return;
     if (text.length > MAX_TEXT) { localStatus(t('Teksten er for lang. Bruk maksimalt 160 000 tegn i én lokal gjennomgang.'), true); return; }
-    source.value = text; localStatus(t('Tekstfilen er lest i denne fanen. Den er ikke lastet opp.'));
+    if (!redacted.checked || hasRisk(text)) { localStatus(warning, true); return; }
+    source.value = text; resetGate(); localStatus(t('Tekstfilen er lest i denne fanen. Den er ikke lastet opp.'));
   } catch { if (version === readRevision) localStatus(t('Filen kunne ikke leses.'), true); }
 });
 byId('study-clear').addEventListener('click', () => { clearLocal(); localStatus(t('Skjema, utdrag og arbeidsnotat er tømt. Dette er ikke en garanti for sikker sletting fra enheten.')); });
 window.addEventListener('pagehide', clearLocal);
+window.addEventListener('pageshow', event => { if (event.persisted) clearLocal(); });
 byId('study-analyze').addEventListener('click', () => {
   try {
+    updateGate();
+    if (analyze.disabled || hasRisk(source.value)) { invalidateReview(); return; }
     localReview = reviewLocally(source.value, { authority: byId('study-authority').value, completeMaterial: byId('study-complete').checked });
     reviewBox.replaceChildren(); reviewBox.hidden = false; byId('study-export-wrap').hidden = false;
     const intro = element('div', undefined, 'review-intro');
     intro.append(element('h3', t('Arbeidsnotat for din gjennomgang')), element('p', t('Treffene nedenfor er tekstutdrag, ikke konstaterte feil. Les hele dokumentet og relevante vedlegg. Ingen del av dette notatet går inn i teststatistikken.')), element('p', t('Mulige paragrafhenvisninger i teksten (må kontrolleres manuelt): ') + (localReview.sections.join(', ') || t('Ingen treff.'))), element('p', t('Datoer gjenkjent: ') + (localReview.dates.join(', ') || t('Ingen treff.'))));
-    reviewBox.append(intro);
+    const codes = topicCodes(source.value);
+    const summary = element('details');
+    summary.append(element('summary', words('Se hva som kan kodes uten fritekst','Preview structured topics without the source text','预览不含原文的主题编码')));
+    summary.append(element('p', words('Bare søketreff. Kodene blir ikke sendt eller lagret.','Keyword matches only. Codes are not sent or saved.','仅显示关键词匹配结果。不会发送或保存编码。')));
+    const list = element('ul');
+    for (const category of CATEGORIES) {
+      if (codes.includes(category.id)) list.append(element('li', uiLabel(category.title)));
+    }
+    summary.append(list);
+    reviewBox.append(intro, summary);
     for (const category of localReview.categories) {
       const card = element('section', undefined, 'review-card');
       card.append(element('h3', uiLabel(category.title)), element('p', uiLabel(category.question)));
@@ -353,3 +409,44 @@ byId('fund-reset').addEventListener('click', resetFund); resetFund();
 
 const gateLabels = { adult_only_pilot_eligibility: t('Første pilot begrenset til personer over 18 år, med kontrollert deltakervilkår og håndtering av tredjepersoners opplysninger'), voluntary_participation_without_penalty: t('Reell frivillighet uten press, fordeler i soningen eller negative følger ved å avslå eller trekke seg'), accountable_controller: t('Navngitt behandlingsansvarlig og tydelig kontaktpunkt'), lawful_basis_articles_6_9_10: t('Vurdert rettslig grunnlag, også for helse- og straffesaksopplysninger'), dpia_and_security_review: t('Personvernkonsekvensvurdering og uavhengig sikkerhetsgjennomgang'), processor_contracts_and_regions: t('Databehandleravtaler, behandlingsregioner og underleverandører'), legal_method_validation: t('Versjonerte rettskilder og validert analysemetode'), independent_human_review: t('Metodekontroll og rutine for faglig oppfølging; advokatvurdering av en mulig sak kommer etter innsamling og foreløpig analyse'), contact_custodian_and_key_management: t('Separat kontaktforvalter, tilgangsstyring og nøkkelforvaltning'), withdrawal_and_retention_process: t('Uttak, oppbevaringsfrister, innsyn og sletting'), abuse_and_duplicate_case_controls: t('Kontroll av duplikater, falske bidrag og skadelige opplastinger'), lawyer_account_mandate_and_bank_authority: t('Avtale om kontohold, bidragsvilkår og bankfullmakt der bare kontoansvarlig advokat disponerer midlene; et senere rettslig oppdrag avtales særskilt'), refund_and_reconciliation_operations: t('Testet avstemming, advokatstyrt refusjon, kostnadsfordeling og rapportering'), user_publication_approval: t('Prosjekteierens uttrykkelige publiseringsgodkjenning') };
 for (const key of productionReadiness().missing) byId('study-gates').append(element('li', gateLabels[key]));
+
+// Only invented cases. Never derive the examples from a visitor's input.
+{
+  const background = byId('study-background');
+  if (langIndex === 2) {
+    byId('local-intro').textContent = '仅在此浏览器中检查已隐去身份信息的文本。暂不接受提交，也无法联系律师。';
+    background.querySelector('summary').textContent = '研究与法律援助 · 演示数据';
+  }
+  const reveal = () => {
+    const section = document.getElementById(location.hash.slice(1));
+    if (section && background.contains(section)) {
+      background.open = true;
+      section.scrollIntoView();
+    }
+  };
+  addEventListener('hashchange', reveal);
+  reveal();
+  const demo = byId('two-examples');
+  demo.querySelector('summary').textContent = words('Prøv med to oppdiktede saker','Try two fictional cases','查看两个虚构案例');
+  const labels = {
+    appeal: words('Klage og frist','Appeal and deadline','申诉与期限'),
+    notification: words('Mottak av vedtak','Receipt of decision','收到决定书'),
+    impartiality: words('Habilitet','Impartiality','公正性')
+  };
+  const samples = [
+    ['A', 'Klagefrist etter mottatt vedtak.'],
+    ['B', 'Klage og spørsmål om habilitet.']
+  ];
+  const matches = samples.map(([key, text]) => {
+    const codes = topicCodes(text);
+    demo.append(element('p', key + ' · ' + codes.map(code => labels[code] || code).join(' · ')));
+    return codes;
+  });
+  const common = matches[0].filter(code => matches[1].includes(code));
+  demo.append(element('p', words('Felles tema', 'Shared topic', '共同主题') + ' — ' + common.map(code => labels[code]).join(', ')));
+  demo.append(element('p', words('Ordtreff sier ikke om det er gjort feil. Ingen virkelige saker er med.', 'Keyword matches do not establish wrongdoing. No real cases are included.', '关键词匹配不能证明存在错误。示例不包含真实案件。')));
+}
+
+const languageSelect = document.querySelector('[data-primary-language]');
+languageSelect.setAttribute('aria-label', words('Språk','Language','语言'));
+try { localStorage.setItem('tvfi-lang', ['nb','en','zh'][langIndex]); } catch {}

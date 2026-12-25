@@ -51,7 +51,7 @@ paint();
   const body = document.body;
   const side = body?.dataset.roomSide || body?.dataset.siteDirection;
   const main = document.querySelector('main');
-  if (!main || !['story', 'art'].includes(side) || document.querySelector('.sfi-room-return')) return;
+  if (document.querySelector('[data-compact-navigation]') || !main || !['story', 'art'].includes(side) || document.querySelector('.sfi-room-return')) return;
 
   const segments = location.pathname.split('/').filter(Boolean);
   const english = segments[0] === 'en';

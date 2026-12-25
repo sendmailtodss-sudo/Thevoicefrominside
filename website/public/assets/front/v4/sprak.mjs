@@ -3,6 +3,74 @@ export const language = () => { const l = document.documentElement.lang; return 
 
 // Språk: originalteksten huskes, så man kan bytte fram og tilbake. [engelsk, kinesisk]
 const WORDS = {
+ "Stem på forslag": ["Vote on proposals","为提案投票"],
+ "Stemmen fra innsiden — kunst, fortellinger og forandring": ["The Voice from Inside — art, stories and change","来自内部的声音 · 艺术、故事与改变"],
+ "Hovedmeny": ["Main menu","主菜单"],
+ "Fellesskapet": ["Community","互助社区"],
+ "Boken": ["Book","书籍"],
+ "Hva skulle du ønske folk visste om livet i fengsel?": ["What do you wish people knew about life in prison?", "关于狱中生活，您最希望大家了解什么？"],
+ "Vi vil samle 99 innlegg fra Dagbok fra innsiden i én bok.": ["We want to collect 99 posts from Diary from the Inside in one book.", "我们想把《来自内部的日记》中的99篇文章汇编成书。"],
+ "Vi trenger jurister til å lese klageutkast og fagfolk som kan vurdere personvernet i Rettsspeil.": ["We need lawyers to review draft complaints and specialists to assess privacy in Rettsspeil.", "我们需要法律专业人士审阅申诉草稿，也需要专家评估 Rettsspeil 的隐私保护。"],
+ "Vi kan foreløpig ikke ta imot penger.": ["We can’t accept donations yet.", "目前暂不接受捐款。"],
+ "Kan dere hjelpe med bolig, rusproblemer eller et sted å møtes? Fortell oss hva dere tilbyr og hvor.": ["Can you help with housing, addiction or a place to meet? Tell us what you offer and where.", "您能提供住房帮助、成瘾支持或聚会场所吗？请告诉我们服务内容和所在地区。"],
+ "Frivillige og organisasjoner": ["Volunteers and organisations", "志愿者和机构"],
+ "Hva kan du bidra med før og etter løslatelse?": ["How can you help before and after release?", "您能在服刑人员获释前后提供什么帮助？"],
+  "Kunst": [
+    "Art",
+    "美术"
+  ],
+  "Send inn": [
+    "Submit work",
+    "投稿"
+  ],
+  "Nettbutikk": [
+    "Shop",
+    "网店"
+  ],
+  "Forum": [
+    "Forum",
+    "互助论坛"
+  ],
+  "Støtt": [
+    "Support",
+    "支持"
+  ],
+  "Dagboken": [
+    "Diary",
+    "日记"
+  ],
+  "InmAIte": [
+    "InmAIte",
+    "InmAIte"
+  ],
+  "Rettsspeil": [
+    "Rettsspeil",
+    "Rettsspeil"
+  ],
+  "Galleri i 3D": [
+    "3D gallery",
+    "3D 画廊"
+  ],
+  "Musikk": [
+    "Music",
+    "音乐"
+  ],
+  "Verkstedet": [
+    "Workshop",
+    "工作坊"
+  ],
+  "Butikken": [
+    "Shop",
+    "商店"
+  ],
+  "Meny": [
+    "Menu",
+    "菜单"
+  ],
+  "Lukk": [
+    "Close",
+    "关闭"
+  ],
  "99 problemer": [
   "99 Problems",
   "99个问题"
@@ -203,9 +271,9 @@ const WORDS = {
   "What do you need help with?",
   "您需要什么帮助？"
  ],
- "Filene dine blir på din egen maskin. Ingen KI-tjeneste får dem.": [
-  "Your files stay on your own device. No AI service receives them.",
-  "您的文件只保留在您自己的设备上，不会发送给任何AI服务。"
+ "Sladd navn, numre og andre kjennetegn før du bruker et vedtak.": [
+  "Remove names, numbers and other identifying details before using a decision.",
+  "使用决定书前，请隐去姓名、编号及其他身份信息。"
  ],
  "Klagehjelp": [
   "Complaint help",
@@ -231,13 +299,13 @@ const WORDS = {
   "Choose a topic",
   "选择主题"
  ],
- "Forstå et vedtak. Målet er å se om andre har fått det samme, og finne mønstrene sammen.": [
-  "Understand a decision. The aim is to see whether others got the same one, and find the patterns together.",
-  "看懂一项决定。目标是了解他人是否收到同样的决定，并一起找出规律。"
+ "Se hvilke temaer Rettsspeil finner i en sladdet tekst.": [
+  "See which topics Rettsspeil finds in a redacted text.",
+  "查看 Rettsspeil 能从已隐去身份信息的文本中识别出哪些主题。"
  ],
- "Se vedtaket": [
-  "See the decision",
-  "查看决定"
+ "Prøv Rettsspeil": [
+  "Try Rettsspeil",
+  "试用 Rettsspeil"
  ],
  "Mer i InmAIte": [
   "More in InmAIte",
@@ -397,19 +465,23 @@ let changed = () => {}, title;
 function setLanguage(lang) {
   document.documentElement.lang = { zh: 'zh-Hans', en: 'en' }[lang] || 'nb';
   const k = column();
-  const walk = document.createTreeWalker(document.querySelector('#main'), NodeFilter.SHOW_TEXT);
+  const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   for (let node; (node = walk.nextNode());) {
     if (node.parentElement.closest('.lang, #cap .name')) continue;
     if (!texts.has(node)) texts.set(node, node.nodeValue);
     node.nodeValue = translate(texts.get(node), k);
   }
-  for (const el of document.querySelectorAll('#main [aria-label], #main [alt], #main [title]')) {
+  for (const el of document.querySelectorAll('body [aria-label], body [alt], body [title]')) {
     if (el.closest('.lang button')) continue;
     if (!attributes.has(el)) attributes.set(el, ['aria-label', 'alt', 'title'].filter(a => el.hasAttribute(a)).map(a => [a, el.getAttribute(a)]));
     for (const [name, value] of attributes.get(el)) el.setAttribute(name, translate(value, k));
   }
   // Engelsk tekst får engelske sider der de finnes. Kinesisk har ingen egne sider ennå.
-  for (const el of document.querySelectorAll('[data-en]')) el.href = lang === 'en' ? el.dataset.en : el.dataset.no;
+  for (const el of document.querySelectorAll('[data-en]')) {
+    const target = new URL(lang === 'en' ? el.dataset.en : el.dataset.no, location.href);
+    if (lang === 'zh' && target.origin === location.origin) target.searchParams.set('lang', 'zh-Hans');
+    el.href = lang === 'zh' && el.dataset.zh ? el.dataset.zh : target.href;
+  }
   for (const b of document.querySelectorAll('.lang button')) b.setAttribute('aria-pressed', String(b.lang === lang));
   title ??= document.title;
   document.title = translate(title, k);
@@ -417,6 +489,11 @@ function setLanguage(lang) {
 }
 for (const button of document.querySelectorAll('.lang button')) button.addEventListener('click', () => {
   setLanguage(button.lang);
+  const url = new URL(location.href);
+  if (url.searchParams.has('lang') || location.pathname === '/en/' || document.body.classList.contains('room')) {
+    url.searchParams.set('lang', button.lang === 'zh' ? 'zh-Hans' : button.lang);
+    history.replaceState(null, '', url);
+  }
   try { localStorage.setItem('tvfi-lang', button.lang); } catch { /* Valget gjelder da bare nå. */ }
 });
 
@@ -425,5 +502,9 @@ export function startLanguage(onChange = () => {}) {
   document.querySelector('.lang').hidden = false;
   let saved = 'nb';
   try { saved = localStorage.getItem('tvfi-lang') || 'nb'; } catch { /* Norsk er standard. */ }
-  if (saved !== 'nb') setLanguage(saved);
+  const requested = new URLSearchParams(location.search).get('lang');
+  if (location.pathname === '/en/') saved = 'en';
+  if (requested === 'zh-Hans') saved = 'zh';
+  if (requested === 'en' || requested === 'nb') saved = requested;
+  if (saved !== 'nb' || location.pathname === '/en/') setLanguage(saved);
 }

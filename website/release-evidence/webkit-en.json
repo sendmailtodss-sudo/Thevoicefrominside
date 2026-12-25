@@ -4,7 +4,7 @@
   "engine": "webkit",
   "synthetic": false,
   "file_overrides": false,
-  "manifest_sha256": "5302fe6cc3d9b77f928e26d1fecbae3e06292c898968b4fd5e1e14ba6dd387f5",
+  "manifest_sha256": "00ea12cabd9f7d92da1684cfb1d091bb99a8f66ef994668bd9f99c8c4144a8d4",
   "entry": "/en/filmreisen/",
   "browser_version": "26.5",
   "geometry": [
@@ -58,7 +58,7 @@
       ],
       "runtime_evidence": "presented-frame+seeked-estimate",
       "reference_decode": "independent HTMLVideoElement from original HTTP source",
-      "reference_media_time": 0,
+      "reference_media_time": 0.010416,
       "source_dimensions": [
         1280,
         720
@@ -125,11 +125,11 @@
   "errors": [],
   "loaded_files": {
     "assets/journey/journey.css": "66d7981ba90861605cd89dbe59d66201f9ba5ce1e1abb5bcecde413a64d0e839",
-    "assets/journey/hero.js": "55fbe5f0f45dfc01eef28a7f3f916d9f47bbf15ad539616561b47a671a667f69",
     "assets/journey/journey.js": "01ecbca4434a5378f3cd1f5a344902ad2cb8de3768ed3702f7e5eef3c467f53a",
+    "assets/journey/hero.js": "55fbe5f0f45dfc01eef28a7f3f916d9f47bbf15ad539616561b47a671a667f69",
     "assets/journey/hero.css": "d9819f72db6cfb5b2368bc84a2a86e012bfd43f3728a57d65102170721fcc9f6",
-    "assets/journey/timeline.mjs": "c1c9b862290c19164f13a9fc78dbd51fe65abd195ec6324b6cf53ed58c5f4a7c",
-    "assets/journey/frame-runtime.mjs": "b5828e5cb1300771ba311176b6741b7de9ac644337b0f005149bc52a5422e6ed"
+    "assets/journey/frame-runtime.mjs": "b5828e5cb1300771ba311176b6741b7de9ac644337b0f005149bc52a5422e6ed",
+    "assets/journey/timeline.mjs": "c1c9b862290c19164f13a9fc78dbd51fe65abd195ec6324b6cf53ed58c5f4a7c"
   },
   "environment": "Headless Linux, 390 x 844 mobile viewport, touch emulation and DPR 1. No physical device.",
   "unavailable_backend": [
@@ -167,7 +167,7 @@
       "rootProgress": 0.0008277060250442536,
       "rootHeight": 15983,
       "actualTop": 0,
-      "settle_ms": 41
+      "settle_ms": 35
     },
     {
       "hero_width": 390,
@@ -179,7 +179,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 44
+      "settle_ms": 45
     }
   ],
   "viewport_resize_preserved": true,
@@ -205,7 +205,7 @@
       "rootProgress": 0.0008129831881212419,
       "rootHeight": 8539,
       "actualTop": 0,
-      "settle_ms": 36
+      "settle_ms": 34
     },
     {
       "hero_width": 390,
@@ -217,7 +217,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 29
+      "settle_ms": 37
     }
   ],
   "orientation_preserved": true,
@@ -752,5 +752,207 @@
     "publication_date": "2026-12-02",
     "public_status_updated": "2026-12-08T10:08:51+01:00"
   },
-  "at": "2026-12-25T04:15:52.603210+00:00"
+  "homepage": {
+    "1440": {
+      "geometry": {
+        "viewport": [
+          1440,
+          900
+        ],
+        "page_width": 1440,
+        "gate": {
+          "x": 0,
+          "y": 71,
+          "w": 720,
+          "h": 730.859375
+        },
+        "gallery": {
+          "x": 720,
+          "y": 71,
+          "w": 720,
+          "h": 730.859375
+        },
+        "diamond": {
+          "x": 321.109375,
+          "y": 148.46875,
+          "w": 82.078125,
+          "h": 70.15625
+        },
+        "letter": {
+          "x": 146.875,
+          "y": 336.296875,
+          "w": 436.3125,
+          "h": 413.65625
+        }
+      },
+      "latest_published": "2026-12-03",
+      "diary_scroll": 935,
+      "navigation": [
+        "/en/dagbok/",
+        "/en/creative-community/",
+        "/rom/inmaite/?lang=en",
+        "/en/creative-community/#forum",
+        "/rom/99-problemer/?lang=en"
+      ],
+      "opening_art": {
+        "width": 675,
+        "height": 900,
+        "painted_width": 250.49896240234375,
+        "painted_height": 333.993408203125,
+        "sampled_colors": 256,
+        "path": "/assets/front/v4/verk-gjenbruk.webp",
+        "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
+      },
+      "source_sha256": "0f8a22db99aeeff4b900c0fc3009e10938d021ec755af5fa1a3843ee6116233c",
+      "screenshot": "home-webkit-en-1440.jpg",
+      "screenshot_sha256": "cfcbe44901c2041059a92a9ab8f31f1dcb1edb6f5af0bd0f595bda00de0d6efa",
+      "physical_iPhone": false,
+      "gallery_work": "/en/creative-community/?motiv=gjenbruk",
+      "gallery_title": "REUSE",
+      "share_platform_count": 1,
+      "carousel_paused": true,
+      "choice_film": "/assets/journey/filmreisen-281082b28800544a.mp4",
+      "diamond_input": [
+        "Enter",
+        "Escape",
+        "Escape",
+        "click"
+      ]
+    },
+    "390": {
+      "geometry": {
+        "viewport": [
+          390,
+          844
+        ],
+        "page_width": 390,
+        "gate": {
+          "x": 0,
+          "y": 104,
+          "w": 390,
+          "h": 395.875
+        },
+        "gallery": {
+          "x": 0,
+          "y": 577.875,
+          "w": 390,
+          "h": 395.875
+        },
+        "diamond": {
+          "x": 173.9375,
+          "y": 145.953125,
+          "w": 44.453125,
+          "h": 38
+        },
+        "letter": {
+          "x": 79.546875,
+          "y": 247.6875,
+          "w": 236.328125,
+          "h": 224.0625
+        }
+      },
+      "latest_published": "2026-12-03",
+      "diary_scroll": 74,
+      "navigation": [
+        "/en/dagbok/",
+        "/en/creative-community/",
+        "/rom/inmaite/?lang=en",
+        "/en/creative-community/#forum",
+        "/rom/99-problemer/?lang=en"
+      ],
+      "opening_art": {
+        "width": 675,
+        "height": 900,
+        "painted_width": 135.71218872070312,
+        "painted_height": 180.94439697265625,
+        "sampled_colors": 256,
+        "path": "/assets/front/v4/verk-gjenbruk.webp",
+        "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
+      },
+      "source_sha256": "0f8a22db99aeeff4b900c0fc3009e10938d021ec755af5fa1a3843ee6116233c",
+      "screenshot": "home-webkit-en-390.jpg",
+      "screenshot_sha256": "e542d93411edd623b9dcfeb0bd2c9553398fb439b8afc148d72e0a65f3afae51",
+      "physical_iPhone": false,
+      "gallery_screenshot": "gallery-webkit-en-390.jpg",
+      "gallery_screenshot_sha256": "48913db4ac317b5b131f08d42a5ab7cc640a6155b9b40fd854b92a1b3c66aa95",
+      "gallery_work": "/en/creative-community/?motiv=gjenbruk",
+      "gallery_title": "REUSE",
+      "share_platform_count": 1,
+      "carousel_paused": true,
+      "choice_film": "/assets/journey/filmreisen-281082b28800544a.mp4",
+      "diamond_input": [
+        "Enter",
+        "Escape",
+        "tap"
+      ]
+    },
+    "320": {
+      "geometry": {
+        "viewport": [
+          320,
+          640
+        ],
+        "page_width": 320,
+        "gate": {
+          "x": 0,
+          "y": 148,
+          "w": 320,
+          "h": 324.828125
+        },
+        "gallery": {
+          "x": 0,
+          "y": 550.828125,
+          "w": 320,
+          "h": 324.828125
+        },
+        "diamond": {
+          "x": 142.71875,
+          "y": 182.421875,
+          "w": 36.46875,
+          "h": 31.171875
+        },
+        "letter": {
+          "x": 65.265625,
+          "y": 265.90625,
+          "w": 193.90625,
+          "h": 183.84375
+        }
+      },
+      "latest_published": "2026-12-03",
+      "diary_scroll": 116,
+      "navigation": [
+        "/en/dagbok/",
+        "/en/creative-community/",
+        "/rom/inmaite/?lang=en",
+        "/en/creative-community/#forum",
+        "/rom/99-problemer/?lang=en"
+      ],
+      "opening_art": {
+        "width": 675,
+        "height": 900,
+        "painted_width": 111.36674499511719,
+        "painted_height": 148.489013671875,
+        "sampled_colors": 256,
+        "path": "/assets/front/v4/verk-gjenbruk.webp",
+        "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
+      },
+      "source_sha256": "0f8a22db99aeeff4b900c0fc3009e10938d021ec755af5fa1a3843ee6116233c",
+      "screenshot": "home-webkit-en-320.jpg",
+      "screenshot_sha256": "a31a9aef0a59b0b32a5162c4345047238bcf61bb8e3d89595db0d4e3f7607c1b",
+      "physical_iPhone": false,
+      "gallery_screenshot": "gallery-webkit-en-320.jpg",
+      "gallery_screenshot_sha256": "58a0d6e0b9f564eaf2199b2dee5aa495f65b2a56edcb20e9ed44e9239f40f822",
+      "gallery_work": "/en/creative-community/?motiv=gjenbruk",
+      "gallery_title": "REUSE",
+      "share_platform_count": 1,
+      "carousel_paused": true,
+      "choice_film": "/assets/journey/filmreisen-281082b28800544a.mp4",
+      "diamond_input": [
+        "Enter",
+        "Escape",
+        "tap"
+      ]
+    }
+  },
+  "at": "2026-12-25T05:55:28.020237+00:00"
 }

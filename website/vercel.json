@@ -5,6 +5,7 @@
   "installCommand": "",
   "buildCommand": "node fetch-live-media.mjs && node restore-media.mjs && node build.mjs",
   "rewrites": [
+    {"source": "/stemme-api", "destination": "/api/ballot"},
     {
       "source": "/api/originals/config",
       "destination": "/api/gallery-originals?galleryPath=config"
@@ -24,6 +25,10 @@
     {
       "source": "/api/forum/:path*",
       "destination": "/api/forum-closed"
+    },
+    {
+      "source": "/api/payments/config",
+      "destination": "/api/payment-links"
     },
     {
       "source": "/api",

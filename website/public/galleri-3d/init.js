@@ -7,6 +7,12 @@
  const en=location.pathname.startsWith('/en/'),reduced=matchMedia('(prefers-reduced-motion: reduce)');let room=null;
  const lang=new URL(location.href).searchParams.get('lang')==='zh-Hans'?'zh':en?'en':'no';
  const text=(no,en,zh)=>lang==='zh'?zh:lang==='en'?en:no;
+ const credit = item => (item.artistName || 'Innsatt 260146').replace(/^Innsatt /,text('Innsatt ','Inmate ','服刑人员 '));
+ if(lang==='zh'){
+  document.querySelector('.focus-nav nav a:last-child').textContent='画廊';
+  document.querySelector('h1').textContent='画廊';
+  host.setAttribute('aria-label','画廊');
+ }
  const style=document.createElement('link');style.rel='stylesheet';style.href='/gallery-wall.css';document.head.append(style);
  const wall=document.createElement('section');wall.className='gallery-wall';wall.setAttribute('aria-label',text('Gallerivegg','Gallery wall','画廊展墙'));
  const rail=document.createElement('nav');rail.className='gallery-wall-rail';rail.setAttribute('aria-label',text('Galleri','Gallery','画廊'));
@@ -76,7 +82,7 @@
    const image=document.createElement('img'),caption=document.createElement('figcaption');
    const name=en?item.name.en:item.name.no;
    open.type='button';open.dataset.artId=item.id;open.setAttribute('aria-label',text('Åpne ','Open ','打开 ')+name);
-   image.src=item.thumbnail;image.alt=name;image.loading='lazy';open.append(image);caption.textContent=name+' · '+item.artistName;
+   image.src=item.thumbnail;image.alt=name;image.loading='lazy';open.append(image);caption.textContent=name+' · '+credit(item);
    open.addEventListener('click',()=>openWallArtwork(item,open));figure.append(open,caption);pictures.append(figure);
   }
   collectionLabel.textContent=scope.selectedOptions[0].text+' · '+text(works.length+' verk',works.length+(works.length===1?' artwork':' artworks'),works.length+' 件作品');
@@ -108,7 +114,7 @@
  if(initialUrl.searchParams.has('art')&&!desired&&!selectedWorks().some(item=>item.id===initialUrl.searchParams.get('art')))activeScope='all';
  scope.value=activeScope;paint();history.replaceState(history.state,'',initialUrl);
  if(languageLink)languageLink.href=(en?'/galleri-3d/':'/en/galleri-3d/')+initialUrl.search+initialUrl.hash;
- const button=document.createElement('button');button.type='button';button.className='gw-enter';button.textContent=text('Vis i VR / gallerirom','View in VR / gallery room','VR / 画廊空间');rail.append(button);
+ const button=document.createElement('button');button.type='button';button.className='gw-enter';button.textContent=text('Se i 3D','View in 3D','3D 展厅');rail.append(button);
  for (const [path, label] of [
   [en ? '/en/collaborate/' : '/collaborate/', text('Kontakt og samarbeid','Contact and collaboration','联系与合作')],
   [en ? '/en/creative-community/#rettigheter' : '/kunstfellesskap/#rettigheter', text('Om galleriet','About the gallery','关于画廊')]
@@ -120,6 +126,14 @@
   link.textContent = label;
   rail.append(link);
  }
+ const options=document.createElement('details');
+ options.className='wall-options';
+ const summary=document.createElement('summary');
+ summary.textContent=text('Flere valg','More options','更多选项');
+ const choices=document.createElement('div');
+ choices.append(scope,artist,all,about,...rail.querySelectorAll('a'));
+ options.append(summary,choices);
+ rail.append(button,options,collectionLabel);
  const note=document.createElement('p');note.className='gw-note';note.setAttribute('role','status');wall.append(note);
  const unavailable=text('Gallerirommet kunne ikke lastes. Bruk bildeoversikten og søket nedenfor.','The gallery room could not load. Use the image overview and search below.','画廊空间暂时无法加载。请使用下方的图片概览与搜索。');
  const update=()=>{if(reduced.matches&&room){room.destroy();room=null}button.hidden=!catalog;button.disabled=reduced.matches;all.disabled=scope.disabled=artist.disabled=about.disabled=!catalog;note.textContent=!catalog?unavailable:reduced.matches?text('Redusert bevegelse er valgt. Galleriveggen er statisk.','Reduced motion is enabled. The gallery wall is static.','已启用减少动态效果。展墙保持静止。'):'';if(!catalog){wall.hidden=false;host.hidden=false}};update();reduced.addEventListener('change',update);
@@ -138,9 +152,19 @@
    room.destroy();openWallArtwork(item,wallButton(item.id));
   }});
   host.hidden=true;wall.hidden=true;button.hidden=false;note.textContent='';
-  const exitButton=host.previousElementSibling?.querySelector('.gw-exit');if(exitButton)exitButton.textContent=ui(en?'Image overview':'Bildeoversikt');
+  const exitButton=host.previousElementSibling?.querySelector('.gw-exit');if(exitButton)exitButton.textContent=text('Bildeoversikt','Image overview','图片概览');
   writeContext(items[initialIndex].id,'3d');
- }catch{button.disabled=reduced.matches;wall.hidden=false;host.hidden=false;note.textContent=unavailable}};button.addEventListener('click',enter);
+  } catch {
+   button.disabled=reduced.matches;
+   wall.hidden=false;
+   host.hidden=true;
+   note.textContent=unavailable;
+   const id=new URL(location.href).searchParams.get('art');
+   const item=selectedWorks().find(work=>work.id===id);
+   writeContext(id,'2d');
+   if(item)openWallArtwork(item,wallButton(id));
+  }
+ };button.addEventListener('click',enter);
  function openRequested(){
   const id=initialUrl.searchParams.get('art');
   if(id&&!selectedWorks().some(item=>item.id===id)&&catalog){

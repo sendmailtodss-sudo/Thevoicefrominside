@@ -23,6 +23,9 @@ for path in (SITE / "public").rglob("*"):
     present.add(name)
 
 for name in set(manifest) - present:
+    # Released tracks are restored from production and verified by restore-inputs.py.
+    if name in {"audio/thenorway/the-beach.mp3", "audio/thenorway/rico.mp3", "audio/thenorway/time-travel-beats.mp3"}:
+        continue
     if name not in recipes and "public/" + name not in remote:
         raise SystemExit(f"No source for {name}")
 for name, parts in recipes.items():

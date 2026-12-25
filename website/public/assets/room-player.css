@@ -1,0 +1,39 @@
+body button.listen-room {
+  display:block; width:fit-content; max-width:100%; min-height:44px; min-width:0;
+  padding:8px 15px; margin:10px auto 16px; border:1px solid #a18965; border-radius:26px;
+  font:600 14px/1.35 system-ui,sans-serif; letter-spacing:normal; color:#f5e6c9;
+  background:linear-gradient(120deg,#334144,#152024); box-shadow:inset 0 1px #fff2,0 3px 10px #20180c20;
+  cursor:pointer; text-transform:none; white-space:normal;
+}
+body button.listen-room:hover{background:#384a50;color:white}
+body button.listen-room:focus-visible,dialog.listen-film :focus-visible{outline:3px solid #ce8c30;outline-offset:3px}
+body .artist .listen-room,body .ac-detail-copy .listen-room,body .intro .listen-room,body #complaint .listen-room{margin-inline:0}
+body.ig-page button.listen-room{position:relative;z-index:4;margin:3px auto}
+body .gallery-links + .listen-room{margin-block:8px}
+body dialog.listen-film {
+  box-sizing:border-box; position:fixed; inset:0; margin:auto; padding:0;
+  width:min(94vw,720px); height:fit-content; max-height:92dvh; overflow:auto;
+  background:linear-gradient(140deg,#253135,#0f1619 80%); color:#f9f2e4;
+  border:1px solid #8a775b; border-radius:12px; box-shadow:0 26px 100px #0008;
+  text-align:left; font:500 16px/1.5 system-ui,sans-serif; color-scheme:dark;
+}
+body dialog.listen-film:not([open]),body dialog.listen-film [hidden]{display:none}
+dialog.listen-film::backdrop{background:#080e10d9;backdrop-filter:blur(6px)}
+.listen-film .listen-head{display:flex;align-items:center;justify-content:space-between;padding:6px 5%;color:#ecc793;font-size:14px}
+.listen-film .listen-head button{display:block;width:auto;min-height:44px;background:transparent;border:none;box-shadow:none;color:white;font:inherit;cursor:pointer;padding:5px}
+body .listen-film video{display:block;width:100%;height:auto;position:static;aspect-ratio:16/9;max-height:44dvh;object-fit:cover}
+.listen-film .listen-body{padding:4% 5%}
+body .listen-film .listen-body p{font:500 clamp(17px,2.2vw,22px)/1.5 system-ui,sans-serif;letter-spacing:normal;color:#f9f2e4;margin:0 0 18px;max-width:none}
+body .listen-film audio{display:block;position:static;width:100%;height:48px;min-width:0}
+.listen-film small{display:block;color:#dbc9ac;font:400 13px/1.5 system-ui,sans-serif;margin-top:10px}
+@media print{body button.listen-room,body dialog.listen-film{display:none!important}}
+.ig-page .gallery-wall-rail .wall-options{grid-column:1/-1;flex-basis:100%;width:100%;margin:0}
+.wall-options summary{cursor:pointer;padding:11px 0;font:600 15px system-ui}
+.wall-options>div{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr))}
+.ig-page .gallery-wall-rail .wall-options select{width:100%;height:auto;min-height:48px;line-height:1.45;padding:10px}
+.ig-page .gallery-wall-rail .gw-collection-count{grid-column:1/-1}
+
+body button.listen-room{display:grid;place-items:center;border-radius:50%;padding:0;margin-block:5px;width:44px;height:44px;min-height:44px;box-shadow:none;background:transparent;color:inherit;border:1px solid #93836596}
+body button.listen-room:hover{background:#253135;color:#fff}
+body .five-tools button.listen-room{margin:0;color:#f1d7a2}
+body.b button.listen-room{color:#ebc792}

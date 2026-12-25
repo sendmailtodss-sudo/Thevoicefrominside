@@ -211,3 +211,9 @@ body[data-diary-index] .diary-architecture a {
   color: #dce2e5;
   text-underline-offset: .2em;
 }
+
+body[data-diary-index] .diary-room-kicker{display:none}
+body[data-diary-index] .diary-index{margin-top:0;padding-top:0}
+body[data-diary-index] .diary-latest{display:none}
+body[data-diary-index] .diary-filters{margin-block:14px}
+body[data-diary-index] .diary-entry-list>.diary-entry-row{padding-block:18px}

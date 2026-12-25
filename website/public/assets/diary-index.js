@@ -62,6 +62,10 @@
  const rows=[...root.querySelectorAll('[data-diary-entry-row]')],controls=root.querySelector('[data-diary-filters]'),author=root.querySelector('[data-diary-author-filter]'),theme=root.querySelector('[data-diary-theme]'),count=root.querySelector('[data-diary-count]'),empty=root.querySelector('[data-diary-empty]');
  if(!controls||!author||!theme)return;
  const zh=new URL(location.href).searchParams.get('lang')==='zh-Hans',en=location.pathname.startsWith('/en/');
+ const newest = root.querySelector('a[href*="/hit-men-ikke-lenger/"] .diary-excerpt');
+ if(newest && (en || zh)) newest.textContent = zh
+  ? '服刑人员 260146 追问监狱作出决定时掌握了哪些信息，以及这些决定如何影响他和他的孩子。'
+  : 'Prisoner 260146 looks at what the prisons knew when they made their decisions and how those decisions affected him and his child.';
  const key='sfi-diary-index-v1:'+location.pathname+(zh?':zh-Hans':'');let selected='';
  const normalize=text=>text.normalize('NFKC').toLocaleLowerCase().replace(/\s+/g,' ').trim();
  const corpus=new Map(rows.map(row=>[row,normalize(row.querySelector('.diary-entry-title').textContent+' '+row.querySelector('.diary-excerpt').textContent)]));

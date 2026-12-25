@@ -236,3 +236,38 @@ html:lang(zh-Hans) .plate,html:lang(zh-Hans) .post .tt,html:lang(zh-Hans) .cap{f
   .cap{font-size:17px;padding:8px 12px}.cap small{font-size:14px}
 }
 @media (prefers-reduced-motion:reduce){.plate,.play,.gem{transition:none}}
+
+
+.front-home .five,.front-home .five-foot{
+  grid-column:1/-1;position:relative;z-index:701;display:flex;align-items:center;
+  justify-content:center;gap:clamp(20px,6vw,110px);background:#181c1e;color:#fff5e0;
+  padding:10px 3%;border-bottom:1px solid #ac9261
+}
+.five nav,.five-tools,.five-social{display:flex;align-items:center;justify-content:center}
+.five nav{gap:clamp(18px,3.4vw,66px)}
+.five nav a,.five-foot>a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.five nav a{font:600 clamp(16px,1.4vw,21px)/1.25 system-ui,sans-serif;letter-spacing:-.02em}
+.five nav a:hover,.five-foot>a:hover{color:#f2c781;text-decoration:underline;text-underline-offset:6px}
+.five .lang{position:static;transform:none;margin:0;background:transparent;border:none;box-shadow:none}
+.five .lang button{color:#f1e8d7;font:600 14px system-ui;min-width:44px;height:44px;text-shadow:none}
+.five .lang button[aria-pressed=true]{background:#f0d5a3;color:#201d18;box-shadow:none}
+.five-tools{gap:10px}
+.front-home .five-foot{gap:clamp(16px,3vw,44px);font:500 15px system-ui;flex-wrap:wrap;padding-block:10px;border-top:1px solid #ac9261;border-bottom:none}
+.five-social{gap:12px}
+.five-foot .five-social a{width:38px;height:38px;min-height:38px;min-width:38px;padding:0}
+.five-social svg{width:20px;height:20px}
+.front-home .fb:has(.none){display:none}
+.front-home .half{min-width:0}
+@media(max-width:960px){
+  .front-home .five{flex-direction:column-reverse;gap:0;padding:3px 8px 6px}
+  .five nav{flex-wrap:wrap;gap:0 18px}
+  .five nav a{font-size:16px}
+  .front-home .prison{padding-bottom:78px}
+  .front-home .five-foot{gap:2px 18px}
+}
+@media(max-width:510px){
+  .five nav{gap:0 14px}
+  .five nav a{font-size:clamp(13px,3.4vw,16px)}
+  .five nav{column-gap:clamp(8px,calc(10vw - 24px),15px)}
+  .five-social{width:100%}
+}
