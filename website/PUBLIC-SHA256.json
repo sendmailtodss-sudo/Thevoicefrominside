@@ -332,8 +332,8 @@
     "sha256": "d8b915aa4c59754b0e54a35792fd98b55607fc5ffce03e4cfe58596f5610c292"
   },
   "assets/gallery-focus.css": {
-    "bytes": 1557,
-    "sha256": "e51b06e0c2f4db6e9fb34648e1e97a7b1ebe829759eff441e8ab4db022dbbc89"
+    "bytes": 1813,
+    "sha256": "e1c0f9ffb7565b51a0b80bbb557ff1acf2a95616903f481e1a91a482533357e9"
   },
   "assets/garments/bergen-lar.webp": {
     "bytes": 170284,
@@ -3416,8 +3416,8 @@
     "sha256": "a9b04a0c68e13d354c43301dc92a0cf6424b9293692de374c22ed8e8b8970391"
   },
   "en/galleri-3d/index.html": {
-    "bytes": 2967,
-    "sha256": "40c792c4d0f1f35a848802f52a0c97421435a8286f31ac9252c9fdd1801ca0a7"
+    "bytes": 3105,
+    "sha256": "770570665f013a39d5a6779aae6299ec1d3f1fc370fde71fd2d9d6ced8f54b13"
   },
   "en/gjennomgang/advokatkonto/index.html": {
     "bytes": 19727,
@@ -3600,12 +3600,12 @@
     "sha256": "a193677509da3571e5cdbc8fd4f54b4968b2331fef21a8d206ac75a227e65bcb"
   },
   "galleri-3d/index.html": {
-    "bytes": 2984,
-    "sha256": "d168a163a92019b7e57d1ff196c6f02963866aaf9054c0d1757d146c13fe36ff"
+    "bytes": 3111,
+    "sha256": "7cdc2aa559545399bc0e2995f4be4534ff47ff87a597f55c8f1b095fdeaf56af"
   },
   "galleri-3d/init.js": {
-    "bytes": 14286,
-    "sha256": "f0c719a68dd29bdaee739027660ee1c38c73ad730e987668cb763c13f2cbce6d"
+    "bytes": 14448,
+    "sha256": "4dba386bdeafc6e4186c1d8113d1534aa7d77c1356b7250abd65fd1fed7212c5"
   },
   "gallery-locomotion.mjs": {
     "bytes": 1683,

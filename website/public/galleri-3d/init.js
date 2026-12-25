@@ -140,7 +140,17 @@
   host.hidden=true;wall.hidden=true;button.hidden=false;note.textContent='';
   const exitButton=host.previousElementSibling?.querySelector('.gw-exit');if(exitButton)exitButton.textContent=ui(en?'Image overview':'Bildeoversikt');
   writeContext(items[initialIndex].id,'3d');
- }catch{button.disabled=reduced.matches;wall.hidden=false;host.hidden=true;note.textContent=unavailable;writeContext(initialUrl.searchParams.get("art"),"2d")}};button.addEventListener('click',enter);
+  } catch {
+   button.disabled=reduced.matches;
+   wall.hidden=false;
+   host.hidden=true;
+   note.textContent=unavailable;
+   const id=new URL(location.href).searchParams.get('art');
+   const item=selectedWorks().find(work=>work.id===id);
+   writeContext(id,'2d');
+   if(item)openWallArtwork(item,wallButton(id));
+  }
+ };button.addEventListener('click',enter);
  function openRequested(){
   const id=initialUrl.searchParams.get('art');
   if(id&&!selectedWorks().some(item=>item.id===id)&&catalog){

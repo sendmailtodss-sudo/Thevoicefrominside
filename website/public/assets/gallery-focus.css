@@ -15,3 +15,8 @@
 .focus-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .focus-page .ig-main{padding-top:10px}
 @media(max-width:600px){.focus-page .focus-nav,.focus-page .focus-nav nav{gap:8px}.focus-page .ac-detail-grid{gap:16px}.focus-page .ac-detail-art img{max-height:50svh}.focus-page .ac-language label{display:none}}
+
+.focus-nav select{padding:8px 12px;background:transparent;color:inherit;border:1px solid #89776777;font:inherit}
+.focus-page .gw-scene{height:clamp(270px,54svh,600px)}
+.focus-page .gw-top{margin-bottom:12px}
+.focus-page .gw-vr-message:empty{display:none}
