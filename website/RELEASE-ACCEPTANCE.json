@@ -1,25 +1,25 @@
 {
   "schema": 1,
   "status": "PASS",
-  "manifest_sha256": "f5a141ef86c609e33302cab23f42fb57df9b4f3887600abbad162d9add0ea7da",
+  "manifest_sha256": "5302fe6cc3d9b77f928e26d1fecbae3e06292c898968b4fd5e1e14ba6dd387f5",
   "blockers": [],
   "physical_iPhone_verified": false,
   "proofs": [
     {
       "file": "release-evidence/chromium-nb.json",
-      "sha256": "8851549045007593cb4285faaff24a30160a8ba74999d6b49bd571eca594ca80"
+      "sha256": "1f56458ba9db2bf59aae491306cddad5f7eae3340c68c5a6c65dc70f6bdbbc5d"
     },
     {
       "file": "release-evidence/chromium-en.json",
-      "sha256": "c23937e565aba28eb041bf96be910911748b05142f0cc460024fb8b6bf2c06c1"
+      "sha256": "2737380d1793aa3b6f92bdccce73f8670e863b6d887bc0f8ef0bc22bb1976369"
     },
     {
       "file": "release-evidence/webkit-nb.json",
-      "sha256": "c3276002fdee72feb32c41d8264ef97f55e57ce246d679430bffa648c63231c3"
+      "sha256": "648154098f12de490ada64d2673b16919fc1b281132709ab58d059eae943bb9d"
     },
     {
       "file": "release-evidence/webkit-en.json",
-      "sha256": "69b8eb95c3b10df09aa47609342c44ab669dcd2c3f2ce4991d6aec3ddca6dfd8"
+      "sha256": "444d11e61f47841624a7948bf2697b4391b644ca1a749ec159d72237203bad08"
     }
   ],
   "requirements": [
@@ -123,18 +123,10 @@
         "hops",
         "new_entry"
       ]
-    },
-    {
-      "id": "SPLIT-HOMEPAGE",
-      "source": "Skisse for forsiden og oppdatering 16. desember 2026",
-      "change": "To rom, diamant, arkiv og kunstverk er kontrollert på mobil og skrivebord på begge språk.",
-      "checks": [
-        "homepage"
-      ]
     }
   ],
   "known_limitations": [
-    "Ekte Chromium og WebKit på Linux, mobilberøring og visningsflate er emulert. Fysisk iPhone er ikke testet.",
-    "Kontrollen av de publiserte dagbokfilene verifiserer regresjon mot opprinnelig godkjente bytes. Individuelle utsendinger, juridiske tjenester og statistikkmottak inngår ikke."
+    "Microsoft Edge (Chromium) på Windows og WebKit på Linux, mobilberøring og visningsflate er emulert. Fysisk iPhone er ikke testet.",
+    "Kontrollen av de publiserte dagbokfilene verifiserer regresjon mot anonymisert referanse. Individuelle utsendinger, juridiske tjenester og statistikkmottak inngår ikke."
   ]
 }

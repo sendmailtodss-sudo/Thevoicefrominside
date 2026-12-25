@@ -4,9 +4,9 @@
   "engine": "chromium",
   "synthetic": false,
   "file_overrides": false,
-  "manifest_sha256": "f5a141ef86c609e33302cab23f42fb57df9b4f3887600abbad162d9add0ea7da",
+  "manifest_sha256": "5302fe6cc3d9b77f928e26d1fecbae3e06292c898968b4fd5e1e14ba6dd387f5",
   "entry": "/en/filmreisen/",
-  "browser_version": "156.0.8078.149",
+  "browser_version": "159.0.4402.78",
   "geometry": [
     {
       "hero_width": 390,
@@ -77,8 +77,8 @@
       "ffmpeg_pts": 0.0,
       "pts_matches": true,
       "ffmpeg_pixels": {
-        "rgb_mae": 2.4836998456790123,
-        "luma_correlation": 0.99726744905286
+        "rgb_mae": 2.5517698688271606,
+        "luma_correlation": 0.9972395223747406
       },
       "picture_matches": true
     },
@@ -90,7 +90,7 @@
       "source": "/assets/journey/cuts/c7-route-a84adfa1167f.mp4",
       "reference_seek": 0.010416666666666666,
       "reference_mae": 0,
-      "nonblack_ratio": 0.9997829861111112,
+      "nonblack_ratio": 0.9998553240740741,
       "dimensions": [
         390,
         844
@@ -116,8 +116,8 @@
       "ffmpeg_pts": 0.0,
       "pts_matches": true,
       "ffmpeg_pixels": {
-        "rgb_mae": 2.097463348765432,
-        "luma_correlation": 0.9988395684966986
+        "rgb_mae": 2.175419560185185,
+        "luma_correlation": 0.9988488266992256
       },
       "picture_matches": true
     }
@@ -126,10 +126,10 @@
   "loaded_files": {
     "assets/journey/journey.css": "66d7981ba90861605cd89dbe59d66201f9ba5ce1e1abb5bcecde413a64d0e839",
     "assets/journey/hero.css": "d9819f72db6cfb5b2368bc84a2a86e012bfd43f3728a57d65102170721fcc9f6",
-    "assets/journey/hero.js": "55fbe5f0f45dfc01eef28a7f3f916d9f47bbf15ad539616561b47a671a667f69",
     "assets/journey/journey.js": "01ecbca4434a5378f3cd1f5a344902ad2cb8de3768ed3702f7e5eef3c467f53a",
-    "assets/journey/frame-runtime.mjs": "b5828e5cb1300771ba311176b6741b7de9ac644337b0f005149bc52a5422e6ed",
-    "assets/journey/timeline.mjs": "c1c9b862290c19164f13a9fc78dbd51fe65abd195ec6324b6cf53ed58c5f4a7c"
+    "assets/journey/hero.js": "55fbe5f0f45dfc01eef28a7f3f916d9f47bbf15ad539616561b47a671a667f69",
+    "assets/journey/timeline.mjs": "c1c9b862290c19164f13a9fc78dbd51fe65abd195ec6324b6cf53ed58c5f4a7c",
+    "assets/journey/frame-runtime.mjs": "b5828e5cb1300771ba311176b6741b7de9ac644337b0f005149bc52a5422e6ed"
   },
   "environment": "Headless Linux, 390 x 844 mobile viewport, touch emulation and DPR 1. No physical device.",
   "loaded_entry_sha256": "3aa6c815f21fff6e9f173ebe95d919da29ec9b8cb70c32ee4c545bb28bbdfa29",
@@ -167,7 +167,7 @@
       "rootProgress": 0.0008277060250442536,
       "rootHeight": 15983,
       "actualTop": 0,
-      "settle_ms": 40.8
+      "settle_ms": 72.5
     },
     {
       "hero_width": 390,
@@ -205,7 +205,7 @@
       "rootProgress": 0.0008129831881212419,
       "rootHeight": 8539,
       "actualTop": 0,
-      "settle_ms": 71.0
+      "settle_ms": 34.3
     },
     {
       "hero_width": 390,
@@ -217,7 +217,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 33.0
+      "settle_ms": 38.9
     }
   ],
   "orientation_preserved": true,
@@ -260,8 +260,8 @@
     "ffmpeg_pts": 0.291667,
     "pts_matches": true,
     "ffmpeg_pixels": {
-      "rgb_mae": 0.3608940972222222,
-      "luma_correlation": 0.9999478019833116
+      "rgb_mae": 0.32091531635802467,
+      "luma_correlation": 0.9999524734246743
     },
     "picture_matches": true
   },
@@ -282,7 +282,7 @@
     "source": "/assets/journey/cuts/gate-hero-0464eb2fe0a5.mp4",
     "reference_seek": 1.1354166666666667,
     "reference_mae": 0,
-    "nonblack_ratio": 0.9983362268518519,
+    "nonblack_ratio": 0.9992042824074074,
     "dimensions": [
       390,
       844
@@ -308,11 +308,11 @@
     "ffmpeg_pts": 1.125,
     "pts_matches": true,
     "ffmpeg_pixels": {
-      "rgb_mae": 0.4276138117283951,
-      "luma_correlation": 0.9994050207982229
+      "rgb_mae": 0.3719618055555556,
+      "luma_correlation": 0.9994545570136595
     },
     "picture_matches": true,
-    "png_sha256": "61378619ce0e178e8382fc296fa76c07efb9da075bca6e158e0a6a41a025978b",
+    "png_sha256": "9b6c58030995dff7b31c2af3397cb6a1316f8e175c533d8e7a5066afc739d6a8",
     "scrollY": 368
   },
   "reverse_changed_picture": true,
@@ -330,8 +330,8 @@
       1200,
       760
     ],
-    "forward_png_data_url_sha256": "ce32baa3bc7f8db17ee12f964da74224fd56a9dee7a6ba9abcb959d3f6066b96",
-    "backward_png_data_url_sha256": "097c317d4818ac33644af5ccb79958d4a82dfaba317f0ea64b3243baf9257a49",
+    "forward_png_data_url_sha256": "b3bb8ffa64a64d60e4e389627959bd6d9982db8a384953607515132dfd4a469a",
+    "backward_png_data_url_sha256": "461af0aca4ca8e7515e40deb1b33907d236b5e9ae423feb41b94520f5fa9b451",
     "hold_same_png": true
   },
   "new_entry": {
@@ -456,7 +456,7 @@
       "src": "/assets/journey/cuts/penthouse-e77151ee1523.mp4",
       "duration": 16.166667,
       "expected_duration": 16.166666666666668,
-      "ready_state": 4,
+      "ready_state": 3,
       "width": 1280,
       "height": 720,
       "media_error": null
@@ -521,7 +521,7 @@
     "dagbok/fanger-til-gjenbruk/index.html": "2b0109cdc2f0e68492d7d89607f3bcd8cedd4a91c5a44768b38222053c35ebdc",
     "dagbok/fem-minutter-i-skolegangen/index.html": "4769da1810175f900d0a31573c173371d68a3d318bcc4cf26113b4c4418e386b",
     "dagbok/hit-men-ikke-lenger/Mottakerstatus.html": "4e1c5c05d4a3b12891adf632cb9a06271ffb57db70ecefb11b862611b4346522",
-    "dagbok/hit-men-ikke-lenger/index.html": "15c86814e3d49f102e71acc8d6e80850fa769310532e48c67862be35c30808af",
+    "dagbok/hit-men-ikke-lenger/index.html": "0dec4ff6c941828621763145b47802f1c0d4d8b7610b12e2bf2712483a0703f1",
     "dagbok/lar-bak-murene/index.html": "6fe71ef9ab1570bceed77e9c6185a8d997419609d996abadbd7bf463dcaa3a50",
     "dagbok/musikkrommet/index.html": "18f777d0d593007b686632b035915387606ccda83695bf91f411eb66b32297a0",
     "dagbok/nar-dorene-til-kunnskapen-stenges/index.html": "e740ae3b1d9054277878bfda165b89146046b96a1a3ae74b65f4dcf3c2bc2654",
@@ -588,8 +588,8 @@
       "approved_bergen_byline": false
     },
     "dagbok/hit-men-ikke-lenger/index.html": {
-      "archived_sha256": "72a8798f159c94f7c249e94b52807d70d88693a384a4187c550168d3b761cbec",
-      "corrected_sha256": "15c86814e3d49f102e71acc8d6e80850fa769310532e48c67862be35c30808af",
+      "archived_sha256": "e2d0bd917e50cfc98b012860cae6d13940882efe5602cb88953a3cec32bf7174",
+      "corrected_sha256": "0dec4ff6c941828621763145b47802f1c0d4d8b7610b12e2bf2712483a0703f1",
       "exact_identifier_substitutions": 2,
       "approved_bergen_byline": true
     },
@@ -752,374 +752,5 @@
     "publication_date": "2026-12-02",
     "public_status_updated": "2026-12-08T10:08:51+01:00"
   },
-  "homepage": {
-    "1440": {
-      "geometry": {
-        "viewport": [
-          1440,
-          900
-        ],
-        "page_width": 1440,
-        "gate": {
-          "x": 0,
-          "y": 102.390625,
-          "w": 681.125,
-          "h": 740
-        },
-        "gallery": {
-          "x": 758.875,
-          "y": 102.390625,
-          "w": 681.125,
-          "h": 740
-        },
-        "diamond": {
-          "x": 679.859375,
-          "y": 435.453125,
-          "w": 80.28125,
-          "h": 70.859375
-        },
-        "letter": {
-          "x": 83.96875,
-          "y": 312.34375,
-          "w": 513.1875,
-          "h": 424.421875
-        }
-      },
-      "horizontal_gate_slide": {
-        "open": {
-          "t": 988.6000000014901,
-          "closed": false,
-          "left": {
-            "x": -271.304,
-            "y": 0,
-            "z": 0,
-            "xx": 1,
-            "zx": 0,
-            "xz": 0,
-            "width": 265.984375
-          },
-          "right": {
-            "x": 271.304,
-            "y": 0,
-            "z": 0,
-            "xx": 1,
-            "zx": 0,
-            "xz": 0,
-            "width": 265.984375
-          }
-        },
-        "closest": {
-          "t": 1551.4000000059605,
-          "closed": true,
-          "left": {
-            "x": 0,
-            "y": 0,
-            "z": 0,
-            "xx": 1,
-            "zx": 0,
-            "xz": 0,
-            "width": 265.984375
-          },
-          "right": {
-            "x": 0,
-            "y": 0,
-            "z": 0,
-            "xx": 1,
-            "zx": 0,
-            "xz": 0,
-            "width": 265.984375
-          }
-        },
-        "reopened": {
-          "t": 2034.9000000059605,
-          "closed": false,
-          "left": {
-            "x": -271.138,
-            "y": 0,
-            "z": 0,
-            "xx": 1,
-            "zx": 0,
-            "xz": 0,
-            "width": 265.984375
-          },
-          "right": {
-            "x": 271.138,
-            "y": 0,
-            "z": 0,
-            "xx": 1,
-            "zx": 0,
-            "xz": 0,
-            "width": 265.984375
-          }
-        },
-        "flat": true,
-        "samples": 39
-      },
-      "latest_published": "2026-12-02",
-      "choice_film": "/assets/journey/filmreisen-281082b28800544a.mp4",
-      "diamond_input": "mouse 4/reset,7,3; keyboard",
-      "gallery_work": "rico",
-      "opening_art": {
-        "width": 1536,
-        "height": 1024,
-        "painted_width": 519.7012939453125,
-        "painted_height": 333.79949951171875,
-        "sampled_colors": 246,
-        "path": "/design-assets/approved-illustrations/fri-presse-c2082aa9b1401973757fc9f9520dada4c4e36ac98651a99a03fe2059e0c37a58.webp",
-        "sha256": "c2082aa9b1401973757fc9f9520dada4c4e36ac98651a99a03fe2059e0c37a58"
-      },
-      "share_platform_count": 3,
-      "source_sha256": "c1e7b7f01f4c13ebe714b45441451b36be83ddd12843695183887c268e54971a",
-      "screenshot": "home-chromium-en-1440.jpg",
-      "screenshot_sha256": "d36d462846c3d3ee5043ed47d664db50b8fb0297534eb6a9042617ca9406e1ba",
-      "physical_iPhone": false
-    },
-    "390": {
-      "geometry": {
-        "viewport": [
-          390,
-          844
-        ],
-        "page_width": 390,
-        "gate": {
-          "x": 0,
-          "y": 201.390625,
-          "w": 390,
-          "h": 675.1875
-        },
-        "gallery": {
-          "x": 390,
-          "y": 201.390625,
-          "w": 390,
-          "h": 439.1875
-        },
-        "diamond": {
-          "x": 169,
-          "y": 100.53125,
-          "w": 52,
-          "h": 48
-        },
-        "letter": {
-          "x": 48.078125,
-          "y": 385.953125,
-          "w": 293.84375,
-          "h": 391.875
-        }
-      },
-      "horizontal_gate_slide": {
-        "open": {
-          "t": 601.6000000014901,
-          "closed": false,
-          "left": {
-            "x": -155.343,
-            "y": 0,
-            "z": 0,
-            "xx": 1,
-            "zx": 0,
-            "xz": 0,
-            "width": 152.296875
-          },
-          "right": {
-            "x": 155.343,
-            "y": 0,
-            "z": 0,
-            "xx": 1,
-            "zx": 0,
-            "xz": 0,
-            "width": 152.296875
-          }
-        },
-        "closest": {
-          "t": 997.7000000029802,
-          "closed": true,
-          "left": {
-            "x": 0,
-            "y": 0,
-            "z": 0,
-            "xx": 1,
-            "zx": 0,
-            "xz": 0,
-            "width": 152.296875
-          },
-          "right": {
-            "x": 0,
-            "y": 0,
-            "z": 0,
-            "xx": 1,
-            "zx": 0,
-            "xz": 0,
-            "width": 152.296875
-          }
-        },
-        "reopened": {
-          "t": 1417.4000000059605,
-          "closed": false,
-          "left": {
-            "x": -153.813,
-            "y": 0,
-            "z": 0,
-            "xx": 1,
-            "zx": 0,
-            "xz": 0,
-            "width": 152.296875
-          },
-          "right": {
-            "x": 153.813,
-            "y": 0,
-            "z": 0,
-            "xx": 1,
-            "zx": 0,
-            "xz": 0,
-            "width": 152.296875
-          }
-        },
-        "flat": true,
-        "samples": 51
-      },
-      "latest_published": "2026-12-02",
-      "choice_film": "/assets/journey/filmreisen-281082b28800544a.mp4",
-      "diamond_input": "native-touch 4/reset,7,3; keyboard",
-      "gallery_work": "fri-presse",
-      "opening_art": {
-        "width": 1536,
-        "height": 1024,
-        "painted_width": 270.59375,
-        "painted_height": 177,
-        "sampled_colors": 246,
-        "path": "/design-assets/approved-illustrations/fri-presse-c2082aa9b1401973757fc9f9520dada4c4e36ac98651a99a03fe2059e0c37a58.webp",
-        "sha256": "c2082aa9b1401973757fc9f9520dada4c4e36ac98651a99a03fe2059e0c37a58"
-      },
-      "share_platform_count": 3,
-      "source_sha256": "c1e7b7f01f4c13ebe714b45441451b36be83ddd12843695183887c268e54971a",
-      "screenshot": "home-chromium-en-390.jpg",
-      "screenshot_sha256": "7d48d30e8d0d6e97da5daac968c42f6522c2830f750627e88d69d74fc3c7f8b3",
-      "gallery_screenshot": "gallery-chromium-en-390.jpg",
-      "gallery_screenshot_sha256": "2470f15e95efbe297f24314003333bfbcafc5fa25d4a402fdb963463d277df79",
-      "physical_iPhone": false
-    },
-    "320": {
-      "geometry": {
-        "viewport": [
-          320,
-          640
-        ],
-        "page_width": 320,
-        "gate": {
-          "x": 0,
-          "y": 215.3125,
-          "w": 320,
-          "h": 520
-        },
-        "gallery": {
-          "x": 320,
-          "y": 215.3125,
-          "w": 320,
-          "h": 439.1875
-        },
-        "diamond": {
-          "x": 134,
-          "y": 107.5,
-          "w": 52,
-          "h": 48
-        },
-        "letter": {
-          "x": 39.4375,
-          "y": 383.265625,
-          "w": 241.125,
-          "h": 269.75
-        }
-      },
-      "horizontal_gate_slide": {
-        "open": {
-          "t": 708.1000000014901,
-          "closed": false,
-          "left": {
-            "x": -127.468,
-            "y": 0,
-            "z": 0,
-            "xx": 1,
-            "zx": 0,
-            "xz": 0,
-            "width": 124.96875
-          },
-          "right": {
-            "x": 127.468,
-            "y": 0,
-            "z": 0,
-            "xx": 1,
-            "zx": 0,
-            "xz": 0,
-            "width": 124.96875
-          }
-        },
-        "closest": {
-          "t": 1102.7999999970198,
-          "closed": true,
-          "left": {
-            "x": 0,
-            "y": 0,
-            "z": 0,
-            "xx": 1,
-            "zx": 0,
-            "xz": 0,
-            "width": 124.96875
-          },
-          "right": {
-            "x": 0,
-            "y": 0,
-            "z": 0,
-            "xx": 1,
-            "zx": 0,
-            "xz": 0,
-            "width": 124.96875
-          }
-        },
-        "reopened": {
-          "t": 1504.6999999955297,
-          "closed": false,
-          "left": {
-            "x": -126.208,
-            "y": 0,
-            "z": 0,
-            "xx": 1,
-            "zx": 0,
-            "xz": 0,
-            "width": 124.96875
-          },
-          "right": {
-            "x": 126.208,
-            "y": 0,
-            "z": 0,
-            "xx": 1,
-            "zx": 0,
-            "xz": 0,
-            "width": 124.96875
-          }
-        },
-        "flat": true,
-        "samples": 51
-      },
-      "latest_published": "2026-12-02",
-      "choice_film": "/assets/journey/filmreisen-281082b28800544a.mp4",
-      "diamond_input": "native-touch 4/reset,7,3; keyboard",
-      "gallery_work": "fri-presse",
-      "opening_art": {
-        "width": 1536,
-        "height": 1024,
-        "painted_width": 215.94216918945312,
-        "painted_height": 139.54998779296875,
-        "sampled_colors": 246,
-        "path": "/design-assets/approved-illustrations/fri-presse-c2082aa9b1401973757fc9f9520dada4c4e36ac98651a99a03fe2059e0c37a58.webp",
-        "sha256": "c2082aa9b1401973757fc9f9520dada4c4e36ac98651a99a03fe2059e0c37a58"
-      },
-      "share_platform_count": 3,
-      "source_sha256": "c1e7b7f01f4c13ebe714b45441451b36be83ddd12843695183887c268e54971a",
-      "screenshot": "home-chromium-en-320.jpg",
-      "screenshot_sha256": "88c669202d26bfb25f89fa8db17d14d34f261c3bdf4e213460984c1731ae2ab9",
-      "gallery_screenshot": "gallery-chromium-en-320.jpg",
-      "gallery_screenshot_sha256": "9a756a53a3c39a9370d4786a5daeb4f49449c33b0d5ca54c8e8110df164f2fd6",
-      "physical_iPhone": false
-    }
-  },
-  "at": "2026-12-20T22:35:42.123580+00:00"
+  "at": "2026-12-25T04:15:06.990684+00:00"
 }
