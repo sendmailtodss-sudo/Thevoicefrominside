@@ -3,6 +3,26 @@ export const language = () => { const l = document.documentElement.lang; return 
 
 // Språk: originalteksten huskes, så man kan bytte fram og tilbake. [engelsk, kinesisk]
 const WORDS = {
+  "Kunst": [
+    "Art",
+    "美术"
+  ],
+  "Send inn": [
+    "Submit work",
+    "投稿"
+  ],
+  "Nettbutikk": [
+    "Shop",
+    "网店"
+  ],
+  "Forum": [
+    "Forum",
+    "互助论坛"
+  ],
+  "Støtt": [
+    "Support",
+    "支持"
+  ],
   "Dagboken": [
     "Diary",
     "日记"
@@ -445,7 +465,7 @@ function setLanguage(lang) {
     for (const [name, value] of attributes.get(el)) el.setAttribute(name, translate(value, k));
   }
   // Engelsk tekst får engelske sider der de finnes. Kinesisk har ingen egne sider ennå.
-  for (const el of document.querySelectorAll('[data-en]')) el.href = lang === 'en' ? el.dataset.en : el.dataset.no;
+  for (const el of document.querySelectorAll('[data-en]')) el.href = lang === 'en' ? el.dataset.en : lang === 'zh' && el.dataset.zh ? el.dataset.zh : el.dataset.no;
   for (const b of document.querySelectorAll('.lang button')) b.setAttribute('aria-pressed', String(b.lang === lang));
   title ??= document.title;
   document.title = translate(title, k);
