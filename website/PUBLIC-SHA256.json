@@ -300,8 +300,8 @@
     "sha256": "7fc29089d6d73a1a73da18011afdad43bc0aafbeb2ba353733f653ed7d9f8cfe"
   },
   "assets/front/v4/sprak.mjs": {
-    "bytes": 15697,
-    "sha256": "6b0cc9e3f99fa33e10e81052705b21ce05e9f89d89ae0d69cdc48602feb73924"
+    "bytes": 15998,
+    "sha256": "78426ce3eb3c6e7406a4d680ddbf503e0c11cbdb3cc6fa95af093f1411cd0efc"
   },
   "assets/front/v4/steel.webp": {
     "bytes": 42426,
@@ -2336,16 +2336,16 @@
     "sha256": "be6797b51872621b79c1781c060cd9b589f8b1d027852b68f48cf6e4ee812927"
   },
   "assets/studio.js": {
-    "bytes": 3836,
-    "sha256": "87ea608e17d94755563efb9409ca7ad32391c0ef09f75b69e339281e9443958e"
+    "bytes": 4003,
+    "sha256": "bf88619388879a29d924505385327ccbdbd279a60509a465b9a799cc760b7ef6"
   },
   "assets/studio.png": {
     "bytes": 2663064,
     "sha256": "a8dfe82d787e35a5908227814fb6900252d6e1a07bd388db9c9cbc7b3f3c14a4"
   },
   "assets/study-app.mjs": {
-    "bytes": 47021,
-    "sha256": "d721c5bacb8317d2a86c151d61401f56817332905735f29e44330aa105c898ff"
+    "bytes": 46938,
+    "sha256": "97fe309a794973428636dfb87bfe19d486061552226b32154e56853fcd689ee6"
   },
   "assets/study-core.mjs": {
     "bytes": 13359,

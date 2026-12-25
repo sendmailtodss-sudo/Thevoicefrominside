@@ -449,6 +449,4 @@ for (const key of productionReadiness().missing) byId('study-gates').append(elem
 
 const languageSelect = document.querySelector('[data-primary-language]');
 languageSelect.setAttribute('aria-label', words('Språk','Language','语言'));
-languageSelect.addEventListener('change', () => {
-  try { localStorage.setItem('tvfi-lang', {no:'nb',en:'en','zh-Hans':'zh'}[languageSelect.value]); } catch {}
-});
+try { localStorage.setItem('tvfi-lang', ['nb','en','zh'][langIndex]); } catch {}

@@ -15,11 +15,16 @@ function draw(){
  q('.line span').textContent=tracks[index][0];update()
 }
 function update(){slider.max=audio.duration||tracks[index][2];slider.value=audio.currentTime;
+ slider.setAttribute('aria-valuetext',clock(audio.currentTime)+' / '+clock(Number(slider.max)));
  q('#time').textContent=clock(audio.currentTime)+' / '+clock(tracks[index][2])}
 function select(i,run){index=i;audio.src='/audio/thenorway/'+tracks[i][1]+'.mp3';
  q('[role=status]').textContent='';draw();if(run)toggle()}
-function toggle(){if(audio.paused)audio.play().catch(()=>q('[role=status]').textContent=t('Kunne ikke starte låten.','Could not play track.','无法播放。'));else audio.pause()}
-play.onclick=toggle;slider.oninput=()=>audio.currentTime=Number(slider.value);audio.ontimeupdate=update;audio.onplay=audio.onpause=draw;audio.onended=()=>{if(index<2)select(index+1,true);else draw()};
+function toggle(){if(audio.paused)audio.play().catch(error=>{
+ if(error.name!=='AbortError')q('[role=status]').textContent=t('Kunne ikke starte låten.','Could not play track.','无法播放。');
+});else audio.pause()}
+play.onclick=toggle;slider.oninput=()=>audio.currentTime=Number(slider.value);audio.ontimeupdate=update;
+audio.onloadedmetadata=update;
+audio.onplay=audio.onpause=draw;audio.onended=()=>{if(index<2)select(index+1,true);else draw()};
 function volume(){
  q('#vol').value=audio.volume;
  q('#mute').textContent=audio.muted?t('Slå på lyd','Unmute','取消静音'):t('Demp','Mute','静音');

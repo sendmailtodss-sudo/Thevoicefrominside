@@ -484,6 +484,11 @@ function setLanguage(lang) {
 }
 for (const button of document.querySelectorAll('.lang button')) button.addEventListener('click', () => {
   setLanguage(button.lang);
+  const url = new URL(location.href);
+  if (url.searchParams.has('lang')) {
+    url.searchParams.set('lang', button.lang === 'zh' ? 'zh-Hans' : button.lang);
+    history.replaceState(null, '', url);
+  }
   try { localStorage.setItem('tvfi-lang', button.lang); } catch { /* Valget gjelder da bare nå. */ }
 });
 
@@ -492,6 +497,8 @@ export function startLanguage(onChange = () => {}) {
   document.querySelector('.lang').hidden = false;
   let saved = 'nb';
   try { saved = localStorage.getItem('tvfi-lang') || 'nb'; } catch { /* Norsk er standard. */ }
-  if (new URLSearchParams(location.search).get('lang') === 'zh-Hans') saved = 'zh';
+  const requested = new URLSearchParams(location.search).get('lang');
+  if (requested === 'zh-Hans') saved = 'zh';
+  if (requested === 'en' || requested === 'nb') saved = requested;
   if (saved !== 'nb') setLanguage(saved);
 }
