@@ -106,7 +106,7 @@
   const readVision=el('a','sj-hero-read');readVision.href='#home-vision';
   const enterFilm=el('button','sj-gateway-film');enterFilm.type='button';enterFilm.disabled=true;
   const playFilm=el('a','sj-gateway-play');
-  playFilm.href='/assets/journey/filmreisen-281082b28800544a.mp4';
+  playFilm.href='/assets/journey/filmreisen-d3f01f293f8840a0.mp4';
   playFilm.setAttribute('aria-haspopup','dialog');
   const filmChoices=el('div','sj-film-actions');
   filmChoices.setAttribute('role','group');

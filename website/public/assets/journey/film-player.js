@@ -14,8 +14,8 @@
     zh: {saved:'上次观看至', resume:'从此处继续', restart:'从头开始', reset:'重置影片进度', confirm:'清除保存的进度并返回开头？', yes:'确定，从头开始', cancel:'取消'}
   };
   // This position belongs only to this edit of the complete MP4.
-  const positionKey = 'sfi:full-film:281082b28800544a';
-  const editionDuration = 148.333333;
+  const positionKey = 'sfi:full-film:d3f01f293f8840a0';
+  const editionDuration = 163.5;
   function readPosition() {
     try {
       const value = Number(localStorage.getItem(positionKey));
