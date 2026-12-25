@@ -3,6 +3,13 @@ export const language = () => { const l = document.documentElement.lang; return 
 
 // Språk: originalteksten huskes, så man kan bytte fram og tilbake. [engelsk, kinesisk]
 const WORDS = {
+ "Hva skulle du ønske folk visste om livet i fengsel?": ["What do you wish people knew about life in prison?", "关于狱中生活，您最希望大家了解什么？"],
+ "Vi vil samle 99 innlegg fra Dagbok fra innsiden i én bok.": ["We want to collect 99 posts from Diary from the Inside in one book.", "我们想把《来自内部的日记》中的99篇文章汇编成书。"],
+ "Vi trenger jurister til å lese klageutkast og fagfolk som kan vurdere personvernet i Rettsspeil.": ["We need lawyers to review draft complaints and specialists to assess privacy in Rettsspeil.", "我们需要法律专业人士审阅申诉草稿，也需要专家评估 Rettsspeil 的隐私保护。"],
+ "Vi kan foreløpig ikke ta imot penger.": ["We can’t accept donations yet.", "目前暂不接受捐款。"],
+ "Kan dere hjelpe med bolig, rusproblemer eller et sted å møtes? Fortell oss hva dere tilbyr og hvor.": ["Can you help with housing, addiction or a place to meet? Tell us what you offer and where.", "您能提供住房帮助、成瘾支持或聚会场所吗？请告诉我们服务内容和所在地区。"],
+ "Frivillige og organisasjoner": ["Volunteers and organisations", "志愿者和机构"],
+ "Hva kan du bidra med før og etter løslatelse?": ["How can you help before and after release?", "您能在服刑人员获释前后提供什么帮助？"],
   "Kunst": [
     "Art",
     "美术"

@@ -288,8 +288,8 @@
     "sha256": "b0ab7e463e5327a5b93a2739eef64a45840c4876331aa35502da4181cc2051b6"
   },
   "assets/front/v4/rom.css": {
-    "bytes": 9230,
-    "sha256": "ab08f527032144c0604f8e67e35ea61e824e6467f136c29d39133edc8d6bd6de"
+    "bytes": 9511,
+    "sha256": "9bc3139568c0c742c7093fecbae882ad0a0b72674fc61c113d11e4cf58899458"
   },
   "assets/front/v4/rom.mjs": {
     "bytes": 62,
@@ -300,8 +300,8 @@
     "sha256": "7fc29089d6d73a1a73da18011afdad43bc0aafbeb2ba353733f653ed7d9f8cfe"
   },
   "assets/front/v4/sprak.mjs": {
-    "bytes": 14340,
-    "sha256": "b42908436c7b7eb58028c6269381b5aefbf3efa7f613cb5e42918867031dd904"
+    "bytes": 15697,
+    "sha256": "6b0cc9e3f99fa33e10e81052705b21ce05e9f89d89ae0d69cdc48602feb73924"
   },
   "assets/front/v4/steel.webp": {
     "bytes": 42426,
@@ -4448,16 +4448,16 @@
     "sha256": "36f29ceaed6f8de41100cfdf449fd20e4320c1bcfbaa066e0efae0e2bf02f899"
   },
   "rom/99-problemer/index.html": {
-    "bytes": 12313,
-    "sha256": "a7b51473f2c31407b815c755661e7227b82d4925a4d93afbbd7c8fca3013704f"
+    "bytes": 12144,
+    "sha256": "db30ce05691af41cea1a651f2fac04478dc3e22fcfe4bcac026080941449a038"
   },
   "rom/inmaite/index.html": {
     "bytes": 12437,
     "sha256": "b94b35abcb843fac9383fb77031cb633d1351ea820b25b03ce9c08691ce8f663"
   },
   "rom/stott-fengselet/index.html": {
-    "bytes": 11380,
-    "sha256": "cafb49151965f156e73cef39c570544aa2d7d2d9a460e6a951d2ce76372a28a6"
+    "bytes": 10656,
+    "sha256": "4869c19d96e638fbb6a364a92a7a75f337b50dc033de535c1778fe30289c8032"
   },
   "rom/stott-galleriet/index.html": {
     "bytes": 6690,

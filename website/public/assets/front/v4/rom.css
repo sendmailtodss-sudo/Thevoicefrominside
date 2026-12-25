@@ -94,3 +94,9 @@ html:lang(zh-Hans) .room :is(h1,h2,.lead,.go,.btn,.links a,.coming,.when,.steps 
   .cta{justify-content:center}
 }
 @media (prefers-reduced-motion:reduce){.cell,.btn,.home{transition:none}}
+
+.room li:has(> .plate.soon){display:none}
+@media(min-width:901px){.support .doors.partners{grid-template-columns:repeat(2,minmax(0,1fr));max-width:850px;margin-inline:auto}}
+.support .partners .way{min-height:0}
+.support .partners p{max-width:38ch}
+.support .note{font-size:15px}
