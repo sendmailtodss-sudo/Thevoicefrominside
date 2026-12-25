@@ -190,3 +190,33 @@ body[data-site-direction="art"] .sfi-navigation [data-room-map] .split-menu-lang
  .sfi-navigation [data-room-map] a.split-menu-home { flex-basis: 100%; justify-content: center; margin-inline-start: 0; border-top: 1px solid var(--nav-line); }
  .sfi-navigation [data-room-map] .split-menu-toolbar { gap: 4px 12px; padding-block: 4px; }
 }
+
+/* The reading header has one visible route home, one language picker and direct links. */
+.sfi-header[data-compact-navigation] .sfi-top{gap:8px;flex-wrap:nowrap}
+.sfi-header[data-compact-navigation] .sfi-brand{font:600 16px/1.3 system-ui;letter-spacing:0;gap:8px}
+.sfi-header[data-compact-navigation] .sfi-quick{margin-left:auto}
+.sfi-header[data-compact-navigation] .sfi-quick>[data-language-link],
+.sfi-header[data-compact-navigation] .sfi-primary-language-label{display:none}
+.sfi-header[data-compact-navigation] .sfi-primary-language select{
+ font:500 14px system-ui;color:inherit;background:transparent;border:1px solid #a09380;
+ min-height:44px;padding:6px 8px;max-width:125px
+}
+.sfi-header[data-compact-navigation] .sfi-primary-language option{color:#131619;background:#fff}
+.sfi-header[data-compact-navigation] .sfi-navigation ul{
+ display:flex;flex-wrap:wrap;justify-content:center;gap:0 clamp(12px,3vw,44px)
+}
+.sfi-header[data-compact-navigation] .sfi-navigation a{
+ color:inherit;font:600 15px/1.4 system-ui;padding-inline:4px;min-height:44px
+}
+.sfi-header[data-compact-navigation] .sfi-navigation a:is(:hover,[aria-current]){border-bottom-color:#d3a76f}
+@media(max-width:780px){
+ .sfi-header[data-compact-navigation] .sfi-navigation ul{display:grid;grid-template-columns:1fr 1fr}
+ .sfi-header[data-compact-navigation] .sfi-menu-button{
+  min-height:44px;min-width:56px;color:inherit;border:1px solid #a09380;background:transparent
+ }
+}
+@media(max-width:440px){
+ .sfi-header[data-compact-navigation] .sfi-brand-mark{display:none}
+ .sfi-header[data-compact-navigation] .sfi-top{padding-inline:12px}
+ .sfi-header[data-compact-navigation] .sfi-primary-language select{max-width:104px}
+}

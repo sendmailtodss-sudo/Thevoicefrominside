@@ -1,6 +1,8 @@
 /* Local gallery controls. No submissions, payments or automatic external requests. */
 (()=>{'use strict';
-const en=document.body.dataset.artLanguage==='en',t=(no,english)=>en?english:no;
+const en=document.body.dataset.artLanguage==='en';
+const chinese=new URLSearchParams(location.search).get('lang')==='zh-Hans';
+const t=(no,english,zh)=>chinese && zh ? zh : en ? english : no;
 const allowedLang=new Set(['zh-Hans','yue-Hant']);
 const redirect=document.body.dataset.artRedirect;
 if(redirect){const next=new URL(redirect,location.origin);next.search=location.search;next.hash=location.hash;location.replace(next.href);return;}
@@ -18,6 +20,15 @@ const galleryLanguageKey='sfi-gallery-language-v1';
 // Canonical category IDs connect the existing NO/EN labels; queries stay original.
 const galleryCategoryLabels={all:['all'],art:['Kunst','Art'],dream:['Drømmebilder','Dream images'],system:['System'],family:['Familie','Family'],records:['Innsyn','Records'],person:['Mennesket','The person'],future:['Veien videre','A way forward']};
 const categoryId=label=>Object.keys(galleryCategoryLabels).find(id=>galleryCategoryLabels[id].includes(label))||null;
+if(chinese && cards.length){
+ const labels = {all:'全部',art:'美术',dream:'梦境',system:'制度',family:'家庭',records:'档案',person:'人物',future:'未来'};
+ for(const button of filters) button.textContent=labels[categoryId(button.dataset.artFilter)] || button.textContent;
+ for(const card of cards){
+  const tag = card.querySelector('.ac-work-meta span');
+  const translated = labels[categoryId(card.dataset.artTag)];
+  if(tag && translated) tag.textContent = tag.textContent.replace(/\/ .+$/, '/ '+translated);
+ }
+}
 function languageGalleryState(){try{const value=JSON.parse(sessionStorage.getItem(galleryLanguageKey));sessionStorage.removeItem(galleryLanguageKey);return value&&Number.isFinite(value.expiresAt)&&value.expiresAt>=Date.now()&&value.expiresAt<=Date.now()+60000?validGalleryState(value.state):null}catch{return null}}
 
 function validGalleryState(value){
@@ -26,6 +37,33 @@ function validGalleryState(value){
 function storedGalleryState(){try{return validGalleryState(JSON.parse(sessionStorage.getItem(galleryStorageKey)))}catch{return null}}
 function historyGalleryState(){try{return validGalleryState(history.state?.sfiGallery)}catch{return null}}
 const work=document.querySelector('[data-selected-art]');
+const credit = node => {
+ const label = t('Innsatt','Inmate','服刑人员');
+ node.textContent = node.textContent.replace(/^Innsatt /,label+' ');
+ if(chinese) node.textContent = node.textContent.replace(/ · (KI-assistert illustrasjon|AI-assisted illustration)/,' · 人工智能辅助插画');
+};
+if(en || chinese) document.querySelectorAll('.ac-credit,.ac-artist').forEach(credit);
+if(chinese && work){
+ const labels = [
+  ['.ac-breadcrumb a:last-child','画廊'],
+  ['.ac-enlarge-label','查看细节 →'],
+  ['.ac-medium','人工智能辅助插画'],
+  ['.ac-text-link','在三维画廊中查看 →'],
+  ['[data-art-share]','分享'],
+  ['[data-art-copy]','复制链接'],
+  ['#kunstner summary','作品信息'],
+  ['.ac-manual-copy','作品链接']
+ ];
+ for(const [selector,label] of labels){
+  const control = document.querySelector(selector);
+  if(!control) continue;
+  control.translate = false;
+  if(control.tagName==='LABEL') control.firstChild.nodeValue = label;
+  else control.textContent = label;
+ }
+ const image=work.querySelector('[data-art-enlarge]');
+ if(image) image.setAttribute('aria-label','查看大图：'+image.querySelector('img').alt);
+}
 const visionOrigin=work?.querySelector('.ac-breadcrumb')||document.querySelector('.ac-gallery .ac-section-heading');
 const visionLocale=params.get('lang');
 if(visionOrigin && !document.body.classList.contains('focus-page')){
@@ -132,5 +170,5 @@ async function copy(){const action=++shareAction;if(status)status.textContent=''
 document.querySelector('[data-art-copy]')?.addEventListener('click',copy);
 document.querySelector('[data-art-share]')?.addEventListener('click',async()=>{if(typeof navigator.share!=='function'){await copy();return;}const action=++shareAction;if(status)status.textContent='';if(manual)manual.hidden=true;try{await navigator.share({title:document.querySelector('h1')?.textContent||document.title,url:shareUrl()});if(action===shareAction&&status)status.textContent=shareText('Delingsdialogen er lukket.','The sharing dialog is closed.','分享菜单已关闭。');}catch(error){if(action!==shareAction)return;if(error.name==='AbortError'){if(status)status.textContent=shareText('Deling avbrutt.','Sharing cancelled.','已取消分享。');}else fallback();}});
 const enlarge=document.querySelector('[data-art-enlarge]');
-if(enlarge&&typeof HTMLDialogElement!=='undefined'&&HTMLDialogElement.prototype.showModal){let dialog,opener;enlarge.addEventListener('click',event=>{event.preventDefault();opener=document.activeElement;if(!dialog){dialog=document.createElement('dialog');dialog.className='ac-art-dialog';dialog.setAttribute('aria-labelledby','ac-large-title');const toolbar=document.createElement('div');toolbar.className='ac-art-dialog-toolbar';const title=document.createElement('h2');title.id='ac-large-title';title.textContent=document.querySelector('.ac-detail-copy h1').textContent;const buttons=document.createElement('div'),zoom=document.createElement('button'),close=document.createElement('button');zoom.type=close.type='button';zoom.textContent=t('Forstørr','Zoom in');zoom.setAttribute('aria-pressed','false');close.textContent=t('Lukk','Close')+' ×';close.setAttribute('aria-label',t('Lukk stort bilde','Close large image'));buttons.append(zoom,close);toolbar.append(title,buttons);const pane=document.createElement('div');pane.className='ac-art-zoom';pane.tabIndex=0;pane.setAttribute('aria-label',t('Stort kunstbilde. Ved forstørring kan du rulle for å se detaljene.','Large artwork image. When zoomed, scroll to see the details.'));const image=document.createElement('img');image.src=enlarge.href;image.alt=enlarge.querySelector('img').alt;pane.append(image);dialog.append(toolbar,pane);document.body.append(dialog);const shut=()=>{dialog.close();opener?.focus();};close.addEventListener('click',shut);dialog.addEventListener('cancel',event=>{event.preventDefault();shut();});dialog.addEventListener('click',event=>{if(event.target===dialog)shut();});zoom.addEventListener('click',()=>{const active=pane.classList.toggle('is-zoomed');zoom.setAttribute('aria-pressed',String(active));zoom.textContent=active?t('Tilpass bildet','Fit image'):t('Forstørr','Zoom in');pane.scrollTo(0,0);});}dialog.showModal();dialog.querySelector('button:last-child').focus();});}
+if(enlarge&&typeof HTMLDialogElement!=='undefined'&&HTMLDialogElement.prototype.showModal){let dialog,opener;enlarge.addEventListener('click',event=>{event.preventDefault();opener=document.activeElement;if(!dialog){dialog=document.createElement('dialog');dialog.className='ac-art-dialog';dialog.setAttribute('aria-labelledby','ac-large-title');const toolbar=document.createElement('div');toolbar.className='ac-art-dialog-toolbar';const title=document.createElement('h2');title.id='ac-large-title';title.textContent=document.querySelector('.ac-detail-copy h1').textContent;const buttons=document.createElement('div'),zoom=document.createElement('button'),close=document.createElement('button');zoom.type=close.type='button';zoom.textContent=t('Forstørr','Zoom in','放大');zoom.setAttribute('aria-pressed','false');close.textContent=t('Lukk','Close','关闭')+' ×';close.setAttribute('aria-label',t('Lukk stort bilde','Close large image','关闭大图'));buttons.append(zoom,close);toolbar.append(title,buttons);const pane=document.createElement('div');pane.className='ac-art-zoom';pane.tabIndex=0;pane.setAttribute('aria-label',t('Stort kunstbilde. Ved forstørring kan du rulle for å se detaljene.','Large artwork image. When zoomed, scroll to see the details.','大图。放大后可滚动查看细节。'));const image=document.createElement('img');image.src=enlarge.href;image.alt=enlarge.querySelector('img').alt;pane.append(image);dialog.append(toolbar,pane);document.body.append(dialog);const shut=()=>{dialog.close();opener?.focus();};close.addEventListener('click',shut);dialog.addEventListener('cancel',event=>{event.preventDefault();shut();});dialog.addEventListener('click',event=>{if(event.target===dialog)shut();});zoom.addEventListener('click',()=>{const active=pane.classList.toggle('is-zoomed');zoom.setAttribute('aria-pressed',String(active));zoom.textContent=active?t('Tilpass bildet','Fit image','适应屏幕'):t('Forstørr','Zoom in','放大');pane.scrollTo(0,0);});}dialog.showModal();dialog.querySelector('button:last-child').focus();});}
 })();

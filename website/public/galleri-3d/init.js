@@ -7,6 +7,12 @@
  const en=location.pathname.startsWith('/en/'),reduced=matchMedia('(prefers-reduced-motion: reduce)');let room=null;
  const lang=new URL(location.href).searchParams.get('lang')==='zh-Hans'?'zh':en?'en':'no';
  const text=(no,en,zh)=>lang==='zh'?zh:lang==='en'?en:no;
+ const credit = item => (item.artistName || 'Innsatt 260146').replace(/^Innsatt /,text('Innsatt ','Inmate ','服刑人员 '));
+ if(lang==='zh'){
+  document.querySelector('.focus-nav nav a:last-child').textContent='画廊';
+  document.querySelector('h1').textContent='画廊';
+  host.setAttribute('aria-label','画廊');
+ }
  const style=document.createElement('link');style.rel='stylesheet';style.href='/gallery-wall.css';document.head.append(style);
  const wall=document.createElement('section');wall.className='gallery-wall';wall.setAttribute('aria-label',text('Gallerivegg','Gallery wall','画廊展墙'));
  const rail=document.createElement('nav');rail.className='gallery-wall-rail';rail.setAttribute('aria-label',text('Galleri','Gallery','画廊'));
@@ -76,7 +82,7 @@
    const image=document.createElement('img'),caption=document.createElement('figcaption');
    const name=en?item.name.en:item.name.no;
    open.type='button';open.dataset.artId=item.id;open.setAttribute('aria-label',text('Åpne ','Open ','打开 ')+name);
-   image.src=item.thumbnail;image.alt=name;image.loading='lazy';open.append(image);caption.textContent=name+' · '+item.artistName;
+   image.src=item.thumbnail;image.alt=name;image.loading='lazy';open.append(image);caption.textContent=name+' · '+credit(item);
    open.addEventListener('click',()=>openWallArtwork(item,open));figure.append(open,caption);pictures.append(figure);
   }
   collectionLabel.textContent=scope.selectedOptions[0].text+' · '+text(works.length+' verk',works.length+(works.length===1?' artwork':' artworks'),works.length+' 件作品');
@@ -146,7 +152,7 @@
    room.destroy();openWallArtwork(item,wallButton(item.id));
   }});
   host.hidden=true;wall.hidden=true;button.hidden=false;note.textContent='';
-  const exitButton=host.previousElementSibling?.querySelector('.gw-exit');if(exitButton)exitButton.textContent=ui(en?'Image overview':'Bildeoversikt');
+  const exitButton=host.previousElementSibling?.querySelector('.gw-exit');if(exitButton)exitButton.textContent=text('Bildeoversikt','Image overview','图片概览');
   writeContext(items[initialIndex].id,'3d');
   } catch {
    button.disabled=reduced.matches;

@@ -7,6 +7,41 @@
  function placeDirectionMenu(){if(header)document.documentElement.style.setProperty('--direction-panel-top',Math.max(8,Math.min(header.getBoundingClientRect().bottom+8,innerHeight-240))+'px')}
  document.querySelectorAll('[data-direction-menu]').forEach(d=>d.addEventListener('toggle',placeDirectionMenu));addEventListener('resize',placeDirectionMenu);placeDirectionMenu();
  const direction=window.SFIDirection?.current||document.body.dataset.siteDirection;
+ // The public reading pages use the same five direct links as the homepage.
+ if(header && /^\/(?:en\/)?(?:dagbok|boken|kunstner|artist|collaborate|om-oss|about)(?:\/|$)/.test(location.pathname)){
+  const nav = header.querySelector('nav');
+  if(!nav) return;
+  const language = locale();
+  const index = {no:0,en:1,zh:2}[language];
+  const dictionary = [
+   ['Dagboken','Diary','日记','/dagbok/','/en/dagbok/'],
+   ['Galleriet','The Gallery','画廊','/kunstfellesskap/','/en/creative-community/'],
+   ['InmAIte','InmAIte','InmAIte','/rom/inmaite/','/rom/inmaite/?lang=en'],
+   ['Fellesskapet','Community','互助社区','/kunstfellesskap/#forum','/en/creative-community/#forum'],
+   ['Boken','Book','书籍','/rom/99-problemer/','/rom/99-problemer/?lang=en']
+  ];
+  const list = document.createElement('ul');
+  for(const item of dictionary){
+   const link = document.createElement('a');
+   const target = new URL(item[language==='en'?4:3],location.origin);
+   if(language==='zh') target.searchParams.set('lang','zh-Hans');
+   link.href = target.href;
+   link.textContent = item[index];
+   if(location.pathname.startsWith('/dagbok/') && item[3]==='/dagbok/' ||
+      location.pathname.startsWith('/en/dagbok/') && item[4]==='/en/dagbok/') link.setAttribute('aria-current','location');
+   const entry = document.createElement('li');
+   entry.append(link);
+   list.append(entry);
+  }
+  header.dataset.compactNavigation = 'true';
+  nav.replaceChildren(list);
+  nav.setAttribute('aria-label',['Hovedmeny','Main menu','主菜单'][index]);
+  const brand = header.querySelector('.sfi-brand > span:last-child');
+  if(brand) brand.textContent = ['Forsiden','Home','首页'][index];
+  const toggle = header.querySelector('[data-menu-toggle]');
+  if(toggle) toggle.textContent = ['Meny','Menu','菜单'][index];
+  return;
+ }
  if(header&&!['story','art','main'].includes(direction)){
   const nav=header.querySelector('nav');if(nav){const home=document.createElement('a');home.href=window.SFIDirection?.home()||(en?'/en/#top':'/#top');home.textContent=window.SFIDirection?.homeLabel()||(en?'Home · choose direction':'Hovedside · velg retning');home.dataset.changeDirection='home';nav.replaceChildren(home);}
  }
@@ -163,7 +198,7 @@
 (()=>{
  'use strict';
  function start(){
-  if(!['story','art'].includes(document.body?.dataset.siteDirection)){
+  if(document.querySelector('[data-compact-navigation]') || !['story','art'].includes(document.body?.dataset.siteDirection)){
    window.SFIRoomGuide?.destroy();return;
   }
   if(window.SFIRoomGuide){window.SFIRoomGuide.destroy();window.SFIRoomGuide.init();return}

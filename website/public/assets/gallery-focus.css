@@ -68,3 +68,21 @@
 @media(max-width:680px){
  .focus-page .gallery-links{display:flex;flex-wrap:wrap;justify-content:center;column-gap:16px}
 }
+
+.focus-page .ac-detail-copy>a[href$="#shop"]{display:none}
+.focus-page .ac-detail-copy .ac-text-link{display:inline-flex;min-height:44px;align-items:center}
+.focus-page .ac-detail-copy .ac-share{margin-top:8px}
+.focus-page .ac-detail-copy .ac-artist{margin-block:12px 2px}
+.focus-page .ac-detail-copy .ac-medium{margin-block:0 12px}
+.focus-page .gallery-links a,.focus-page .focus-heading a,.focus-page .focus-nav a{min-height:44px;display:inline-flex;align-items:center}
+.focus-page .ac-language select{min-height:44px}
+.focus-page .ac-results{margin-top:0}
+.focus-page .gallery-links + .listen-room{margin:6px 0}
+.focus-page .ac-detail-copy h1{margin-bottom:8px}
+
+.focus-page .sfi-language-notice{margin:10px auto 0;width:min(1160px,92%);font-size:12px;line-height:1.45}
+.focus-page .ac-detail .ac-kicker{font-size:13px}
+.focus-page .ac-detail .ac-artist{font-weight:600}
+.focus-page .ac-detail .ac-detail-copy .ac-text-link{margin-top:0}
+.focus-page .ac-detail .ac-detail-copy .ac-share-actions button{min-height:44px}
+.focus-page .gallery-links + .listen-room{margin-inline:auto}

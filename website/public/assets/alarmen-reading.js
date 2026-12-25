@@ -38,6 +38,8 @@
     heading.append(row);
     const narrow = matchMedia('(max-width: 600px)');
     const banner = document.querySelector('.sfi-header');
+    article.classList.add('alarmen-ready');
+    if (banner.hasAttribute('data-compact-navigation')) return;
     const drawer = document.createElement('details');
     drawer.className = 'alarmen-menu';
     const toggle = document.createElement('summary');
@@ -58,7 +60,6 @@
     }
     fitMenu();
     narrow.addEventListener('change', fitMenu);
-    article.classList.add('alarmen-ready');
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', enhance, {once:true});
   else enhance();

@@ -3,6 +3,8 @@ export const language = () => { const l = document.documentElement.lang; return 
 
 // Språk: originalteksten huskes, så man kan bytte fram og tilbake. [engelsk, kinesisk]
 const WORDS = {
+ "Stem på forslag": ["Vote on proposals","为提案投票"],
+ "Stemmen fra innsiden — kunst, fortellinger og forandring": ["The Voice from Inside — art, stories and change","来自内部的声音 · 艺术、故事与改变"],
  "Hovedmeny": ["Main menu","主菜单"],
  "Fellesskapet": ["Community","互助社区"],
  "Boken": ["Book","书籍"],
@@ -463,13 +465,13 @@ let changed = () => {}, title;
 function setLanguage(lang) {
   document.documentElement.lang = { zh: 'zh-Hans', en: 'en' }[lang] || 'nb';
   const k = column();
-  const walk = document.createTreeWalker(document.querySelector('#main'), NodeFilter.SHOW_TEXT);
+  const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   for (let node; (node = walk.nextNode());) {
     if (node.parentElement.closest('.lang, #cap .name')) continue;
     if (!texts.has(node)) texts.set(node, node.nodeValue);
     node.nodeValue = translate(texts.get(node), k);
   }
-  for (const el of document.querySelectorAll('#main [aria-label], #main [alt], #main [title]')) {
+  for (const el of document.querySelectorAll('body [aria-label], body [alt], body [title]')) {
     if (el.closest('.lang button')) continue;
     if (!attributes.has(el)) attributes.set(el, ['aria-label', 'alt', 'title'].filter(a => el.hasAttribute(a)).map(a => [a, el.getAttribute(a)]));
     for (const [name, value] of attributes.get(el)) el.setAttribute(name, translate(value, k));
@@ -488,7 +490,7 @@ function setLanguage(lang) {
 for (const button of document.querySelectorAll('.lang button')) button.addEventListener('click', () => {
   setLanguage(button.lang);
   const url = new URL(location.href);
-  if (url.searchParams.has('lang')) {
+  if (url.searchParams.has('lang') || location.pathname === '/en/' || document.body.classList.contains('room')) {
     url.searchParams.set('lang', button.lang === 'zh' ? 'zh-Hans' : button.lang);
     history.replaceState(null, '', url);
   }
@@ -501,7 +503,8 @@ export function startLanguage(onChange = () => {}) {
   let saved = 'nb';
   try { saved = localStorage.getItem('tvfi-lang') || 'nb'; } catch { /* Norsk er standard. */ }
   const requested = new URLSearchParams(location.search).get('lang');
+  if (location.pathname === '/en/') saved = 'en';
   if (requested === 'zh-Hans') saved = 'zh';
   if (requested === 'en' || requested === 'nb') saved = requested;
-  if (saved !== 'nb') setLanguage(saved);
+  if (saved !== 'nb' || location.pathname === '/en/') setLanguage(saved);
 }
