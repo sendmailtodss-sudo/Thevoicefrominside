@@ -22,7 +22,7 @@ const WORDS = {
  "Stem på forslag": ["Vote on proposals","为提案投票"],
  "Stemmen fra innsiden — kunst, fortellinger og forandring": ["The Voice from Inside — art, stories and change","来自内部的声音 · 艺术、故事与改变"],
  "Hovedmeny": ["Main menu","主菜单"],
- "Fellesskapet": ["Community","互助社区"],
+
  "Boken": ["Book","书籍"],
  "Hva skulle du ønske folk visste om livet i fengsel?": ["What do you wish people knew about life in prison?", "关于狱中生活，您最希望大家了解什么？"],
  "Vi vil samle 99 innlegg fra Dagbok fra innsiden i én bok.": ["We want to collect 99 posts from Diary from the Inside in one book.", "我们想把《来自内部的日记》中的99篇文章汇编成书。"],

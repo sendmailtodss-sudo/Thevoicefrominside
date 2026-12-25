@@ -1,25 +1,25 @@
 {
   "schema": 1,
   "status": "PASS",
-  "manifest_sha256": "e8d3e16f7314eb924113321dd097b9e5e5dbd2e321374d88be35311a5e3dc443",
+  "manifest_sha256": "af8dab7867e69ea87cee7c9b3dbd22344fa074633b20fa5b4386708c41a8a38e",
   "blockers": [],
   "physical_iPhone_verified": false,
   "proofs": [
     {
       "file": "release-evidence/chromium-nb.json",
-      "sha256": "d9480b804aa81efee6f77340d0cbf9a84eda1341f1af7adc0f24fe91c6fa8be5"
+      "sha256": "a34a1db7379a8be7b4a98f36ca5073d42ad153f8277322eae4121e18793c4c9e"
     },
     {
       "file": "release-evidence/chromium-en.json",
-      "sha256": "5c64eb9612c773b40c8a6da7f1bc940025ac212b2cac639e79dddbfee421daa4"
+      "sha256": "a1287a3e8cfd8702bb5c2acb1d7a68ee4846cae939cef6345482390a6665a4ef"
     },
     {
       "file": "release-evidence/webkit-nb.json",
-      "sha256": "dabf8aad474253361f66a4cb06c8e69437b43058002cf4cbfea5294d2a67e893"
+      "sha256": "122976a7aaebfda7ae69615ae4ee519697f6ea26b539cc4bcbf8ffe40b9ff27d"
     },
     {
       "file": "release-evidence/webkit-en.json",
-      "sha256": "3039ddd930159ce63c99c2b7a9b491b6aa5df9ba372dd026f30553c045913131"
+      "sha256": "2f78060b8440dae6816d18d6cffdf1b82740f7c2d0f3daa50cc94f0b80b6dc65"
     }
   ],
   "requirements": [

@@ -300,8 +300,8 @@
     "sha256": "7fc29089d6d73a1a73da18011afdad43bc0aafbeb2ba353733f653ed7d9f8cfe"
   },
   "assets/front/v4/sprak.mjs": {
-    "bytes": 16999,
-    "sha256": "16cc1581e2e956e5ca76e828c830d75fd3c5da7214865a0ae36fb3e9c3b24b74"
+    "bytes": 16953,
+    "sha256": "4924c1c023bfcc2e9143f2085f19ad268ea6282b1ff6f54afad98e4b54fe3456"
   },
   "assets/front/v4/steel.webp": {
     "bytes": 42426,
@@ -336,8 +336,8 @@
     "sha256": "8eff69880c3566f760d87eb24c862adbaf6abf4bcf53e70166be00694e786f55"
   },
   "assets/gallery-sections.js": {
-    "bytes": 3921,
-    "sha256": "94151a10466c9c4a0a62a95add1ee355388dfa5dd6f0aab4bccec22811d5950d"
+    "bytes": 3434,
+    "sha256": "4ccc7cb6dcf496c40717a9e4ef7a778b03a20bd0d7593db032397a4495be00c8"
   },
   "assets/garments/bergen-lar.webp": {
     "bytes": 170284,
@@ -2472,8 +2472,8 @@
     "sha256": "0b94452dcc875aaa80e73aa69a801444d7b5a2d6aae791613fb5bbcd5bfb66cd"
   },
   "assets/room-player.js": {
-    "bytes": 10331,
-    "sha256": "31dc64bfb1e58a83d78597d4638a53f123437be325b77982c72de7144c77439f"
+    "bytes": 9937,
+    "sha256": "8dea3360644bf678b30f692aca2a44d45f5395415dd1b976dcd98327058f61cc"
   },
   "assets/section-motion/story-motion.css": {
     "bytes": 7209,
@@ -2740,8 +2740,8 @@
     "sha256": "667b5b03cd85f353a53a3a0e9c8a69788705ba4c87ea2458d723da180bc98a64"
   },
   "assets/split-navigation.js": {
-    "bytes": 34908,
-    "sha256": "c17839799a5d8f0696c660f29635ea4c52469c36ef80c8eae8c630db99dfec62"
+    "bytes": 34741,
+    "sha256": "8537c3bb6e789e110507fb81b93d0f3120a59677c349bb08c4a411c823ee573e"
   },
   "assets/studio.css": {
     "bytes": 3844,
@@ -3772,8 +3772,8 @@
     "sha256": "3e50d504e8361452ead372a082292b238232758609c50f6bbc29cb86c256efa1"
   },
   "en/creative-community/index.html": {
-    "bytes": 27747,
-    "sha256": "7cfc814c810299d1d8e39b4d1dcd822bf199ecf1103ea3a90d49b582131645ac"
+    "bytes": 26939,
+    "sha256": "4bb907aaf0765f49c43af1ae819efbf576a5c370ec4363b0768af490e454565d"
   },
   "en/custody-support/index.html": {
     "bytes": 2423,
@@ -3884,8 +3884,8 @@
     "sha256": "f2a51309ce6cc7943221ac154f84e172d7dab2ad45eb90b9a721645142d9afbd"
   },
   "en/index.html": {
-    "bytes": 17115,
-    "sha256": "7546c22224b1036e8551b376a64987800b9bb59d6440b8182bb879401a51cdcd"
+    "bytes": 16813,
+    "sha256": "7437d29145861ff85df2e3712f424a83959293ac5fb72c7f4fa375e64d3ee251"
   },
   "en/inmaite/index.html": {
     "bytes": 41575,
@@ -4172,8 +4172,8 @@
     "sha256": "eb5c85b64002d005c4d57befd3f56f39039eb9e60884deb111250a705baa734c"
   },
   "index.html": {
-    "bytes": 17074,
-    "sha256": "cf89529ebd5880b0d2364e8de6cebd86bf97ee7067ed89827030173dd18add18"
+    "bytes": 16784,
+    "sha256": "539d5b5c52398b270bb74043073d1f3d4a4f2bc40cbf58e38924b804bdded956"
   },
   "inmaite/index.html": {
     "bytes": 40657,
@@ -4308,8 +4308,8 @@
     "sha256": "4307482df58cefea45bb61653298389ed785a916005c41be11b3a22a77692484"
   },
   "kunstfellesskap/index.html": {
-    "bytes": 27442,
-    "sha256": "772b9ed52d6ceb5064034cc305bffd4a229fc06f5af4f5b27f91438e5ea6c95d"
+    "bytes": 26618,
+    "sha256": "34247ab859e9e8b48b92c7f962c669dcb7d8cd8cd1bbd1357d38a3935b21afd4"
   },
   "kunstfellesskap/verk/book-page-12/index.html": {
     "bytes": 4738,
@@ -4860,16 +4860,16 @@
     "sha256": "36f29ceaed6f8de41100cfdf449fd20e4320c1bcfbaa066e0efae0e2bf02f899"
   },
   "rom/99-problemer/index.html": {
-    "bytes": 12292,
-    "sha256": "5673edd21074abcf012bf069fba2dbbec307c2f092fdd3a233674e2a0a3204c0"
+    "bytes": 12311,
+    "sha256": "a9bc983d564240a72500d4aa7848f8735637240387a460b32fe3ee4edcb6fcf5"
   },
   "rom/inmaite/index.html": {
-    "bytes": 12519,
-    "sha256": "37ed3f57f1989361ff1c50b7c0a9431611787c10af153f70837712c4040e7854"
+    "bytes": 12538,
+    "sha256": "bb294b66ed1b5187a459a870920411ff4d21e0928e54b0d467cdc2d66c5b4611"
   },
   "rom/stott-fengselet/index.html": {
-    "bytes": 10778,
-    "sha256": "b16329e9d915c41c0ed91ec0294b29cc3b66fb9757911072e48e8b2fe67a0d68"
+    "bytes": 10777,
+    "sha256": "a8457a61541043d3b49bafbd16a1da22121d4ad409e2670aeda1a844069cc2ba"
   },
   "rom/stott-galleriet/index.html": {
     "bytes": 5906,

@@ -24,12 +24,6 @@
     "The shop is still closed. We want people in prison to earn money from their work.",
     "网店尚未开放。我们希望服刑人员能通过自己的作品获得收入。"
   ],
-  "forum": [
-    "help",
-    "Trenger du bolig, gjeldsråd eller noen å møte etter soning? Her finner du hjelp fra Nav og Røde Kors.",
-    "Need housing, debt advice or someone to meet after release? Find support here from Nav and the Red Cross.",
-    "出狱后需要找住所、咨询债务，或认识新朋友吗？这里有挪威福利署和红十字会的帮助信息。"
-  ],
   "samarbeid": [
     "help",
     "Har du et studio, utstyr eller tid til å hjelpe en kunstner? Fortell hva du kan tilby, og hvor.",
@@ -106,7 +100,7 @@
   trigger.setAttribute('aria-haspopup','dialog');
   const lang = () => document.documentElement.lang.startsWith('zh') || new URLSearchParams(location.search).get('lang') === 'zh-Hans' ? 2 : document.documentElement.lang.startsWith('en') ? 1 : 0;
   const t = (...texts) => texts[lang()];
-  const current = () => key === 'galleri' && Object.hasOwn(rooms,location.hash.slice(1)) && ['delta','shop','forum','samarbeid'].includes(location.hash.slice(1)) ? location.hash.slice(1) : key;
+  const current = () => key === 'galleri' && Object.hasOwn(rooms,location.hash.slice(1)) && ['delta','shop','samarbeid'].includes(location.hash.slice(1)) ? location.hash.slice(1) : key;
   const place = () => {
     const label = t('Hør forklaringen','Listen to the guide','收听介绍');
     trigger.setAttribute('aria-label',label);

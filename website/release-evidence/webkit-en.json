@@ -4,7 +4,7 @@
   "engine": "webkit",
   "synthetic": false,
   "file_overrides": false,
-  "manifest_sha256": "e8d3e16f7314eb924113321dd097b9e5e5dbd2e321374d88be35311a5e3dc443",
+  "manifest_sha256": "af8dab7867e69ea87cee7c9b3dbd22344fa074633b20fa5b4386708c41a8a38e",
   "entry": "/en/filmreisen/",
   "browser_version": "26.5",
   "geometry": [
@@ -95,9 +95,9 @@
         390,
         844
       ],
-      "runtime_evidence": "presented-frame+seeked-estimate",
+      "runtime_evidence": "video-frame-callback",
       "reference_decode": "independent HTMLVideoElement from original HTTP source",
-      "reference_media_time": 0.010416,
+      "reference_media_time": 0,
       "source_dimensions": [
         1280,
         720
@@ -106,15 +106,15 @@
         1280,
         720
       ],
-      "runtime_media_time": null,
-      "evidence": "estimated-seeked-fallback",
+      "runtime_media_time": 0,
+      "evidence": "verified-rvfc",
       "reference_sample": [
         96,
         144
       ],
       "source_sha256": "a84adfa1167fce80975916e6878105445dc85490b59ff5bd11a4d16cb17e7787",
       "ffmpeg_pts": 0.0,
-      "pts_matches": false,
+      "pts_matches": true,
       "ffmpeg_pixels": {
         "rgb_mae": 2.712842399691358,
         "luma_correlation": 0.9991922387451508
@@ -124,9 +124,9 @@
   ],
   "errors": [],
   "loaded_files": {
+    "assets/journey/hero.js": "066c378ef6cb214b01da9592d389d85f8d450c964375209212fbbcd6f9f72da4",
     "assets/journey/journey.css": "66d7981ba90861605cd89dbe59d66201f9ba5ce1e1abb5bcecde413a64d0e839",
     "assets/journey/journey.js": "01ecbca4434a5378f3cd1f5a344902ad2cb8de3768ed3702f7e5eef3c467f53a",
-    "assets/journey/hero.js": "066c378ef6cb214b01da9592d389d85f8d450c964375209212fbbcd6f9f72da4",
     "assets/journey/hero.css": "d9819f72db6cfb5b2368bc84a2a86e012bfd43f3728a57d65102170721fcc9f6",
     "assets/journey/timeline.mjs": "c1c9b862290c19164f13a9fc78dbd51fe65abd195ec6324b6cf53ed58c5f4a7c",
     "assets/journey/frame-runtime.mjs": "b5828e5cb1300771ba311176b6741b7de9ac644337b0f005149bc52a5422e6ed"
@@ -167,7 +167,7 @@
       "rootProgress": 0.0008277060250442536,
       "rootHeight": 15983,
       "actualTop": 0,
-      "settle_ms": 38
+      "settle_ms": 39
     },
     {
       "hero_width": 390,
@@ -179,7 +179,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 28
+      "settle_ms": 29
     }
   ],
   "viewport_resize_preserved": true,
@@ -217,7 +217,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 28
+      "settle_ms": 25
     }
   ],
   "orientation_preserved": true,
@@ -786,26 +786,24 @@
         }
       },
       "latest_published": "2026-12-03",
-      "diary_scroll": 7,
+      "diary_scroll": 831,
       "navigation": [
         "/en/dagbok/",
-        "/en/creative-community/",
         "/rom/inmaite/?lang=en",
-        "/en/creative-community/#forum",
         "/rom/99-problemer/?lang=en"
       ],
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 250.5555419921875,
-        "painted_height": 334.0688171386719,
+        "painted_width": 250.49896240234375,
+        "painted_height": 333.9934387207031,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
-      "source_sha256": "7546c22224b1036e8551b376a64987800b9bb59d6440b8182bb879401a51cdcd",
+      "source_sha256": "7437d29145861ff85df2e3712f424a83959293ac5fb72c7f4fa375e64d3ee251",
       "screenshot": "home-webkit-en-1440.jpg",
-      "screenshot_sha256": "78f24eb80447411d1487dc389ffee989c859d68a3fff34e0fbea35cae431967c",
+      "screenshot_sha256": "1a1827eb5485bec074e16b5fd1d706e39d02df279df4a7c41062247c7d38996c",
       "physical_iPhone": false,
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
@@ -852,29 +850,27 @@
         }
       },
       "latest_published": "2026-12-03",
-      "diary_scroll": 351,
+      "diary_scroll": 277,
       "navigation": [
         "/en/dagbok/",
-        "/en/creative-community/",
         "/rom/inmaite/?lang=en",
-        "/en/creative-community/#forum",
         "/rom/99-problemer/?lang=en"
       ],
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 135.69033813476562,
-        "painted_height": 180.915283203125,
+        "painted_width": 135.70108032226562,
+        "painted_height": 180.92962646484375,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
-      "source_sha256": "7546c22224b1036e8551b376a64987800b9bb59d6440b8182bb879401a51cdcd",
+      "source_sha256": "7437d29145861ff85df2e3712f424a83959293ac5fb72c7f4fa375e64d3ee251",
       "screenshot": "home-webkit-en-390.jpg",
-      "screenshot_sha256": "0d6632946efda20f1297d5d2ae30421d092fd25a3779ae38a74c8768eac97e27",
+      "screenshot_sha256": "e9e1e58b3405fb679a45d2ac225a825229db683e31f9d978bdac8935ab370a2b",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-webkit-en-390.jpg",
-      "gallery_screenshot_sha256": "2a0d5346c649289e46355d0bb472309cde5dc62425906a320e05ba8f747a123c",
+      "gallery_screenshot_sha256": "afce91bbf2a466cc58a4b7a2ba7db0cc72934b5ad5feeb1c6a73e691cf766091",
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
       "share_platform_count": 1,
@@ -895,53 +891,51 @@
         "page_width": 320,
         "gate": {
           "x": 0,
-          "y": 148,
+          "y": 104,
           "w": 320,
           "h": 324.828125
         },
         "gallery": {
           "x": 0,
-          "y": 550.828125,
+          "y": 506.828125,
           "w": 320,
           "h": 324.828125
         },
         "diamond": {
           "x": 142.71875,
-          "y": 182.421875,
+          "y": 138.421875,
           "w": 36.46875,
           "h": 31.171875
         },
         "letter": {
           "x": 65.265625,
-          "y": 265.90625,
+          "y": 221.90625,
           "w": 193.90625,
           "h": 183.84375
         }
       },
       "latest_published": "2026-12-03",
-      "diary_scroll": 137,
+      "diary_scroll": 414,
       "navigation": [
         "/en/dagbok/",
-        "/en/creative-community/",
         "/rom/inmaite/?lang=en",
-        "/en/creative-community/#forum",
         "/rom/99-problemer/?lang=en"
       ],
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 111.36437225341797,
-        "painted_height": 148.48583984375,
+        "painted_width": 111.34418487548828,
+        "painted_height": 148.45892333984375,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
-      "source_sha256": "7546c22224b1036e8551b376a64987800b9bb59d6440b8182bb879401a51cdcd",
+      "source_sha256": "7437d29145861ff85df2e3712f424a83959293ac5fb72c7f4fa375e64d3ee251",
       "screenshot": "home-webkit-en-320.jpg",
-      "screenshot_sha256": "60e2793bed6ad31f61982ca8a40cfddae9ba907eee57442a6a14ba470685ae01",
+      "screenshot_sha256": "89b350fdf405d715a49a2102fe6b085ac81ef8b713401ad0d58dcc63b4e127be",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-webkit-en-320.jpg",
-      "gallery_screenshot_sha256": "f5387967f835ccfa3ab6c6c196448488b4f136cc57fb81f04705824e631b67a4",
+      "gallery_screenshot_sha256": "e827488097ab86b8e4a4f6c6270811fb8b8e541d8a1b5b4b8a6c37c67e12c8a0",
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
       "share_platform_count": 1,
@@ -954,5 +948,5 @@
       ]
     }
   },
-  "at": "2026-12-25T08:04:29.169843+00:00"
+  "at": "2026-12-25T08:22:49.578270+00:00"
 }

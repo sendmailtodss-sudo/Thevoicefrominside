@@ -18,3 +18,11 @@ Norsk bokmål, engelsk og forenklet kinesisk (zh-Hans) er faste krav. Ta med all
 Always include Norwegian Bokmål, English and Simplified Chinese. Test complete user journeys in all three languages and record gaps.
 
 所有页面和功能都应提供挪威语书面语、英语和简体中文版本。请在电脑和手机上测试三种语言的完整使用流程，并记录尚未完成的部分。
+
+## Fast regel for fengselet og galleriet
+
+Fengselets toppmeny har nøyaktig tre valg i denne rekkefølgen på mobil og PC. Dagboken, InmAIte og 99 problemer. Klagehjelp, Soningshjelp og Rettsspeil ligger inne i InmAIte. Behold begge halvdelene av forsiden. Galleriet åpnes bare fra gallerihalvdelen. Fellesskapet og #forum skal ikke gjeninnføres som rom. Endringer i denne inndelingen krever prosjekteierens uttrykkelige godkjenning. Kjør navigasjonstesten på alle tre språk før publisering.
+
+Keep exactly three prison menu links in order. Diary, InmAIte, 99 Problems. Complaint help, custody support and Rettsspeil belong inside InmAIte. Keep both halves and open the gallery only from its half. Do not restore the Community room. The project owner must explicitly approve changes to this structure.
+
+监狱顶部菜单按顺序只保留日记、InmAIte、99个问题。申诉帮助、服刑帮助和 Rettsspeil 放在 InmAIte 内。保留首页两个区域，只能从画廊区域进入画廊。不要恢复互助社区房间。更改结构须经项目负责人明确同意。
