@@ -18,8 +18,18 @@ jobs:
         with:
           node-version: '24'
       - run: python3 website-tools/check-checkout.py
+      - run: python3 website-tools/test-update-public.py
       - name: Run website tests
         working-directory: website
         run: node --test tests/*.test.mjs
       - name: Test isolated forum with synthetic data
         run: node --test private-forum/tests/forum-api.test.mjs
+  windows-metadata:
+    runs-on: windows-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          sparse-checkout: website-tools
+      - run: python website-tools/test-update-public.py

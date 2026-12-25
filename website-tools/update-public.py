@@ -15,7 +15,7 @@ def read(path):
 
 
 def save(path, data):
-    path.write_text(json.dumps(data, sort_keys=True, ensure_ascii=False, indent=2) + "\n")
+    path.write_text(json.dumps(data, sort_keys=True, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
 
 
 def ignored(name):
@@ -43,7 +43,7 @@ def main(filenames):
     manifest = read(SITE / "PUBLIC-SHA256.json")
     recipes = read(SITE / "release-media.json")
     baseline = read(ROOT / "website-tools/baseline-blobs.json")
-    ignore = (SITE / ".gitignore").read_text().splitlines()
+    ignore = (SITE / ".gitignore").read_text(encoding="utf-8").splitlines()
     for name in filenames:
         path = PUBLIC / name
         if path.resolve() != path or PUBLIC not in path.parents or not path.is_file():
@@ -65,7 +65,7 @@ def main(filenames):
     save(SITE / "PUBLIC-SHA256.json", manifest)
     save(SITE / "release-media.json", recipes)
     save(ROOT / "website-tools/baseline-blobs.json", baseline)
-    (SITE / ".gitignore").write_text("\n".join(ignore) + "\n")
+    (SITE / ".gitignore").write_text("\n".join(ignore) + "\n", encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":
