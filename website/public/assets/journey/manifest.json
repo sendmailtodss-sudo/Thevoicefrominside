@@ -409,172 +409,219 @@
   ],
   "releaseScope": "Filmreisen og skrollreisen",
   "filmEdition": {
-    "video": "/assets/journey/filmreisen-281082b28800544a.mp4",
-    "sha256": "281082b28800544a29c32517439668b0b284db407f49e11684ed508de5c34e73",
-    "frames": 3560,
+    "video": "/assets/journey/filmreisen-d3f01f293f8840a0.mp4",
+    "sha256": "d3f01f293f8840a008501884eda22078a64f0b97120b9d5d425383c7ed3f089d",
+    "frames": 3924,
     "frameRate": 24,
-    "pictureDuration": 148.33333333333334,
-    "duration": 148.33333333333334,
+    "pictureDuration": 163.5,
+    "duration": 163.5,
     "chapters": [
       {
         "scene": "gate-hero",
         "startFrame": 0,
-        "endFrameExclusive": 192
+        "endFrameExclusive": 274
       },
       {
         "scene": "clouds",
-        "startFrame": 192,
-        "endFrameExclusive": 392
+        "startFrame": 274,
+        "endFrameExclusive": 492
       },
       {
         "scene": "c7-route",
-        "startFrame": 392,
-        "endFrameExclusive": 631
+        "startFrame": 492,
+        "endFrameExclusive": 828
       },
       {
         "scene": "c7-window",
-        "startFrame": 631,
-        "endFrameExclusive": 1016
+        "startFrame": 828,
+        "endFrameExclusive": 1282
       },
       {
         "scene": "corridor-to-painter",
-        "startFrame": 1016,
-        "endFrameExclusive": 1190
+        "startFrame": 1282,
+        "endFrameExclusive": 1591
       },
       {
-        "scene": "lar-painter-transfer",
-        "startFrame": 1190,
-        "endFrameExclusive": 1420
+        "scene": "metal-bird",
+        "startFrame": 1591,
+        "endFrameExclusive": 1752
+      },
+      {
+        "scene": "words",
+        "startFrame": 1752,
+        "endFrameExclusive": 1838
+      },
+      {
+        "scene": "music",
+        "startFrame": 1838,
+        "endFrameExclusive": 1970
+      },
+      {
+        "scene": "mural",
+        "startFrame": 1970,
+        "endFrameExclusive": 2139
       },
       {
         "scene": "gallery",
-        "startFrame": 1420,
-        "endFrameExclusive": 1709
+        "startFrame": 2139,
+        "endFrameExclusive": 2216
       },
       {
         "scene": "bergen",
-        "startFrame": 1709,
-        "endFrameExclusive": 2098
+        "startFrame": 2216,
+        "endFrameExclusive": 2494
       },
       {
         "scene": "paris",
-        "startFrame": 2098,
-        "endFrameExclusive": 2386
+        "startFrame": 2494,
+        "endFrameExclusive": 2853
       },
       {
         "scene": "penthouse",
-        "startFrame": 2386,
-        "endFrameExclusive": 2774
+        "startFrame": 2853,
+        "endFrameExclusive": 3105
+      },
+      {
+        "scene": "painting",
+        "startFrame": 3105,
+        "endFrameExclusive": 3222
       },
       {
         "scene": "pool-flight",
-        "startFrame": 2774,
-        "endFrameExclusive": 3063
+        "startFrame": 3222,
+        "endFrameExclusive": 3384
       },
       {
         "scene": "hollywood",
-        "startFrame": 3063,
-        "endFrameExclusive": 3207
+        "startFrame": 3384,
+        "endFrameExclusive": 3558
       },
       {
         "scene": "studio-party",
-        "startFrame": 3207,
-        "endFrameExclusive": 3399
+        "startFrame": 3558,
+        "endFrameExclusive": 3730
       },
       {
         "scene": "red-carpet",
-        "startFrame": 3399,
-        "endFrameExclusive": 3452
+        "startFrame": 3730,
+        "endFrameExclusive": 3867
       },
       {
         "scene": "limousine",
-        "startFrame": 3452,
-        "endFrameExclusive": 3560
+        "startFrame": 3867,
+        "endFrameExclusive": 3924
       }
     ]
   },
   "filmEditions": {
     "film": {
-      "id": "film-281082b28800544a",
-      "src": "/assets/journey/filmreisen-281082b28800544a.mp4",
-      "duration": 148.333333,
-      "status": "workprint",
+      "id": "film-d3f01f293f8840a0",
+      "src": "/assets/journey/filmreisen-d3f01f293f8840a0.mp4",
+      "duration": 163.5,
+      "status": "published",
       "chapters": [
         {
           "start": 0.0,
-          "end": 8.0,
+          "end": 11.4,
           "title": {
-            "no": "Gjennom porten",
-            "en": "Breaking through the gate",
-            "zh": "穿过大门"
+            "no": "Fra porten",
+            "en": "Gate",
+            "zh": "大门"
           }
         },
         {
-          "start": 8.0,
-          "end": 16.333333,
+          "start": 11.4,
+          "end": 20.5,
           "title": {
-            "no": "Over Bergen",
-            "en": "Above Bergen",
-            "zh": "卑尔根上空"
+            "no": "Skyene",
+            "en": "Clouds",
+            "zh": "云层"
           }
         },
         {
-          "start": 16.333333,
-          "end": 26.291667,
+          "start": 20.5,
+          "end": 34.5,
           "title": {
-            "no": "Bergen fengsel",
-            "en": "Bergen Prison",
-            "zh": "卑尔根监狱"
+            "no": "Innflyging",
+            "en": "Fly-in",
+            "zh": "飞入监狱"
           }
         },
         {
-          "start": 26.291667,
-          "end": 42.333333,
+          "start": 34.5,
+          "end": 53.407,
           "title": {
-            "no": "Inn gjennom vinduet",
-            "en": "Through the window",
-            "zh": "穿窗而入"
+            "no": "Cellen",
+            "en": "Cell",
+            "zh": "牢房"
           }
         },
         {
-          "start": 42.333333,
-          "end": 49.583333,
+          "start": 53.407,
+          "end": 66.297,
           "title": {
-            "no": "Den låste døren",
-            "en": "The locked door",
-            "zh": "紧锁的房门"
+            "no": "Maleren",
+            "en": "Painter",
+            "zh": "画家"
           }
         },
         {
-          "start": 49.583333,
-          "end": 59.166667,
+          "start": 66.297,
+          "end": 72.998,
           "title": {
-            "no": "Fangen som maler",
-            "en": "The prisoner painting",
-            "zh": "正在作画的囚犯"
+            "no": "Metallfuglen",
+            "en": "Metal bird",
+            "zh": "金属鸟"
           }
         },
         {
-          "start": 59.166667,
-          "end": 71.208333,
+          "start": 72.998,
+          "end": 76.589,
+          "title": {
+            "no": "Ordene",
+            "en": "Words",
+            "zh": "文字"
+          }
+        },
+        {
+          "start": 76.589,
+          "end": 82.089,
+          "title": {
+            "no": "Musikk",
+            "en": "Music",
+            "zh": "音乐"
+          }
+        },
+        {
+          "start": 82.089,
+          "end": 89.109,
+          "title": {
+            "no": "Spraymaling",
+            "en": "Mural",
+            "zh": "壁画"
+          }
+        },
+        {
+          "start": 89.109,
+          "end": 92.34,
           "title": {
             "no": "Galleriet",
-            "en": "The gallery",
+            "en": "Gallery",
             "zh": "画廊"
           }
         },
         {
-          "start": 71.208333,
-          "end": 87.416667,
+          "start": 92.34,
+          "end": 103.917,
           "title": {
-            "no": "Mote i Bergen",
-            "en": "Fashion in Bergen",
-            "zh": "卑尔根时装"
+            "no": "Bergen",
+            "en": "Bergen",
+            "zh": "卑尔根"
           }
         },
         {
-          "start": 87.416667,
-          "end": 99.416667,
+          "start": 103.917,
+          "end": 118.875,
           "title": {
             "no": "Paris",
             "en": "Paris",
@@ -582,64 +629,73 @@
           }
         },
         {
-          "start": 99.416667,
-          "end": 115.583333,
+          "start": 118.875,
+          "end": 129.375,
           "title": {
-            "no": "LAR bak murene",
-            "en": "LAR behind the walls",
-            "zh": "高墙里的药物辅助康复"
+            "no": "Los Angeles",
+            "en": "Los Angeles",
+            "zh": "洛杉矶"
           }
         },
         {
-          "start": 115.583333,
-          "end": 127.625,
+          "start": 129.375,
+          "end": 134.25,
           "title": {
-            "no": "Ut over bassenget",
-            "en": "Over the pool",
-            "zh": "飞越泳池"
+            "no": "Veggbildet",
+            "en": "Painting",
+            "zh": "墙上的画"
           }
         },
         {
-          "start": 127.625,
-          "end": 133.625,
+          "start": 134.25,
+          "end": 141.0,
           "title": {
-            "no": "Forbi Hollywood",
-            "en": "Past Hollywood",
-            "zh": "飞过好莱坞"
+            "no": "Bassenget",
+            "en": "Pool",
+            "zh": "泳池"
           }
         },
         {
-          "start": 133.625,
-          "end": 141.625,
+          "start": 141.0,
+          "end": 148.256,
           "title": {
-            "no": "R.I.C.O. i studioet",
-            "en": "R.I.C.O. at the studio",
-            "zh": "录音室里的 R.I.C.O."
+            "no": "Hollywood",
+            "en": "Hollywood",
+            "zh": "好莱坞"
           }
         },
         {
-          "start": 141.625,
-          "end": 143.833333,
+          "start": 148.256,
+          "end": 155.425,
           "title": {
-            "no": "Ut på den røde løperen",
-            "en": "Onto the red carpet",
-            "zh": "走上红毯"
+            "no": "Studioet",
+            "en": "Studio",
+            "zh": "录音室"
           }
         },
         {
-          "start": 143.833333,
-          "end": 148.333333,
+          "start": 155.425,
+          "end": 161.125,
+          "title": {
+            "no": "Rød løper",
+            "en": "Red carpet",
+            "zh": "红毯"
+          }
+        },
+        {
+          "start": 161.125,
+          "end": 163.5,
           "title": {
             "no": "Limousinen",
-            "en": "The limousine",
-            "zh": "豪华轿车"
+            "en": "Limousine",
+            "zh": "加长轿车"
           }
         }
       ],
       "captions": {
-        "no": "/assets/journey/filmreisen-281082b28800544a.nb.vtt",
-        "en": "/assets/journey/filmreisen-281082b28800544a.en.vtt",
-        "zh": "/assets/journey/filmreisen-281082b28800544a.zh-Hans.vtt"
+        "no": "/assets/journey/filmreisen-d3f01f293f8840a0.nb.vtt",
+        "en": "/assets/journey/filmreisen-d3f01f293f8840a0.en.vtt",
+        "zh": "/assets/journey/filmreisen-d3f01f293f8840a0.zh-Hans.vtt"
       }
     },
     "scroll": {

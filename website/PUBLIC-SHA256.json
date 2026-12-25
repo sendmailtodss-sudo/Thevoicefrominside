@@ -1180,8 +1180,8 @@
     "sha256": "34db9e3be5cd6d5c70924c8bce873f756d95899b69275b6a2900eb2488736c64"
   },
   "assets/journey/film-player.js": {
-    "bytes": 19077,
-    "sha256": "11d7f20798e626bfd9e3df8786d8098739db9fd28eb7297e858374b3e6b814d6"
+    "bytes": 19072,
+    "sha256": "0298da7025e9055ccee6c1a574c974c150d83d8c2948177f6853c789b52d1e9d"
   },
   "assets/journey/filmmaker.mp4": {
     "bytes": 466130,
@@ -1230,6 +1230,22 @@
   "assets/journey/filmreisen-470d29b1bce285c4.mp4": {
     "bytes": 84421979,
     "sha256": "470d29b1bce285c4dcf3e76053b6e16adb3494e4f455955cf7e424d26f1cd41f"
+  },
+  "assets/journey/filmreisen-d3f01f293f8840a0.en.vtt": {
+    "bytes": 1490,
+    "sha256": "364cabb630a43f658de4cb10771296641a4d973b5613ceb0304181b0b21fdddc"
+  },
+  "assets/journey/filmreisen-d3f01f293f8840a0.mp4": {
+    "bytes": 167405995,
+    "sha256": "d3f01f293f8840a008501884eda22078a64f0b97120b9d5d425383c7ed3f089d"
+  },
+  "assets/journey/filmreisen-d3f01f293f8840a0.nb.vtt": {
+    "bytes": 1481,
+    "sha256": "4e93a847a20ee4e8112767ca0cf2527e596c015b128745c8dcff890fcffb2ba5"
+  },
+  "assets/journey/filmreisen-d3f01f293f8840a0.zh-Hans.vtt": {
+    "bytes": 1428,
+    "sha256": "6a346f5246a7b74fb71d419351e831e829c3a078ad16d78dcbedff785c5709d7"
   },
   "assets/journey/finale.mjs": {
     "bytes": 448,
@@ -1445,7 +1461,7 @@
   },
   "assets/journey/hero.js": {
     "bytes": 26930,
-    "sha256": "55fbe5f0f45dfc01eef28a7f3f916d9f47bbf15ad539616561b47a671a667f69"
+    "sha256": "066c378ef6cb214b01da9592d389d85f8d450c964375209212fbbcd6f9f72da4"
   },
   "assets/journey/hero/granite-1280.webp": {
     "bytes": 175278,
@@ -1544,8 +1560,8 @@
     "sha256": "b067c6adca381c4eab3d5536a2805b15309c175641b40da38f61123a2e5036fc"
   },
   "assets/journey/manifest.json": {
-    "bytes": 17883,
-    "sha256": "d2b6edb1f5b4509444d90cc81efeb625033ac0e76d0cc917f08c99cda8e04ff0"
+    "bytes": 18634,
+    "sha256": "be56ae3ec8a7bdee1864905f0d096ded0fd1eaf9b18617f758b6be99cca7958b"
   },
   "assets/journey/metal.mp4": {
     "bytes": 598257,
@@ -3840,8 +3856,8 @@
     "sha256": "56c0eb73fecc6fbe8c6da38a03ceccb3a7a140542cac748609b5e3b4170bad56"
   },
   "en/filmreisen/index.html": {
-    "bytes": 15819,
-    "sha256": "3aa6c815f21fff6e9f173ebe95d919da29ec9b8cb70c32ee4c545bb28bbdfa29"
+    "bytes": 15834,
+    "sha256": "6e11911a78137f97be86ea0a8052b1291a016d3fc8cb0d9f8b649f4f9b20ef2c"
   },
   "en/forebygging-og-forum/index.html": {
     "bytes": 13756,
@@ -3869,7 +3885,7 @@
   },
   "en/index.html": {
     "bytes": 17115,
-    "sha256": "0f8a22db99aeeff4b900c0fc3009e10938d021ec755af5fa1a3843ee6116233c"
+    "sha256": "7546c22224b1036e8551b376a64987800b9bb59d6440b8182bb879401a51cdcd"
   },
   "en/inmaite/index.html": {
     "bytes": 41575,
@@ -4004,8 +4020,8 @@
     "sha256": "30b1102dc4d6bf3c815eae17435be31aebd05caf701c9e6b6b61a5d92ac2dd88"
   },
   "filmreisen/index.html": {
-    "bytes": 15824,
-    "sha256": "83716ff22bcc2ca1e8dfc5cfa435e6a1ebb087c24bcefc3445be5836aef9a185"
+    "bytes": 15839,
+    "sha256": "e11ead5e2f3bbb2b369090b87a7d33c25751b360a271c87c206651e3545d75b7"
   },
   "forebygging-og-forum/index.html": {
     "bytes": 14196,
@@ -4157,7 +4173,7 @@
   },
   "index.html": {
     "bytes": 17074,
-    "sha256": "4260d665a9875e964c1b4ce170cea4356d6593586f0fe754d463b47ca6c5ffe4"
+    "sha256": "cf89529ebd5880b0d2364e8de6cebd86bf97ee7067ed89827030173dd18add18"
   },
   "inmaite/index.html": {
     "bytes": 40657,
@@ -4205,19 +4221,19 @@
   },
   "inngang/_next/static/chunks/3ob5mpnw0uuv_.js": {
     "bytes": 23156,
-    "sha256": "318718a74c3c11727d484e185bbc24ad6265228f855406f8c9092080678f1aab"
+    "sha256": "b61a650765c506e9df5ac45e0f4c3f29d4b631a2cf268f47096fc9203e4ace34"
   },
   "inngang/_next/static/chunks/film-318718a74c3c117.js": {
     "bytes": 23156,
-    "sha256": "318718a74c3c11727d484e185bbc24ad6265228f855406f8c9092080678f1aab"
+    "sha256": "b61a650765c506e9df5ac45e0f4c3f29d4b631a2cf268f47096fc9203e4ace34"
   },
   "inngang/_next/static/chunks/film-47b4ddda13387b.js": {
     "bytes": 23156,
-    "sha256": "318718a74c3c11727d484e185bbc24ad6265228f855406f8c9092080678f1aab"
+    "sha256": "b61a650765c506e9df5ac45e0f4c3f29d4b631a2cf268f47096fc9203e4ace34"
   },
   "inngang/_next/static/chunks/film-5884722b6e0665.js": {
     "bytes": 23156,
-    "sha256": "318718a74c3c11727d484e185bbc24ad6265228f855406f8c9092080678f1aab"
+    "sha256": "b61a650765c506e9df5ac45e0f4c3f29d4b631a2cf268f47096fc9203e4ace34"
   },
   "inngang/_next/static/chunks/turbopack-10er6d3mh3609.js": {
     "bytes": 10556,
@@ -4225,7 +4241,7 @@
   },
   "inngang/en/index.html": {
     "bytes": 20480,
-    "sha256": "d70a80e84faae33fcfcd1419657c3ce55c19bf6455fa27111f9910df6e1a5fbf"
+    "sha256": "f3f7d16ec38beaec8917fd0d0eac877a272f0fed65d2eb6f061c9b41b284a842"
   },
   "inngang/home-link.css": {
     "bytes": 617,
@@ -4233,7 +4249,7 @@
   },
   "inngang/index.html": {
     "bytes": 19728,
-    "sha256": "fe77872f211270955794b2a9949729a91ee2f57bfc23b8310999402a8be00bf1"
+    "sha256": "d1b2a5320e859a4f93715b605dd9a11dcceaa3ee65315d60b9029b4ed02a72fc"
   },
   "inngang/media/gallery-room.webp": {
     "bytes": 170766,

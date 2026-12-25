@@ -1,15 +1,15 @@
 {
-  "film": "/assets/journey/filmreisen-281082b28800544a.mp4",
-  "sha256": "281082b28800544a29c32517439668b0b284db407f49e11684ed508de5c34e73",
-  "seconds": 148.333333,
+  "film": "/assets/journey/filmreisen-d3f01f293f8840a0.mp4",
+  "sha256": "d3f01f293f8840a008501884eda22078a64f0b97120b9d5d425383c7ed3f089d",
+  "seconds": 163.5,
   "dimensions": [
     1280,
     720
   ],
-  "frames": 3560,
+  "frames": 3924,
   "sampleRate": "48000",
   "channels": 2,
-  "chapters": 15,
+  "chapters": 19,
   "captionLanguages": [
     "no",
     "en",
@@ -17,8 +17,8 @@
   ],
   "fullDecode": "passed",
   "audio": {
-    "silenceRmsDbFS": -180.0,
-    "AttaboyCorrelation": 0.9999974391002794,
-    "RICOCorrelation": 0.9837203773257834
+    "track": "TheNorWay – R.I.C.O.",
+    "start": 0,
+    "fadeOutStart": 160.75
   }
 }
