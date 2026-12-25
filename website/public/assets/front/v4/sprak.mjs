@@ -11,9 +11,9 @@ const WORDS = {
   "Find the deadline and draft your appeal.",
   "查看期限，起草申诉书。"
  ],
- "Skriv et brev om familie, økonomi, bolig eller helse.": [
-  "Write a letter about family, money, housing or health.",
-  "就家庭、经济、住房或健康问题写信。"
+ "Få korte svar fra Fangehåndboka.": [
+  "Get short answers from the Prison Handbook.",
+  "查看《服刑人员手册》的简明解答。"
  ],
  "Finn temaer i en sladdet tekst.": [
   "Find topics in a redacted text.",
@@ -322,14 +322,6 @@ const WORDS = {
  "Prøv Rettsspeil": [
   "Try Rettsspeil",
   "试用 Rettsspeil"
- ],
- "Mer i InmAIte": [
-  "More in InmAIte",
-  "InmAIte 的更多内容"
- ],
- "Soningsplanlegger": [
-  "Sentence planner",
-  "服刑计划表"
  ],
  "99 problemer og 1 ass. direktør – boken": [
   "99 Problems and 1 Assistant Director – the book",

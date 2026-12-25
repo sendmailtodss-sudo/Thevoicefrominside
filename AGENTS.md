@@ -26,3 +26,9 @@ Fengselets toppmeny har nøyaktig tre valg i denne rekkefølgen på mobil og PC.
 Keep exactly three prison menu links in order. Diary, InmAIte, 99 Problems. Complaint help, custody support and Rettsspeil belong inside InmAIte. Keep both halves and open the gallery only from its half. Do not restore the Community room. The project owner must explicitly approve changes to this structure.
 
 监狱顶部菜单按顺序只保留日记、InmAIte、99个问题。申诉帮助、服刑帮助和 Rettsspeil 放在 InmAIte 内。保留首页两个区域，只能从画廊区域进入画廊。不要恢复互助社区房间。更改结构须经项目负责人明确同意。
+
+InmAIte har bare tre verktøy i denne rekkefølgen. Klagehjelp, Soningshjelp og Rettsspeil. Tell alle valg i hovedinnholdet, også under kortene. Soningshjelp åpner direkte på temaene fra Jussbuss sin Fangehåndbok. Ett trykk på tema og ett på undertema gir en kort forklaring og sidelenke. Ingen planlegger eller ekstra mellomside. Nye verktøy, navn eller innganger krever uttrykkelig godkjenning. Test hele veien inn og tilbake på alle tre språk.
+
+InmAIte has exactly three tools in order. Complaint help, Custody support and Rettsspeil. Count all actions in the main content, including below the cards. Open directly on Jussbuss handbook topics, then subtopics with short answers and page links. No planner or intermediate screen. New tools, renaming or extra entry points require explicit approval. Test the round trip in all three languages.
+
+InmAIte 主区只按顺序提供申诉帮助、服刑帮助和 Rettsspeil。检查卡片下方的所有入口。服刑帮助直接显示 Jussbuss 手册主题，选择子主题即可查看简明解答和原文页链接。不得加入计划工具或中间页。新增工具、改名或添加入口须事先获得明确同意。用三种语言测试进入和返回。

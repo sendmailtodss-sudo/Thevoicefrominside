@@ -60,6 +60,13 @@ test('prison navigation stays separate from the gallery in all languages', () =>
     assert.deepEqual([...bar.matchAll(/href="([^"]+)"/g)].map(m => m[1]), ['/', ...routes]);
   }
   const help = source('rom/inmaite/index.html');
+  const tools = help.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)[1];
+  assert.equal(tools.match(/<(?:a|button|form|summary)\b/gi)?.length, 3, 'Count every tool, including links outside the cards');
+  assert.doesNotMatch(help, /soningsplanlegger|sentence-planner/i);
+  assert.match(help, /Fangehåndboka/);
+  for (const [path, suffix] of [['soningshjelp', ''], ['en/custody-support', '?lang=en']]) {
+    assert.ok(source(path + '/index.html').includes('<a href="/rom/inmaite/' + suffix + '">← InmAIte</a>'));
+  }
   assert.match(help, /href="\/inmaite\/#complaint"/);
   assert.match(help, /href="\/soningshjelp\/"/);
   assert.deepEqual([...help.matchAll(/class="cell" href="([^"]+)"/g)].map(m => m[1]),
