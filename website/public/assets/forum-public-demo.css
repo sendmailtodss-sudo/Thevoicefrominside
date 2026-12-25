@@ -1,0 +1,60 @@
+.forum-public-demo {
+  scroll-margin-top: 130px;
+  box-sizing: border-box;
+  margin: 0 0 1.6rem;
+  padding: clamp(1rem, 3vw, 1.65rem);
+  border: 1px solid #a58e7b;
+  border-inline-start: 4px solid #774c3c;
+  background: #f9f2e8;
+  color: #302b27;
+}
+.forum-public-demo [hidden] { display: none !important; }
+.forum-public-demo h3,
+.forum-public-demo h4,
+.forum-public-demo h5 { color: #302b27; font-family: Georgia, serif; }
+.forum-public-demo h3 { margin: 0 0 .5rem; font-size: clamp(1.35rem, 3vw, 1.65rem); }
+.forum-public-demo h4 { margin: 0 0 .65rem; font-size: 1.32rem; }
+.forum-public-demo h5 { margin: 0 0 .45rem; font-size: 1.15rem; }
+.forum-public-demo p { margin: .4rem 0 .8rem; line-height: 1.55; }
+.forum-public-demo [data-demo-panel] {
+  margin-block-start: 1.15rem;
+  padding-block-start: 1.15rem;
+  border-block-start: 1px solid #a58e7b;
+}
+.forum-public-demo [data-demo-message]:empty { display: none; }
+.forum-public-demo [data-demo-message],
+.forum-public-demo .forum-demo-meta { color: #633d2e; font-size: .92rem; }
+.forum-public-demo .forum-demo-actions { display: flex; gap: .5rem .7rem; flex-wrap: wrap; align-items: end; }
+.forum-public-demo .forum-demo-settings label { min-width: 0; display: grid; gap: .25rem; }
+.forum-public-demo button,
+.forum-public-demo select {
+  max-width: 100%;
+  border: 1px solid #715445;
+  border-radius: .2rem;
+  min-height: 44px;
+  padding: .4rem .68rem;
+  color: #532f21;
+  background: #fffaf3;
+  font: 600 .94rem/1.35 system-ui, sans-serif;
+}
+.forum-public-demo button { cursor: pointer; }
+.forum-public-demo button[aria-pressed="true"] { background: #674435; color: #fffaf3; }
+.forum-public-demo button:not([aria-pressed="true"]):hover { background: #eaddce; }
+.forum-public-demo :is(button, select, h4, h5):focus-visible {
+  outline: 3px solid #774c3c;
+  outline-offset: 3px;
+}
+.forum-public-demo .forum-demo-thread {
+  margin-block-start: 1rem;
+  padding: .85rem;
+  background: #fffaf3;
+  border: 1px solid #d0c4b7;
+}
+.forum-public-demo .forum-demo-reply {
+  margin: .5rem 0;
+  padding: .5rem .75rem;
+  border-inline-start: 2px solid #a58e7b;
+  color: #4b423b;
+}
+.forum-public-demo .forum-demo-reply p { margin: .15rem 0 .3rem; }
+.forum-public-demo .forum-demo-reports { margin: .5rem 0 1rem; padding-inline-start: 1.25rem; }

@@ -1,0 +1,23 @@
+.sfi-public-entry {
+  display: flex;
+  justify-content: center;
+  padding: .45rem max(.75rem, env(safe-area-inset-left));
+  border-block: 1px solid #705a3f;
+  background: #f1e7d5;
+  color: #231b14;
+}
+.sfi-public-entry a {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 44px;
+  padding: .25rem .85rem;
+  border: 1px solid #5c5043;
+  border-radius: .25rem;
+  background: #282a25;
+  color: #fff5e3;
+  font-weight: 650;
+  text-decoration: none;
+}
+.sfi-public-entry a:hover { text-decoration: underline; }
+.sfi-public-entry a:focus-visible { outline: 3px solid #544224; outline-offset: 3px; }

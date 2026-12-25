@@ -1,0 +1,36 @@
+/* The gallery owns the interactive play button. This is its visual backdrop. */
+.home-gallery .home-gallery__speaker {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("studio-monitor.webp") center / contain no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(3px 5px 6px #22170e40);
+  pointer-events: none;
+}
+.home-gallery .home-gallery__speaker > span {
+  display: none;
+}
+.home-gallery[data-kind="music"] .home-gallery__frame .home-gallery__listen {
+  font-size: 0;
+}
+.home-gallery__listen::before {
+  content: "";
+  position: absolute;
+  inset: 50% auto auto 51%;
+  width: 1rem;
+  height: 1.05rem;
+  transform: translate(-43%, -50%);
+  background: currentColor;
+  clip-path: polygon(5% 0, 100% 50%, 5% 100%);
+}
+.home-gallery__listen[aria-label^="Stop"]::before {
+  width: .9rem;
+  height: .9rem;
+  transform: translate(-50%, -50%);
+  clip-path: inset(0 round 1px);
+}

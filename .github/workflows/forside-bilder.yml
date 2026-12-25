@@ -1,0 +1,40 @@
+name: Screenshots of the front page with all media
+on:
+  push:
+    branches: ['website/forside-20261221']
+    paths: ['.github/workflows/forside-bilder.yml', 'website/public/assets/front/**', 'website/public/index.html']
+permissions:
+  contents: read
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - name: Fetch media
+        working-directory: website
+        run: node fetch-live-media.mjs && node restore-media.mjs
+      - name: Take screenshots
+        run: |
+          pip install playwright==1.62.0 && python3 -m playwright install --with-deps chromium
+          mkdir shots
+          (cd website/public && python3 -m http.server 8766 >/dev/null 2>&1 &)
+          sleep 2
+          cat > "$RUNNER_TEMP/shot.py" <<'PY'
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              b = p.chromium.launch()
+              for name, size in [('pc', (1600, 900)), ('mobil', (390, 844))]:
+                  pg = b.new_page(viewport={'width': size[0], 'height': size[1]})
+                  errors = []
+                  pg.on('pageerror', lambda e: errors.append(str(e)))
+                  pg.goto('http://127.0.0.1:8766/')
+                  pg.wait_for_timeout(5000)
+                  print(name, 'errors', errors, 'broken', pg.evaluate('[...document.images].filter(i=>i.complete&&!i.naturalWidth).map(i=>i.src)'))
+                  pg.screenshot(path=f'shots/{name}.jpg', type='jpeg', quality=80, full_page=name == 'mobil')
+              b.close()
+          PY
+          python3 "$RUNNER_TEMP/shot.py"

@@ -1,0 +1,127 @@
+{
+  "enabled": false,
+  "mode": "closed",
+  "status": "not_open",
+  "currency": "NOK",
+  "termsVersion": null,
+  "shippingMinor": null,
+  "seller": null,
+  "products": [
+    {
+      "sku": "shirt-white-S",
+      "type": "shirt",
+      "name": {
+        "no": "Hvit T-skjorte",
+        "en": "White T-shirt"
+      },
+      "size": "S",
+      "color": "white",
+      "priceMinor": null,
+      "available": false
+    },
+    {
+      "sku": "shirt-white-M",
+      "type": "shirt",
+      "name": {
+        "no": "Hvit T-skjorte",
+        "en": "White T-shirt"
+      },
+      "size": "M",
+      "color": "white",
+      "priceMinor": null,
+      "available": false
+    },
+    {
+      "sku": "shirt-white-L",
+      "type": "shirt",
+      "name": {
+        "no": "Hvit T-skjorte",
+        "en": "White T-shirt"
+      },
+      "size": "L",
+      "color": "white",
+      "priceMinor": null,
+      "available": false
+    },
+    {
+      "sku": "shirt-white-XL",
+      "type": "shirt",
+      "name": {
+        "no": "Hvit T-skjorte",
+        "en": "White T-shirt"
+      },
+      "size": "XL",
+      "color": "white",
+      "priceMinor": null,
+      "available": false
+    },
+    {
+      "sku": "shirt-white-XXL",
+      "type": "shirt",
+      "name": {
+        "no": "Hvit T-skjorte",
+        "en": "White T-shirt"
+      },
+      "size": "XXL",
+      "color": "white",
+      "priceMinor": null,
+      "available": false
+    },
+    {
+      "sku": "shirt-white-XXXL",
+      "type": "shirt",
+      "name": {
+        "no": "Hvit T-skjorte",
+        "en": "White T-shirt"
+      },
+      "size": "XXXL",
+      "color": "white",
+      "priceMinor": null,
+      "available": false
+    },
+    {
+      "sku": "wallpaper-custom",
+      "type": "wallpaper",
+      "name": {
+        "no": "Veggtapet etter mål",
+        "en": "Custom wallpaper"
+      },
+      "size": "custom",
+      "priceMinor": null,
+      "available": false
+    },
+    {
+      "sku": "stencil-150x200",
+      "type": "stencil",
+      "name": {
+        "no": "Malingssjablong",
+        "en": "Painting stencil"
+      },
+      "size": "150 × 200 cm",
+      "priceMinor": null,
+      "available": false
+    }
+  ],
+  "artworks": [
+    {
+      "id": "redhood",
+      "name": {
+        "no": "Rødhette i gangen",
+        "en": "Little Red Riding Hood in the corridor"
+      },
+      "image": "/design-assets/merch/redhood.jpeg",
+      "artist": "Innsatt 260146",
+      "available": false
+    },
+    {
+      "id": "gjenbruk",
+      "name": {
+        "no": "Gjenbruk",
+        "en": "Reuse"
+      },
+      "image": "/design-assets/approved-illustrations/gjenbruk-16872400f1db5e2c943824b4540506faf285e00bbc1e056b30cc09573a1b36e9.png",
+      "artist": "Innsatt 260146",
+      "available": false
+    }
+  ]
+}

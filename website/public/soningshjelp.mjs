@@ -1,0 +1,452 @@
+import {pdfButton} from './assets/inmaite/letters.mjs';
+import {addDictation} from './assets/inmaite/dictation.mjs';
+import { topics, interpretSituation, makeDraft } from './soningshjelp-catalog.mjs';
+import { getSoningshjelpResources } from './soningshjelp-resources.mjs';
+
+const en = document.documentElement.lang === 'en';
+const lang = en ? 'en' : 'no';
+const t = (no, english) => en ? english : no;
+const view = document.querySelector('#interview');
+const reset = document.querySelector('#reset');
+const stages = [
+  t('Situasjonen', 'Your situation'), t('Temaer', 'Topics'),
+  t('Detaljer', 'Details'), t('Neste steg', 'Next steps'), t('Brev', 'Letters')
+];
+const contexts = [
+  ['prison', t('Jeg soner en dom', 'I am serving a sentence')],
+  ['before', t('Jeg venter på å starte soningen', 'I am waiting to start my sentence')],
+  ['remand', t('Jeg sitter i varetekt', 'I am on remand')],
+  ['release', t('Jeg nærmer meg eller har kommet til løslatelse', 'I am approaching release or have been released')],
+  ['other', t('Annen situasjon / vil ikke oppgi', 'Other situation / prefer not to say')]
+];
+const contextDescriptions = {
+  prison: t('soner en dom', 'are serving a sentence'),
+  before: t('venter på å starte soningen', 'are waiting to start serving your sentence'),
+  remand: t('sitter i varetekt', 'are on remand'),
+  release: t('nærmer deg eller har kommet til løslatelse', 'are approaching release or have been released'),
+};
+const deliveryActions = new Set([
+  'child-nav', 'debt-pause', 'debt-advice', 'digital-id', 'authorisation', 'complaint', 'legal-aid', 'housing',
+]);
+const blank = () => ({
+  situation: '', context: '', hasChildren: false, topics: [], income: [], bankid: '',
+  existingTreatment: '', clinician: '', author: '',
+});
+let answers = blank();
+let stage = 0;
+let actions = [];
+let letters = new Map();
+const changedRecipients = new Set();
+
+function node(tag, text = '', className = '') {
+  const el = document.createElement(tag);
+  if (text) el.textContent = text;
+  if (className) el.className = className;
+  return el;
+}
+function button(label, click, cls = '') {
+  const b = node('button', label, cls);
+  b.type = 'button';
+  b.addEventListener('click', click);
+  return b;
+}
+function field(parent, label, value, set, multiline = false) {
+  const wrapper = node('label', '', 'field');
+  const input = node(multiline ? 'textarea' : 'input');
+  input.value = value;
+  input.autocomplete = 'off';
+  input.spellcheck = false;
+  input.addEventListener('input', () => set(input.value));
+  wrapper.append(node('span', label), input);
+  parent.append(wrapper);
+  return input;
+}
+function choices(parent, legend) {
+  const group = node('fieldset');
+  group.append(node('legend', legend));
+  parent.append(group);
+  return group;
+}
+function option(parent, name, id, label, checked, change, radio = false, note = '') {
+  const row = node('label', '', 'option');
+  const input = node('input');
+  input.type = radio ? 'radio' : 'checkbox';
+  input.name = name;
+  input.value = id;
+  input.checked = checked;
+  input.addEventListener('change', () => change(input.checked));
+  const text = node('span', label);
+  if (note) text.append(node('small', note));
+  row.append(input, text);
+  parent.append(row);
+}
+function toggle(values, id, checked) {
+  return checked ? [...new Set([...values, id])] : values.filter(item => item !== id);
+}
+function relevantActions() {
+  return topics.filter(topic => answers.topics.includes(topic.id)).flatMap(topic => topic.actions);
+}
+function move(to) {
+  stage = to;
+  render();
+  view.querySelector('h2').focus();
+}
+function title(text) {
+  const h = node('h2', text); h.tabIndex = -1; view.append(h);
+}
+function nav(next, go, disabled = false) {
+  const bar = node('div', '', 'navigation');
+  if (stage > 0) bar.append(button(t('← Tilbake', '← Back'), () => move(stage - 1), 'plain'));
+  if (next) {
+    const forward = button(next, go, 'primary');
+    forward.disabled = disabled;
+    bar.append(forward);
+  }
+  view.append(bar);
+  return bar;
+}
+function situation() {
+  title(t('Hva trenger du å ordne?', 'What do you need to sort out?'));
+  view.append(node('p', t('Skriv noen ord for å få forslag til temaer og opplysninger du kan bekrefte. Du kan også gå rett til temalisten.', 'Write a few words to get suggestions for topics and details you can confirm. You can also go straight to the topic list.')));
+  const input = field(view, t('Situasjonen min (valgfritt)', 'My situation (optional)'), answers.situation, v => answers.situation = v, true);
+  input.maxLength = 12000;
+  addDictation(input, view);
+  input.placeholder = t('For eksempel: Jeg sitter i varetekt, har barn og har fått lavere inntekt.', 'For example: I am on remand, have children and my income has fallen.');
+  const group = choices(view, t('Hva beskriver situasjonen din nå? (valgfritt)', 'Which describes your situation now? (optional)'));
+  for (const [id, label] of contexts) option(group, 'context', id, label, answers.context === id, () => answers.context = id, true);
+  nav(t('Se temaer →', 'Review topics →'), () => move(1));
+}
+function reviewFacts(interpretation) {
+  const facts = [
+    contextDescriptions[interpretation.context],
+    interpretation.hasChildren && t('har barn', 'have children'),
+    interpretation.reducedIncome && t('har fått lavere inntekt', 'have a lower income'),
+  ].filter(Boolean);
+  if (facts.length) {
+    const summary = new Intl.ListFormat(en ? 'en-GB' : 'nb').format(facts);
+    view.append(node('p', t('Jeg oppfatter at du ', 'My understanding is that you ') + summary + '.', 'note'));
+  }
+
+  const contextOptions = contexts.filter(([id]) =>
+    id !== 'other' && (id === interpretation.context || id === answers.context));
+  const showChildren = interpretation.hasChildren || answers.hasChildren;
+  const showIncome = interpretation.reducedIncome || answers.income.includes('reduced');
+  if (!contextOptions.length && !showChildren && !showIncome) return;
+  const group = choices(view, t('Opplysninger du vil bruke (valgfritt)', 'Details you want to use (optional)'));
+  if (contextOptions.length > 1) {
+    for (const [id, label] of contextOptions) {
+      option(group, 'confirmed-context', id, label, answers.context === id, () => answers.context = id, true);
+    }
+    option(group, 'confirmed-context', '', t('Utelat soningssituasjonen', 'Leave out my custody situation'),
+      !answers.context, () => answers.context = '', true);
+  } else {
+    for (const [id, label] of contextOptions) {
+      option(group, 'confirmed-context', id, label, answers.context === id, checked => {
+        answers.context = checked ? id : '';
+      });
+    }
+  }
+  if (showChildren) {
+    option(group, 'confirmed-details', 'children', t('Jeg har barn', 'I have children'), answers.hasChildren,
+      checked => answers.hasChildren = checked);
+  }
+  if (showIncome) {
+    option(group, 'confirmed-details', 'reduced', t('Inntekten min har gått ned', 'My income has fallen'),
+      answers.income.includes('reduced'), checked => answers.income = toggle(answers.income, 'reduced', checked));
+  }
+}
+function review() {
+  title(t('Hvilke temaer passer?', 'Which topics fit?'));
+  const interpretation = interpretSituation(answers.situation);
+  reviewFacts(interpretation);
+  view.append(node('p', t('Velg temaene du vil arbeide med. Du kan velge både foreslåtte og andre temaer.', 'Choose the topics you want to work on. You can select suggested or other topics.')));
+  const group = choices(view, t('Mine temaer', 'My topics'));
+  for (const topic of topics) option(group, 'topics', topic.id, topic.label[lang], answers.topics.includes(topic.id), checked => {
+    answers.topics = toggle(answers.topics, topic.id, checked);
+    forward.disabled = !answers.topics.length;
+  }, false, interpretation.topics.includes(topic.id) ? t('Forslag fra teksten din', 'Suggested from your text') : '');
+  const forward = nav(t('Bekreft temaer →', 'Confirm topics →'), () => {
+    if (!answers.topics.includes('children')) {
+      answers.income = answers.income.filter(id => id === 'reduced');
+    }
+    for (const id of changedRecipients) if (!answers.topics.includes(id)) changedRecipients.delete(id);
+    if (!answers.topics.some(id => ['children','debt','housing'].includes(id))) answers.income = [];
+    actions = actions.filter(id => relevantActions().some(action => action.id === id));
+    move(2);
+  }, !answers.topics.length).lastElementChild;
+}
+function details() {
+  title(t('Hva bør brevene ta hensyn til?', 'What should the letters take into account?'));
+  view.append(node('p', t('Svar når du vet. Du kan gå videre med spørsmål åpne.', 'Answer what you know. You can continue with questions unanswered.')));
+  if (answers.topics.includes('children')) {
+    const family = choices(view, t('Opplysninger om barn (valgfritt)', 'Details about children (optional)'));
+    option(family, 'confirmed-details', 'children', t('Jeg har barn', 'I have children'), answers.hasChildren,
+      checked => answers.hasChildren = checked);
+    const group = choices(view, t('Hvordan er eventuelt barnebidrag ordnet?', 'How is any child maintenance arranged?'));
+    for (const [id, label] of [['nav', 'NAV'], ['private', t('Privat avtale', 'Private agreement')], ['unsure', t('Usikker / ikke aktuelt', 'Unsure / does not apply')]]) {
+      option(group, 'maintenance', id, label, answers.income.includes(id), () => {
+        answers.income = [...answers.income.filter(v => !['nav','private','unsure'].includes(v)), id];
+        // A different agreement may have a different addressee. Keep edits with their own letter.
+        const selected = actions.filter(action => !['child-nav', 'child-private'].includes(action) || action === 'child-' + id);
+        if (selected.length !== actions.length) changedRecipients.add('children');
+        actions = selected;
+      }, true);
+    }
+  }
+  if (answers.topics.some(id => ['children','debt','housing'].includes(id))) {
+    const group = choices(view, t('Endring i økonomien', 'Change in finances'));
+    option(group, 'income', 'reduced', t('Inntekten min har gått ned', 'My income has fallen'), answers.income.includes('reduced'),
+      checked => answers.income = toggle(answers.income, 'reduced', checked));
+  }
+  if (answers.topics.includes('treatment')) {
+    const group = choices(view, t('Har du allerede en behandler eller behandlingskontakt? (valgfritt)', 'Do you already have a treatment contact? (optional)'));
+    for (const [id, label] of [['yes', t('Ja', 'Yes')], ['no', t('Nei', 'No')], ['unsure', t('Usikker', 'Unsure')]]) {
+      option(group, 'existing-treatment', id, label, answers.existingTreatment === id, () => {
+        answers.existingTreatment = id;
+        clinician.parentElement.hidden = id !== 'yes';
+        if (id !== 'yes' && actions.includes('provider')) {
+          actions = actions.filter(action => action !== 'provider');
+          changedRecipients.add('treatment');
+        }
+      }, true);
+    }
+    const clinician = field(view, t('Behandler, team eller avdeling (valgfritt)', 'Clinician, team or department (optional)'),
+      answers.clinician, value => answers.clinician = value);
+    clinician.placeholder = t('For eksempel LAR-team, DPS eller fastlege', 'For example an LAR team, a DPS clinic or your GP');
+    clinician.maxLength = 160;
+    clinician.parentElement.hidden = answers.existingTreatment !== 'yes';
+  }
+  const bar = nav(t('Velg neste steg →', 'Choose next steps →'), () => move(3));
+  bar.before(button(t('Hopp over detaljene', 'Skip these details'), () => move(3), 'plain'));
+}
+function deliveryOptions() {
+  const section = node('section', '', 'note');
+  section.append(node('h3', t('Slik kan du levere valgte brev', 'How to deliver your selected letters')));
+  const group = choices(section, t('Har du tilgang til BankID nå? (valgfritt)', 'Can you use BankID now? (optional)'));
+  for (const [id, label] of [['yes', t('Ja', 'Yes')], ['no', t('Nei', 'No')], ['unsure', t('Usikker', 'Unsure')]]) {
+    option(group, 'bankid', id, label, answers.bankid === id, () => {
+      answers.bankid = id;
+      updateAdvice();
+    }, true);
+  }
+  const advice = node('p');
+  advice.setAttribute('role', 'status');
+  const sources = node('ul');
+  section.append(advice, sources);
+
+  function updateAdvice() {
+    advice.textContent = answers.bankid === 'yes'
+      ? t('Bruk mottakerens offisielle kanal. Du kan også skrive ut brevet eller lagre det som PDF på neste steg.', 'Use the recipient’s official channel. You can also print the letter or save it as a PDF in the next step.')
+      : t('På neste steg kan du skrive ut brevet eller lagre det som PDF. Se mottakerens veiledning for papirskjema, postadresse eller en annen løsning uten BankID.', 'In the next step you can print the letter or save it as a PDF. Check the recipient’s guidance for paper forms, a postal address or another option without BankID.');
+  }
+
+  view.append(section);
+  return () => {
+    const selected = actions.filter(id => deliveryActions.has(id));
+    section.hidden = !selected.length;
+    sources.replaceChildren();
+    if (!selected.length) return;
+    updateAdvice();
+    const resources = new Map(selected.flatMap(id =>
+      getSoningshjelpResources(id, en ? 'en' : 'nb')).map(resource => [resource.url, resource]));
+    for (const resource of resources.values()) {
+      const link = node('a', resource.label);
+      link.href = resource.url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      const item = node('li');
+      item.append(link);
+      sources.append(item);
+    }
+  };
+}
+function chooseActions() {
+  title(t('Hva vil du gjøre først?', 'What would you like to do first?'));
+  view.append(node('p', t('Velg ett eller flere brev. Du får lese og endre hvert utkast.', 'Choose one or more letters. You can read and edit each draft.')));
+  for (const topic of topics.filter(item => answers.topics.includes(item.id))) {
+    const group = choices(view, topic.label[lang]);
+    if (changedRecipients.has(topic.id)) group.append(node('p', t(
+      'Svaret ditt er endret. Vi fjernet det tidligere valget av mottaker. Velg brevet du trenger nå.',
+      'Your answer changed. Your previous recipient selection was cleared. Choose the letter you need now.'
+    ), 'route-note'));
+    const suggested = topic.id === 'children' && answers.income.find(value => ['nav', 'private'].includes(value));
+    const preferred = suggested ? 'child-' + suggested
+      : topic.id === 'treatment' && answers.existingTreatment === 'yes' ? 'provider' : null;
+    const ordered = [...topic.actions].sort((a, b) => Number(b.id === preferred) - Number(a.id === preferred));
+    for (const action of ordered) option(group, 'actions', action.id, action.label[lang], actions.includes(action.id), checked => {
+      actions = toggle(actions, action.id, checked);
+      if (checked && changedRecipients.delete(topic.id)) {
+        group.querySelector('.route-note')?.remove();
+      }
+      forward.disabled = !actions.length;
+      updateDelivery();
+    }, false, (action.id === preferred ? t('Passer svaret ditt. ', 'Matches your answer. ') : '') + t('Til: ', 'To: ') + action.recipient[lang]);
+  }
+  const updateDelivery = deliveryOptions();
+  updateDelivery();
+  const forward = nav(t('Lag brevutkast →', 'Prepare letters →'), () => move(4), !actions.length).lastElementChild;
+}
+function drafts() {
+  title(t('Les og tilpass brevene dine', 'Review and edit your letters'));
+  view.append(node('p', t('Fyll inn det mottakeren trenger. Ved utskrift velger du skriver eller «Lagre som PDF». Send eventuelle brev selv.', 'Add what the recipient needs. When printing, select your printer or “Save as PDF”. You send any letters yourself.')));
+  field(view, t('Avsender og returadresse (valgfritt)', 'Sender and return address (optional)'), answers.author, v => answers.author = v, true);
+  for (const action of relevantActions().filter(a => actions.includes(a.id))) {
+    const block = node('article', '', 'letter');
+    block.append(node('h3', action.label[lang]));
+    const { context, hasChildren, income, bankid, existingTreatment, clinician } = answers;
+    const fresh = makeDraft(action.id, { context, hasChildren, income, bankid, existingTreatment, clinician }, lang);
+    const defaultRecipient = action.id === 'provider' && existingTreatment === 'yes' && clinician.trim()
+      ? clinician.trim() : action.recipient[lang];
+    let letter = letters.get(action.id);
+    if (!letter) {
+      letter = {body:fresh, original:fresh, recipient:defaultRecipient, defaultRecipient, copies:[], copyAddresses:{}};
+      letters.set(action.id,letter);
+    } else if (fresh !== letter.original) {
+      if (letter.body === letter.original) letter.body = fresh;
+      else {
+        const update = node('div', '', 'note');
+        update.append(node('p', t('Svarene er endret siden du redigerte brevet. Behold teksten eller erstatt den med et nytt utkast.', 'Your answers changed after you edited this letter. Keep your text or replace it with a new draft.')));
+        update.append(button(t('Behold min tekst', 'Keep my text'), () => { letter.original = fresh; update.remove(); }),
+          button(t('Erstatt med nytt utkast', 'Replace with new draft'), () => {letter.body = fresh; letter.original = fresh; render();}));
+        block.append(update);
+      }
+      if (letter.body === fresh) letter.original = fresh;
+    }
+    if (letter.recipient === letter.defaultRecipient) letter.recipient = defaultRecipient;
+    letter.defaultRecipient = defaultRecipient;
+    field(block, t('Mottaker og postadresse', 'Recipient and postal address'), letter.recipient, v => letter.recipient = v, true);
+    const bodyField = field(block, t('Brevtekst', 'Letter text'), letter.body, value => letter.body = value, true);
+    bodyField.className = 'letter-body';
+    if (action.id === 'authorisation') addAuthorisationFields(block, letter, bodyField);
+    if (action.copies?.length) {
+      const group = choices(block, t('Kopi av dette brevet (valgfritt)', 'Copy of this letter (optional)'));
+      for (const copy of action.copies) {
+        option(group, action.id+'-copies', copy.id, copy.label[lang], letter.copies.includes(copy.id), checked => {
+          letter.copies = toggle(letter.copies, copy.id, checked);
+          address.parentElement.hidden = !checked;
+        }, false, copy.purpose[lang]);
+        const address = field(group, t('Postadresse til ', 'Postal address for ') + copy.label[lang],
+          letter.copyAddresses[copy.id] || '', value => letter.copyAddresses[copy.id] = value, true);
+        address.parentElement.hidden = !letter.copies.includes(copy.id);
+      }
+    }
+    const resources = getSoningshjelpResources(action.id, en ? 'en' : 'nb');
+    if (resources.length) {
+      const guides = node('details', '', 'letter-guides');
+      guides.append(node('summary', t('Veiledning og kontaktveier', 'Guidance and contact routes')));
+      for (const resource of resources) {
+        const link = node('a', resource.label, 'resource-link');
+        link.href = resource.url;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        const row = node('p', '', 'resource');
+        row.append(link, document.createTextNode(' · ' + resource.note));
+        guides.append(row);
+      }
+      block.append(guides);
+    }
+    block.append(button(t('Skriv ut dette brevet / PDF', 'Print this letter / PDF'), () => printLetters([action])));
+    block.append(pdfButton(t('Last ned brevet som PDF', 'Download letter as PDF'), () => asPages([action]), action.id));
+    view.append(block);
+  }
+  if (actions.length > 1) view.append(pdfButton(t('Last ned alle brevene i én PDF', 'Download all letters in one PDF'),
+    () => asPages(relevantActions().filter(a => actions.includes(a.id))), en ? 'letters' : 'brev'));
+  nav(actions.length > 1 ? t('Skriv ut alle brevene / PDF', 'Print all letters / PDF') : null,
+    () => printLetters(relevantActions().filter(a => actions.includes(a.id))));
+}
+function addAuthorisationFields(block, letter, bodyField) {
+  const fields = node('details', '', 'letter-guides');
+  fields.append(node('summary', t('Fyll ut navn og velg hva fullmakten gjelder', 'Enter names and choose the scope')));
+  const form = letter.authorisation ||= {grantor:'', delegate:'', reference:'', until:'', scope:[]};
+  for (const [key, label] of [
+    ['grantor', t('Ditt navn', 'Your name')], ['delegate', t('Navn på fullmektigen', 'Name of representative')],
+    ['reference', t('Saken det gjelder', 'Case reference')], ['until', t('Fullmakten utløper', 'Valid until')]
+  ]) {
+    const input = field(fields, label, form[key], value => form[key] = value);
+    if (key === 'until') input.type = 'date';
+    else input.maxLength = 240;
+  }
+  const group = choices(fields, t('Hva kan fullmektigen gjøre?', 'What may the representative do?'));
+  const permissions = [
+    ['deliver', t('Levere dette brevet', 'Deliver this letter')],
+    ['receive', t('Motta svar på dette brevet', 'Receive the reply to this letter')],
+    ['records', t('Be om innsyn i den oppgitte saken', 'Request access to records in this case')]
+  ];
+  for (const [id, label] of permissions) option(group, 'authorisation-scope', id, label, form.scope.includes(id),
+    checked => form.scope = toggle(form.scope, id, checked));
+  fields.append(button(t('Sett inn fullmakten i brevteksten', 'Insert the authorisation into the letter'), () => {
+    const blank = '________________';
+    const scope = permissions.filter(([id]) => form.scope.includes(id)).map(([,label]) => label);
+    const until = form.until ? new Intl.DateTimeFormat(en ? 'en-GB' : 'nb-NO', {timeZone:'UTC'}).format(new Date(form.until+'T12:00:00Z')) : blank;
+    const name = form.grantor.trim() || blank;
+    const delegate = form.delegate.trim() || blank;
+    const ref = form.reference.trim() || blank;
+    const recipient = letter.recipient.trim() || blank;
+    const body = [t('Jeg, ', 'I, ')+name+t(', gir ', ', authorise ')+delegate+t(' avgrenset fullmakt i saken ', ' to act in the case ')+ref+t(' hos ', ' with ')+recipient+'.',
+      t('Fullmakten omfatter bare disse handlingene:', 'This authorisation is limited to the following actions:')+'\n'+(scope.length ? scope.map(item => '• '+item).join('\n') : blank),
+      t('Fullmakten gjelder fra signering til ', 'Valid from signature until ')+until+'.',
+      t('Sted og dato: ', 'Place and date: ')+blank, t('Fullmaktsgivers underskrift: ', 'Signature of the person granting authorisation: ')+blank].join('\n\n');
+    bodyField.value=body; letter.body=body; bodyField.focus();
+  }));
+  fields.append(node('p', t('Knappen erstatter brevteksten med valgene dine. Kontroller om tjenesten har eget skjema.',
+    'The button replaces the letter text with your choices. Check whether the service requires its own form.')));
+  bodyField.closest('label').before(fields);
+}
+function asPages(selected) {
+  preparePrint(selected);
+  const printout = document.querySelector('#printout');
+  const pages = Array.from(printout.children, article => ({
+    title: article.querySelector('h2').textContent,
+    paragraphs: Array.from(article.querySelectorAll('p'), p => p.textContent)
+  }));
+  printout.replaceChildren();
+  return pages;
+}
+function printLetters(selected) {
+  preparePrint(selected);
+  window.print();
+}
+function preparePrint(selected) {
+  const out = document.querySelector('#printout'); out.replaceChildren();
+  for (const action of selected) {
+    const letter = letters.get(action.id);
+    const copies = (action.copies || []).filter(c => letter.copies.includes(c.id));
+    for (const copy of [null, ...copies]) {
+      const page = node('article');
+      if (copy) {
+        const address = letter.copyAddresses[copy.id];
+        page.append(node('p', t('Kopi til ', 'Copy for ') + copy.label[lang] + (address ? '\n' + address : '')));
+      }
+      page.append(node('p', t('Fra: ', 'From: ') + (answers.author || '____________________')),
+        node('p', t('Til: ', 'To: ') + (letter.recipient || '____________________')),node('h2',action.label[lang]),node('p',letter.body));
+      if (copies.length) page.append(node('p', t('Kopi: ', 'Copies: ') + copies.map(c=>c.label[lang]).join(', ')));
+      out.append(page);
+    }
+  }
+}
+window.addEventListener('beforeprint', () => {
+  if (stage === 4 && !document.querySelector('#printout').childElementCount) {
+    preparePrint(relevantActions().filter(action => actions.includes(action.id)));
+  }
+});
+window.addEventListener('afterprint', () => document.querySelector('#printout').replaceChildren());
+function render() {
+  view.replaceChildren(); document.querySelector('#printout').replaceChildren();
+  const progress = node('p',t('Steg ', 'Step ') + (stage+1) + t(' av ', ' of ') + stages.length + ' · ' + stages[stage], 'progress');
+  view.append(progress);
+  [situation, review, details, chooseActions, drafts][stage]();
+  reset.hidden = false;
+}
+function clear() {
+  answers = blank(); actions = []; letters = new Map(); changedRecipients.clear(); move(0);
+}
+reset.addEventListener('click', () => {
+  if (window.confirm(t('Tøm alle svar og brevutkast i denne fanen?', 'Clear all answers and draft letters in this tab?'))) clear();
+});
+window.addEventListener('pageshow', event => { if (event.persisted) clear(); });
+if (location.hash === '#fullmakt') {
+  answers.topics = ['access'];
+  actions = ['authorisation'];
+  stage = 4;
+}
+render();

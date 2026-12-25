@@ -1,0 +1,24 @@
+{
+  "film": "/assets/journey/filmreisen-281082b28800544a.mp4",
+  "sha256": "281082b28800544a29c32517439668b0b284db407f49e11684ed508de5c34e73",
+  "seconds": 148.333333,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "frames": 3560,
+  "sampleRate": "48000",
+  "channels": 2,
+  "chapters": 15,
+  "captionLanguages": [
+    "no",
+    "en",
+    "zh"
+  ],
+  "fullDecode": "passed",
+  "audio": {
+    "silenceRmsDbFS": -180.0,
+    "AttaboyCorrelation": 0.9999974391002794,
+    "RICOCorrelation": 0.9837203773257834
+  }
+}

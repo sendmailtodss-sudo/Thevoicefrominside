@@ -1,0 +1,23 @@
+{
+  "facilities": [
+    {
+      "id": "bergen",
+      "no": "Bergen fengsel",
+      "en": "Bergen Prison"
+    },
+    {
+      "id": "oslo",
+      "no": "Oslo fengsel",
+      "en": "Oslo Prison"
+    }
+  ],
+  "entries": {
+    "/dagbok/pa-rastgarden/": "bergen",
+    "/dagbok/skoleplassen/": "bergen"
+  },
+  "authors": {
+    "260146": "bergen",
+    "250418": "bergen",
+    "260294": "bergen"
+  }
+}
