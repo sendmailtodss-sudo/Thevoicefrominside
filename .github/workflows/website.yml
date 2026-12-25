@@ -2,16 +2,18 @@ name: Website source and tests
 on:
   push:
     branches: [main, 'website/**']
-    paths: ['website/**', 'website-tools/**', '.github/workflows/website.yml']
   pull_request:
-    paths: ['website/**', 'website-tools/**', '.github/workflows/website.yml']
+    branches: [main]
 permissions:
   contents: read
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: '24'
@@ -19,3 +21,5 @@ jobs:
       - name: Run website tests
         working-directory: website
         run: node --test tests/*.test.mjs
+      - name: Test isolated forum with synthetic data
+        run: node --test private-forum/tests/forum-api.test.mjs
