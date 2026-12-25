@@ -2031,6 +2031,222 @@
     "bytes": 1205,
     "sha256": "a290ca44555455116dd0eb6a9aaa4def6ed16734c0f76b29208d91cbfc6c4560"
   },
+  "assets/romguide/art.mp4": {
+    "bytes": 4203611,
+    "sha256": "510eafa692a6369d4572c1980588c14b14b5e550e77d051ade3f6f8029528fe1"
+  },
+  "assets/romguide/bok-0.mp3": {
+    "bytes": 193580,
+    "sha256": "e0a5cbeab451e850b5f35d60fbb763e6eff94e02b47668561b0a1b6ebac285e1"
+  },
+  "assets/romguide/bok-1.mp3": {
+    "bytes": 159020,
+    "sha256": "6d50701a3609416671638ccd749423269e950b5dc40596ecc10baeebd3afce66"
+  },
+  "assets/romguide/bok-2.mp3": {
+    "bytes": 208556,
+    "sha256": "7b951548619f98aea5e38159c37777be5492cd0e2945d7e1e15a96fd98a97f4f"
+  },
+  "assets/romguide/book.mp4": {
+    "bytes": 2913568,
+    "sha256": "22113893f9c49b052f95ea9d514667b1bed16a89982e1b271bc6cbd6bc63bdbf"
+  },
+  "assets/romguide/complaint-0.mp3": {
+    "bytes": 154988,
+    "sha256": "a99333beda807b2e77e0b978d184c245f056ce1ed3be4ea8f8de8c0664ee3163"
+  },
+  "assets/romguide/complaint-1.mp3": {
+    "bytes": 127916,
+    "sha256": "b6c89a17e1d3032c958a5b4f238423b0f8814af03d43596d60ff42bb4bd45dcd"
+  },
+  "assets/romguide/complaint-2.mp3": {
+    "bytes": 216620,
+    "sha256": "282837748e779cba866160ca6b02939f888a56fc5fe799c1f1fa757c6d8b36f0"
+  },
+  "assets/romguide/delta-0.mp3": {
+    "bytes": 139436,
+    "sha256": "5986492492a0d2cc99555caae098964af7fcd20d124a9c2f552f2f07aa1cc493"
+  },
+  "assets/romguide/delta-1.mp3": {
+    "bytes": 107180,
+    "sha256": "ff2e35b0e16136e83fda347659e27a155bee6d54ee984583fafea4bad92d4eba"
+  },
+  "assets/romguide/delta-2.mp3": {
+    "bytes": 191276,
+    "sha256": "55787874ded67c4efdf773dec82eeda6f2777f8763780566c36b1b50dda0729d"
+  },
+  "assets/romguide/depth-0.mp3": {
+    "bytes": 147500,
+    "sha256": "5e933314a83bde8001de0d40bb15a4beb8f5b414d63a159fc3004475765a814d"
+  },
+  "assets/romguide/depth-1.mp3": {
+    "bytes": 124460,
+    "sha256": "2888047357e1484bbf5754f8fecc565e97483f11c790f29459c510bb3d886d72"
+  },
+  "assets/romguide/depth-2.mp3": {
+    "bytes": 156716,
+    "sha256": "92efeb5f62b7c0fba1db436c791ac26271fd1246db7d06bc7a4387ce30638622"
+  },
+  "assets/romguide/forum-0.mp3": {
+    "bytes": 156716,
+    "sha256": "4e3eabcc683971ca1d3288325643445dde31643da1a8f443247dc6f2616d7e40"
+  },
+  "assets/romguide/forum-1.mp3": {
+    "bytes": 141740,
+    "sha256": "fda2df524a87610f9b76a1f3c0e8912353a2612b07e84e88a1ace21f46dd08c0"
+  },
+  "assets/romguide/forum-2.mp3": {
+    "bytes": 222380,
+    "sha256": "feb93379a78f55cb225e95d614ba34c75667c6f26e986a09263dcdccaf61a3fb"
+  },
+  "assets/romguide/galleri-0.mp3": {
+    "bytes": 139436,
+    "sha256": "af81b2e452bc96a70837857f393f08f91a6b67af376ab7d5c8865807aa002ce8"
+  },
+  "assets/romguide/galleri-1.mp3": {
+    "bytes": 143468,
+    "sha256": "9ba70e2087f6b90f315599de1c8549101c7a119298f24d14077826ce3bcf991f"
+  },
+  "assets/romguide/galleri-2.mp3": {
+    "bytes": 139436,
+    "sha256": "43550e0f476db552fe31e44cebc26c618a594390336acd63abbacea1cf0d401f"
+  },
+  "assets/romguide/help.mp4": {
+    "bytes": 3430858,
+    "sha256": "88d510979b79114249fd14199b38dc05420cabfcaccd5bea9403b44b33c69b18"
+  },
+  "assets/romguide/home-0.mp3": {
+    "bytes": 173996,
+    "sha256": "a5b4cb5b00fe9b25d3796ec5bd91f0a4536a7d9196574e43a7425eba25d0210a"
+  },
+  "assets/romguide/home-1.mp3": {
+    "bytes": 124460,
+    "sha256": "fbf93ab3e1cdd693492e0989e25eb6cd40e74a54b62b6ddee5d35f95c88dba44"
+  },
+  "assets/romguide/home-2.mp3": {
+    "bytes": 189548,
+    "sha256": "92e52e3c8fdcedcb2f9ee49ef1d2a9ec7f52190e189a32998c12b315d76e42e9"
+  },
+  "assets/romguide/inmaite-0.mp3": {
+    "bytes": 143468,
+    "sha256": "33dc8dafbe413a4a166fd183dcd4fc639f61e01af1b802bd69abfb968e1fd749"
+  },
+  "assets/romguide/inmaite-1.mp3": {
+    "bytes": 127916,
+    "sha256": "5d69ca049e4b3aefbf601ad387cb28d7cd689ac380c0d0cffdacf2e88f6b4bac"
+  },
+  "assets/romguide/inmaite-2.mp3": {
+    "bytes": 176300,
+    "sha256": "6357b311f3dd8e6a90c17d4a44dc156b31013f357b3dd4146e87c57160d51b73"
+  },
+  "assets/romguide/law.mp4": {
+    "bytes": 2818500,
+    "sha256": "6af07ba2201eb01637982cf4537f6f3a27d65c868465dbd95da5694d6cd63d2a"
+  },
+  "assets/romguide/letter.mp4": {
+    "bytes": 3460349,
+    "sha256": "820ca8a784c62c5f27f15ad7fec7d3c1cab0db60f8a69238b4cc348f17e112a0"
+  },
+  "assets/romguide/plan-0.mp3": {
+    "bytes": 114668,
+    "sha256": "c278331e2ee73ff1e21db94dfebd6bc2dd85110310832ff406cd81ec3d6bfc0c"
+  },
+  "assets/romguide/plan-1.mp3": {
+    "bytes": 103148,
+    "sha256": "1792cf6cbfcb5da8ce611851ab76ddb62d0dcb88188b5771c7045e4c1e2dd265"
+  },
+  "assets/romguide/plan-2.mp3": {
+    "bytes": 147500,
+    "sha256": "8f52559f4dc35032033bed12612be4ed032fb50f5d1761f8941e8c0f52143366"
+  },
+  "assets/romguide/rett-0.mp3": {
+    "bytes": 154988,
+    "sha256": "1e12c0407e95119d6768c14f148c4b23387bdc6a97e0cc8b5921e21f657d668e"
+  },
+  "assets/romguide/rett-1.mp3": {
+    "bytes": 118700,
+    "sha256": "395673c2aa5156c532a3dead99b8ae0f023368799ca57ddf4535fd18fdb60650"
+  },
+  "assets/romguide/rett-2.mp3": {
+    "bytes": 137708,
+    "sha256": "ddcfcb9e9470db6fd454e4f2e48e48af40d5519bed444dbcc57d3f1bbd5f9178"
+  },
+  "assets/romguide/samarbeid-0.mp3": {
+    "bytes": 127916,
+    "sha256": "2f5206819564749aaeb3e913d23b5ff781401a7d7fe4b5c293e7e2850871ae4c"
+  },
+  "assets/romguide/samarbeid-1.mp3": {
+    "bytes": 135980,
+    "sha256": "cc33b580b1c364460801f4e9992a9e1ab636aeb749ef758278ef171a69dc6d83"
+  },
+  "assets/romguide/samarbeid-2.mp3": {
+    "bytes": 199340,
+    "sha256": "a218933799fb1a713a83a69d53e1b788e95351b988318ad3f73e9a1f780da2b0"
+  },
+  "assets/romguide/shop-0.mp3": {
+    "bytes": 131948,
+    "sha256": "d01ad8c510925f7bdf4eb7f2c30f1f531933c9fcee648fb8bb4cf8547c2b4832"
+  },
+  "assets/romguide/shop-1.mp3": {
+    "bytes": 108908,
+    "sha256": "3126130dec392cf0c15faebacca766b54849f9dadc807d9c2ea0d9eabebf41c6"
+  },
+  "assets/romguide/shop-2.mp3": {
+    "bytes": 145196,
+    "sha256": "d6712bae7c14b3f6e0b6fe7bda0f829aceb26c909d6ec8568c61f87931e98634"
+  },
+  "assets/romguide/soning-0.mp3": {
+    "bytes": 160748,
+    "sha256": "6f9928bac005176bc005f8f0e38ad27fcdf28e12a58eae993b404342758345aa"
+  },
+  "assets/romguide/soning-1.mp3": {
+    "bytes": 170540,
+    "sha256": "88f636f97539c6d2a7f4d76dea8e42c0508ff47c3e50fa468b005101b33c113c"
+  },
+  "assets/romguide/soning-2.mp3": {
+    "bytes": 218348,
+    "sha256": "07fdbef20c9f09dca29109ac368e95c74fd823ddd1a036bd5f8fe96ba1f84d9e"
+  },
+  "assets/romguide/stotte-0.mp3": {
+    "bytes": 162476,
+    "sha256": "1a6fc3d9fcac87d396cf177569f66c9fd6d0419d621dd45f1b7da13def547069"
+  },
+  "assets/romguide/stotte-1.mp3": {
+    "bytes": 172268,
+    "sha256": "7f9d7e06334653c0c1c9186d80242f44b54ed8ad5f1fd38dcddf18aaa78a0049"
+  },
+  "assets/romguide/stotte-2.mp3": {
+    "bytes": 214316,
+    "sha256": "564f859f68b32672ed95bd5b18709518d3b1c3188d455aa9c642731892764ce8"
+  },
+  "assets/romguide/studio-0.mp3": {
+    "bytes": 195308,
+    "sha256": "a05afa9bae4ad3b7aff91bdf8dd37b685bec923f2b7cbb9df573aa93f95b7e24"
+  },
+  "assets/romguide/studio-1.mp3": {
+    "bytes": 135980,
+    "sha256": "22d958ae723efaf0984664ef559364bcdd0aac17381a1bad1f8e1067e1094107"
+  },
+  "assets/romguide/studio-2.mp3": {
+    "bytes": 201068,
+    "sha256": "ec0ca892dedd2d22c98736544d4ed5a2938bafcbd7c6f2f5f6a671be380ea9ea"
+  },
+  "assets/romguide/studio.mp4": {
+    "bytes": 3033056,
+    "sha256": "92f68942f57a1cdf2760f1e83f39b6bd623e1ed650f435f76e4a703f76c7c08f"
+  },
+  "assets/romguide/work-0.mp3": {
+    "bytes": 116396,
+    "sha256": "283dd8cab0eadde7dc776985d40bfdbafd20cbe619bd2c1e8e34bb740a82f40e"
+  },
+  "assets/romguide/work-1.mp3": {
+    "bytes": 104876,
+    "sha256": "f68b580d33d3d541e2cf13e96733ec260013e099a348006e485a057366240009"
+  },
+  "assets/romguide/work-2.mp3": {
+    "bytes": 101420,
+    "sha256": "26d77d28aba4345c023326ef4fc151eac7419b16f42ae6a7f923908cbbe34d58"
+  },
   "assets/romlyd/drums.flac": {
     "bytes": 4034154,
     "sha256": "7dcd419bbfb173655cd781168455a641bc467d7d8d11baad3d165c69591c263c"
