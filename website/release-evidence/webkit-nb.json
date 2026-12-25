@@ -4,7 +4,7 @@
   "engine": "webkit",
   "synthetic": false,
   "file_overrides": false,
-  "manifest_sha256": "e8d3e16f7314eb924113321dd097b9e5e5dbd2e321374d88be35311a5e3dc443",
+  "manifest_sha256": "af8dab7867e69ea87cee7c9b3dbd22344fa074633b20fa5b4386708c41a8a38e",
   "entry": "/filmreisen/",
   "browser_version": "26.5",
   "geometry": [
@@ -58,7 +58,7 @@
       ],
       "runtime_evidence": "presented-frame+seeked-estimate",
       "reference_decode": "independent HTMLVideoElement from original HTTP source",
-      "reference_media_time": 0.010416,
+      "reference_media_time": 0,
       "source_dimensions": [
         1280,
         720
@@ -95,9 +95,9 @@
         390,
         844
       ],
-      "runtime_evidence": "video-frame-callback",
+      "runtime_evidence": "presented-frame+seeked-estimate",
       "reference_decode": "independent HTMLVideoElement from original HTTP source",
-      "reference_media_time": 0.010416,
+      "reference_media_time": 0,
       "source_dimensions": [
         1280,
         720
@@ -106,15 +106,15 @@
         1280,
         720
       ],
-      "runtime_media_time": 0,
-      "evidence": "verified-rvfc",
+      "runtime_media_time": null,
+      "evidence": "estimated-seeked-fallback",
       "reference_sample": [
         96,
         144
       ],
       "source_sha256": "a84adfa1167fce80975916e6878105445dc85490b59ff5bd11a4d16cb17e7787",
       "ffmpeg_pts": 0.0,
-      "pts_matches": true,
+      "pts_matches": false,
       "ffmpeg_pixels": {
         "rgb_mae": 2.712842399691358,
         "luma_correlation": 0.9991922387451508
@@ -125,8 +125,8 @@
   "errors": [],
   "loaded_files": {
     "assets/journey/hero.js": "066c378ef6cb214b01da9592d389d85f8d450c964375209212fbbcd6f9f72da4",
-    "assets/journey/journey.css": "66d7981ba90861605cd89dbe59d66201f9ba5ce1e1abb5bcecde413a64d0e839",
     "assets/journey/journey.js": "01ecbca4434a5378f3cd1f5a344902ad2cb8de3768ed3702f7e5eef3c467f53a",
+    "assets/journey/journey.css": "66d7981ba90861605cd89dbe59d66201f9ba5ce1e1abb5bcecde413a64d0e839",
     "assets/journey/hero.css": "d9819f72db6cfb5b2368bc84a2a86e012bfd43f3728a57d65102170721fcc9f6",
     "assets/journey/timeline.mjs": "c1c9b862290c19164f13a9fc78dbd51fe65abd195ec6324b6cf53ed58c5f4a7c",
     "assets/journey/frame-runtime.mjs": "b5828e5cb1300771ba311176b6741b7de9ac644337b0f005149bc52a5422e6ed"
@@ -167,7 +167,7 @@
       "rootProgress": 0.0008277060250442536,
       "rootHeight": 15983,
       "actualTop": 0,
-      "settle_ms": 28
+      "settle_ms": 38
     },
     {
       "hero_width": 390,
@@ -179,7 +179,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 27
+      "settle_ms": 28
     }
   ],
   "viewport_resize_preserved": true,
@@ -205,7 +205,7 @@
       "rootProgress": 0.0008129831881212419,
       "rootHeight": 8539,
       "actualTop": 0,
-      "settle_ms": 25
+      "settle_ms": 40
     },
     {
       "hero_width": 390,
@@ -217,7 +217,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 25
+      "settle_ms": 24
     }
   ],
   "orientation_preserved": true,
@@ -786,26 +786,24 @@
         }
       },
       "latest_published": "2026-12-03",
-      "diary_scroll": 140,
+      "diary_scroll": 936,
       "navigation": [
         "/dagbok/",
-        "/kunstfellesskap/",
         "/rom/inmaite/",
-        "/kunstfellesskap/#forum",
         "/rom/99-problemer/"
       ],
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 250.5552978515625,
-        "painted_height": 334.06854248046875,
+        "painted_width": 250.49896240234375,
+        "painted_height": 333.9934387207031,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
-      "source_sha256": "cf89529ebd5880b0d2364e8de6cebd86bf97ee7067ed89827030173dd18add18",
+      "source_sha256": "539d5b5c52398b270bb74043073d1f3d4a4f2bc40cbf58e38924b804bdded956",
       "screenshot": "home-webkit-nb-1440.jpg",
-      "screenshot_sha256": "fbb82d9dfb01c7a6b29f52d1765b36c4db8fb71c9046adf654ea0c19944449e2",
+      "screenshot_sha256": "7fda0733e1cd3666627e7c58ea12f24dcda38687a8b65c666935ac03ae77086b",
       "physical_iPhone": false,
       "gallery_work": "/kunstfellesskap/verk/gjenbruk/",
       "gallery_title": "GJENBRUK",
@@ -828,53 +826,51 @@
         "page_width": 390,
         "gate": {
           "x": 0,
-          "y": 148,
+          "y": 104,
           "w": 390,
           "h": 395.875
         },
         "gallery": {
           "x": 0,
-          "y": 621.875,
+          "y": 577.875,
           "w": 390,
           "h": 395.875
         },
         "diamond": {
           "x": 173.9375,
-          "y": 189.953125,
+          "y": 145.953125,
           "w": 44.453125,
           "h": 38
         },
         "letter": {
           "x": 79.546875,
-          "y": 291.6875,
+          "y": 247.6875,
           "w": 236.328125,
           "h": 224.0625
         }
       },
       "latest_published": "2026-12-03",
-      "diary_scroll": 74,
+      "diary_scroll": 337,
       "navigation": [
         "/dagbok/",
-        "/kunstfellesskap/",
         "/rom/inmaite/",
-        "/kunstfellesskap/#forum",
         "/rom/99-problemer/"
       ],
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 135.7132568359375,
-        "painted_height": 180.94580078125,
+        "painted_width": 135.70318603515625,
+        "painted_height": 180.932373046875,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
-      "source_sha256": "cf89529ebd5880b0d2364e8de6cebd86bf97ee7067ed89827030173dd18add18",
+      "source_sha256": "539d5b5c52398b270bb74043073d1f3d4a4f2bc40cbf58e38924b804bdded956",
       "screenshot": "home-webkit-nb-390.jpg",
-      "screenshot_sha256": "c4acf659c7d0db093abd29169b4c0aca48ddced6d53cec0e716e30462b1ca54d",
+      "screenshot_sha256": "095953d692cdc6098e1494e4c07c8081145090fe9fdfecf74319283d79fd601c",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-webkit-nb-390.jpg",
-      "gallery_screenshot_sha256": "8285c17891c3383b53b848c299a98e1658dd32fb3012b783891d619d686ad047",
+      "gallery_screenshot_sha256": "8547b0496f7ef52ba07f3da7a53d327792390510a301bd04a0c68f81164e63c7",
       "gallery_work": "/kunstfellesskap/verk/gjenbruk/",
       "gallery_title": "GJENBRUK",
       "share_platform_count": 1,
@@ -895,53 +891,51 @@
         "page_width": 320,
         "gate": {
           "x": 0,
-          "y": 148,
+          "y": 104,
           "w": 320,
           "h": 324.828125
         },
         "gallery": {
           "x": 0,
-          "y": 550.828125,
+          "y": 506.828125,
           "w": 320,
           "h": 324.828125
         },
         "diamond": {
           "x": 142.71875,
-          "y": 182.421875,
+          "y": 138.421875,
           "w": 36.46875,
           "h": 31.171875
         },
         "letter": {
           "x": 65.265625,
-          "y": 265.90625,
+          "y": 221.90625,
           "w": 193.90625,
           "h": 183.84375
         }
       },
       "latest_published": "2026-12-03",
-      "diary_scroll": 136,
+      "diary_scroll": 79,
       "navigation": [
         "/dagbok/",
-        "/kunstfellesskap/",
         "/rom/inmaite/",
-        "/kunstfellesskap/#forum",
         "/rom/99-problemer/"
       ],
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 111.36595153808594,
-        "painted_height": 148.4879150390625,
+        "painted_width": 111.37297058105469,
+        "painted_height": 148.497314453125,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
-      "source_sha256": "cf89529ebd5880b0d2364e8de6cebd86bf97ee7067ed89827030173dd18add18",
+      "source_sha256": "539d5b5c52398b270bb74043073d1f3d4a4f2bc40cbf58e38924b804bdded956",
       "screenshot": "home-webkit-nb-320.jpg",
-      "screenshot_sha256": "c93bedfa80c175c485bce4f087709493779999638ee2a0cdd479f29deccc0f30",
+      "screenshot_sha256": "f588f4bc1784bde2b92aece087fda91b7b6b950fa7411732c8741107fe5b8863",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-webkit-nb-320.jpg",
-      "gallery_screenshot_sha256": "0ea323d58e6c36e469e4767feb360145ba75b32c72b2a844a37811dc332f7580",
+      "gallery_screenshot_sha256": "a1b6013ff7aaa77c24ddaf8e035b99a99b50a49dd5c048bd334be20f82dc8652",
       "gallery_work": "/kunstfellesskap/verk/gjenbruk/",
       "gallery_title": "GJENBRUK",
       "share_platform_count": 1,
@@ -954,5 +948,5 @@
       ]
     }
   },
-  "at": "2026-12-25T08:03:54.279382+00:00"
+  "at": "2026-12-25T08:22:14.615048+00:00"
 }
