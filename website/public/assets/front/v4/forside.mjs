@@ -33,18 +33,19 @@ fetch('/api/facebook').then(r => r.ok ? r.json() : {}).catch(() => ({})).then(co
 
 // Karusellen: verkene kommer rett mot deg på midtlinjen, stopper, svinger ut og går tilbake i en oval bue.
 const WORKS = [
-  { image: 'verk-gjenbruk.webp', title: 'GJENBRUK', page: '/kunstfellesskap/verk/gjenbruk/' },
-  { image: 'verk-under-overflaten.webp', title: 'UNDER OVERFLATEN', page: '/kunstfellesskap/verk/book-page-352/' },
-  { image: 'verk-gjenbruk2.webp', title: 'GJENBRUK II', page: '/kunstfellesskap/verk/gjenbruk/' },
+  { image: 'verk-gjenbruk.webp', title: 'GJENBRUK', key: 'gjenbruk' },
+  { image: 'verk-under-overflaten.webp', title: 'UNDER OVERFLATEN', key: 'under-overflaten' },
+  { image: 'verk-gjenbruk2.webp', title: 'GJENBRUK II', key: 'gjenbruk-ii' },
 ];
 const COUNT = 9, belt = document.querySelector('#belt'), cap = document.querySelector('#cap'), hall = belt.parentElement;
 let current = 0;
 function caption() {
   const work = WORKS[current % WORKS.length], k = column();
+  const page = (k === 0 ? '/en/creative-community/?' : k === 1 ? '/kunstfellesskap/?lang=zh-Hans&' : '/kunstfellesskap/?') + 'motiv=' + work.key;
   cap.querySelector('[data-title]').textContent = translate(work.title, k);
   cap.querySelector('small').textContent = translate('Innsatt 260146', k);
-  cap.querySelector('.name').href = cap.querySelector('[data-work]').href = work.page;
-  cap.querySelector('[data-share]').href = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent('https://thevoicefrominside.dev' + work.page);
+  cap.querySelector('.name').href = cap.querySelector('[data-work]').href = page;
+  cap.querySelector('[data-share]').href = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent('https://thevoicefrominside.dev' + page);
 }
 const cards = Array.from({ length: COUNT }, (_, i) => {
   const card = document.createElement('div'), image = new Image(675, 900);

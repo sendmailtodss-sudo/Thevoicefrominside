@@ -264,8 +264,8 @@
     "sha256": "549ab997b9eae57e34eb973f682a2c7aa2a806361886cccf5294dcd157acad68"
   },
   "assets/front/v4/forside.mjs": {
-    "bytes": 6253,
-    "sha256": "472e4f4675939aa95a19481af47c0d5782a887701f8165d85d27b0e4fa385436"
+    "bytes": 6323,
+    "sha256": "b32ac865b441dbfb5d6c1835c5151e65ae0261d9578f0c1c5807bd85bb34b6fe"
   },
   "assets/front/v4/galleri.webp": {
     "bytes": 525410,
@@ -300,8 +300,8 @@
     "sha256": "7fc29089d6d73a1a73da18011afdad43bc0aafbeb2ba353733f653ed7d9f8cfe"
   },
   "assets/front/v4/sprak.mjs": {
-    "bytes": 14184,
-    "sha256": "2ae684baea1efdb10bf6700644ce852d5d1a21858ba6bc82a4a0a0c9de33d0b2"
+    "bytes": 14256,
+    "sha256": "095993383b08161c00c369f2b3f9dcec85ebd24076e018e35c558b660962f8aa"
   },
   "assets/front/v4/steel.webp": {
     "bytes": 42426,
@@ -332,12 +332,12 @@
     "sha256": "d8b915aa4c59754b0e54a35792fd98b55607fc5ffce03e4cfe58596f5610c292"
   },
   "assets/gallery-focus.css": {
-    "bytes": 4151,
-    "sha256": "3e9ac8d179c1982dc04e90f50c8f5cf5d2e8d719c2d812cf756d440adfebce21"
+    "bytes": 4614,
+    "sha256": "6d0d305d90fc9a409304317a0549eb1a1a4667ec5f689da58f1a4b420218a76d"
   },
   "assets/gallery-sections.js": {
-    "bytes": 1651,
-    "sha256": "534cd3f0758578ede1b6ed2f6dddeb70d850869989d3b2b0f591dac03ca6be54"
+    "bytes": 3243,
+    "sha256": "227435ffd583c625cd0bb4bcd257b2996d04aa839dbaffbecb0a34bef21b0c96"
   },
   "assets/garments/bergen-lar.webp": {
     "bytes": 170284,
@@ -4452,8 +4452,8 @@
     "sha256": "a7b51473f2c31407b815c755661e7227b82d4925a4d93afbbd7c8fca3013704f"
   },
   "rom/inmaite/index.html": {
-    "bytes": 12472,
-    "sha256": "1c985adf18b86013a907aa33514217e6988edf8c4a735ec80237ec52fad96968"
+    "bytes": 12437,
+    "sha256": "b94b35abcb843fac9383fb77031cb633d1351ea820b25b03ce9c08691ce8f663"
   },
   "rom/stott-fengselet/index.html": {
     "bytes": 11380,

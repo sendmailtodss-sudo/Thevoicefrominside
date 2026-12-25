@@ -57,3 +57,9 @@
 .help-now{margin:18px 0}
 .gallery-panel .help-now a{display:block;padding:12px 0;border-bottom:1px solid #c9bca8;text-decoration:none}
 .gallery-panel .help-now a:hover{text-decoration:underline}
+
+.edition{background:#171c1f;color:#fff;border:none;padding:0 12px 12px;max-width:96vw;max-height:96dvh}
+.edition::backdrop{background:#101416ec}
+.edition div{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14px}
+.edition button{background:none;border:0;color:#efcf9c;cursor:pointer;min-height:48px;white-space:nowrap}
+.edition img{display:block;max-width:87vw;max-height:calc(94dvh - 84px);width:auto;margin:auto;cursor:zoom-in}
