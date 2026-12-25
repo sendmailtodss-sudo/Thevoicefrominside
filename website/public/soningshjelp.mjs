@@ -2,6 +2,7 @@ import {pdfButton} from './assets/inmaite/letters.mjs';
 import {addDictation} from './assets/inmaite/dictation.mjs';
 import { topics, interpretSituation, makeDraft } from './soningshjelp-catalog.mjs';
 import { getSoningshjelpResources } from './soningshjelp-resources.mjs';
+import { renderHandbook } from './soningshjelp-handbook.mjs';
 
 const en = document.documentElement.lang === 'en';
 const lang = en ? 'en' : 'no';
@@ -243,6 +244,20 @@ function nav(next, go, disabled = false) {
   return bar;
 }
 function situation() {
+  const progress = view.querySelector('.progress');
+  progress.hidden = true;
+  const interview = node('div');
+  interview.hidden = true;
+  renderHandbook(view, zh ? 'zh' : en ? 'en' : 'nb', topic => {
+    answers.topics = toggle(answers.topics, topic, true);
+    move(1);
+  }, () => {
+    view.querySelector('.handbook').hidden = true;
+    progress.hidden = false;
+    interview.hidden = false;
+    interview.querySelector('h2').focus();
+  });
+  const first = view.childElementCount;
   title(t('Hva trenger du å ordne?', 'What do you need to sort out?'));
   view.append(node('p', t('Skriv noen ord for å få forslag til temaer og opplysninger du kan bekrefte. Du kan også gå rett til temalisten.', 'Write a few words to get suggestions for topics and details you can confirm. You can also go straight to the topic list.')));
   const input = field(view, t('Situasjonen min (valgfritt)', 'My situation (optional)'), answers.situation, v => answers.situation = v, true);
@@ -252,6 +267,9 @@ function situation() {
   const group = choices(view, t('Hva beskriver situasjonen din nå? (valgfritt)', 'Which describes your situation now? (optional)'));
   for (const [id, label] of contexts) option(group, 'context', id, label, answers.context === id, () => answers.context = id, true);
   nav(t('Se temaer →', 'Review topics →'), () => move(1));
+  interview.append(...Array.from(view.children).slice(first));
+  interview.prepend(button(zh ? '← 所有主题' : t('← Alle temaer', '← All topics'), () => move(0), 'plain'));
+  view.append(interview);
 }
 function reviewFacts(interpretation) {
   const facts = [
