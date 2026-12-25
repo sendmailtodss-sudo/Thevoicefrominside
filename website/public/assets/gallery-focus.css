@@ -53,3 +53,7 @@
  .focus-page .art-options summary{padding:10px 0}
  .focus-page .ac-results{font-size:13px}
 }
+
+.help-now{margin:18px 0}
+.gallery-panel .help-now a{display:block;padding:12px 0;border-bottom:1px solid #c9bca8;text-decoration:none}
+.gallery-panel .help-now a:hover{text-decoration:underline}

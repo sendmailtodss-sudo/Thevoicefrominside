@@ -332,8 +332,8 @@
     "sha256": "d8b915aa4c59754b0e54a35792fd98b55607fc5ffce03e4cfe58596f5610c292"
   },
   "assets/gallery-focus.css": {
-    "bytes": 3955,
-    "sha256": "a1823f651b26e1f6814b9ce6e52a316b00b1072530251a98edc9b8a9c8087fae"
+    "bytes": 4151,
+    "sha256": "3e9ac8d179c1982dc04e90f50c8f5cf5d2e8d719c2d812cf756d440adfebce21"
   },
   "assets/gallery-sections.js": {
     "bytes": 2289,
@@ -3336,8 +3336,8 @@
     "sha256": "aa440d5f47966acfa477ab7b0c9b49ed9a33624faf41a2e7c2a586776ded68e1"
   },
   "en/creative-community/index.html": {
-    "bytes": 30253,
-    "sha256": "afa0c80fa4abfe06ac30fb6e08b6e36374b9b86fb6a3d5802b91d16297132fc1"
+    "bytes": 30605,
+    "sha256": "8c2ebd285efc1080c7f10c8477df99ab9b54d2e733a01fb47fd85b08861802a7"
   },
   "en/custody-support/index.html": {
     "bytes": 2202,
@@ -3872,8 +3872,8 @@
     "sha256": "fb5a02554ae0743c80bc01ae3c6814359847a4c392319ca98b637bc87ec7312c"
   },
   "kunstfellesskap/index.html": {
-    "bytes": 29988,
-    "sha256": "5fb9ae8f8e3ea3fdbe8ba743e3d98b6dc2859db2a2d69ef0301bf4aef453ba3c"
+    "bytes": 30364,
+    "sha256": "9de0fb66bb3b121ab596a1d51e74614b095d60b26db356c5f452844153d3945f"
   },
   "kunstfellesskap/verk/book-page-12/index.html": {
     "bytes": 4577,
