@@ -260,12 +260,12 @@
     "sha256": "088f423f09136bc96b5a7cc7232d671a1ad06a5ff1cf90cd1e24a8d9809d471c"
   },
   "assets/front/v4/forside.css": {
-    "bytes": 20482,
-    "sha256": "c4b54638ee4214605b474d201f316aee27d491083152f31c4123d40acac45ee9"
+    "bytes": 21619,
+    "sha256": "549ab997b9eae57e34eb973f682a2c7aa2a806361886cccf5294dcd157acad68"
   },
   "assets/front/v4/forside.mjs": {
-    "bytes": 6019,
-    "sha256": "3f84742e62702ddaad788c7b90854cc3dbba5045020451596381d937164d8782"
+    "bytes": 6253,
+    "sha256": "472e4f4675939aa95a19481af47c0d5782a887701f8165d85d27b0e4fa385436"
   },
   "assets/front/v4/galleri.webp": {
     "bytes": 525410,
@@ -300,8 +300,8 @@
     "sha256": "7fc29089d6d73a1a73da18011afdad43bc0aafbeb2ba353733f653ed7d9f8cfe"
   },
   "assets/front/v4/sprak.mjs": {
-    "bytes": 13451,
-    "sha256": "372632b24ddb929946d9371d071247d51df9989772456dc2c6647c9c6fd79c21"
+    "bytes": 13895,
+    "sha256": "12e3b242db2d15d6f70d396396274f4100fb84f385e956ff68b53b1bcd7f701b"
   },
   "assets/front/v4/steel.webp": {
     "bytes": 42426,
@@ -3724,8 +3724,8 @@
     "sha256": "eb5c85b64002d005c4d57befd3f56f39039eb9e60884deb111250a705baa734c"
   },
   "index.html": {
-    "bytes": 29198,
-    "sha256": "df7389f4c0769a877910ac4334393d24d45ceb80406692952d876b244a3a32f1"
+    "bytes": 30776,
+    "sha256": "8878d5472c8fd9f71378973493d2a239133c9d42625c2c9f34589fc8f23c52a8"
   },
   "inmaite/index.html": {
     "bytes": 40483,

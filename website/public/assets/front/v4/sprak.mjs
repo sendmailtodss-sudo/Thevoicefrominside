@@ -3,6 +3,42 @@ export const language = () => { const l = document.documentElement.lang; return 
 
 // Språk: originalteksten huskes, så man kan bytte fram og tilbake. [engelsk, kinesisk]
 const WORDS = {
+  "Dagboken": [
+    "Diary",
+    "日记"
+  ],
+  "InmAIte": [
+    "InmAIte",
+    "InmAIte"
+  ],
+  "Rettsspeil": [
+    "Rettsspeil",
+    "Rettsspeil"
+  ],
+  "Galleri i 3D": [
+    "3D gallery",
+    "3D 画廊"
+  ],
+  "Musikk": [
+    "Music",
+    "音乐"
+  ],
+  "Verkstedet": [
+    "Workshop",
+    "工作坊"
+  ],
+  "Butikken": [
+    "Shop",
+    "商店"
+  ],
+  "Meny": [
+    "Menu",
+    "菜单"
+  ],
+  "Lukk": [
+    "Close",
+    "关闭"
+  ],
  "99 problemer": [
   "99 Problems",
   "99个问题"

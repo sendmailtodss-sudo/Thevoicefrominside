@@ -25,6 +25,26 @@
 <main class="page" id="main">
   <h1 class="sr">Dagbok fra innsiden</h1>
   <div class="lang" role="group" aria-label="Språk" hidden><button type="button" aria-pressed="true" lang="nb">NO</button><button type="button" aria-pressed="false" lang="en">EN</button><button type="button" aria-pressed="false" lang="zh" aria-label="中文 (kinesisk)">中文</button></div>
+  <button type="button" class="quick-open" aria-haspopup="dialog" aria-controls="quick"><span aria-hidden="true">☰</span> Meny</button>
+  <dialog id="quick" aria-labelledby="quick-title">
+    <header><h2 id="quick-title">Meny</h2><form method="dialog"><button>Lukk</button></form></header>
+    <nav>
+      <a href="/dagbok/" data-no="/dagbok/" data-en="/en/dagbok/">Dagboken</a>
+      <a href="/rom/99-problemer/">99 problemer</a>
+      <a href="/rom/inmaite/">InmAIte</a>
+      <a href="/rettsspeil/" data-no="/rettsspeil/" data-en="/en/rettsspeil/">Rettsspeil</a>
+      <a href="/klagehjelp/" data-no="/klagehjelp/" data-en="/en/klagehjelp/">Klagehjelp</a>
+      <a href="/soningshjelp/" data-no="/soningshjelp/" data-en="/en/custody-support/">Soningshjelp</a>
+      <a href="/kunstfellesskap/" data-no="/kunstfellesskap/" data-en="/en/creative-community/">Galleriet</a>
+      <a href="/galleri-3d/?view=3d" data-no="/galleri-3d/?view=3d" data-en="/en/galleri-3d/?view=3d">Galleri i 3D</a>
+      <a href="/musikk/" data-no="/musikk/" data-en="/en/music/">Musikk</a>
+      <a href="/verksted/fellesskap/" data-no="/verksted/fellesskap/" data-en="/en/verksted/community/">Verkstedet</a>
+      <a href="/butikk/" data-no="/butikk/" data-en="/en/shop/">Butikken</a>
+      <a href="/forebygging-og-forum/" data-no="/forebygging-og-forum/" data-en="/en/forebygging-og-forum/">Forumet</a>
+      <a href="/om-oss/" data-no="/om-oss/" data-en="/en/about/">Om oss</a>
+      <a href="/collaborate/" data-no="/collaborate/" data-en="/en/collaborate/">Kontakt</a>
+    </nav>
+  </dialog>
   <section class="half prison" aria-label="Fengselet">
     <nav class="bar top" aria-label="Hovedmeny fengselet">
       <ul>
