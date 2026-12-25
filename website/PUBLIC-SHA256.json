@@ -2332,8 +2332,8 @@
     "sha256": "c854f9f66989da6bd6c50e9f69dbc6cfa5e90981d6d094582e8a9355af333840"
   },
   "assets/study-app.mjs": {
-    "bytes": 41438,
-    "sha256": "b9e8ea554d7bbe1b7c8414c2d18241bcb24c9e41b919b308658a5dbd6ba29fdc"
+    "bytes": 44807,
+    "sha256": "83aeaaaefe7e888906f8a3645f263a660415a0ed7a5b523d1adcd70235ae4157"
   },
   "assets/study-core.mjs": {
     "bytes": 13359,
@@ -2358,6 +2358,10 @@
   "assets/study-intake.css": {
     "bytes": 4779,
     "sha256": "de28595c3e14264075ccca6e578d3ce9537b1b0fa39869067669f484d1f880d2"
+  },
+  "assets/study-privacy.mjs": {
+    "bytes": 848,
+    "sha256": "5ef95584eecf794cc8f5fe0ac03183c34aa53b284a73819c54ab0c9a4c3300cb"
   },
   "assets/study-progress.mjs": {
     "bytes": 26297,
@@ -3520,8 +3524,8 @@
     "sha256": "424cb76f1be3cc02da2ce3d4c2ec2540501a1579235792b72fecfdf4818ee320"
   },
   "en/rettsspeil/index.html": {
-    "bytes": 24870,
-    "sha256": "0b091e4e8fd042bb6d352b09656da22ac3144d481eaf824738746c5265227559"
+    "bytes": 25371,
+    "sha256": "8212ce1182068c46fa7dbb2fc38fcb75fc8c533c3232d8a2ebc3d7167f01a54a"
   },
   "en/review/index.html": {
     "bytes": 5816,
@@ -4404,8 +4408,8 @@
     "sha256": "c0ad84319699402c7a32062d79118cb840bddcffa5f5567c58dafa09ee2b04e4"
   },
   "rettsspeil/index.html": {
-    "bytes": 24462,
-    "sha256": "b1b4d3f8a4bc4b61a4aed0505dae53f45733e39e1b35fce16fb9705b567d6cdb"
+    "bytes": 24965,
+    "sha256": "fc38e3bc93799ce73ef18c2ba41daaa0cb18fb635abbd6edfb180a1b103e03a6"
   },
   "review-hub.css": {
     "bytes": 2804,
