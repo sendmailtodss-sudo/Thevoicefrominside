@@ -336,8 +336,8 @@
     "sha256": "3e9ac8d179c1982dc04e90f50c8f5cf5d2e8d719c2d812cf756d440adfebce21"
   },
   "assets/gallery-sections.js": {
-    "bytes": 2289,
-    "sha256": "29c6cb561e6f9ee27d4dc7f2a5259a6ef72095f9177e0d0b3f4dbc235ee65f92"
+    "bytes": 1651,
+    "sha256": "534cd3f0758578ede1b6ed2f6dddeb70d850869989d3b2b0f591dac03ca6be54"
   },
   "assets/garments/bergen-lar.webp": {
     "bytes": 170284,
@@ -2331,6 +2331,18 @@
     "bytes": 33006,
     "sha256": "c854f9f66989da6bd6c50e9f69dbc6cfa5e90981d6d094582e8a9355af333840"
   },
+  "assets/studio.css": {
+    "bytes": 3844,
+    "sha256": "be6797b51872621b79c1781c060cd9b589f8b1d027852b68f48cf6e4ee812927"
+  },
+  "assets/studio.js": {
+    "bytes": 3836,
+    "sha256": "87ea608e17d94755563efb9409ca7ad32391c0ef09f75b69e339281e9443958e"
+  },
+  "assets/studio.png": {
+    "bytes": 2663064,
+    "sha256": "a8dfe82d787e35a5908227814fb6900252d6e1a07bd388db9c9cbc7b3f3c14a4"
+  },
   "assets/study-app.mjs": {
     "bytes": 44807,
     "sha256": "83aeaaaefe7e888906f8a3645f263a660415a0ed7a5b523d1adcd70235ae4157"
@@ -2398,6 +2410,18 @@
   "audio-letters.js": {
     "bytes": 8870,
     "sha256": "4f9848ceb54253ec110d89cc5d9c6a9de58e623a12511413bb0ecd6eccc3303c"
+  },
+  "audio/thenorway/rico.mp3": {
+    "bytes": 5721513,
+    "sha256": "93b94e8009cbdd8169150c7f3811de81e70e42bb51d4b7bee5f58aa8a8dd2095"
+  },
+  "audio/thenorway/the-beach.mp3": {
+    "bytes": 7510169,
+    "sha256": "6588fba21028e4588dbcab4fa1bb149d014160d01094b8cd431994a1132b024b"
+  },
+  "audio/thenorway/time-travel-beats.mp3": {
+    "bytes": 5498336,
+    "sha256": "f28cf2281b8dc94c16db8c5ad2588412ebba3865cf6b9d7a011b13f310d13997"
   },
   "bergen-port/atmosphere.js": {
     "bytes": 8790,
@@ -3336,8 +3360,8 @@
     "sha256": "aa440d5f47966acfa477ab7b0c9b49ed9a33624faf41a2e7c2a586776ded68e1"
   },
   "en/creative-community/index.html": {
-    "bytes": 30605,
-    "sha256": "8c2ebd285efc1080c7f10c8477df99ab9b54d2e733a01fb47fd85b08861802a7"
+    "bytes": 29317,
+    "sha256": "67f3f2477a501a9ba9e2c77c94c656f487ec751aa4da317a0cba7a1b87d5107d"
   },
   "en/custody-support/index.html": {
     "bytes": 2202,
@@ -3504,8 +3528,8 @@
     "sha256": "2acdc94087a78884fd5d0c8199bfbadf5dbf52e7200661d07fc53dd3be764f63"
   },
   "en/music/index.html": {
-    "bytes": 7880,
-    "sha256": "baff624b6743b68cbbd67ef684d52dc28a71b7cbb8eaa05d4ffd4e84c2fae0f6"
+    "bytes": 1139,
+    "sha256": "a063a874c6faf659fc0084a1102bd707811e1ffd3d1fd9991aac4115915e1e3d"
   },
   "en/nytt/index.html": {
     "bytes": 18278,
@@ -3736,8 +3760,8 @@
     "sha256": "eb5c85b64002d005c4d57befd3f56f39039eb9e60884deb111250a705baa734c"
   },
   "index.html": {
-    "bytes": 19652,
-    "sha256": "a41c1fddc410421dacd802aeee3c802ace5f7bfb82686e1ff0c5bac4d990877d"
+    "bytes": 19516,
+    "sha256": "e09fee766da2905dc14f448d60a827bc7d120f1d153ea33b05341da7a92ed1bf"
   },
   "inmaite/index.html": {
     "bytes": 40483,
@@ -3872,8 +3896,8 @@
     "sha256": "fb5a02554ae0743c80bc01ae3c6814359847a4c392319ca98b637bc87ec7312c"
   },
   "kunstfellesskap/index.html": {
-    "bytes": 30364,
-    "sha256": "9de0fb66bb3b121ab596a1d51e74614b095d60b26db356c5f452844153d3945f"
+    "bytes": 29068,
+    "sha256": "47705d24a809f3f0597b9e2e9afdb1afd2140f01ae32f30a7d36f3e1f4131b0a"
   },
   "kunstfellesskap/verk/book-page-12/index.html": {
     "bytes": 4577,
@@ -4152,8 +4176,8 @@
     "sha256": "f5b7982970afb8e2e9f5606a686b8f5fc4e8ca35de247666a3972c6a297e8d6e"
   },
   "musikk/index.html": {
-    "bytes": 7777,
-    "sha256": "0f2dd828b6025e1307cb6433eee47c990c90619df7353c1e19d14fa0a6d45b6f"
+    "bytes": 1140,
+    "sha256": "f958c2d73a79b3705fdfafcaebe9ed5a8ad2faab0bfa8f0668d2b4ebfe7d8ab7"
   },
   "nedlastinger/innsyn-alt-om-meg-en.docx": {
     "bytes": 40465,
