@@ -300,8 +300,8 @@
     "sha256": "7fc29089d6d73a1a73da18011afdad43bc0aafbeb2ba353733f653ed7d9f8cfe"
   },
   "assets/front/v4/sprak.mjs": {
-    "bytes": 16953,
-    "sha256": "4924c1c023bfcc2e9143f2085f19ad268ea6282b1ff6f54afad98e4b54fe3456"
+    "bytes": 16776,
+    "sha256": "589370ddd2007d81be4a88f8188952e4c873c55e82e48a11abb01b56ab40dd7b"
   },
   "assets/front/v4/steel.webp": {
     "bytes": 42426,
@@ -3776,8 +3776,8 @@
     "sha256": "4bb907aaf0765f49c43af1ae819efbf576a5c370ec4363b0768af490e454565d"
   },
   "en/custody-support/index.html": {
-    "bytes": 2423,
-    "sha256": "3551df1786c6b17405638516075bf8a0bcc6e3960d39ddce5b3ef02d19f9d2f6"
+    "bytes": 2412,
+    "sha256": "c989e5d3f3be9402e8103ada6d022a941b76ec085194d0c0c3a2081da08f22a6"
   },
   "en/dagbok/2026-11-07-gi-joe/index.html": {
     "bytes": 19691,
@@ -4864,8 +4864,8 @@
     "sha256": "a9bc983d564240a72500d4aa7848f8735637240387a460b32fe3ee4edcb6fcf5"
   },
   "rom/inmaite/index.html": {
-    "bytes": 12538,
-    "sha256": "bb294b66ed1b5187a459a870920411ff4d21e0928e54b0d467cdc2d66c5b4611"
+    "bytes": 12046,
+    "sha256": "8d348d6ac28089d35e14d08470c355749e589fe7db9920dd12887c69bfa57061"
   },
   "rom/stott-fengselet/index.html": {
     "bytes": 10777,
@@ -4912,12 +4912,12 @@
     "sha256": "619513296f0dd4158f609c6335456740aa3b50980d470a52fcc4afd18c6c3291"
   },
   "soningshjelp.mjs": {
-    "bytes": 35712,
-    "sha256": "2017a5383b13b3e7671c87c4d39babdd17be4e853e95c236155bade313093cc1"
+    "bytes": 35772,
+    "sha256": "d9d5bc5cdcc103c2f6547727cefc906af08977c7aea982f2acc1ee3daf070407"
   },
   "soningshjelp/index.html": {
-    "bytes": 2428,
-    "sha256": "4488343c6a36d15f87e2a61534ce5832afcf8e88adb69169219282124593db0b"
+    "bytes": 2422,
+    "sha256": "446538a2005d69634f43e91f11a76bd67343d31eaf927c6620e3df486ac46fde"
   },
   "soningsplanlegger/index.html": {
     "bytes": 4383,

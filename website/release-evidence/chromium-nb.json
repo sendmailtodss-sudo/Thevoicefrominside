@@ -4,7 +4,7 @@
   "engine": "chromium",
   "synthetic": false,
   "file_overrides": false,
-  "manifest_sha256": "af8dab7867e69ea87cee7c9b3dbd22344fa074633b20fa5b4386708c41a8a38e",
+  "manifest_sha256": "ae9e5fb78aa61e39516ebbf2883a82fc3fc718458a2fa5b99fe8f4d76b28bc34",
   "entry": "/filmreisen/",
   "browser_version": "159.0.4402.78",
   "geometry": [
@@ -167,7 +167,7 @@
       "rootProgress": 0.0008277060250442536,
       "rootHeight": 15983,
       "actualTop": 0,
-      "settle_ms": 86.9
+      "settle_ms": 77.5
     },
     {
       "hero_width": 390,
@@ -179,7 +179,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 28.9
+      "settle_ms": 30.3
     }
   ],
   "viewport_resize_preserved": true,
@@ -205,7 +205,7 @@
       "rootProgress": 0.0008129831881212419,
       "rootHeight": 8539,
       "actualTop": 0,
-      "settle_ms": 37.2
+      "settle_ms": 35.7
     },
     {
       "hero_width": 390,
@@ -217,7 +217,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 39.8
+      "settle_ms": 41.1
     }
   ],
   "orientation_preserved": true,
@@ -239,7 +239,7 @@
       390,
       844
     ],
-    "runtime_evidence": "video-frame-callback+seeked",
+    "runtime_evidence": "video-frame-callback",
     "reference_decode": "independent HTMLVideoElement from original HTTP source",
     "reference_media_time": 0.291667,
     "source_dimensions": [
@@ -795,15 +795,15 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 250.352783203125,
-        "painted_height": 333.7985534667969,
+        "painted_width": 250.2998046875,
+        "painted_height": 333.72802734375,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
       "source_sha256": "539d5b5c52398b270bb74043073d1f3d4a4f2bc40cbf58e38924b804bdded956",
       "screenshot": "home-chromium-nb-1440.jpg",
-      "screenshot_sha256": "40e6276e8168937fd22ee71ff8880065346d68a79799a7d689a6aec37e1ddbc0",
+      "screenshot_sha256": "c63c7cc50dc8e5ac8f89728994979785632ecce64a53023b794788b199a8586b",
       "physical_iPhone": false,
       "gallery_work": "/kunstfellesskap/verk/gjenbruk/",
       "gallery_title": "GJENBRUK",
@@ -858,18 +858,18 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 135.62428283691406,
-        "painted_height": 180.8272705078125,
+        "painted_width": 135.62266540527344,
+        "painted_height": 180.82501220703125,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
       "source_sha256": "539d5b5c52398b270bb74043073d1f3d4a4f2bc40cbf58e38924b804bdded956",
       "screenshot": "home-chromium-nb-390.jpg",
-      "screenshot_sha256": "62ea8828431324a1b6e828d360df4cbc74f3696d1b005ff3187deeaf24942173",
+      "screenshot_sha256": "9ba77010335e88c94d1bf0a370345c7547488f071ce719d6ca24aa2ebf57ea4e",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-chromium-nb-390.jpg",
-      "gallery_screenshot_sha256": "b44a215bab1e80197b55f0af061e480cbf1f9d4a7d64ee88a1b1cf29dc2bdc58",
+      "gallery_screenshot_sha256": "65731fd3f55fd84ee5037d5e44daa37557a8cc35646fd2689232852c4df28836",
       "gallery_work": "/kunstfellesskap/verk/gjenbruk/",
       "gallery_title": "GJENBRUK",
       "share_platform_count": 1,
@@ -914,7 +914,7 @@
         }
       },
       "latest_published": "2026-12-03",
-      "diary_scroll": 3,
+      "diary_scroll": 2,
       "navigation": [
         "/dagbok/",
         "/rom/inmaite/",
@@ -923,18 +923,18 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 111.34696197509766,
-        "painted_height": 148.46258544921875,
+        "painted_width": 111.28206634521484,
+        "painted_height": 148.3760986328125,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
       "source_sha256": "539d5b5c52398b270bb74043073d1f3d4a4f2bc40cbf58e38924b804bdded956",
       "screenshot": "home-chromium-nb-320.jpg",
-      "screenshot_sha256": "83c15a3695f2495701dca9ffd8591ebc0883c7666b0be6f566e638fabbfc9427",
+      "screenshot_sha256": "c8431aaf3e6809b5fdda8fc00605918f0fca88dfd28a18ca8f7c0e772e5892e2",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-chromium-nb-320.jpg",
-      "gallery_screenshot_sha256": "f8a407b9e5d0c29d6677a8433dc9bd4ab96c2acf409723e2de1917a71f9180ed",
+      "gallery_screenshot_sha256": "de62279a184ea0c8e7a5a0c76ceb3dcfb4122a77c3aab18a54abe1bfba857310",
       "gallery_work": "/kunstfellesskap/verk/gjenbruk/",
       "gallery_title": "GJENBRUK",
       "share_platform_count": 1,
@@ -947,5 +947,5 @@
       ]
     }
   },
-  "at": "2026-12-25T08:21:16.386579+00:00"
+  "at": "2026-12-25T08:28:17.998348+00:00"
 }

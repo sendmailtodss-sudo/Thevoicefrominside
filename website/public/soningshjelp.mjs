@@ -133,7 +133,7 @@ if (zh) {
   set('.intro a','← 返回 InmAIte');
   document.querySelector('.intro a').href='/rom/inmaite/?lang=zh-Hans';
   set('h1','服刑帮助');
-  set('.intro p','选择主题，填写信息并生成挪威语信件。中文界面未经独立审核，收件人、参考资料和信件使用挪威语。');
+  set('.intro p','选择主题，点开想了解的内容，查看简明解答和 Jussbuss《服刑人员手册》的对应页码。中文界面未经独立审核，收件人、参考资料和信件使用挪威语。');
   document.querySelector('#interview').setAttribute('aria-label','问题与信件');
   set('aside h2','如何使用您的回答');
   set('aside p','回答仅保留在此标签页中。请勿填写姓名或身份证号码。关闭或刷新页面后，回答会消失。');
