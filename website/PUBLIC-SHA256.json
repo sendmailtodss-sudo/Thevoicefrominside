@@ -239,6 +239,10 @@
     "bytes": 240326,
     "sha256": "6e9d1d168acd6f651f9d8e0180af484860908559f497d8311d7ea2bab6418682"
   },
+  "assets/front/v4/bok-99.webp": {
+    "bytes": 202982,
+    "sha256": "21d53266016d1f7b2574649694b65d46734ff6c20b360916ab3528e7373e4071"
+  },
   "assets/front/v4/dorplate.webp": {
     "bytes": 8090,
     "sha256": "992e6cbbfd3847248e9b3ca3085a2e46ff7b114e03d1f10cc730ba77d2d5c8ae"
@@ -256,12 +260,12 @@
     "sha256": "088f423f09136bc96b5a7cc7232d671a1ad06a5ff1cf90cd1e24a8d9809d471c"
   },
   "assets/front/v4/forside.css": {
-    "bytes": 20561,
-    "sha256": "ce9357c32dacfa967f99208dbd807808c2e1adcc2d764fa2404ee71b31925f68"
+    "bytes": 20482,
+    "sha256": "c4b54638ee4214605b474d201f316aee27d491083152f31c4123d40acac45ee9"
   },
   "assets/front/v4/forside.mjs": {
-    "bytes": 12279,
-    "sha256": "d7df37a10b0a4aed7c7ea38e5bea6d8ff21ec1264f594d85d2a9876a52d54e3d"
+    "bytes": 6019,
+    "sha256": "3f84742e62702ddaad788c7b90854cc3dbba5045020451596381d937164d8782"
   },
   "assets/front/v4/galleri.webp": {
     "bytes": 525410,
@@ -283,9 +287,21 @@
     "bytes": 612294,
     "sha256": "b0ab7e463e5327a5b93a2739eef64a45840c4876331aa35502da4181cc2051b6"
   },
+  "assets/front/v4/rom.css": {
+    "bytes": 9230,
+    "sha256": "ab08f527032144c0604f8e67e35ea61e824e6467f136c29d39133edc8d6bd6de"
+  },
+  "assets/front/v4/rom.mjs": {
+    "bytes": 62,
+    "sha256": "069906b7e59ad5eb6d06e9daa57f60de3769c8d6e4f31194823351b0707cb630"
+  },
   "assets/front/v4/soyle.webp": {
     "bytes": 188956,
     "sha256": "7fc29089d6d73a1a73da18011afdad43bc0aafbeb2ba353733f653ed7d9f8cfe"
+  },
+  "assets/front/v4/sprak.mjs": {
+    "bytes": 12967,
+    "sha256": "e6433ae54292f8405c9899928a7769cbe48dbcf2e980eff8ab60ee2f08f8e5d6"
   },
   "assets/front/v4/steel.webp": {
     "bytes": 42426,
@@ -3704,8 +3720,8 @@
     "sha256": "eb5c85b64002d005c4d57befd3f56f39039eb9e60884deb111250a705baa734c"
   },
   "index.html": {
-    "bytes": 29336,
-    "sha256": "d51ddbd1a9465179b43b7fdde327a2d9e36b2bdcbb43ac05ddd57cdd7e64813c"
+    "bytes": 29198,
+    "sha256": "df7389f4c0769a877910ac4334393d24d45ceb80406692952d876b244a3a32f1"
   },
   "inmaite/index.html": {
     "bytes": 40483,
@@ -4391,6 +4407,22 @@
     "bytes": 75,
     "sha256": "36f29ceaed6f8de41100cfdf449fd20e4320c1bcfbaa066e0efae0e2bf02f899"
   },
+  "rom/99-problemer/index.html": {
+    "bytes": 12131,
+    "sha256": "4c6fdc7de12bd747302b7872a5869d1b34d8dc27172d1a60cc4934743946fc80"
+  },
+  "rom/inmaite/index.html": {
+    "bytes": 12472,
+    "sha256": "1c985adf18b86013a907aa33514217e6988edf8c4a735ec80237ec52fad96968"
+  },
+  "rom/stott-fengselet/index.html": {
+    "bytes": 11292,
+    "sha256": "838d008b55701119d6552340ffca944abb225b95c062bde2c87dd51be43b8f40"
+  },
+  "rom/stott-galleriet/index.html": {
+    "bytes": 11568,
+    "sha256": "4794765c4d6e7dfbba0b1cc04874b056a1cb5c892ecd0a41c237c6e8198b93cb"
+  },
   "samtaleregler/index.html": {
     "bytes": 3071,
     "sha256": "2224d0a87a656342f3b4938164c7218a64018f1a1e4ec6f2cc48be17ef6d13c3"
@@ -4408,8 +4440,8 @@
     "sha256": "cb4db353607af27d4c7175336f847c593648e0997cd415620030a161a391adb6"
   },
   "sitemap.xml": {
-    "bytes": 11452,
-    "sha256": "20bb3a95609998739eb5f7d9e84ff0648367af8d9d7405fc021b337b2b582d9f"
+    "bytes": 11745,
+    "sha256": "52f15c68736124bbdf73042b2d9c8fc05581f7c76b56ec2bdd7d2b3493071012"
   },
   "soningshjelp-catalog.mjs": {
     "bytes": 22374,

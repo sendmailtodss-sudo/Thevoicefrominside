@@ -51,9 +51,9 @@ html,body{margin:0;background:#101215;color:#e8e6e1}
 
 /* Skillesøylen: betong mot fengselet, marmor med gull mot galleriet */
 /* Menylinjene hører til hvert sitt rom: betong mot fengselet, marmor med gull mot galleriet */
-.half:first-of-type .bar{background:linear-gradient(rgba(255,255,255,.06),rgba(0,0,0,.12)),url(/assets/front/v4/betong-band-lys.webp) center/cover;border-color:#6d6862;box-shadow:inset 0 1px 0 rgba(255,255,255,.06),inset 0 -1px 0 rgba(0,0,0,.5)}
-.half:last-of-type .bar{background:linear-gradient(rgba(255,252,244,.15),rgba(240,228,205,.25)),url(/assets/front/v4/marmor-band.webp) center/cover;border-color:#c9a24b;box-shadow:inset 0 -2px 0 #c9a24b,inset 0 -3px 0 rgba(255,240,200,.7)}
-.half:last-of-type .bar.bottom{box-shadow:inset 0 2px 0 #c9a24b,inset 0 3px 0 rgba(255,240,200,.7)}
+.half.prison .bar{background:linear-gradient(rgba(255,255,255,.06),rgba(0,0,0,.12)),url(/assets/front/v4/betong-band-lys.webp) center/cover;border-color:#6d6862;box-shadow:inset 0 1px 0 rgba(255,255,255,.06),inset 0 -1px 0 rgba(0,0,0,.5)}
+.half.gallery .bar{background:linear-gradient(rgba(255,252,244,.15),rgba(240,228,205,.25)),url(/assets/front/v4/marmor-band.webp) center/cover;border-color:#c9a24b;box-shadow:inset 0 -2px 0 #c9a24b,inset 0 -3px 0 rgba(255,240,200,.7)}
+.half.gallery .bar.bottom{box-shadow:inset 0 2px 0 #c9a24b,inset 0 3px 0 rgba(255,240,200,.7)}
 
 /* Porten */
 .gate{position:relative;margin:0;line-height:0}
@@ -141,13 +141,13 @@ html,body{margin:0;background:#101215;color:#e8e6e1}
 .alt .bar ul{gap:0!important}
 .alt .bar li+li:not(.gap)>.plate:not(.icon)::before{content:"";position:absolute;left:-3px;top:50%;width:6px;height:6px;transform:translateY(-50%) rotate(45deg)}
 /* fengselssiden: sjablongskrift som er stemplet inn i betongen */
-.alt .half:first-of-type .bar .plate:not(.icon){color:transparent;font-size:clamp(17px,1.74vw,25px);font-weight:800;letter-spacing:.03em;text-shadow:none;-webkit-text-stroke:0;background:linear-gradient(180deg,rgba(14,17,20,.55) 0%,rgba(14,17,20,.35) 45%,rgba(0,0,0,.7) 100%),url(/assets/front/v4/bly.webp) 0 0/140px auto!important;-webkit-background-clip:text!important;background-clip:text!important;filter:drop-shadow(0 1px 0 rgba(255,255,255,.75)) drop-shadow(0 -1px 0 rgba(0,0,0,.25))}
-.alt .half:first-of-type .bar li+li>.plate:not(.icon)::before{background:#8d939b}
-.alt .half:first-of-type .bar .plate:not(.icon):hover{color:#fff;filter:none;box-shadow:inset 0 -3px 0 var(--sorgen)!important}
+.alt .half.prison .bar .plate:not(.icon){color:transparent;font-size:clamp(17px,1.74vw,25px);font-weight:800;letter-spacing:.03em;text-shadow:none;-webkit-text-stroke:0;background:linear-gradient(180deg,rgba(14,17,20,.55) 0%,rgba(14,17,20,.35) 45%,rgba(0,0,0,.7) 100%),url(/assets/front/v4/bly.webp) 0 0/140px auto!important;-webkit-background-clip:text!important;background-clip:text!important;filter:drop-shadow(0 1px 0 rgba(255,255,255,.75)) drop-shadow(0 -1px 0 rgba(0,0,0,.25))}
+.alt .half.prison .bar li+li>.plate:not(.icon)::before{background:#8d939b}
+.alt .half.prison .bar .plate:not(.icon):hover{color:#fff;filter:none;box-shadow:inset 0 -3px 0 var(--sorgen)!important}
 /* gallerisiden: bladgull på marmor */
-.alt .half:last-of-type .bar .plate:not(.icon){color:transparent;font-size:clamp(17px,1.74vw,25px);font-weight:800;letter-spacing:.03em;text-shadow:none;-webkit-text-stroke:0;background:linear-gradient(180deg,#7a5208 0%,#a87a12 30%,#d9ab3c 48%,#f0cf6e 54%,#b58613 66%,#6e4a06 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;filter:drop-shadow(0 1px 0 rgba(255,255,255,.9)) drop-shadow(0 -1px 0 rgba(90,60,0,.25))}
-.alt .half:last-of-type .bar li+li>.plate:not(.icon)::before{background:#c9a24b}
-.alt .half:last-of-type .bar .plate:not(.icon):hover{filter:brightness(.85)}
+.alt .half.gallery .bar .plate:not(.icon){color:transparent;font-size:clamp(17px,1.74vw,25px);font-weight:800;letter-spacing:.03em;text-shadow:none;-webkit-text-stroke:0;background:linear-gradient(180deg,#7a5208 0%,#a87a12 30%,#d9ab3c 48%,#f0cf6e 54%,#b58613 66%,#6e4a06 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;filter:drop-shadow(0 1px 0 rgba(255,255,255,.9)) drop-shadow(0 -1px 0 rgba(90,60,0,.25))}
+.alt .half.gallery .bar li+li>.plate:not(.icon)::before{background:#c9a24b}
+.alt .half.gallery .bar .plate:not(.icon):hover{filter:brightness(.85)}
 /* sosiale medier som mynter */
 .alt .bar.bottom .icon{width:clamp(26px,2.36vw,34px);min-height:clamp(26px,2.36vw,34px);height:clamp(26px,2.36vw,34px);border-radius:9px;margin:0 1px;font-size:clamp(15px,1.4vw,20px);
   background:var(--bc)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -3px 0 rgba(0,0,0,.28),inset 0 0 0 1px rgba(0,0,0,.15),0 3px 0 rgba(0,0,0,.35),0 5px 8px rgba(0,0,0,.35)!important;transform:translateY(-1px)}
@@ -162,7 +162,7 @@ html,body{margin:0;background:#101215;color:#e8e6e1}
 .alt .b-bluesky{--bc:linear-gradient(#4aa3ff,#0a6fe0)}.alt .b-youtube{--bc:linear-gradient(#ff3b3b,#d40000)}.alt .b-linkedin{--bc:linear-gradient(#2a86e0,#0a55a8)}
 .alt .bar.bottom .txt{padding:0 clamp(4px,.5vw,7px)!important;font-size:clamp(17px,1.74vw,25px)!important}
 .alt .bar.bottom li:has(.icon)+li:has(.txt){margin-left:8px}
-.alt .half:first-of-type .ai{color:#ff3b46;-webkit-text-fill-color:#ff3b46;font-size:1.22em;line-height:1;vertical-align:-.06em}
+.alt .half.prison .ai{color:#ff3b46;-webkit-text-fill-color:#ff3b46;font-size:1.22em;line-height:1;vertical-align:-.06em}
 @media (prefers-reduced-motion:reduce){.plate{transition:none}}
 @media (max-width:960px){
   .page{grid-template-columns:1fr}
@@ -173,7 +173,7 @@ html,body{margin:0;background:#101215;color:#e8e6e1}
   .top .plate{width:100%;white-space:normal;text-align:center;line-height:1.1;padding:6px 10px}
 }
 .alt .bar.top ul{flex-wrap:nowrap!important}.alt .bar.top .plate:not(.icon){padding:0 clamp(4px,.56vw,8px)!important;white-space:nowrap}
-.half:first-of-type .bar.top{padding-left:10px!important}
+.half.prison .bar.top{padding-left:10px!important}
 .bar.top{padding-left:12px!important;padding-right:12px!important}
 html:lang(zh-Hans) body{font-family:"Big Shoulders Display","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
 html:lang(zh-Hans) .plate,html:lang(zh-Hans) .post .tt,html:lang(zh-Hans) .cap{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif!important;letter-spacing:.02em!important}
@@ -202,7 +202,7 @@ html:lang(zh-Hans) .plate,html:lang(zh-Hans) .post .tt,html:lang(zh-Hans) .cap{f
 /* Kanaler som ikke er åpnet ennå beholder plassen og fargen, men er ikke lenker */
 .alt .bar.bottom .icon.soon{opacity:.55;cursor:default}
 .alt .bar.bottom .icon.soon:hover{transform:translateY(-1px);filter:none}
-.half:last-of-type a:focus-visible,.lang button:focus-visible{outline:3px solid #5b3b00;outline-offset:2px}
+.half.gallery a:focus-visible,.lang button:focus-visible{outline:3px solid #5b3b00;outline-offset:2px}
 .art{transform-origin:50% 50%}.art img{height:auto}
 /* Hele seksjonen i porten kan trykkes på */
 .post .tt::before{content:"";position:absolute;inset:0}
@@ -225,7 +225,7 @@ html:lang(zh-Hans) .plate,html:lang(zh-Hans) .post .tt,html:lang(zh-Hans) .cap{f
   .gate img.pillar{display:none}
   .play{left:50%;top:100%;margin-top:0;transform:translate(0,-6px)}
   .play:active{transform:translate(0,-6px) scale(.97)}
-  .half:first-of-type .bar.bottom{padding-top:80px!important}
+  .half.prison .bar.bottom{padding-top:80px!important}
   .alt .bar.top ul{display:flex;flex-wrap:wrap!important;max-width:none}
   .alt .bar.top .plate:not(.icon){width:auto;font-size:clamp(18px,5vw,25px);padding:0 6px!important}
   .alt .bar.bottom .soc{gap:8px 6px!important}
