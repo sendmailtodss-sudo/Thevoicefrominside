@@ -4,7 +4,7 @@
   "engine": "webkit",
   "synthetic": false,
   "file_overrides": false,
-  "manifest_sha256": "9a49493ecbb1fca318065fc1da345d6edad4d13bf3f1ec2e7eb6465151ea8392",
+  "manifest_sha256": "e8d3e16f7314eb924113321dd097b9e5e5dbd2e321374d88be35311a5e3dc443",
   "entry": "/filmreisen/",
   "browser_version": "26.5",
   "geometry": [
@@ -58,7 +58,7 @@
       ],
       "runtime_evidence": "presented-frame+seeked-estimate",
       "reference_decode": "independent HTMLVideoElement from original HTTP source",
-      "reference_media_time": 0,
+      "reference_media_time": 0.010416,
       "source_dimensions": [
         1280,
         720
@@ -77,8 +77,8 @@
       "ffmpeg_pts": 0.0,
       "pts_matches": false,
       "ffmpeg_pixels": {
-        "rgb_mae": 2.8941936728395063,
-        "luma_correlation": 0.998262039853403
+        "rgb_mae": 2.8939525462962963,
+        "luma_correlation": 0.998250962423626
       },
       "picture_matches": true
     },
@@ -95,9 +95,9 @@
         390,
         844
       ],
-      "runtime_evidence": "presented-frame+seeked-estimate",
+      "runtime_evidence": "video-frame-callback",
       "reference_decode": "independent HTMLVideoElement from original HTTP source",
-      "reference_media_time": 0,
+      "reference_media_time": 0.010416,
       "source_dimensions": [
         1280,
         720
@@ -106,26 +106,26 @@
         1280,
         720
       ],
-      "runtime_media_time": null,
-      "evidence": "estimated-seeked-fallback",
+      "runtime_media_time": 0,
+      "evidence": "verified-rvfc",
       "reference_sample": [
         96,
         144
       ],
       "source_sha256": "a84adfa1167fce80975916e6878105445dc85490b59ff5bd11a4d16cb17e7787",
       "ffmpeg_pts": 0.0,
-      "pts_matches": false,
+      "pts_matches": true,
       "ffmpeg_pixels": {
-        "rgb_mae": 2.7109375,
-        "luma_correlation": 0.9992054495500348
+        "rgb_mae": 2.712842399691358,
+        "luma_correlation": 0.9991922387451508
       },
       "picture_matches": true
     }
   ],
   "errors": [],
   "loaded_files": {
+    "assets/journey/hero.js": "066c378ef6cb214b01da9592d389d85f8d450c964375209212fbbcd6f9f72da4",
     "assets/journey/journey.css": "66d7981ba90861605cd89dbe59d66201f9ba5ce1e1abb5bcecde413a64d0e839",
-    "assets/journey/hero.js": "55fbe5f0f45dfc01eef28a7f3f916d9f47bbf15ad539616561b47a671a667f69",
     "assets/journey/journey.js": "01ecbca4434a5378f3cd1f5a344902ad2cb8de3768ed3702f7e5eef3c467f53a",
     "assets/journey/hero.css": "d9819f72db6cfb5b2368bc84a2a86e012bfd43f3728a57d65102170721fcc9f6",
     "assets/journey/timeline.mjs": "c1c9b862290c19164f13a9fc78dbd51fe65abd195ec6324b6cf53ed58c5f4a7c",
@@ -144,7 +144,7 @@
       "scope": "Production migration handler. No analytics delivery."
     }
   ],
-  "loaded_entry_sha256": "83716ff22bcc2ca1e8dfc5cfa435e6a1ebb087c24bcefc3445be5836aef9a185",
+  "loaded_entry_sha256": "e11ead5e2f3bbb2b369090b87a7d33c25751b360a271c87c206651e3545d75b7",
   "resize": [
     {
       "hero_width": 390,
@@ -167,7 +167,7 @@
       "rootProgress": 0.0008277060250442536,
       "rootHeight": 15983,
       "actualTop": 0,
-      "settle_ms": 339
+      "settle_ms": 28
     },
     {
       "hero_width": 390,
@@ -179,7 +179,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 239
+      "settle_ms": 27
     }
   ],
   "viewport_resize_preserved": true,
@@ -205,7 +205,7 @@
       "rootProgress": 0.0008129831881212419,
       "rootHeight": 8539,
       "actualTop": 0,
-      "settle_ms": 215
+      "settle_ms": 25
     },
     {
       "hero_width": 390,
@@ -217,14 +217,14 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 159
+      "settle_ms": 25
     }
   ],
   "orientation_preserved": true,
   "legacy_full_film": {
-    "path": "/assets/journey/filmreisen-281082b28800544a.mp4",
-    "sha256": "281082b28800544a29c32517439668b0b284db407f49e11684ed508de5c34e73",
-    "range": "bytes 0-1023/97414292"
+    "path": "/assets/journey/filmreisen-d3f01f293f8840a0.mp4",
+    "sha256": "d3f01f293f8840a008501884eda22078a64f0b97120b9d5d425383c7ed3f089d",
+    "range": "bytes 0-1023/167405995"
   },
   "film_entry": {
     "scene": "gate-hero",
@@ -234,7 +234,7 @@
     "source": "/assets/journey/cuts/gate-hero-0464eb2fe0a5.mp4",
     "reference_seek": 0.30208333333333337,
     "reference_mae": 0,
-    "nonblack_ratio": 0.9994936342592593,
+    "nonblack_ratio": 0.9993489583333334,
     "dimensions": [
       390,
       844
@@ -260,8 +260,8 @@
     "ffmpeg_pts": 0.291667,
     "pts_matches": false,
     "ffmpeg_pixels": {
-      "rgb_mae": 0.32795621141975306,
-      "luma_correlation": 0.9999260798336151
+      "rgb_mae": 0.32600308641975306,
+      "luma_correlation": 0.9999258324073107
     },
     "picture_matches": true
   },
@@ -282,7 +282,7 @@
     "source": "/assets/journey/cuts/gate-hero-0464eb2fe0a5.mp4",
     "reference_seek": 1.1354166666666667,
     "reference_mae": 0,
-    "nonblack_ratio": 0.9974681712962963,
+    "nonblack_ratio": 0.9973958333333334,
     "dimensions": [
       390,
       844
@@ -308,11 +308,11 @@
     "ffmpeg_pts": 1.125,
     "pts_matches": false,
     "ffmpeg_pixels": {
-      "rgb_mae": 0.3128858024691358,
-      "luma_correlation": 0.999404004326418
+      "rgb_mae": 0.3115354938271605,
+      "luma_correlation": 0.999380523633818
     },
     "picture_matches": true,
-    "png_sha256": "1ddc4a9021481e8c7ca6a56e43ee706b84428db7dff49aee399e2d7587f1113e",
+    "png_sha256": "fed1d2776e25f6b2f3afaa9a542430eb5ca1a12c4706d3187507494e9706366e",
     "scrollY": 368
   },
   "reverse_changed_picture": true,
@@ -330,32 +330,32 @@
       1200,
       760
     ],
-    "forward_png_data_url_sha256": "da25d9843c8e4483f0bcdd24e12204eac2c1eb4769747a8c3a3237cdc98bb727",
-    "backward_png_data_url_sha256": "9f52eccfaf1e2ac00db15e79ccecf69e701fa1b35e7a8f7b7b4d47cdfcd424f1",
+    "forward_png_data_url_sha256": "f715d70214f07721dca95737dbe00b70c465194bfc757af1ec22414c107d8369",
+    "backward_png_data_url_sha256": "d974d06c1ec1503b774d4439f762affa60ad30771e5bc1ad344bd012b304fd77",
     "hold_same_png": true
   },
   "new_entry": {
     "/inngang/": {
       "page_status": 200,
       "lang": "nb",
-      "native_video_src": "/assets/journey/filmreisen-281082b28800544a.mp4",
+      "native_video_src": "/assets/journey/filmreisen-d3f01f293f8840a0.mp4",
       "direct_link": true,
-      "range": "bytes 0-1023/97414292"
+      "range": "bytes 0-1023/167405995"
     },
     "/inngang/en/": {
       "page_status": 200,
       "lang": "en",
-      "native_video_src": "/assets/journey/filmreisen-281082b28800544a.mp4",
+      "native_video_src": "/assets/journey/filmreisen-d3f01f293f8840a0.mp4",
       "direct_link": true,
-      "range": "bytes 0-1023/97414292"
+      "range": "bytes 0-1023/167405995"
     }
   },
   "native_film_sequence": [
     {
       "id": "continuous-film",
-      "src": "/assets/journey/filmreisen-281082b28800544a.mp4",
-      "duration": 148.334,
-      "expected_duration": 148.333333,
+      "src": "/assets/journey/filmreisen-d3f01f293f8840a0.mp4",
+      "duration": 163.5,
+      "expected_duration": 163.5,
       "ready_state": 4,
       "width": 1280,
       "height": 720,
@@ -786,7 +786,7 @@
         }
       },
       "latest_published": "2026-12-03",
-      "diary_scroll": 553,
+      "diary_scroll": 140,
       "navigation": [
         "/dagbok/",
         "/kunstfellesskap/",
@@ -797,21 +797,21 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 250.55419921875,
-        "painted_height": 334.06707763671875,
+        "painted_width": 250.5552978515625,
+        "painted_height": 334.06854248046875,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
-      "source_sha256": "4260d665a9875e964c1b4ce170cea4356d6593586f0fe754d463b47ca6c5ffe4",
+      "source_sha256": "cf89529ebd5880b0d2364e8de6cebd86bf97ee7067ed89827030173dd18add18",
       "screenshot": "home-webkit-nb-1440.jpg",
-      "screenshot_sha256": "fe9c147563065c8561bb0e833b9be7c9b61407dd6688a99697103f2c77e0fafe",
+      "screenshot_sha256": "fbb82d9dfb01c7a6b29f52d1765b36c4db8fb71c9046adf654ea0c19944449e2",
       "physical_iPhone": false,
       "gallery_work": "/kunstfellesskap/verk/gjenbruk/",
       "gallery_title": "GJENBRUK",
       "share_platform_count": 1,
       "carousel_paused": true,
-      "choice_film": "/assets/journey/filmreisen-281082b28800544a.mp4",
+      "choice_film": "/assets/journey/filmreisen-d3f01f293f8840a0.mp4",
       "diamond_input": [
         "Enter",
         "Escape",
@@ -828,31 +828,31 @@
         "page_width": 390,
         "gate": {
           "x": 0,
-          "y": 104,
+          "y": 148,
           "w": 390,
           "h": 395.875
         },
         "gallery": {
           "x": 0,
-          "y": 577.875,
+          "y": 621.875,
           "w": 390,
           "h": 395.875
         },
         "diamond": {
           "x": 173.9375,
-          "y": 145.953125,
+          "y": 189.953125,
           "w": 44.453125,
           "h": 38
         },
         "letter": {
           "x": 79.546875,
-          "y": 247.6875,
+          "y": 291.6875,
           "w": 236.328125,
           "h": 224.0625
         }
       },
       "latest_published": "2026-12-03",
-      "diary_scroll": 1156,
+      "diary_scroll": 74,
       "navigation": [
         "/dagbok/",
         "/kunstfellesskap/",
@@ -863,23 +863,23 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 135.70408630371094,
-        "painted_height": 180.93353271484375,
+        "painted_width": 135.7132568359375,
+        "painted_height": 180.94580078125,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
-      "source_sha256": "4260d665a9875e964c1b4ce170cea4356d6593586f0fe754d463b47ca6c5ffe4",
+      "source_sha256": "cf89529ebd5880b0d2364e8de6cebd86bf97ee7067ed89827030173dd18add18",
       "screenshot": "home-webkit-nb-390.jpg",
-      "screenshot_sha256": "b1f3ae1fcfd6c1099694e110873960e0f365f448cf633586536a4b0500b981e7",
+      "screenshot_sha256": "c4acf659c7d0db093abd29169b4c0aca48ddced6d53cec0e716e30462b1ca54d",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-webkit-nb-390.jpg",
-      "gallery_screenshot_sha256": "c2a0cd4001fe24ef886d0ae80a8210d46487f541218a353972c0790ec0ef48a6",
+      "gallery_screenshot_sha256": "8285c17891c3383b53b848c299a98e1658dd32fb3012b783891d619d686ad047",
       "gallery_work": "/kunstfellesskap/verk/gjenbruk/",
       "gallery_title": "GJENBRUK",
       "share_platform_count": 1,
       "carousel_paused": true,
-      "choice_film": "/assets/journey/filmreisen-281082b28800544a.mp4",
+      "choice_film": "/assets/journey/filmreisen-d3f01f293f8840a0.mp4",
       "diamond_input": [
         "Enter",
         "Escape",
@@ -895,31 +895,31 @@
         "page_width": 320,
         "gate": {
           "x": 0,
-          "y": 104,
+          "y": 148,
           "w": 320,
           "h": 324.828125
         },
         "gallery": {
           "x": 0,
-          "y": 506.828125,
+          "y": 550.828125,
           "w": 320,
           "h": 324.828125
         },
         "diamond": {
           "x": 142.71875,
-          "y": 138.421875,
+          "y": 182.421875,
           "w": 36.46875,
           "h": 31.171875
         },
         "letter": {
           "x": 65.265625,
-          "y": 221.90625,
+          "y": 265.90625,
           "w": 193.90625,
           "h": 183.84375
         }
       },
       "latest_published": "2026-12-03",
-      "diary_scroll": 930,
+      "diary_scroll": 136,
       "navigation": [
         "/dagbok/",
         "/kunstfellesskap/",
@@ -930,23 +930,23 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 111.36402130126953,
-        "painted_height": 148.4853515625,
+        "painted_width": 111.36595153808594,
+        "painted_height": 148.4879150390625,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
-      "source_sha256": "4260d665a9875e964c1b4ce170cea4356d6593586f0fe754d463b47ca6c5ffe4",
+      "source_sha256": "cf89529ebd5880b0d2364e8de6cebd86bf97ee7067ed89827030173dd18add18",
       "screenshot": "home-webkit-nb-320.jpg",
-      "screenshot_sha256": "2b195eb44ba4670c9b59ae1840bc19b393cd80ff102fc62e9ee76f84c84a2520",
+      "screenshot_sha256": "c93bedfa80c175c485bce4f087709493779999638ee2a0cdd479f29deccc0f30",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-webkit-nb-320.jpg",
-      "gallery_screenshot_sha256": "9815b28d8df0ce52dfd87bd61341727889b395e1e4595414f972b2b4636cfe5d",
+      "gallery_screenshot_sha256": "0ea323d58e6c36e469e4767feb360145ba75b32c72b2a844a37811dc332f7580",
       "gallery_work": "/kunstfellesskap/verk/gjenbruk/",
       "gallery_title": "GJENBRUK",
       "share_platform_count": 1,
       "carousel_paused": true,
-      "choice_film": "/assets/journey/filmreisen-281082b28800544a.mp4",
+      "choice_film": "/assets/journey/filmreisen-d3f01f293f8840a0.mp4",
       "diamond_input": [
         "Enter",
         "Escape",
@@ -954,5 +954,5 @@
       ]
     }
   },
-  "at": "2026-12-25T07:44:40.516195+00:00"
+  "at": "2026-12-25T08:03:54.279382+00:00"
 }
