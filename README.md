@@ -2,7 +2,9 @@
 
 [Norsk](#norsk) · [English](#english) · [简体中文](#简体中文) · [thevoicefrominside.dev](https://thevoicefrominside.dev/)
 
-[Bidra med kode · Contribute · 参与开发](BIDRA.md) · [Nettsted · Website · 网站源码](website/README.md) · [Pull requests](https://github.com/sendmailtodss-sudo/thevoicefrominside/pulls)
+[Bidra · Contribute · 参与开发](CONTRIBUTING.md) · [Nettsted · Website · 网站源码](website/README.md) · [Discussions](https://github.com/sendmailtodss-sudo/Thevoicefrominside/discussions) · [Pull requests](https://github.com/sendmailtodss-sudo/Thevoicefrominside/pulls)
+
+[Prøv en første oppgave · Pick a first issue · 新手任务](https://github.com/sendmailtodss-sudo/Thevoicefrominside/contribute) · [Lokalt oppsett · Local setup · 本地运行](#setup)
 
 ## Norsk
 
@@ -583,3 +585,32 @@ Et lokalt bygg viser hva som ligger i denne grenen. Publisering, betaling og inn
 A local build reflects this branch. Publication, payments and submissions require separate decisions.
 
 本地构建展示的是当前分支的内容。发布、付款和提交材料均须另行确认。
+
+<a id="setup"></a>
+
+## Lokalt oppsett · Local setup · 本地运行
+
+Git · Python 3.11+ · Node.js 24 · Git Bash / Unix
+
+Kjør fra en ny mappe. Store mediefiler hentes fra nettstedet og kontrolleres med SHA-256. På Windows kan du bruke `python` i stedet for `python3`.
+
+Start in a fresh directory. The media download needs internet access and checks each file against its SHA-256 digest. No login or production credentials are needed.
+
+请在新目录中运行。脚本从网站下载大文件并校验 SHA-256，无需登录或生产密钥。在 Windows 上可用 `python` 替代 `python3`。
+
+```sh
+git clone --depth 1 https://github.com/sendmailtodss-sudo/Thevoicefrominside.git
+cd Thevoicefrominside
+export PYTHONUTF8=1
+python3 website-tools/check-checkout.py
+python3 website-tools/restore-inputs.py
+cd website
+node restore-media.mjs
+node --test tests/*.test.mjs
+node build.mjs
+python3 -m http.server 8080 --bind 127.0.0.1 --directory dist/public
+```
+
+[Åpne lokalt · Open locally · 本地预览](http://127.0.0.1:8080/) · [Fork og endringsforslag · Fork and send a PR · 派生仓库并提交更改](CONTRIBUTING.md)
+
+Den lokale visningen har ingen stemmedatabase. The static preview has no voting backend. 本地静态预览不连接投票数据库。

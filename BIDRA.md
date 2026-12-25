@@ -1,6 +1,6 @@
 # Bidra · Contribute · 参与开发
 
-Lag en fork av [thevoicefrominside](https://github.com/sendmailtodss-sudo/thevoicefrominside/fork). Klon din fork og opprett en gren. Eksemplet nedenfor kloner hovedrepoet for lokal lesing. Bytt ut `sendmailtodss-sudo` med GitHub-navnet ditt hvis du vil sende endringer.
+Lag en fork av [thevoicefrominside](https://github.com/sendmailtodss-sudo/Thevoicefrominside/fork). Klon din fork og opprett en gren. Eksemplet nedenfor kloner hovedrepoet for lokal lesing. Bytt ut `sendmailtodss-sudo` med GitHub-navnet ditt hvis du vil sende endringer.
 
 Fork the repository, replace `sendmailtodss-sudo` with your GitHub username, then run the commands below. Keep the original URL for a read-only local copy.
 
@@ -9,7 +9,7 @@ Fork the repository, replace `sendmailtodss-sudo` with your GitHub username, the
 **Git · Node.js 24 · Python 3.11+ · Git Bash / Unix**
 
 ```sh
-git clone https://github.com/sendmailtodss-sudo/thevoicefrominside.git tvfi
+git clone --depth 1 https://github.com/sendmailtodss-sudo/Thevoicefrominside.git tvfi
 cd tvfi
 git switch -c bidrag/tastatur
 export PYTHONUTF8=1
@@ -43,4 +43,4 @@ Open a focused pull request against `main`. Include test results and any remaini
 
 在 Windows 中可使用 `python` 替代 `python3`。打开 [本地预览](http://127.0.0.1:8080/)。大型文件从公开网站下载，校验失败时请报告文件路径和版本。修改 `website/public/` 中的文件后，在仓库根目录运行 `python3 website-tools/update-public.py 路径`，路径从 public 目录起算。测试挪威语、英语和简体中文的手机及键盘操作。向主仓库的 `main` 提交拉取请求，附上测试结果。仅使用虚构数据。
 
-[Åpne en pull request · Open a pull request · 创建拉取请求](https://github.com/sendmailtodss-sudo/thevoicefrominside/compare)
+[Åpne en pull request · Open a pull request · 创建拉取请求](https://github.com/sendmailtodss-sudo/Thevoicefrominside/compare)
