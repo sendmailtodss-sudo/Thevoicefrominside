@@ -1,0 +1,24 @@
+#planner { min-width: 0; padding: clamp(1rem, 3.5vw, 2.5rem); background: #fffef9; border-block-start: 4px solid #af8d68; }
+.period { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: .25rem 1rem; }
+.period-error:not(:empty) { padding: .6rem .8rem; color: #732e23; border-inline-start: 3px solid; background: #fff0e7; }
+.planner-section { border-block-start: 1px solid var(--border); margin-block-start: 1.5rem; padding-block-start: 1rem; }
+#tasks { list-style: none; padding: 0; }
+#tasks li { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: .5rem; align-items: center; border-block-end: 1px solid var(--border); padding-block: .6rem; }
+#tasks li > label { min-height: 44px; display: flex; align-items: flex-start; gap: .65rem; overflow-wrap: anywhere; cursor: pointer; }
+#tasks input { flex: none; margin: .3rem 0 0; inline-size: 1.1rem; block-size: 1.1rem; accent-color: var(--leaf); }
+#tasks small { display: block; color: var(--muted); }
+#tasks input:checked + span > strong { text-decoration: line-through; }
+#tasks button { padding-inline: .6rem; }
+.planner-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+#task-form { border: 1px solid var(--border); padding: .8rem clamp(.8rem, 2vw, 1.25rem) 1.1rem; background: #f2f2ea; }
+#task-form .field { margin-block: .35rem 1rem; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media(max-width:36rem) {
+  #tasks li { grid-template-columns: 1fr; }
+  #tasks .planner-actions { padding-inline-start: 1.7rem; }
+}
+@media print {
+  #printout { display: block; }
+  #printout h1 { font-size: 22pt; }
+  #printout li { white-space: pre-wrap; overflow-wrap: anywhere; break-inside: avoid; padding-block: .4em; border-bottom: 1px solid #aaa; }
+}

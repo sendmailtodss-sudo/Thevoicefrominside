@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "status": "PASS",
+  "manifest_sha256": "f5a141ef86c609e33302cab23f42fb57df9b4f3887600abbad162d9add0ea7da",
+  "blockers": [],
+  "physical_iPhone_verified": false,
+  "proofs": [
+    {
+      "file": "release-evidence/chromium-nb.json",
+      "sha256": "8851549045007593cb4285faaff24a30160a8ba74999d6b49bd571eca594ca80"
+    },
+    {
+      "file": "release-evidence/chromium-en.json",
+      "sha256": "c23937e565aba28eb041bf96be910911748b05142f0cc460024fb8b6bf2c06c1"
+    },
+    {
+      "file": "release-evidence/webkit-nb.json",
+      "sha256": "c3276002fdee72feb32c41d8264ef97f55e57ce246d679430bffa648c63231c3"
+    },
+    {
+      "file": "release-evidence/webkit-en.json",
+      "sha256": "69b8eb95c3b10df09aa47609342c44ab669dcd2c3f2ce4991d6aec3ddca6dfd8"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "G054",
+      "source": "Arbeidsordre 17. november, W38 og W93",
+      "change": "Den ordinære rullefilmen viser et dekodet bilde ved stopp, revers og to scenehopp.",
+      "checks": [
+        "stopped_picture_unchanged",
+        "reverse_changed_picture",
+        "reverse_frame_reference",
+        "hops",
+        "loaded_files",
+        "range"
+      ]
+    },
+    {
+      "id": "G056",
+      "source": "Arbeidsordre 17. november, W93",
+      "change": "Første stillbilde etter vanlig filminngang er prøvd mot kilden i begge motorer.",
+      "checks": [
+        "geometry",
+        "film_entry"
+      ]
+    },
+    {
+      "id": "G057",
+      "source": "Arbeidsordre 17. november, W138 og W69",
+      "change": "Rulleposisjonen ved inngangen er kontrollert ved endret mobilhøyde og når visningsflaten endrer retning.",
+      "checks": [
+        "viewport_resize_preserved",
+        "orientation_preserved"
+      ]
+    },
+    {
+      "id": "ENTRY-FILM",
+      "source": "Combined public entry and continuous film release",
+      "change": "Norwegian and English entries expose the new continuous film alongside the retained interactive journey.",
+      "checks": [
+        "new_entry",
+        "range"
+      ]
+    },
+    {
+      "id": "DAGBOK-20261203",
+      "source": "Redaksjonell publisering av Hit, men ikke lenger",
+      "change": "Datert norsk dagbokinnlegg, kildeutdrag, mottakerstatus, arkiv og meny.",
+      "checks": [
+        "source_hashes",
+        "entry_filter_mobile_desktop",
+        "local_anchors",
+        "last_recipient_link",
+        "separate_editorial_and_publication_dates"
+      ]
+    },
+    {
+      "id": "DAGBOK-20261203-STATUS",
+      "source": "Redaksjonell publisering av Hit, men ikke lenger",
+      "change": "Den godkjente mottakerstatusen og dagbokteksten er verifisert mot de opprinnelige kildene med den autoriserte rettingen av innsattnummeret.",
+      "checks": [
+        "source_hashes",
+        "entry_filter_mobile_desktop",
+        "local_anchors",
+        "last_recipient_link",
+        "separate_editorial_and_publication_dates"
+      ]
+    },
+    {
+      "id": "LEGACY-FILM-ROUTES",
+      "source": "Front-page publication assignment, December 8 2026",
+      "change": "Both localized routes preserve the original interactive film and verified standalone film links.",
+      "checks": [
+        "loaded_entry_sha256",
+        "geometry",
+        "viewport_resize_preserved",
+        "orientation_preserved",
+        "film_entry",
+        "hops",
+        "real_desktop_wheel",
+        "range",
+        "legacy_full_film"
+      ]
+    },
+    {
+      "id": "BERGEN-WRITERS-20261216",
+      "source": "Prosjekteiers bekreftelse 16. desember 2026",
+      "change": "Innsattnumrene 260146 og 250418 er tilknyttet Bergen fengsel. Tekster med det eldre nummerformatet er kontrollert etter den uttrykkelige rettingen.",
+      "checks": [
+        "approved_writer_number_correction",
+        "bergen_writer_assignments",
+        "source_hashes"
+      ]
+    },
+    {
+      "id": "FILM-MASTER-AND-CHAPTERS",
+      "source": "Den oppdaterte filmreisen, desember 2026",
+      "change": "Begge nettlesermotorer dekoder den sammenhengende filmen og samtlige aktiverte skrollklipp.",
+      "checks": [
+        "native_film_sequence",
+        "film_entry",
+        "hops",
+        "new_entry"
+      ]
+    },
+    {
+      "id": "SPLIT-HOMEPAGE",
+      "source": "Skisse for forsiden og oppdatering 16. desember 2026",
+      "change": "To rom, diamant, arkiv og kunstverk er kontrollert på mobil og skrivebord på begge språk.",
+      "checks": [
+        "homepage"
+      ]
+    }
+  ],
+  "known_limitations": [
+    "Ekte Chromium og WebKit på Linux, mobilberøring og visningsflate er emulert. Fysisk iPhone er ikke testet.",
+    "Kontrollen av de publiserte dagbokfilene verifiserer regresjon mot opprinnelig godkjente bytes. Individuelle utsendinger, juridiske tjenester og statistikkmottak inngår ikke."
+  ]
+}

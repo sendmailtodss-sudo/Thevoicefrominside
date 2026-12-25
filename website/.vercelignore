@@ -1,0 +1,4 @@
+dist/
+.vercel/
+SOURCE-ALLOWLIST.json
+BUILD-RESULT.json

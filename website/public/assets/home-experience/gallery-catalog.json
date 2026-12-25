@@ -1,0 +1,153 @@
+{
+  "schema": 1,
+  "mode": "editorial",
+  "items": [
+    {
+      "id": "fri-presse",
+      "titles": [
+        "Fri presse",
+        "Free press"
+      ],
+      "image": "/design-assets/approved-illustrations/fri-presse-c2082aa9b1401973757fc9f9520dada4c4e36ac98651a99a03fe2059e0c37a58.webp",
+      "type": "art",
+      "links": [
+        "/kunstfellesskap/verk/fri-presse/",
+        "/en/creative-community/art/fri-presse/"
+      ],
+      "approved": true,
+      "credit": [
+        "KI-assistert illustrasjon · Innsatt 260146",
+        "AI-assisted illustration · Innsatt 260146"
+      ]
+    },
+    {
+      "id": "rico",
+      "titles": [
+        "R.I.C.O.",
+        "R.I.C.O."
+      ],
+      "type": "music",
+      "image": "/assets/journey/finished/music-send-keys-ece802c057c8ad9c.webp",
+      "links": [
+        "/musikk/",
+        "/en/music/"
+      ],
+      "audio": "/assets/romlyd/rico.mp3",
+      "approved": true,
+      "credit": [
+        "DJ Advanze · Bergen fengsel, 2025 · FL Studio 2020",
+        "DJ Advanze · Bergen Prison, 2025 · FL Studio 2020"
+      ]
+    },
+    {
+      "id": "lar-bak-murene",
+      "titles": [
+        "LAR bak murene",
+        "LAR behind the walls"
+      ],
+      "image": "/design-assets/approved-illustrations/lar-bak-murene-80643262351fb9d6e4de954d72707ed2fb72610c7d8a3e6296027439d3b07136.webp",
+      "type": "art",
+      "links": [
+        "/kunstfellesskap/verk/lar-bak-murene/",
+        "/en/creative-community/art/lar-bak-murene/"
+      ],
+      "approved": true,
+      "credit": [
+        "KI-assistert illustrasjon · Innsatt 260146",
+        "AI-assisted illustration · Innsatt 260146"
+      ]
+    },
+    {
+      "id": "filmreisen",
+      "titles": [
+        "Filmreisen",
+        "The film journey"
+      ],
+      "type": "film",
+      "image": "/assets/journey/finished/opening-filmreisen-27d8a6a7c090.webp",
+      "links": [
+        "/#film",
+        "/en/#film"
+      ],
+      "approved": true,
+      "credit": [
+        "Film · Stemmen fra innsiden",
+        "Film · The Voice from Inside"
+      ]
+    },
+    {
+      "id": "dna",
+      "titles": [
+        "DNA-skulpturen",
+        "DNA sculpture"
+      ],
+      "type": "sculpture",
+      "image": "/assets/journey/dna.webp",
+      "model": "/design-assets/dna-sculpture-trellis2.glb",
+      "links": [
+        "/galleri-3d/",
+        "/en/galleri-3d/"
+      ],
+      "approved": true,
+      "credit": [
+        "KI-generert skulptur · Microsoft TRELLIS.2",
+        "AI-generated sculpture · Microsoft TRELLIS.2"
+      ]
+    },
+    {
+      "id": "romlyd",
+      "titles": [
+        "Musikk fra innsiden",
+        "Music from inside"
+      ],
+      "type": "music",
+      "image": "/assets/journey/finished/music-send-keys-ece802c057c8ad9c.webp",
+      "links": [
+        "/musikk/",
+        "/en/music/"
+      ],
+      "audio": "/assets/romlyd/tro.wav",
+      "approved": true,
+      "credit": [
+        "Lydprøve · Stemmen fra innsiden",
+        "Audio sample · The Voice from Inside"
+      ]
+    },
+    {
+      "id": "gjenbruk",
+      "titles": [
+        "Gjenbruk",
+        "Reuse"
+      ],
+      "image": "/design-assets/approved-illustrations/gjenbruk-c38d5fda603e9bb4f7d6e6bfd6c946aaf7a6db749ae47aadf1e6f38ac39bd797.webp",
+      "type": "art",
+      "links": [
+        "/kunstfellesskap/verk/gjenbruk/",
+        "/en/creative-community/art/gjenbruk/"
+      ],
+      "approved": true,
+      "credit": [
+        "KI-assistert illustrasjon · Innsatt 260146",
+        "AI-assisted illustration · Innsatt 260146"
+      ]
+    },
+    {
+      "id": "fem-minutter-i-skolegangen",
+      "titles": [
+        "Fem minutter i skolegangen",
+        "Five minutes in the school corridor"
+      ],
+      "image": "/design-assets/new-works/fem-minutter-i-skolegangen.webp",
+      "type": "art",
+      "links": [
+        "/kunstfellesskap/verk/fem-minutter-i-skolegangen/",
+        "/en/creative-community/art/fem-minutter-i-skolegangen/"
+      ],
+      "approved": true,
+      "credit": [
+        "KI-assistert illustrasjon · Innsatt 260146",
+        "AI-assisted illustration · Innsatt 260146"
+      ]
+    }
+  ]
+}

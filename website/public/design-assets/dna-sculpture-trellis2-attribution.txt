@@ -1,0 +1,2 @@
+DNA sculpture (generated asset)
+Generated for Stemmen fra innsiden with Microsoft TRELLIS.2 via Hugging Face, November 2026. The generated GLB is hosted locally; visiting the gallery does not call the model or an external inference service. TRELLIS.2 model and code: https://huggingface.co/microsoft/TRELLIS.2 (MIT license; consult the model card for details).

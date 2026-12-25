@@ -1,0 +1,53 @@
+body[data-alarmen-reading] .alarmen-options > summary,
+body[data-alarmen-reading] .alarmen-share-card > summary {
+  cursor: pointer; font: 500 14px/1.5 system-ui, sans-serif;
+  color: #dce2e5; padding: 11px 0; min-height:44px; box-sizing:border-box;
+}
+body[data-alarmen-reading] .alarmen-options { margin: 12px 0; }
+body[data-alarmen-reading] .alarmen-options .diary-read-tools { margin: 0; }
+body[data-alarmen-reading] .alarmen-ready > .alarmen-duplicate { display:none; }
+body[data-alarmen-reading] .alarmen-next {
+  margin-top: 36px; padding-top: 20px; border-top: 1px solid #555e67;
+}
+body[data-alarmen-reading] .alarmen-next > span {
+  display:block; color:var(--ed-muted); font: 13px/1.5 system-ui, sans-serif;
+}
+body[data-alarmen-reading] .alarmen-next > a {
+  display:block; padding: 6px 0; min-height:44px; font: 20px/1.55 Georgia,serif;
+}
+body[data-alarmen-reading] .alarmen-share-card img { max-width:100%; height:auto; display:block; }
+body[data-alarmen-reading] article[data-reader-theme="light"] .alarmen-options > summary,
+body[data-alarmen-reading] article[data-reader-theme="light"] .alarmen-next > span,
+body[data-alarmen-reading] article[data-reader-theme="light"] .alarmen-next > a { color:#25282d; }
+@media screen and (max-width:600px) {
+  body[data-alarmen-reading][data-diary-reading] .reading::before { height:18px; margin-bottom:18px; }
+  body[data-alarmen-reading] .reading.alarmen-ready > .diary-reader-heading { margin-bottom: 0; }
+  body[data-alarmen-reading] .diary-reader-heading > h1 { margin-top:3px; font-size:38px; }
+  body[data-alarmen-reading] .reading.alarmen-ready > .note { margin:10px 0 18px; }
+}
+.alarmen-section,.alarmen-meta{display:none}
+@media screen and (max-width:600px){
+body[data-alarmen-reading] .sfi-brand-mark,body[data-alarmen-reading] .sfi-brand small{display:none}
+body[data-alarmen-reading] main{width:calc(100% - 32px)!important;margin:17px auto 64px!important}
+body[data-alarmen-reading][data-diary-reading] .reading.alarmen-ready{padding:22px 19px!important;border:0;background:#171a1e}
+body[data-alarmen-reading][data-diary-reading] .reading.alarmen-ready::before{content:none!important}
+body[data-alarmen-reading] .reading.alarmen-ready .diary-reader-heading{display:block!important;border:0!important;border-top:1px solid #555e67!important;padding:13px 0 0!important;margin:0!important}
+body[data-alarmen-reading] .diary-reader-heading>.diary-date-field,body[data-alarmen-reading] .diary-reader-heading>.diary-author{display:none!important}
+body[data-alarmen-reading] .alarmen-section{display:block;font:700 15px/20px system-ui,sans-serif;color:inherit;text-decoration:none}
+body[data-alarmen-reading] .reading.alarmen-ready h1{font:700 47px/56px Georgia,serif!important;margin:10px 0 13px!important}
+body[data-alarmen-reading] .alarmen-meta{display:block;font:14px/20px system-ui,sans-serif;margin:0!important;color:inherit}
+body[data-alarmen-reading] .reading.alarmen-ready > .note{font:italic 15px/24px Georgia,serif!important;background:none!important;border:0!important;padding:0!important;margin:20px 0 25px!important}
+body[data-alarmen-reading] .reading.alarmen-ready > div[lang] > p:first-child{margin-top:0!important}
+}
+@media screen and (max-width:600px){
+body[data-alarmen-reading] .sfi-header:has(.alarmen-menu){position:relative;z-index:10;box-sizing:border-box;height:59px;background:#101214;border-bottom:1px solid #555e67}
+body[data-alarmen-reading] .sfi-header:has(.alarmen-menu) .sfi-top{height:58px;box-sizing:border-box;padding:0 16px}
+body[data-alarmen-reading] .sfi-header:has(.alarmen-menu) .sfi-brand{color:#f1f2f1;font:700 13px/20px system-ui,sans-serif;letter-spacing:.04em}
+body[data-alarmen-reading] .sfi-header:has(.alarmen-menu) .sfi-menu-button{display:none!important}
+body[data-alarmen-reading] .alarmen-menu{position:absolute;right:12px;top:6px;color:#f1f2f1;font:14px/20px system-ui,sans-serif}
+body[data-alarmen-reading] .alarmen-menu>summary{margin-left:auto;padding:12px 4px;cursor:pointer;list-style:none;width:max-content}
+body[data-alarmen-reading] .alarmen-menu[open]{width:calc(100% - 24px);background:#171a1e;box-shadow:0 4px 8px #0006}
+body[data-alarmen-reading] .alarmen-menu .sfi-navigation{display:block!important}
+body[data-alarmen-reading] .reading.alarmen-ready h1{margin-top:14px!important;margin-bottom:16px!important}
+body[data-alarmen-reading] .reading.alarmen-ready > .note{margin-bottom:30px!important}
+}

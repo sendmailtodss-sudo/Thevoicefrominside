@@ -1,0 +1,29 @@
+UTKAST – IKKE SENDT
+
+Til: sigmund.mohn@ssb.no
+Eventuelt faglig kontaktalternativ: reid.jone.stene@ssb.no
+Adressene er kontrollert på SSBs side for Straffereaksjoner 1. november 2026.
+
+Emne: Datagrunnlag for skyldutfall etter kjønn i lagmannsrettene
+
+Hei,
+
+Jeg arbeider med Stemmen fra innsiden og ønsker å avklare hvilke offisielle data som kan brukes til å undersøke domfellelser og frifinnelser etter tiltaltes registrerte kjønn i lagmannsrettene, for 2019–2025. Målet er en etterprøvbar analyse som ikke blander sakstall, personantall og reaksjoner.
+
+Jeg har hentet tabell 13725 og ser 946 registrerte straffereaksjoner med lagmannsrett som rettsinstans i 2025. Tabellen har ikke kjønn, mens tabell 13724 har kjønn uten rettsinstans. Vi er kjent med at straffereaksjonsstatistikken i seg selv ikke gir antallet frifunne, og vil ikke beregne frifinnelsesrater fra disse tallene.
+
+Kan dere hjelpe med følgende avklaringer?
+
+1. Finnes en offentlig tabell eller et anonymt aggregert uttrekk som kombinerer registrert kjønn, lagmannsrett som instans, reaksjonstype og år? Kan de enkelte lagmannsrettene skilles, eller finnes bare instansnivået?
+2. Finnes hos SSB noen annen kilde eller tilgjengelig kobling som omfatter både full frifinnelse, blandet skyldutfall og domfellelse i samme definerte populasjon? Vi ønsker ikke persondata; dersom slike opplysninger ikke finnes hos dere, er riktig dataeier/kontaktpunkt nyttig.
+3. Hvordan skal særreaksjoner og eventuelle reaksjoner uten ordinær skyldkonstatering skilles i en analyse som gjelder domfellelsesutfall?
+4. Hva er den presise betydningen av rettsinstansvariabelen når en sak har vært anket, delvis endret, opphevet eller senere behandlet i Høyesterett? Kan endelig registrert instans og selve skyldavgjørelsens instans være forskjellige?
+5. Er det kjente registrerings- eller etterslepsendringer i 2019–2025 som påvirker sammenlignbarheten mellom år?
+
+For en eventuell spesialtabell ønsker vi tydelig angitt enhet, nevner, ukjente kjønn/utfall, registertidspunkt og undertrykking av små celler. Årsopplysninger bør gis samlet for landet og etter instans, eventuelt domstol hvis tilgjengelig. Vi ønsker ikke å få utlevert identifiserbare tiltalte eller ansatte, og kjønn skal ikke anslås fra navn.
+
+Eksisterende tabeller eller en metodisk avklaring er nyttig selv om den fulle krysstabellen ikke lar seg lage. Oppgi eventuelt kostnadsanslag før det bestilles betalingspliktig arbeid.
+
+Med vennlig hilsen
+Stemmen fra innsiden
+[sett inn navn/signatur og ønsket svaradresse]

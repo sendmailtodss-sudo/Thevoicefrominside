@@ -1,0 +1,86 @@
+{
+  "title": "Stemmen fra innsiden — illustrert introduksjon",
+  "duration_seconds": 50,
+  "resolution": [
+    960,
+    540
+  ],
+  "fps": 24,
+  "audio": "none",
+  "provenance": "Existing public BookArt illustration assets matched to verified R8 entries by path and web SHA-256; illustrated and AI-assisted, not documentary footage. page is the R8 physical PDF page; r7_file_page is the historical asset filename number.",
+  "sources": [
+    {
+      "page": 366,
+      "r7_file_page": 340,
+      "path": "/design-assets/approved-illustrations/book-page-366-aa4a00416864d4de6e1160f80e4a3e336e62673613cef6adbcbd7ee4dc7fcd0d.webp",
+      "sha256": "933928a5a18357cb92411edba7d8f6bdbc67333adc9a667057e633153ca5877b",
+      "work_title_no": "Etterord · Kors på halsen",
+      "edition": "R8"
+    },
+    {
+      "page": 14,
+      "r7_file_page": 14,
+      "path": "/design-assets/approved-illustrations/book-page-14-3732d45ca359dfb5e8b1521925dd6fecf6174042586b60f3c2b60c08f525006e.webp",
+      "sha256": "211abfda35c9762f2f8c09e6937d6dbc406a3e5a4598a17717831f9387381e08",
+      "work_title_no": "Til barnet mitt, til familien",
+      "edition": "R8"
+    },
+    {
+      "page": 336,
+      "r7_file_page": 310,
+      "path": "/design-assets/approved-illustrations/book-page-336-974e10cb397cb7e591b8c91e29dee509366643646fddf824da1e09c394e46e04.webp",
+      "sha256": "cb75db6490bab45d6e3178033d1d1dac20d52bdeab8fce256fc9b31a1589470e",
+      "work_title_no": "En motvekt som kan brukes",
+      "edition": "R8"
+    },
+    {
+      "page": 348,
+      "r7_file_page": 322,
+      "path": "/design-assets/approved-illustrations/book-page-348-18f9c815f4b6230cf52174109c42b4bdf1ea40c66a7085dcc5d7a56306e50995.webp",
+      "sha256": "af1daa20f59f8581c330a9d94ce5846c3b60203b6fcd2c701add4b2caf76aebe",
+      "work_title_no": "Når dørene til kunnskapen stenges",
+      "edition": "R8",
+      "corrected": true,
+      "illustration_revision": "2026-10-30",
+      "original_source_sha256": "1206d5e04b8e79d10c23ad949fe489984ca77bd2e3cc2b2865f3629f35b29cac",
+      "original_web_sha256": "7ae421c6b4fb72b8abbb32ec9bc0d4a908cc2c347f0890c1576d77e2d4dd7648"
+    },
+    {
+      "page": 366,
+      "r7_file_page": 340,
+      "path": "/design-assets/approved-illustrations/book-page-366-aa4a00416864d4de6e1160f80e4a3e336e62673613cef6adbcbd7ee4dc7fcd0d.webp",
+      "sha256": "933928a5a18357cb92411edba7d8f6bdbc67333adc9a667057e633153ca5877b",
+      "work_title_no": "Etterord · Kors på halsen",
+      "edition": "R8"
+    }
+  ],
+  "cards": [
+    {
+      "start_seconds": 0,
+      "end_seconds": 10,
+      "text": "Et menneske. En fortelling."
+    },
+    {
+      "start_seconds": 10,
+      "end_seconds": 20,
+      "text": "Se mennesket bak saksnummeret."
+    },
+    {
+      "start_seconds": 20,
+      "end_seconds": 30,
+      "text": "Spørsmål som fortjener svar."
+    },
+    {
+      "start_seconds": 30,
+      "end_seconds": 40,
+      "text": "Finn ordene. Ta neste steg."
+    },
+    {
+      "start_seconds": 40,
+      "end_seconds": 50,
+      "text": "Stemmen fra innsiden / Innsatt 260146"
+    }
+  ],
+  "persistent_label": "Illustrert med bokkunst · KI-assistert · Innsatt 260146",
+  "mp4_sha256": "7ac80698f91ecd458a1c751fecfcc17f990276ed14be2e7a0ad23ea48cb4239b"
+}
