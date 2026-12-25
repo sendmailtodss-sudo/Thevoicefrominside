@@ -3,7 +3,7 @@
 export const practical = {
   meeting: {
     title: ['Ansvarsgruppemøte', 'Coordination meeting', '协调会议'],
-    recipient: 'Kontaktbetjent',
+    recipient: 'Kontaktbetjenten',
     options: [
       ['Få en plan sammen', 'Make a plan together', '一起制定计划',
         'Jeg ønsker et ansvarsgruppemøte der vi lager en felles plan. Kan vi avtale hvem som gjør hva, når vi følger opp og hvem jeg kan kontakte underveis?'],

@@ -3776,8 +3776,8 @@
     "sha256": "4bb907aaf0765f49c43af1ae819efbf576a5c370ec4363b0768af490e454565d"
   },
   "en/custody-support/index.html": {
-    "bytes": 2412,
-    "sha256": "c989e5d3f3be9402e8103ada6d022a941b76ec085194d0c0c3a2081da08f22a6"
+    "bytes": 2438,
+    "sha256": "2ff042895d656a6aa73797c5e58634e58968572334c60a6ca8dc6129a259fb01"
   },
   "en/dagbok/2026-11-07-gi-joe/index.html": {
     "bytes": 19691,
@@ -4895,29 +4895,45 @@
     "bytes": 11745,
     "sha256": "52f15c68736124bbdf73042b2d9c8fc05581f7c76b56ec2bdd7d2b3493071012"
   },
+  "soningshjelp-brevvalg.mjs": {
+    "bytes": 26669,
+    "sha256": "3375d814f7bc3b7be27e50b797e608c03631388baff92c2d07194ea6bf9f1a4a"
+  },
   "soningshjelp-catalog.mjs": {
     "bytes": 22374,
     "sha256": "2dbb23833c1eeb0824f330c2755716f2b2f67d23d006daa7891f043a3af77273"
   },
   "soningshjelp-handbook.mjs": {
-    "bytes": 25262,
-    "sha256": "5138f9359a5b1b781d0a00811462815eca33736326a7ea7ab93736bed792ab87"
+    "bytes": 21852,
+    "sha256": "0b0e78c8ff9e4455da01fb4210e685017c35fd901f3a890c3c873b626aff800a"
+  },
+  "soningshjelp-praktisk.mjs": {
+    "bytes": 19460,
+    "sha256": "e60a22facbac361aacffee74bbab5d4145a822940f602a3f76f65b419cdde6f1"
   },
   "soningshjelp-resources.mjs": {
     "bytes": 12136,
     "sha256": "27db8ffd21d876ab18bb7e9533b8b3f9aee0c296a45e83b18f0009c1b69dad86"
   },
+  "soningshjelp-tastatur.mjs": {
+    "bytes": 2393,
+    "sha256": "6bd12c834502d1e183a843ac2a88104ca654e3654514ab1b7c169fe59e3aab90"
+  },
+  "soningshjelp-valg.mjs": {
+    "bytes": 18991,
+    "sha256": "a427a8714058c778c4ee37585d8b9181fda9173997df46a2f86934e44cdd1714"
+  },
   "soningshjelp.css": {
-    "bytes": 5490,
-    "sha256": "619513296f0dd4158f609c6335456740aa3b50980d470a52fcc4afd18c6c3291"
+    "bytes": 8170,
+    "sha256": "84a5cdaf39ae304a07984f8992fcdd1069aa6d8342300ffb216cf9a2c87c9d09"
   },
   "soningshjelp.mjs": {
-    "bytes": 35772,
-    "sha256": "d9d5bc5cdcc103c2f6547727cefc906af08977c7aea982f2acc1ee3daf070407"
+    "bytes": 35275,
+    "sha256": "1649385a22bb408120c2e32bd139fda8073900876e52c0acdf47eaf01a9343bc"
   },
   "soningshjelp/index.html": {
-    "bytes": 2422,
-    "sha256": "446538a2005d69634f43e91f11a76bd67343d31eaf927c6620e3df486ac46fde"
+    "bytes": 2433,
+    "sha256": "59c8edc509933c5f268e09c0eb1e1fbbd1be239f3aee1d0036139f1ffb868402"
   },
   "soningsplanlegger/index.html": {
     "bytes": 4383,

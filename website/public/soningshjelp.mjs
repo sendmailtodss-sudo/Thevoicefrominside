@@ -2,7 +2,7 @@ import {pdfButton} from './assets/inmaite/letters.mjs';
 import {addDictation} from './assets/inmaite/dictation.mjs';
 import { topics, interpretSituation, makeDraft } from './soningshjelp-catalog.mjs';
 import { getSoningshjelpResources } from './soningshjelp-resources.mjs';
-import { renderHandbook } from './soningshjelp-handbook.mjs';
+import { startChoices } from './soningshjelp-valg.mjs';
 
 const en = document.documentElement.lang === 'en';
 const lang = en ? 'en' : 'no';
@@ -133,8 +133,9 @@ if (zh) {
   set('.intro a','← 返回 InmAIte');
   document.querySelector('.intro a').href='/rom/inmaite/?lang=zh-Hans';
   set('h1','服刑帮助');
-  set('.intro p','选择主题，点开想了解的内容，查看简明解答和 Jussbuss《服刑人员手册》的对应页码。中文界面未经独立审核，收件人、参考资料和信件使用挪威语。');
+  set('.intro p','选择需要的帮助，点选答案，即可生成挪威语信件。');
   document.querySelector('#interview').setAttribute('aria-label','问题与信件');
+  set('aside summary','隐私和离线使用');
   set('aside h2','如何使用您的回答');
   set('aside p','回答仅保留在此标签页中。请勿填写姓名或身份证号码。关闭或刷新页面后，回答会消失。');
   set('aside p:nth-of-type(2)','由您决定信件内容及收件人。寄出前请核对地址和期限。');
@@ -244,20 +245,14 @@ function nav(next, go, disabled = false) {
   return bar;
 }
 function situation() {
-  const progress = view.querySelector('.progress');
-  progress.hidden = true;
-  const interview = node('div');
-  interview.hidden = true;
-  renderHandbook(view, zh ? 'zh' : en ? 'en' : 'nb', topic => {
-    answers.topics = toggle(answers.topics, topic, true);
-    move(1);
-  }, () => {
-    view.querySelector('.handbook').hidden = true;
-    progress.hidden = false;
-    interview.hidden = false;
-    interview.querySelector('h2').focus();
+  view.replaceChildren();
+  startChoices(view, zh ? 2 : en ? 1 : 0, () => {
+    view.replaceChildren();
+    view.append(button(zh ? '← 所有主题' : t('← Alle temaer', '← All topics'), () => move(0), 'plain'));
+    extendedInterview();
   });
-  const first = view.childElementCount;
+}
+function extendedInterview() {
   title(t('Hva trenger du å ordne?', 'What do you need to sort out?'));
   view.append(node('p', t('Skriv noen ord for å få forslag til temaer og opplysninger du kan bekrefte. Du kan også gå rett til temalisten.', 'Write a few words to get suggestions for topics and details you can confirm. You can also go straight to the topic list.')));
   const input = field(view, t('Situasjonen min (valgfritt)', 'My situation (optional)'), answers.situation, v => answers.situation = v, true);
@@ -267,9 +262,6 @@ function situation() {
   const group = choices(view, t('Hva beskriver situasjonen din nå? (valgfritt)', 'Which describes your situation now? (optional)'));
   for (const [id, label] of contexts) option(group, 'context', id, label, answers.context === id, () => answers.context = id, true);
   nav(t('Se temaer →', 'Review topics →'), () => move(1));
-  interview.append(...Array.from(view.children).slice(first));
-  interview.prepend(button(zh ? '← 所有主题' : t('← Alle temaer', '← All topics'), () => move(0), 'plain'));
-  view.append(interview);
 }
 function reviewFacts(interpretation) {
   const facts = [
