@@ -75,8 +75,8 @@ async def inspect_front(pg, locale, origin, manifest, film, width, height):
     await pg.evaluate("document.fonts.ready")
     await expect(pg.locator("html")).to_have_attribute("lang", locale)
     routes = {
-        "nb": ["/dagbok/", "/kunstfellesskap/", "/rom/inmaite/", "/kunstfellesskap/#forum", "/rom/99-problemer/"],
-        "en": ["/en/dagbok/", "/en/creative-community/", "/rom/inmaite/?lang=en", "/en/creative-community/#forum", "/rom/99-problemer/?lang=en"],
+        "nb": ["/dagbok/", "/rom/inmaite/", "/rom/99-problemer/"],
+        "en": ["/en/dagbok/", "/rom/inmaite/?lang=en", "/rom/99-problemer/?lang=en"],
     }
     links = pg.locator(".five nav a")
     expected = routes[locale]

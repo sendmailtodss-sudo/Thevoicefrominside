@@ -7,18 +7,16 @@
  function placeDirectionMenu(){if(header)document.documentElement.style.setProperty('--direction-panel-top',Math.max(8,Math.min(header.getBoundingClientRect().bottom+8,innerHeight-240))+'px')}
  document.querySelectorAll('[data-direction-menu]').forEach(d=>d.addEventListener('toggle',placeDirectionMenu));addEventListener('resize',placeDirectionMenu);placeDirectionMenu();
  const direction=window.SFIDirection?.current||document.body.dataset.siteDirection;
- // The public reading pages use the same five direct links as the homepage.
+ // The public reading pages use the same prison links as the homepage.
  if(header && /^\/(?:en\/)?(?:dagbok|boken|kunstner|artist|collaborate|om-oss|about|inmaite|klagehjelp|rettsspeil)(?:\/|$)/.test(location.pathname)){
   const nav = header.querySelector('nav');
   if(!nav) return;
   const language = locale();
   const index = {no:0,en:1,zh:2}[language];
   const dictionary = [
-   ['Dagboken','Diary','日记','/dagbok/','/en/dagbok/'],
-   ['Galleriet','The Gallery','画廊','/kunstfellesskap/','/en/creative-community/'],
-   ['InmAIte','InmAIte','InmAIte','/rom/inmaite/','/rom/inmaite/?lang=en'],
-   ['Fellesskapet','Community','互助社区','/kunstfellesskap/#forum','/en/creative-community/#forum'],
-   ['Boken','Book','书籍','/rom/99-problemer/','/rom/99-problemer/?lang=en']
+   ["Dagboken", "Diary", "日记", "/dagbok/", "/en/dagbok/"],
+   ["InmAIte", "InmAIte", "InmAIte", "/rom/inmaite/", "/rom/inmaite/?lang=en"],
+   ["99 problemer", "99 Problems", "99个问题", "/rom/99-problemer/", "/rom/99-problemer/?lang=en"]
   ];
   const list = document.createElement('ul');
   for(const item of dictionary){
