@@ -188,3 +188,192 @@ Vi skal være åpne for kritikk, også av oss selv.
 **Prosjektet er under utvikling. Flere av løsningene som beskrives her, er mål vi arbeider mot.**
 
 *Innsatt 260146 · Dagbok fra innsiden*
+
+---
+
+## English
+
+**An activist project for people in prison, people who have served time and everyone who wants to change society.**
+
+### Why I started this project
+
+I started this project inside a Norwegian prison.
+
+My own story, the book I’m writing, my diary and my encounters with Norway’s justice system and correctional services have given me a perspective on society that I want to share with you.
+
+I write as **inmate 260146**.
+
+I want to show what happens behind prison walls, how decisions are made, the reasons given for them and what they mean for the people who have to live with them.
+
+I want other people in prison to have the same chance to tell their stories.
+
+Here, you should be able to read a personal account alongside the documents behind it. You should be able to examine the evidence, ask questions and make up your own mind.
+
+I want to turn those experiences into collective action. The struggle reaches beyond prison walls.
+
+### What are we fighting for?
+
+#### Prevention
+
+What leads young people into crime? What happens to them when they go to prison? What do we do when people develop substance use problems while serving a sentence?
+
+We want to explore how society can intervene earlier and how people can serve their sentences in ways that give them a better chance of building a different life.
+
+#### Mental health, PTSD and anxiety
+
+**We are the face of PTSD.**
+
+We want people to understand what imprisonment, isolation, powerlessness, fear and distressing experiences can do to a person.
+
+We also want to draw attention to sexual acts without consent, violations of personal boundaries and what happens when suspicion directed at one person affects a whole group of people in prison.
+
+Those who experience this should have the chance to describe how it affects them.
+
+#### Overdose deaths and reoffending
+
+Who is responsible when someone leaves prison without the support they need?
+
+When someone dies of an overdose after release, who investigates what could have been done differently?
+
+Who answers to the public when crime prevention measures fall short of what society expects?
+
+We want to examine how the way prisons are run relates to substance use, mental health, the transition out of prison, support after release and reoffending.
+
+We want people to understand the statistics and see the human beings behind the numbers.
+
+#### Support after release and a sense of belonging
+
+**What kind of life will you walk out into?**
+
+We want to build a community where people can learn skills, work together, express themselves and discover what they can do.
+
+Through art, music, literature, technology and collaboration, we want to connect people on both sides of the prison walls.
+
+#### Holding public authorities accountable
+
+We want to examine how people in positions of power exercise that power in practice.
+
+When public authorities make decisions that profoundly affect someone’s life, people should be able to examine the basis for those decisions and question those responsible.
+
+We will work for greater transparency, better documentation and a genuine opportunity to scrutinise decisions.
+
+### What are we building?
+
+#### Dagbok fra innsiden · Diary from Inside
+
+A place for people who are in prison or have served time to tell their own stories.
+
+The writer’s anger, humour, frustration, vulnerability and personality should survive editing and translation.
+
+Readers should be able to follow a story to the decisions, reports and other sources behind it.
+
+[Read the diary](https://thevoicefrominside.dev/en/dagbok/)
+
+#### InmAIte
+
+Our vision is a digital assistant that makes it easier for people in prison to understand and exercise their rights.
+
+We want InmAIte to help people
+
+- navigate the practicalities of serving a sentence
+- prepare a complaint or appeal
+- request access to records
+- understand official decisions in plain language
+- organise and review documents
+- use artificial intelligence to find relevant information and spot conflicting accounts.
+
+Privacy, clear references to sources and control over one’s own information are fundamental to this work.
+
+#### Rettsspeil · The Justice Mirror
+
+What if you could find out whether someone else had received the same refusal as you?
+
+What if you could compare the reasons given?
+
+What if we could see how different prisons apply the same rule?
+
+Our vision for Rettsspeil is to use anonymised documents to examine patterns in decisions, how cases are handled and how public authorities exercise their powers.
+
+We want to build tools that help us identify
+
+- differences in how comparable cases are treated
+- contradictory reasons for decisions
+- gaps in documentation
+- recurring procedural errors
+- differences between written rules and everyday practice.
+
+Before we start collecting documents, we need a thorough review of the legal, technical and privacy implications.
+
+#### 99 problemer · 99 Problems
+
+The book, the stories and the documents behind the project.
+
+We want readers to get to know the person behind the inmate number and understand how the experiences described in the book fit together.
+
+#### The art community
+
+A creative community open to everyone.
+
+We want artists, musicians, writers, producers and other creative people to have opportunities to work together and share their work.
+
+You don’t need a connection to prison to take part.
+
+### To developers
+
+**You can put your skills to work as an activist.**
+
+A feature you write could help someone in prison understand a decision.
+
+A tool you build could make a collection of documents accessible to someone who would otherwise struggle to review it.
+
+Your analysis could reveal patterns that deserve public attention.
+
+An accessibility improvement could help someone who finds it hard to concentrate finish writing an appeal.
+
+We especially want to hear from people with experience in
+
+- artificial intelligence and machine learning
+- language models and document analysis
+- optical character recognition (OCR)
+- programming and web development
+- information security and privacy
+- statistics and data visualisation
+- inclusive design and accessibility
+- automation and open data.
+
+We also need lawyers, researchers, journalists, designers, translators and people with first-hand experience of the correctional system.
+
+You can contribute a few lines of code, an idea, a critical review or a larger development project.
+
+**You decide how much you want to contribute.**
+
+### Our principles
+
+- Human dignity
+- Freedom of expression
+- Legal safeguards and due process
+- Transparency and the ability to verify claims
+- Privacy
+- Prevention and rehabilitation
+- Community and belonging
+- Accountability for those in power
+
+We refer to people in prison by their inmate numbers. Personal information must be protected. Readers should be able to check claims about specific events against their sources.
+
+We welcome criticism, including criticism of our own work.
+
+### Get involved
+
+| Document | What you’ll find |
+|---|---|
+| [Our story](docs/historien.md) | How the project began |
+| [Our goals](docs/maal.md) | What we want to achieve |
+| [Our activism](docs/aktivisme.md) | Who we’re asking for answers |
+| [Development tasks](docs/oppgaver.md) | Where you can help |
+| [BIDRA.md](BIDRA.md) | How to start developing |
+| [SIKKERHET.md](SIKKERHET.md) | Security and privacy |
+| [LISENS.md](LISENS.md) | Draft licence and rights |
+
+**The project is under development. Several of the tools described here are goals we’re working towards.**
+
+*Inmate 260146 · Diary from Inside*
