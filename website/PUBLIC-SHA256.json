@@ -231,6 +231,78 @@
     "bytes": 25894,
     "sha256": "764c90f1071d254bb7f4ed0777d124e3bfb0c65efd943b32692e49a47f8c73ac"
   },
+  "assets/front/v4/betong-band-lys.webp": {
+    "bytes": 12936,
+    "sha256": "ad0f2f483cf5e456a1aff20fd6d37589bfc99652311906c7f636579c29997926"
+  },
+  "assets/front/v4/bly.webp": {
+    "bytes": 240326,
+    "sha256": "6e9d1d168acd6f651f9d8e0180af484860908559f497d8311d7ea2bab6418682"
+  },
+  "assets/front/v4/dorplate.webp": {
+    "bytes": 8090,
+    "sha256": "992e6cbbfd3847248e9b3ca3085a2e46ff7b114e03d1f10cc730ba77d2d5c8ae"
+  },
+  "assets/front/v4/fonts/OFL-LICENSE.txt": {
+    "bytes": 4314,
+    "sha256": "18aabf190848725e2576eefb5c29ba06aac1029d02132252a7f312eac2e50cf3"
+  },
+  "assets/front/v4/fonts/big-shoulders-display-latin-700-normal.woff2": {
+    "bytes": 14424,
+    "sha256": "d2d55115d0d7047ce956d4eb8f2fbfe7915552cf4fabb294a5979705ec9687ac"
+  },
+  "assets/front/v4/fonts/big-shoulders-display-latin-800-normal.woff2": {
+    "bytes": 14556,
+    "sha256": "088f423f09136bc96b5a7cc7232d671a1ad06a5ff1cf90cd1e24a8d9809d471c"
+  },
+  "assets/front/v4/forside.css": {
+    "bytes": 20561,
+    "sha256": "ce9357c32dacfa967f99208dbd807808c2e1adcc2d764fa2404ee71b31925f68"
+  },
+  "assets/front/v4/forside.mjs": {
+    "bytes": 12279,
+    "sha256": "d7df37a10b0a4aed7c7ea38e5bea6d8ff21ec1264f594d85d2a9876a52d54e3d"
+  },
+  "assets/front/v4/galleri.webp": {
+    "bytes": 525410,
+    "sha256": "818e9f9efe8461444df54eb4da415de311229889dede17a86b2cfee1680781b4"
+  },
+  "assets/front/v4/gold.webp": {
+    "bytes": 51696,
+    "sha256": "27836502bae6615dbde1739d2692a5da141573b769a01860c6626f815293fe00"
+  },
+  "assets/front/v4/marmor-band.webp": {
+    "bytes": 7324,
+    "sha256": "572596dd6335c3cecc61419bc9d7a634e431150c67624ab36997d13d29438869"
+  },
+  "assets/front/v4/port-2000.webp": {
+    "bytes": 206372,
+    "sha256": "afb9b5657ec571fdbec87dd9a7b104d4957b0046d3e65a73dbee3b929eb97253"
+  },
+  "assets/front/v4/port.webp": {
+    "bytes": 612294,
+    "sha256": "b0ab7e463e5327a5b93a2739eef64a45840c4876331aa35502da4181cc2051b6"
+  },
+  "assets/front/v4/soyle.webp": {
+    "bytes": 188956,
+    "sha256": "7fc29089d6d73a1a73da18011afdad43bc0aafbeb2ba353733f653ed7d9f8cfe"
+  },
+  "assets/front/v4/steel.webp": {
+    "bytes": 42426,
+    "sha256": "a1864961363aa20c93b369985f3f094747bee9d986542a552cf8d5cff1a2d91a"
+  },
+  "assets/front/v4/verk-gjenbruk.webp": {
+    "bytes": 220634,
+    "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
+  },
+  "assets/front/v4/verk-gjenbruk2.webp": {
+    "bytes": 216356,
+    "sha256": "9bbbcb165e54e005b621d66eb34368c5279d3bd5746e4e6e1b4e2e9ca98f0718"
+  },
+  "assets/front/v4/verk-under-overflaten.webp": {
+    "bytes": 172790,
+    "sha256": "83da15f8f60f642e17f809df56908c8a60652d665cbb1f23ff71a0bdb32917d1"
+  },
   "assets/front/verk-gjenbruk.webp": {
     "bytes": 43896,
     "sha256": "1a9b37050e8cf1dd13f803416090ea03b6bf24dff2f3bae6c5f830bd0c30c3d0"
@@ -3632,8 +3704,8 @@
     "sha256": "eb5c85b64002d005c4d57befd3f56f39039eb9e60884deb111250a705baa734c"
   },
   "index.html": {
-    "bytes": 21476,
-    "sha256": "d90e617825c94bf3e8749f5974869f4a681413cbd45f7aee6cea78f63b08c035"
+    "bytes": 29336,
+    "sha256": "d51ddbd1a9465179b43b7fdde327a2d9e36b2bdcbb43ac05ddd57cdd7e64813c"
   },
   "inmaite/index.html": {
     "bytes": 40483,

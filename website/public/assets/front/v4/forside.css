@@ -1,0 +1,238 @@
+/* Forsiden, design B (forside-v4): fengselsporten til venstre, galleriet til høyre, søylen imellom.
+   Merkeikoner: Font Awesome Free (CC BY 4.0). Tommel og snakkeboble: Tabler Icons (MIT). Skrift: Big Shoulders Display (OFL). */
+@font-face{font-family:"Big Shoulders Display";src:url(/assets/front/v4/fonts/big-shoulders-display-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:"Big Shoulders Display";src:url(/assets/front/v4/fonts/big-shoulders-display-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{
+  --bar:#1b1e23;        /* mørkt stål, rammen rundt porten */
+  --bar-edge:#3a3f47;
+  --ink:#24282e;        /* preget skrift i stålet */
+  --steel-hi:#f4f6f8;
+  --sorgen:#9e1c24;     /* samme rødt som «Sorgen» */
+  --focus:#e9c46a;
+  --ease-out:cubic-bezier(0.23,1,0.32,1);
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:#101215;color:#e8e6e1}
+::selection{background:var(--sorgen);color:#fff}
+.page{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);max-width:1440px;margin:0 auto}
+.half{display:flex;flex-direction:column;background:var(--bar)}
+
+/* Menylinjene: smale, som på en vanlig nettside */
+.bar{display:flex;align-items:center;justify-content:center;gap:10px;padding:8px 12px;background:linear-gradient(#22262c,#191c21);border-bottom:1px solid #0c0e10;box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+.bar.bottom{border-bottom:0;border-top:1px solid #0c0e10;background:linear-gradient(#191c21,#22262c)}
+.bar.bottom{padding-left:12px!important;padding-right:12px!important}
+.bar ul{display:flex;gap:8px;margin:0;padding:0;list-style:none;flex-wrap:wrap;justify-content:center}
+
+/* Stålplaten: børstet stål fra Higgsfield, fasede kanter og fire nagler */
+.plate{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.45em;min-height:44px;padding:0 16px;
+  font:800 16px/1 "Big Shoulders Display",system-ui,sans-serif;letter-spacing:.03em;color:var(--ink);text-decoration:none;
+  text-shadow:0 1px 0 rgba(255,255,255,.6),0 -1px 0 rgba(0,0,0,.18);
+  background:
+    radial-gradient(circle at 7px 7px,#8d939b 0 1.6px,#e9edf1 2.1px 2.6px,transparent 3px),
+    radial-gradient(circle at calc(100% - 7px) 7px,#8d939b 0 1.6px,#e9edf1 2.1px 2.6px,transparent 3px),
+    radial-gradient(circle at 7px calc(100% - 7px),#8d939b 0 1.6px,#e9edf1 2.1px 2.6px,transparent 3px),
+    radial-gradient(circle at calc(100% - 7px) calc(100% - 7px),#8d939b 0 1.6px,#e9edf1 2.1px 2.6px,transparent 3px),
+    linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,0) 45%,rgba(0,0,0,.12)),
+    url(/assets/front/v4/steel.webp) center/cover;
+  border-radius:3px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.85),inset 0 -1px 0 rgba(0,0,0,.35),inset 1px 0 0 rgba(255,255,255,.35),inset -1px 0 0 rgba(0,0,0,.2),0 2px 0 #0b0c0e,0 3px 6px rgba(0,0,0,.45);
+  transition:transform .16s var(--ease-out),filter .16s var(--ease-out),box-shadow .16s var(--ease-out)}
+.plate:hover{filter:brightness(1.07)}
+.plate:active{transform:translateY(1px);box-shadow:inset 0 1px 2px rgba(0,0,0,.35),0 1px 0 #0b0c0e}
+.plate:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+.plate[aria-current="page"]::after{content:"";position:absolute;left:14px;right:14px;bottom:6px;height:2px;background:var(--sorgen);border-radius:1px}
+.plate{white-space:nowrap}
+.soc{gap:6px!important}
+.bar .plate:not(.icon){min-width:100px;padding:0 12px}
+.bar.top li:has(a[href$="-stotte"]) .plate{min-width:190px}
+.bar ul{flex-wrap:wrap;justify-content:center;row-gap:6px}
+.icon{width:44px;padding:0;font-size:21px}
+.icon i{color:var(--ink);text-shadow:0 1px 0 rgba(255,255,255,.55)}
+
+/* Skillesøylen: betong mot fengselet, marmor med gull mot galleriet */
+/* Menylinjene hører til hvert sitt rom: betong mot fengselet, marmor med gull mot galleriet */
+.half:first-of-type .bar{background:linear-gradient(rgba(255,255,255,.06),rgba(0,0,0,.12)),url(/assets/front/v4/betong-band-lys.webp) center/cover;border-color:#6d6862;box-shadow:inset 0 1px 0 rgba(255,255,255,.06),inset 0 -1px 0 rgba(0,0,0,.5)}
+.half:last-of-type .bar{background:linear-gradient(rgba(255,252,244,.15),rgba(240,228,205,.25)),url(/assets/front/v4/marmor-band.webp) center/cover;border-color:#c9a24b;box-shadow:inset 0 -2px 0 #c9a24b,inset 0 -3px 0 rgba(255,240,200,.7)}
+.half:last-of-type .bar.bottom{box-shadow:inset 0 2px 0 #c9a24b,inset 0 3px 0 rgba(255,240,200,.7)}
+
+/* Porten */
+.gate{position:relative;margin:0;line-height:0}
+.gate img{display:block;width:100%;height:auto;aspect-ratio:3976/4036}
+
+
+/* Gullplater på gallerisiden: samme form som stålplatene, gull fra Higgsfield */
+.gold{color:#3a2a08;text-shadow:0 1px 0 rgba(255,244,205,.65),0 -1px 0 rgba(90,60,0,.25);
+  background:
+    radial-gradient(circle at 7px 7px,#8a6a1f 0 1.6px,#fff1c2 2.1px 2.6px,transparent 3px),
+    radial-gradient(circle at calc(100% - 7px) 7px,#8a6a1f 0 1.6px,#fff1c2 2.1px 2.6px,transparent 3px),
+    radial-gradient(circle at 7px calc(100% - 7px),#8a6a1f 0 1.6px,#fff1c2 2.1px 2.6px,transparent 3px),
+    radial-gradient(circle at calc(100% - 7px) calc(100% - 7px),#8a6a1f 0 1.6px,#fff1c2 2.1px 2.6px,transparent 3px),
+    linear-gradient(180deg,rgba(255,250,225,.35),rgba(255,255,255,0) 45%,rgba(80,50,0,.16)),
+    url(/assets/front/v4/gold.webp) center/cover}
+.gold.icon i{color:#3a2a08;text-shadow:0 1px 0 rgba(255,244,205,.6)}
+
+/* Galleriet */
+.hall{position:relative;margin:0;line-height:0;overflow:hidden;container-type:inline-size}
+.hall{background:#efe8da}
+.hall>img{display:block;width:100%;height:auto;aspect-ratio:3976/4036;object-fit:cover;transform:none}
+.belt{position:absolute;inset:0}
+.art{position:absolute;left:0;top:0;margin:0;transform-origin:50% 100%;will-change:transform,opacity;cursor:pointer;
+  padding:1.6cqw;background:linear-gradient(135deg,#fbe9ad,#b88a2c 38%,#f3d585 62%,#8e6716);box-shadow:0 1.6cqw 3cqw rgba(60,40,10,.35),inset 0 0 0 .25cqw rgba(255,255,255,.35)}
+.art img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;box-shadow:inset 0 0 0 1px rgba(0,0,0,.4)}
+.art::after{content:"";position:absolute;left:8%;right:8%;bottom:-6cqw;height:2.4cqw;border-radius:50%;background:radial-gradient(rgba(70,45,10,.35),transparent 70%);filter:blur(.3cqw)}
+.cap{position:absolute;left:50%;bottom:2cqw;transform:translateX(-50%);line-height:1.2;text-align:center;white-space:nowrap;
+  font:800 2.1cqw/1.15 "Big Shoulders Display",sans-serif;letter-spacing:.03em;color:#3a2a08;background:rgba(255,248,228,.86);padding:.7cqw 1.6cqw;border-radius:3px;box-shadow:0 .3cqw 1cqw rgba(60,40,10,.2)}
+.cap small{display:block;font-weight:700;font-size:1.6cqw;color:#6b5320}
+
+/* Dagboken i porten: hvert innlegg er en seksjon av garasjeporten.
+   Seksjonene ruller opp i sporet under buen og ut over terskelen nederst. */
+.door{position:absolute;left:20.4%;top:36.3%;width:60.6%;height:56.6%;overflow-y:auto;overscroll-behavior:contain;scroll-snap-type:y proximity;scrollbar-width:none;line-height:1.2;outline:none;border-radius:1px}
+.door::-webkit-scrollbar{display:none}
+.door:focus-visible{box-shadow:0 0 0 3px var(--focus)}
+.door ol{list-style:none;margin:0;padding:0}
+.post{position:relative;will-change:transform;scroll-snap-align:start;height:calc(var(--dh,400px)/4.6);min-height:72px;padding:0 5.5% 0 6%;display:flex;flex-direction:column;justify-content:center;gap:.35em;
+  background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0) 18%,rgba(0,0,0,0) 80%,rgba(0,0,0,.08)),
+             repeating-linear-gradient(180deg,rgba(0,0,0,.025) 0 2px,rgba(255,255,255,.04) 2px 4px),
+             url(/assets/front/v4/dorplate.webp) center/100% 100%;
+  box-shadow:inset 0 -2px 0 rgba(60,64,70,.55),inset 0 -3px 0 rgba(255,255,255,.7),inset 0 1px 0 rgba(255,255,255,.9)}
+.post a{color:inherit;text-decoration:none}
+.post .meta{font:700 clamp(11px,1.05vw,15px)/1 "Big Shoulders Display",sans-serif;letter-spacing:.06em;color:#5d636b}
+.post .meta b{color:var(--sorgen);font-weight:800}
+.post .tt{font:800 clamp(17px,1.9vw,28px)/1.05 "Big Shoulders Display",sans-serif;color:#1f2329;letter-spacing:.01em}
+.post .tt:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.post .fb{display:flex;align-items:center;gap:1.1em;font:700 clamp(11px,1vw,14px)/1 "Big Shoulders Display",sans-serif;color:#3b5a99}
+.post .fb a{display:inline-flex;align-items:center;gap:.35em;min-height:24px}
+.post .fb i{font-size:1.25em}
+.post .fb .n{color:#4b5058}
+.post a:focus-visible{outline:2px solid var(--sorgen);outline-offset:2px}
+/* sporet under buen og terskelen: innleggene forsvinner inn i porten */
+.slot{position:absolute;left:20.4%;width:60.6%;height:2.2%;pointer-events:none;z-index:2}
+.slot.t{top:36.3%;height:1.4%;background:linear-gradient(rgba(22,24,27,.5),rgba(22,24,27,0))}
+.slot.b{top:calc(36.3% + 56.6% - 2.4%);height:2.4%;background:linear-gradient(rgba(14,15,17,0),rgba(14,15,17,.85) 70%,#0e0f11)}
+.grip{position:absolute;right:21.4%;top:61%;z-index:3;width:1.1%;min-width:8px;height:9%;border-radius:4px;background:linear-gradient(90deg,#9aa0a7,#e7eaee 45%,#8b9198);box-shadow:0 2px 4px rgba(0,0,0,.35);pointer-events:none}
+
+/* Bunnlinjen: alt på én linje, sosiale medier i sine egne farger */
+.bar.bottom .icon{width:36px;min-height:38px;font-size:19px}
+.bar.bottom .txt{min-width:0!important;padding:0 9px!important;font-size:14px;min-height:38px}
+.bar.bottom .soc{gap:4px!important}
+.b-facebook i{color:#1877F2!important}.b-x i{color:#000!important}
+.b-tiktok i{color:#010101!important;text-shadow:-1px 0 #25F4EE,1px 0 #FE2C55!important}
+.b-instagram i{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fd5949 45%,#d6249f 60%,#285AEB 90%);-webkit-background-clip:text;background-clip:text;color:transparent!important;text-shadow:none!important}
+.b-telegram i{color:#26A5E4!important}.b-whatsapp i{color:#25D366!important}.b-bluesky i{color:#1185FE!important}
+.b-youtube i{color:#FF0000!important}.b-linkedin i{color:#0A66C2!important}
+
+/* Språkvelger over søylen */
+.lang{position:absolute;z-index:700;top:8px;left:50%;transform:translateX(-50%);display:flex;gap:4px;padding:3px;border-radius:24px;
+  background:linear-gradient(#fbf6ea,#efe4cc);box-shadow:0 2px 6px rgba(0,0,0,.45),inset 0 0 0 1px rgba(201,162,75,.8)}
+.lang button{all:unset;cursor:pointer;min-width:44px;height:36px;display:grid;place-items:center;border-radius:20px;font:800 14px/1 "Big Shoulders Display",sans-serif;letter-spacing:.06em}
+.lang button{color:#3a2a08}
+.lang button[lang="zh"]{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;font-weight:700;font-size:13px;letter-spacing:0}
+.lang button[aria-pressed="true"]{background:linear-gradient(135deg,#fbe9ad,#b88a2c 45%,#f3d585 70%,#8e6716);color:#2a1e05;box-shadow:inset 0 1px 0 rgba(255,255,255,.6)}
+.lang button:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+
+/* Play-knapp felt inn i søylen, halvt betong og halvt gull */
+.play::after{content:"";position:absolute;left:54%;top:50%;transform:translate(-50%,-50%);border-style:solid;border-width:15px 0 15px 25px;border-color:transparent transparent transparent #fff8e6;filter:drop-shadow(0 1px 2px rgba(0,0,0,.6))}
+.play:hover{filter:brightness(1.1)}.play:active{transform:scale(.97)}
+.play:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+
+/* ALTERNATIV B: innfelte bokstaver i båndet i stedet for plater, mynter for sosiale medier */
+.alt .bar.top .plate:not(.icon),.alt .bar.bottom .txt{background:none!important;box-shadow:none!important;min-width:0!important;padding:0 clamp(5px,.6vw,9px)!important;border-radius:0;position:relative}
+.alt .bar.top .plate:not(.icon)::after,.alt .bar.bottom .txt::after{content:none}
+.alt .bar ul{gap:0!important}
+.alt .bar li+li:not(.gap)>.plate:not(.icon)::before{content:"";position:absolute;left:-3px;top:50%;width:6px;height:6px;transform:translateY(-50%) rotate(45deg)}
+/* fengselssiden: sjablongskrift som er stemplet inn i betongen */
+.alt .half:first-of-type .bar .plate:not(.icon){color:transparent;font-size:clamp(17px,1.74vw,25px);font-weight:800;letter-spacing:.03em;text-shadow:none;-webkit-text-stroke:0;background:linear-gradient(180deg,rgba(14,17,20,.55) 0%,rgba(14,17,20,.35) 45%,rgba(0,0,0,.7) 100%),url(/assets/front/v4/bly.webp) 0 0/140px auto!important;-webkit-background-clip:text!important;background-clip:text!important;filter:drop-shadow(0 1px 0 rgba(255,255,255,.75)) drop-shadow(0 -1px 0 rgba(0,0,0,.25))}
+.alt .half:first-of-type .bar li+li>.plate:not(.icon)::before{background:#8d939b}
+.alt .half:first-of-type .bar .plate:not(.icon):hover{color:#fff;filter:none;box-shadow:inset 0 -3px 0 var(--sorgen)!important}
+/* gallerisiden: bladgull på marmor */
+.alt .half:last-of-type .bar .plate:not(.icon){color:transparent;font-size:clamp(17px,1.74vw,25px);font-weight:800;letter-spacing:.03em;text-shadow:none;-webkit-text-stroke:0;background:linear-gradient(180deg,#7a5208 0%,#a87a12 30%,#d9ab3c 48%,#f0cf6e 54%,#b58613 66%,#6e4a06 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;filter:drop-shadow(0 1px 0 rgba(255,255,255,.9)) drop-shadow(0 -1px 0 rgba(90,60,0,.25))}
+.alt .half:last-of-type .bar li+li>.plate:not(.icon)::before{background:#c9a24b}
+.alt .half:last-of-type .bar .plate:not(.icon):hover{filter:brightness(.85)}
+/* sosiale medier som mynter */
+.alt .bar.bottom .icon{width:clamp(26px,2.36vw,34px);min-height:clamp(26px,2.36vw,34px);height:clamp(26px,2.36vw,34px);border-radius:9px;margin:0 1px;font-size:clamp(15px,1.4vw,20px);
+  background:var(--bc)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -3px 0 rgba(0,0,0,.28),inset 0 0 0 1px rgba(0,0,0,.15),0 3px 0 rgba(0,0,0,.35),0 5px 8px rgba(0,0,0,.35)!important;transform:translateY(-1px)}
+.alt .bar.bottom .icon::before{content:"";position:absolute;left:3px;right:3px;top:2px;height:45%;border-radius:7px 7px 12px 12px;background:linear-gradient(rgba(255,255,255,.45),rgba(255,255,255,0));pointer-events:none}
+.alt .bar.bottom .icon i{color:#fff!important;text-shadow:0 1px 1px rgba(0,0,0,.35)!important;-webkit-text-fill-color:#fff;background:none!important}
+.alt .bar.bottom .icon:hover{transform:translateY(-3px);filter:brightness(1.08)}
+.alt .bar.bottom .icon:active{transform:translateY(1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),inset 0 -1px 0 rgba(0,0,0,.25),0 1px 0 rgba(0,0,0,.35)!important}
+.alt .b-facebook{--bc:linear-gradient(#3b8cff,#1464d8)}.alt .b-x{--bc:linear-gradient(#3a3a3a,#000)}
+.alt .b-tiktok{--bc:linear-gradient(#2a2a2a,#000)}.alt .b-tiktok i{text-shadow:-1.5px 0 #25F4EE,1.5px 0 #FE2C55!important}
+.alt .b-instagram{--bc:radial-gradient(circle at 30% 110%,#fdf497 0%,#fd5949 40%,#d6249f 62%,#285AEB 95%)}
+.alt .b-telegram{--bc:linear-gradient(#4fc3f7,#1a8fd1)}.alt .b-whatsapp{--bc:linear-gradient(#4be37f,#18a94c)}
+.alt .b-bluesky{--bc:linear-gradient(#4aa3ff,#0a6fe0)}.alt .b-youtube{--bc:linear-gradient(#ff3b3b,#d40000)}.alt .b-linkedin{--bc:linear-gradient(#2a86e0,#0a55a8)}
+.alt .bar.bottom .txt{padding:0 clamp(4px,.5vw,7px)!important;font-size:clamp(17px,1.74vw,25px)!important}
+.alt .bar.bottom li:has(.icon)+li:has(.txt){margin-left:8px}
+.alt .half:first-of-type .ai{color:#ff3b46;-webkit-text-fill-color:#ff3b46;font-size:1.22em;line-height:1;vertical-align:-.06em}
+@media (prefers-reduced-motion:reduce){.plate{transition:none}}
+@media (max-width:960px){
+  .page{grid-template-columns:1fr}
+  
+  .plate{font-size:15px;padding:0 14px}
+  .bar ul{gap:8px}
+  .top ul{display:grid;grid-template-columns:1fr 1fr;width:100%;max-width:380px}
+  .top .plate{width:100%;white-space:normal;text-align:center;line-height:1.1;padding:6px 10px}
+}
+.alt .bar.top ul{flex-wrap:nowrap!important}.alt .bar.top .plate:not(.icon){padding:0 clamp(4px,.56vw,8px)!important;white-space:nowrap}
+.half:first-of-type .bar.top{padding-left:10px!important}
+.bar.top{padding-left:12px!important;padding-right:12px!important}
+html:lang(zh-Hans) body{font-family:"Big Shoulders Display","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+html:lang(zh-Hans) .plate,html:lang(zh-Hans) .post .tt,html:lang(zh-Hans) .cap{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif!important;letter-spacing:.02em!important}
+
+/* ---- Tilpasset nettsiden ---- */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:-999px;z-index:999;padding:12px 16px;background:#fff;color:#000}.skip:focus{left:8px;top:8px}
+/* Hele siden får plass i høyden på store skjermer, uten at porten krymper på små */
+.page{max-width:max(1440px,calc((100svh - 100px)*1.97));overflow:hidden}
+.gate{overflow:visible}
+.lang[hidden]{display:none}
+/* Søylen henger i porten, med skjøten mellom betong og marmor nøyaktig på midten av siden */
+.pillar{position:absolute;z-index:600;pointer-events:none;bottom:0;left:100%;height:106%;width:auto;aspect-ratio:655/2009;max-width:none;transform:translateX(-55.27%);filter:drop-shadow(-1.2vw 0 1.4vw rgba(0,0,0,.35)) drop-shadow(1.2vw 0 1.4vw rgba(80,55,15,.25))}
+.gate img.pillar{width:auto;height:106%;aspect-ratio:655/2009}
+.play{position:absolute;z-index:650;left:100%;top:50%;margin:-38px 0 0 -38px;width:76px;height:76px;border-radius:50%;
+  background:radial-gradient(circle at 50% 45%,rgba(255,255,255,.25),transparent 60%),linear-gradient(90deg,#4a443d 0 50%,#d9b25a 50% 100%);
+  box-shadow:inset 0 3px 6px rgba(0,0,0,.55),inset 0 -2px 3px rgba(255,255,255,.25),0 0 0 4px rgba(20,18,16,.55),0 0 0 6px #c9a24b,0 6px 14px rgba(0,0,0,.45);transition:transform .16s var(--ease-out),filter .16s}
+/* Diamanten i skjoldet: vanlig klikk starter filmen */
+.gem{position:absolute;left:44.6%;top:10.6%;width:11.4%;height:9.6%;border-radius:12% 12% 50% 50%;cursor:pointer;transition:box-shadow .2s var(--ease-out),background .2s var(--ease-out)}
+.gem:hover{background:radial-gradient(circle,rgba(255,255,255,.35),transparent 65%)}
+.gem:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.ico{display:block;width:1em;height:1em;fill:currentColor}
+.line{width:1.35em;height:1.35em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.alt .bar.bottom .icon{color:#fff}
+.alt .bar.bottom .b-tiktok .ico{filter:drop-shadow(-1px 0 #25F4EE) drop-shadow(1px 0 #FE2C55)}
+/* Kanaler som ikke er åpnet ennå beholder plassen og fargen, men er ikke lenker */
+.alt .bar.bottom .icon.soon{opacity:.55;cursor:default}
+.alt .bar.bottom .icon.soon:hover{transform:translateY(-1px);filter:none}
+.half:last-of-type a:focus-visible,.lang button:focus-visible{outline:3px solid #5b3b00;outline-offset:2px}
+.art{transform-origin:50% 50%}.art img{height:auto}
+/* Hele seksjonen i porten kan trykkes på */
+.post .tt::before{content:"";position:absolute;inset:0}
+.post .fb a{position:relative;z-index:1;min-height:32px}
+.post .none{color:#5d636b}
+.post .tt{align-self:flex-start}
+/* Bildeteksten: valgene for verket kommer fram når du stopper ved det */
+.cap{z-index:510;white-space:normal;width:max-content;max-width:92%}
+.cap a{color:inherit}
+.cap .name{display:block;text-decoration:none}
+.cap .name:hover{text-decoration:underline}
+.cap .more{display:none;gap:4px;justify-content:center;margin-top:6px;font-size:max(14px,1.9cqw)}
+.cap .more a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;border-radius:3px;text-decoration:none;color:#3a2a08}
+.cap .more a:hover{background:#c9a24b}
+.hall:hover .more,.hall:focus-within .more,.hall.on .more{display:flex}
+@media (max-width:960px){
+  .lang{position:relative;top:auto;left:auto;transform:none;margin:8px auto;width:max-content}
+  .lang button{height:44px}
+  .page{display:flex;flex-direction:column}
+  .gate img.pillar{display:none}
+  .play{left:50%;top:100%;margin-top:0;transform:translate(0,-6px)}
+  .play:active{transform:translate(0,-6px) scale(.97)}
+  .half:first-of-type .bar.bottom{padding-top:80px!important}
+  .alt .bar.top ul{display:flex;flex-wrap:wrap!important;max-width:none}
+  .alt .bar.top .plate:not(.icon){width:auto;font-size:clamp(18px,5vw,25px);padding:0 6px!important}
+  .alt .bar.bottom .soc{gap:8px 6px!important}
+  .alt .bar.bottom .icon{width:44px;height:44px;min-height:44px;font-size:22px}
+  .alt .bar.bottom .txt{font-size:22px!important;min-height:44px}
+  .post{min-height:92px}
+  .post .meta,.post .fb{font-size:14px}.post .tt{font-size:clamp(19px,5vw,30px)}
+  .cap{font-size:17px;padding:8px 12px}.cap small{font-size:14px}
+}
+@media (prefers-reduced-motion:reduce){.plate,.play,.gem{transition:none}}
