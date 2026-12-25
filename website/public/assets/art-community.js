@@ -28,7 +28,7 @@ function historyGalleryState(){try{return validGalleryState(history.state?.sfiGa
 const work=document.querySelector('[data-selected-art]');
 const visionOrigin=work?.querySelector('.ac-breadcrumb')||document.querySelector('.ac-gallery .ac-section-heading');
 const visionLocale=params.get('lang');
-if(visionOrigin){
+if(visionOrigin && !document.body.classList.contains('focus-page')){
  const vision=new URL(en?'/en/':'/',location.origin);
  vision.hash='home-vision';
  if(allowedLang.has(visionLocale))vision.searchParams.set('lang',visionLocale);

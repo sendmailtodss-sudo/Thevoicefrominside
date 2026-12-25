@@ -1,0 +1,17 @@
+/* Keep navigation close to the artwork. */
+.focus-page .focus-nav,.focus-page .focus-heading,.focus-page .focus-nav nav,.focus-bottom nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.focus-page .focus-nav{width:min(1160px,92%);margin:auto;padding:16px 0;border-bottom:1px solid #89776755}
+.focus-nav nav.ac-breadcrumb{padding:0;margin:0;font:600 15px/1.5 system-ui}
+.focus-nav a,.focus-heading a,.focus-bottom a{color:inherit;text-decoration:underline;text-underline-offset:4px}
+.focus-page .ac-detail,.focus-page .ac-gallery{padding-block:clamp(20px,4vw,52px)}
+.focus-page .ac-detail-art img{max-height:70svh;width:auto;max-width:100%;margin:auto;object-fit:contain}
+.focus-page .ac-detail-copy h1,.focus-page .focus-heading h1{font-size:clamp(36px,5vw,70px);line-height:1.12;margin:0 0 16px}
+.focus-page .ac-detail-copy .ac-button{margin:24px 0 0}
+.focus-page .ac-share{padding:16px 0 0;margin-top:18px}
+.focus-page summary{cursor:pointer;font:600 16px/1.5 system-ui;padding:14px 0}
+.focus-page details{border-top:1px solid #89776755;margin-top:12px}
+.focus-page .focus-bottom{padding:24px 0 54px}
+.focus-page .focus-bottom nav{justify-content:flex-start;gap:12px 28px}
+.focus-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.focus-page .ig-main{padding-top:10px}
+@media(max-width:600px){.focus-page .focus-nav,.focus-page .focus-nav nav{gap:8px}.focus-page .ac-detail-grid{gap:16px}.focus-page .ac-detail-art img{max-height:50svh}.focus-page .ac-language label{display:none}}

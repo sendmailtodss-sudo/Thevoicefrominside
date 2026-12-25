@@ -108,7 +108,7 @@
  if(initialUrl.searchParams.has('art')&&!desired&&!selectedWorks().some(item=>item.id===initialUrl.searchParams.get('art')))activeScope='all';
  scope.value=activeScope;paint();history.replaceState(history.state,'',initialUrl);
  if(languageLink)languageLink.href=(en?'/galleri-3d/':'/en/galleri-3d/')+initialUrl.search+initialUrl.hash;
- const button=document.createElement('button');button.type='button';button.className='gw-enter';button.textContent=text('Vis i VR / gallerirom','View in VR / gallery room','VR / 画廊空间');rail.append(button);
+ const button=document.createElement('button');button.type='button';button.className='gw-enter';button.textContent=text('Se i 3D','View in 3D','3D 展厅');rail.append(button);
  for (const [path, label] of [
   [en ? '/en/collaborate/' : '/collaborate/', text('Kontakt og samarbeid','Contact and collaboration','联系与合作')],
   [en ? '/en/creative-community/#rettigheter' : '/kunstfellesskap/#rettigheter', text('Om galleriet','About the gallery','关于画廊')]
@@ -140,7 +140,7 @@
   host.hidden=true;wall.hidden=true;button.hidden=false;note.textContent='';
   const exitButton=host.previousElementSibling?.querySelector('.gw-exit');if(exitButton)exitButton.textContent=ui(en?'Image overview':'Bildeoversikt');
   writeContext(items[initialIndex].id,'3d');
- }catch{button.disabled=reduced.matches;wall.hidden=false;host.hidden=false;note.textContent=unavailable}};button.addEventListener('click',enter);
+ }catch{button.disabled=reduced.matches;wall.hidden=false;host.hidden=true;note.textContent=unavailable;writeContext(initialUrl.searchParams.get("art"),"2d")}};button.addEventListener('click',enter);
  function openRequested(){
   const id=initialUrl.searchParams.get('art');
   if(id&&!selectedWorks().some(item=>item.id===id)&&catalog){
