@@ -34,19 +34,24 @@ def verify(stream, entry, name, output=None):
         raise ValueError(f"Integrity mismatch: {name}")
 
 
-def restore(item):
+def destination(item):
     name, entry = item
     target = PUBLIC / name
     if (any(p in ("", ".", "..") for p in name.split("/"))
             or "\\" in name or ":" in name or PUBLIC not in target.parents
             or target.resolve() != target):
         raise ValueError(f"Invalid public path: {name}")
+    return target
+
+
+def restore(item):
+    name, entry = item
+    target = destination(item)
     if target.exists():
         with target.open("rb") as source:
             verify(source, entry, name)
         return 0
     url = ORIGIN + urllib.parse.quote(name, safe="/")
-    target.parent.mkdir(parents=True, exist_ok=True)
     opener = urllib.request.build_opener(NoRedirect())
     for attempt in range(4):
         try:
@@ -74,6 +79,10 @@ def restore(item):
 
 if __name__ == "__main__":
     manifest = json.loads((SITE / "PUBLIC-SHA256.json").read_bytes())
+    # Create directories serially. On Windows, a concurrent mkdir can change
+    # the result of resolve() while validating a missing path.
+    for item in manifest.items():
+        destination(item).parent.mkdir(parents=True, exist_ok=True)
     with ThreadPoolExecutor(max_workers=6) as pool:
         count = sum(pool.map(restore, manifest.items()))
     print(f"Downloaded {count} files. Verified {len(manifest)} public files.")

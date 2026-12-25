@@ -1,10 +1,10 @@
 # Website handoff
 
-Use this private repository for the integrated website. The Vercel project root is `website/`. The immutable source receipt and binary index are in `website-tools/`. A release owner verifies the deployed revision and the alias on `thevoicefrominside.dev` separately.
+Use this repository for the integrated website. The Vercel project root is `website/`. The immutable source receipt and binary index are in `website-tools/`. A release owner verifies the deployed revision and the alias on `thevoicefrominside.dev` separately.
 
 ## Resume from a fresh checkout
 
-Use Node 24 and Python 3.11 or later. From the repository root, run the following commands. The restore command needs a project-scoped read credential in `VERCEL_TOKEN`. It verifies the digest of each input from the pinned deployment.
+Use Node 24 and Python 3.11 or later. From the repository root, run the following commands. Missing files come from the public site. Each file must match the size and SHA-256 in the manifest.
 
 ```sh
 python3 website-tools/check-checkout.py
