@@ -568,3 +568,16 @@ We welcome criticism, including criticism of our own work.
 **项目仍在开发中。这里介绍的部分功能是我们正在努力实现的目标。**
 
 *服刑人员 260146 号 · 狱中日记*
+
+
+---
+
+## Kildekode · Source code · 源代码
+
+[Nettside og tester · Website and tests · 网站与测试](website/) · [Verktøy · Tools · 开发工具](website-tools/) · [Tidligere bidragsutgave · Earlier contributor edition · 早期贡献者版本](https://github.com/sendmailtodss-sudo/thevoicefrominside/tree/f77257a)
+
+Et lokalt bygg viser hva som ligger i denne grenen. Publisering, betaling og innsending krever egne avklaringer.
+
+A local build reflects this branch. Publication, payments and submissions require separate decisions.
+
+本地构建展示的是当前分支的内容。发布、付款和提交材料均须另行确认。
