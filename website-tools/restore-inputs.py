@@ -1,18 +1,18 @@
-"""Restore the binary inputs for this private source checkout from pinned Vercel blobs."""
-import base64
+"""Complete a source checkout using only verified public files."""
 import hashlib
 import json
 import os
-import re
 import tempfile
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
-SITE = HERE.parent / 'website'
+SITE = Path(__file__).resolve().parents[1] / "website"
+PUBLIC = SITE / "public"
+ORIGIN = "https://thevoicefrominside.dev/"
 
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -20,44 +20,60 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
         return None
 
 
-def restore(entry):
-    relative, digest = entry
-    target = SITE / relative
-    if target.resolve() != target or SITE not in target.parents or not re.fullmatch('[0-9a-f]{40}', digest):
-        raise ValueError(f'Invalid source entry {relative}')
+def verify(stream, entry, name, output=None):
+    digest = hashlib.sha256()
+    size = 0
+    while block := stream.read(1024 * 1024):
+        size += len(block)
+        if size > entry["bytes"]:
+            raise ValueError(f"Oversized file: {name}")
+        digest.update(block)
+        if output is not None:
+            output.write(block)
+    if size != entry["bytes"] or digest.hexdigest() != entry["sha256"]:
+        raise ValueError(f"Integrity mismatch: {name}")
+
+
+def restore(item):
+    name, entry = item
+    target = PUBLIC / name
+    if (any(p in ("", ".", "..") for p in name.split("/"))
+            or "\\" in name or ":" in name or PUBLIC not in target.parents
+            or target.resolve() != target):
+        raise ValueError(f"Invalid public path: {name}")
     if target.exists():
-        if hashlib.sha1(target.read_bytes()).hexdigest() != digest:
-            raise ValueError(f'Conflicting source at {relative}')
-        return
-    resource = f"https://api.vercel.com/v7/deployments/{receipt['id']}/files/{digest}?teamId={receipt['teamId']}"
-    request = urllib.request.Request(resource, headers={'Authorization': 'Bearer ' + os.environ['VERCEL_TOKEN']})
-    opener = urllib.request.build_opener(NoRedirect())
-    for attempt in range(5):
-        try:
-            with opener.open(request, timeout=60) as response:
-                data = base64.b64decode(json.load(response)['data'], validate=True)
-            break
-        except urllib.error.HTTPError as exc:
-            if exc.code not in (429, 500, 502, 503, 504) or attempt == 4:
-                raise
-            time.sleep(2 ** attempt)
-    if hashlib.sha1(data).hexdigest() != digest:
-        raise ValueError(f'Integrity mismatch for {relative}')
+        with target.open("rb") as source:
+            verify(source, entry, name)
+        return 0
+    url = ORIGIN + urllib.parse.quote(name, safe="/")
     target.parent.mkdir(parents=True, exist_ok=True)
-    with tempfile.NamedTemporaryFile(dir=target.parent, delete=False) as tmp:
-        temp = Path(tmp.name)
+    opener = urllib.request.build_opener(NoRedirect())
+    for attempt in range(4):
         try:
-            tmp.write(data)
-            tmp.flush()
-            os.link(temp, target)
-        finally:
-            temp.unlink(missing_ok=True)
+            with opener.open(url, timeout=120) as source:
+                if source.status != 200:
+                    raise ValueError(f"HTTP {source.status}: {name}")
+                with tempfile.NamedTemporaryFile(dir=target.parent, delete=False) as tmp:
+                    path = Path(tmp.name)
+                    try:
+                        verify(source, entry, name, tmp)
+                        tmp.close()
+                        os.link(path, target)  # Never overwrite a concurrent edit.
+                    finally:
+                        tmp.close()
+                        path.unlink(missing_ok=True)
+            return 1
+        except urllib.error.HTTPError as error:
+            if error.code not in (429, 500, 502, 503, 504) or attempt == 3:
+                raise RuntimeError(f"HTTP {error.code}: {name}") from error
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if attempt == 3:
+                raise
+        time.sleep(2 ** attempt)
 
 
-if __name__ == '__main__':
-    receipt = json.loads((HERE / 'vercel-baseline.json').read_bytes())
-    blobs = json.loads((HERE / 'baseline-blobs.json').read_bytes())
-    with ThreadPoolExecutor(max_workers=8) as workers:
-        for _ in workers.map(restore, blobs.items()):
-            pass
-    print(f'Verified {len(blobs)} immutable Vercel inputs')
+if __name__ == "__main__":
+    manifest = json.loads((SITE / "PUBLIC-SHA256.json").read_bytes())
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        count = sum(pool.map(restore, manifest.items()))
+    print(f"Downloaded {count} files. Verified {len(manifest)} public files.")
