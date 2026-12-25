@@ -1,25 +1,25 @@
 {
   "schema": 1,
   "status": "PASS",
-  "manifest_sha256": "5302fe6cc3d9b77f928e26d1fecbae3e06292c898968b4fd5e1e14ba6dd387f5",
+  "manifest_sha256": "00ea12cabd9f7d92da1684cfb1d091bb99a8f66ef994668bd9f99c8c4144a8d4",
   "blockers": [],
   "physical_iPhone_verified": false,
   "proofs": [
     {
       "file": "release-evidence/chromium-nb.json",
-      "sha256": "1f56458ba9db2bf59aae491306cddad5f7eae3340c68c5a6c65dc70f6bdbbc5d"
+      "sha256": "e033465b5a629b715e2f16df1eb56714b530623f268147192bc5befa2ad96c18"
     },
     {
       "file": "release-evidence/chromium-en.json",
-      "sha256": "2737380d1793aa3b6f92bdccce73f8670e863b6d887bc0f8ef0bc22bb1976369"
+      "sha256": "39166f2f1545864881d2860a3706f6f6e55bce28faee2989b36246720fdeafba"
     },
     {
       "file": "release-evidence/webkit-nb.json",
-      "sha256": "648154098f12de490ada64d2673b16919fc1b281132709ab58d059eae943bb9d"
+      "sha256": "cf4c727c3f062532c194f5f69924d4610c253b39eedb8960492dad6eafe09eff"
     },
     {
       "file": "release-evidence/webkit-en.json",
-      "sha256": "444d11e61f47841624a7948bf2697b4391b644ca1a749ec159d72237203bad08"
+      "sha256": "a3011cdcb6066534c68b0be86946e1f9db503d2a05036799034f77ff4c2e5769"
     }
   ],
   "requirements": [
@@ -126,7 +126,7 @@
     }
   ],
   "known_limitations": [
-    "Microsoft Edge (Chromium) på Windows og WebKit på Linux, mobilberøring og visningsflate er emulert. Fysisk iPhone er ikke testet.",
+    "Ekte Chromium og WebKit på Linux, mobilberøring og visningsflate er emulert. Fysisk iPhone er ikke testet.",
     "Kontrollen av de publiserte dagbokfilene verifiserer regresjon mot anonymisert referanse. Individuelle utsendinger, juridiske tjenester og statistikkmottak inngår ikke."
   ]
 }

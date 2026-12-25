@@ -198,10 +198,14 @@ async def inspect_gallery(pg, manifest, mobile):
     if await artist.evaluate("a=>a.href.replace(location.origin,'')") != ("/en/artist/" if "/en/" in pg.url else "/kunstner/"):
         raise ValueError("Artist link is missing")
     card = hall.locator(".art").first
+    # Sample after the first animation frame that reflects the pointer event.
+    await pg.evaluate("new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(done)))")
     transform = await card.evaluate("e=>e.style.transform")
     await pg.wait_for_timeout(250)
     if transform != await card.evaluate("e=>e.style.transform"):
-        raise ValueError("The carousel did not stop on pointer input")
+        pointer = await hall.evaluate("""el=>({width:innerWidth,hover:el.matches(':hover'),
+            touch:matchMedia('(hover: none)').matches,paused:el.classList.contains('on')})""")
+        raise ValueError(f"The carousel did not stop on pointer input: {pointer}")
     if mobile:
         await hall.tap(position={"x": 80, "y": 90})
         await expect(hall).to_have_class("hall")
