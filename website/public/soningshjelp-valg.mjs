@@ -145,7 +145,10 @@ export function startChoices(view, index, extended) {
       });
       const link=el('a',t('Kilde · Jussbuss, side ','Source · Jussbuss, page ','来源 · Jussbuss，第 ')+item.page+' (PDF)');
       link.href=handbook+'#page='+item.page;link.target='_blank';link.rel='noreferrer';
-      more.append(film,link);root.append(more);
+      if (location.protocol==='file:') {
+        more.querySelector('summary').textContent=t('Kort forklart','Explanation','简明说明');
+      } else more.append(film,link);
+      root.append(more);
       more.ontoggle=()=>{if(!more.open) more.querySelector('video')?.pause();};
     }
   }

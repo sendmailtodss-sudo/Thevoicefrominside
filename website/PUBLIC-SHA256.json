@@ -4732,8 +4732,8 @@
     "sha256": "0aa7bc3b2b0a237358bc538ca02cf23368243b8077ae54962eeab83040ed02fa"
   },
   "nedlastinger/soningshjelp-offline.zip": {
-    "bytes": 136084,
-    "sha256": "4c8a7f8844d0c7ffbe91246ce8aee96b79790e3b7f8613dc9d06ef110d0eb822"
+    "bytes": 1697408,
+    "sha256": "17aac828ec58155679de338d60fc009eee8ecd9ae41e6fca3f1736bd82eb2d24"
   },
   "nedlastinger/svar-til-regionen-20261112-sladdet.pdf": {
     "bytes": 4202328,
@@ -4916,20 +4916,20 @@
     "sha256": "27db8ffd21d876ab18bb7e9533b8b3f9aee0c296a45e83b18f0009c1b69dad86"
   },
   "soningshjelp-tastatur.mjs": {
-    "bytes": 2393,
-    "sha256": "6bd12c834502d1e183a843ac2a88104ca654e3654514ab1b7c169fe59e3aab90"
+    "bytes": 2395,
+    "sha256": "1cbd6f19393306f591d4681b732bc1f7332f30953c01f31ee7378c161bd2d05a"
   },
   "soningshjelp-valg.mjs": {
-    "bytes": 18991,
-    "sha256": "a427a8714058c778c4ee37585d8b9181fda9173997df46a2f86934e44cdd1714"
+    "bytes": 19145,
+    "sha256": "9e5262041aca431f574410ae7eeecaadfcceaa333d88fb89bc2beea77d368e02"
   },
   "soningshjelp.css": {
     "bytes": 8170,
     "sha256": "84a5cdaf39ae304a07984f8992fcdd1069aa6d8342300ffb216cf9a2c87c9d09"
   },
   "soningshjelp.mjs": {
-    "bytes": 35275,
-    "sha256": "1649385a22bb408120c2e32bd139fda8073900876e52c0acdf47eaf01a9343bc"
+    "bytes": 35269,
+    "sha256": "ad02137c5589fed85b1c963895a9e047ec6dc3cc6eabc8a27a119f7a58194fb0"
   },
   "soningshjelp/index.html": {
     "bytes": 2433,

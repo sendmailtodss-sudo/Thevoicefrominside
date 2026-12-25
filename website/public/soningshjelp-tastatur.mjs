@@ -18,7 +18,7 @@ export function keyboard(input, index, label) {
     return b;
   }
   function insert(text) {
-    if(text && input.value.length-input.selectionEnd+input.selectionStart>=input.maxLength) return;
+    if(text && input.value.length-(input.selectionEnd-input.selectionStart)>=input.maxLength) return;
     const end=input.selectionEnd;
     const start=(!text && input.selectionStart===end)?Math.max(0,end-1):input.selectionStart;
     input.setRangeText(text,start,end,'end');

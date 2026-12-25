@@ -140,7 +140,7 @@ if (zh) {
   set('aside p','回答仅保留在此标签页中。请勿填写姓名或身份证号码。关闭或刷新页面后，回答会消失。');
   set('aside p:nth-of-type(2)','由您决定信件内容及收件人。寄出前请核对地址和期限。');
   set('#reset','清空回答');
-  set('aside a','下载离线版（挪威语和英语，ZIP）');
+  set('aside a','下载离线版（三种语言，ZIP）');
   set('.mast [hreflang="zh-Hans"]','Norsk');
   document.querySelector('.mast [hreflang="zh-Hans"]').href='/soningshjelp/';
   document.querySelector('.mast [hreflang="zh-Hans"]').hreflang='nb';
