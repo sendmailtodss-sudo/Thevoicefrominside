@@ -187,7 +187,7 @@ Vi skal være åpne for kritikk, også av oss selv.
 | [Utviklingsoppgaver](docs/oppgaver.md) | Hva du kan hjelpe oss med |
 | [BIDRA.md](BIDRA.md) | Kom i gang med utviklingen |
 | [SIKKERHET.md](SIKKERHET.md) | Sikkerhet og personvern |
-| [LISENS.md](LISENS.md) | Lisensutkast og rettigheter |
+| [LISENS.md](LISENS.md) | MIT for åtte kodefiler og rettigheter til innhold |
 
 **Prosjektet er under utvikling. Flere av løsningene som beskrives her, er mål vi arbeider mot.**
 
@@ -376,7 +376,7 @@ We welcome criticism, including criticism of our own work.
 | [Development tasks](docs/oppgaver.md) | Where you can help |
 | [BIDRA.md](BIDRA.md) | How to start developing |
 | [SIKKERHET.md](SIKKERHET.md) | Security and privacy |
-| [LISENS.md](LISENS.md) | Draft licence and rights |
+| [LISENS.md](LISENS.md) | MIT for eight code files and rights to content |
 
 **The project is under development. Several of the tools described here are goals we’re working towards.**
 
@@ -567,7 +567,7 @@ We welcome criticism, including criticism of our own work.
 | [开发任务](docs/oppgaver.md) | 你可以在哪些方面提供帮助 |
 | [BIDRA.md](BIDRA.md) | 如何开始参与开发 |
 | [SIKKERHET.md](SIKKERHET.md) | 信息安全与隐私保护 |
-| [LISENS.md](LISENS.md) | 许可协议草案与相关权利 |
+| [LISENS.md](LISENS.md) | 八个代码文件的 MIT 许可与内容权利 |
 
 **项目仍在开发中。这里介绍的部分功能是我们正在努力实现的目标。**
 

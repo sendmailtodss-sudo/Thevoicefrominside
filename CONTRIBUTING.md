@@ -34,6 +34,8 @@ git diff --check
 git status --short
 ```
 
-[Åpne PR · Open PR · 创建拉取请求](https://github.com/sendmailtodss-sudo/Thevoicefrominside/compare) · [Lisensutkast · Draft licence · 许可草案](LISENS.md)
+[Åpne PR · Open PR · 创建拉取请求](https://github.com/sendmailtodss-sudo/Thevoicefrominside/compare) · [Lisens · Licence · 许可](LISENS.md)
 
-MIT er fortsatt et forslag for kode. The proposed MIT licence has not been adopted. MIT 许可仍为草案。文字、音乐、影片和艺术作品不在许可草案范围内。
+- **Norsk** — Sjekk filisten før du bidrar. Send bare kode du har rett til å dele under MIT når du endrer en av de åtte filene. Spør i en sak hvis vilkårene er uklare.
+- **English** — Check the file list before contributing. For the eight listed files, submit only code you can share under MIT. If the terms are unclear, ask in an issue first.
+- **简体中文** — 提交前请查看文件清单。修改清单中的八个文件时，请仅提交你有权按 MIT 许可证分享的代码。如有疑问，请先在议题中提问。
