@@ -548,7 +548,7 @@ async def measure(engine, browser, locale, root, origin, outdir, homepage=False)
                 Path(os.environ["JOURNEY_VERIFIED_BASELINE"]),
             )
         )
-        if homepage:
+        if homepage or "assets/front/v4/forside.mjs" in manifest:
             loader = importlib.util.spec_from_file_location(
                 "homepage_regression", QA / "homepage-regression.py"
             )

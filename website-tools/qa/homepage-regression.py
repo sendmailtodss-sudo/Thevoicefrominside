@@ -9,6 +9,8 @@ from playwright.async_api import expect
 async def opening_artwork(page, manifest):
     """Sample the decoded image shown inside the front frame of this release."""
     locator = page.locator(".home-gallery__art img").first
+    if await page.locator("body.front-home").count():
+        locator = page.locator("#belt .art").first.locator("img")
     await locator.wait_for(state="visible")
     result = await locator.evaluate(
         """async img => {
@@ -66,7 +68,194 @@ async def strokes(page, diamond, count, touch_session):
         await page.mouse.up()
 
 
+async def inspect_front(pg, locale, origin, manifest, film, width, height):
+    mobile = width < 600
+    await pg.locator(".five .lang").wait_for()
+    await pg.locator("#belt .art img").first.wait_for()
+    await pg.evaluate("document.fonts.ready")
+    await expect(pg.locator("html")).to_have_attribute("lang", locale)
+    routes = {
+        "nb": ["/dagbok/", "/kunstfellesskap/", "/rom/inmaite/", "/kunstfellesskap/#forum", "/rom/99-problemer/"],
+        "en": ["/en/dagbok/", "/en/creative-community/", "/rom/inmaite/?lang=en", "/en/creative-community/#forum", "/rom/99-problemer/?lang=en"],
+    }
+    links = pg.locator(".five nav a")
+    expected = routes[locale]
+    actual = await links.evaluate_all("links=>links.map(a=>a.href.replace(location.origin,''))")
+    if actual != expected:
+        raise ValueError(f"Incorrect room navigation {locale}: {actual}")
+    for index, route in enumerate(expected):
+        await expect(links.nth(index)).to_be_visible()
+        response = await pg.request.get(origin + route)
+        path = urlsplit(route).path.lstrip("/") + "index.html"
+        if response.status != 200 or hashlib.sha256(await response.body()).hexdigest() != manifest[path]["sha256"]:
+            raise ValueError(f"Room does not match the release: {route}")
+    vote = pg.locator(".five-foot a[data-no='/stem/']")
+    await expect(vote).to_be_visible()
+    if await vote.evaluate("a=>a.href.replace(location.origin,'')") != ("/stem/?lang=en" if locale == "en" else "/stem/"):
+        raise ValueError("Wrong vote route")
+    geometry = await pg.evaluate("""() => {
+        const bounds=s=>{const r=document.querySelector(s).getBoundingClientRect();
+            return {x:r.x,y:r.y,w:r.width,h:r.height};};
+        return {viewport:[innerWidth,innerHeight],page_width:document.documentElement.scrollWidth,
+            gate:bounds('.gate'),gallery:bounds('.hall'),diamond:bounds('.gem'),letter:bounds('#door')};
+    }""")
+    if geometry["page_width"] > width + 1:
+        raise ValueError(f"Horizontal overflow: {geometry}")
+    gate, gallery, letter = geometry["gate"], geometry["gallery"], geometry["letter"]
+    if not mobile and (abs(gate["w"] - gallery["w"]) > max(8, width * .03)
+                       or not gate["x"] < geometry["diamond"]["x"] < gallery["x"]
+                       or letter["w"] < width * .25 or letter["h"] < height * .27):
+        raise ValueError(f"Incorrect desktop layout: {geometry}")
+    if mobile and gate["y"] + gate["h"] > gallery["y"] + 1:
+        raise ValueError(f"Rooms overlap on mobile: {geometry}")
+    dates = await pg.locator("#door time").evaluate_all("list=>list.map(t=>t.dateTime)")
+    if len(dates) < 2 or dates != sorted(dates, reverse=True):
+        raise ValueError(f"Diary must show the latest article first: {dates}")
+    door = pg.locator("#door")
+    await door.focus()
+    await pg.keyboard.press("End")
+    await pg.wait_for_function("document.querySelector('#door').scrollTop > 0")
+    offset = await door.evaluate("e=>e.scrollTop")
+    await pg.keyboard.press("Home")
+    await pg.wait_for_function("document.querySelector('#door').scrollTop === 0")
+    await pg.evaluate("window.scrollTo(0,0)")
+    return {"geometry": geometry, "latest_published": dates[0], "diary_scroll": offset, "navigation": actual}
+
+
+async def inspect_movie(pg, film, mobile):
+    video = pg.locator(".sj-film-dialog video")
+    keys = []
+    for button in (".gem", ".play"):
+        opener = pg.locator(button)
+        await expect(opener).to_have_attribute("href", film)
+        if button == ".gem":
+            await opener.focus()
+            await pg.keyboard.press("Enter")
+        elif mobile:
+            await opener.tap()
+        else:
+            await opener.click()
+        if button == ".play" and await pg.locator(".sj-film-options").is_visible():
+            await pg.locator(".sj-film-options button").first.click()
+        await expect(video).to_be_visible()
+        await pg.wait_for_function("(() => { const v=document.querySelector('.sj-film-dialog video'); return v.currentSrc && v.readyState>=2 && !v.seeking && !v.paused && v.currentTime>0.1; })()", timeout=10000)
+        source = await video.evaluate("v=>new URL(v.currentSrc).pathname")
+        if source != film:
+            raise ValueError(f"Incorrect film source: {source}")
+        sound = pg.locator(".sj-film-dialog button[aria-pressed]").first
+        await sound.click()
+        await expect(sound).to_have_attribute("aria-pressed", "true")
+        if not await video.evaluate("v=>!v.muted && v.volume>0 && v.videoWidth>0"):
+            raise ValueError("Film sound or picture not available")
+        close = pg.locator(".sj-film-close")
+        if button == ".gem":
+            # Native fullscreen can consume Escape before the modal receives it.
+            fullscreen = await pg.evaluate("""() => Boolean(document.fullscreenElement ||
+                document.webkitFullscreenElement || document.querySelector('video')?.webkitDisplayingFullscreen)""")
+            await pg.keyboard.press("Escape")
+            keys.append("Escape")
+            await pg.wait_for_timeout(300)
+            if await video.count():
+                if fullscreen:
+                    await pg.wait_for_function("""() => !(document.fullscreenElement ||
+                        document.webkitFullscreenElement || document.querySelector('video')?.webkitDisplayingFullscreen)""")
+                    await pg.keyboard.press("Escape")
+                    keys.append("Escape")
+                    await pg.wait_for_timeout(300)
+                if await video.count():
+                    # Test keyboard access to the visible close control on engines
+                    # where native Escape does not dispatch a dialog cancel event.
+                    await close.focus()
+                    await expect(close).to_be_focused()
+                    await pg.keyboard.press("Enter")
+                    keys.append("close button via Enter")
+        else:
+            await close.click()
+        await expect(video).to_have_count(0)
+        await expect(opener).to_be_focused()
+    return {"choice_film": film, "diamond_input": ["Enter", *keys, "tap" if mobile else "click"]}
+
+
+async def inspect_gallery(pg, manifest, mobile):
+    hall = pg.locator(".hall")
+    await hall.scroll_into_view_if_needed()
+    await pg.wait_for_function("document.querySelector('#belt .art img').getBoundingClientRect().width>48")
+    if mobile:
+        await hall.tap(position={"x": 80, "y": 90})
+        await expect(hall).to_have_class("hall on")
+    else:
+        await hall.hover()
+    await expect(hall.locator(".more")).to_be_visible()
+    title = await hall.locator("[data-title]").inner_text()
+    work = await hall.locator("[data-work]").get_attribute("href")
+    share = unquote(await hall.locator("[data-share]").get_attribute("href"))
+    if not work or "https://thevoicefrominside.dev" + work not in share:
+        raise ValueError(f"Sharing points to an incorrect work: {share}")
+    if "motiv=" not in work and work != "/kunstfellesskap/verk/gjenbruk/":
+        raise ValueError(f"Sharing points to an incorrect work: {share}")
+    artist = hall.locator(".more a").nth(1)
+    await expect(artist).to_be_visible()
+    if await artist.evaluate("a=>a.href.replace(location.origin,'')") != ("/en/artist/" if "/en/" in pg.url else "/kunstner/"):
+        raise ValueError("Artist link is missing")
+    card = hall.locator(".art").first
+    transform = await card.evaluate("e=>e.style.transform")
+    await pg.wait_for_timeout(250)
+    if transform != await card.evaluate("e=>e.style.transform"):
+        raise ValueError("The carousel did not stop on pointer input")
+    if mobile:
+        await hall.tap(position={"x": 80, "y": 90})
+        await expect(hall).to_have_class("hall")
+    else:
+        await pg.mouse.move(2, 2)
+    await pg.wait_for_function("previous=>document.querySelector('#belt .art').style.transform!==previous", arg=transform)
+    return {"gallery_work": work, "gallery_title": title, "share_platform_count": 1, "carousel_paused": True}
+
+
+async def measure_front(browser, engine, locale, origin, manifest, film, outdir):
+    route = "/en/" if locale == "en" else "/"
+    archive = {}
+    for width, height in ((1440, 900), (390, 844), (320, 640)):
+        mobile = width < 600
+        ctx = await browser.new_context(viewport={"width": width, "height": height}, is_mobile=mobile,
+                                        has_touch=mobile, device_scale_factor=1)
+        try:
+            pg = await ctx.new_page()
+            errors = []
+            pg.on("pageerror", lambda exc: errors.append(str(exc)))
+            pg.set_default_timeout(10000)
+            res = await pg.goto(origin + route, wait_until="domcontentloaded")
+            source_hash = hashlib.sha256(await res.body()).hexdigest()
+            if res.status != 200 or source_hash != manifest[route.lstrip("/") + "index.html"]["sha256"]:
+                raise ValueError("Homepage bytes differ from release source")
+            sample = await inspect_front(pg, locale, origin, manifest, film, width, height)
+            await pg.wait_for_function("document.querySelector('#belt .art img').getBoundingClientRect().width > 48")
+            sample["opening_art"] = await opening_artwork(pg, manifest)
+            outdir.mkdir(parents=True, exist_ok=True)
+            screenshot = f"home-{engine}-{locale}-{width}.jpg"
+            capture = await pg.screenshot(type="jpeg", quality=82, animations="disabled")
+            (outdir / screenshot).write_bytes(capture)
+            sample.update(source_sha256=source_hash, screenshot=screenshot,
+                          screenshot_sha256=hashlib.sha256(capture).hexdigest(), physical_iPhone=False)
+            if mobile:
+                await pg.locator(".hall").scroll_into_view_if_needed()
+                gallery_file = f"gallery-{engine}-{locale}-{width}.jpg"
+                gallery_jpeg = await pg.screenshot(type="jpeg", quality=82, animations="disabled")
+                (outdir / gallery_file).write_bytes(gallery_jpeg)
+                sample.update(gallery_screenshot=gallery_file, gallery_screenshot_sha256=hashlib.sha256(gallery_jpeg).hexdigest())
+            sample.update(await inspect_gallery(pg, manifest, mobile))
+            await pg.evaluate("window.scrollTo(0,0)")
+            sample.update(await inspect_movie(pg, film, mobile))
+            if errors:
+                raise ValueError(f"Homepage JavaScript errors: {errors}")
+            archive[str(width)] = sample
+        finally:
+            await ctx.close()
+    return archive
+
+
 async def measure(browser, engine, locale, origin, manifest, film, outdir):
+    if "assets/front/v4/forside.mjs" in manifest:
+        return await measure_front(browser, engine, locale, origin, manifest, film, outdir)
     route = "/en/" if locale == "en" else "/"
     archive = {}
     gate_test = (
