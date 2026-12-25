@@ -5,6 +5,7 @@
   "installCommand": "",
   "buildCommand": "node fetch-live-media.mjs && node restore-media.mjs && node build.mjs",
   "rewrites": [
+    {"source": "/stemme-api", "destination": "/api/ballot"},
     {
       "source": "/api/originals/config",
       "destination": "/api/gallery-originals?galleryPath=config"
