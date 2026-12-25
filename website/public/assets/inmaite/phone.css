@@ -1,0 +1,82 @@
+.help-room #complaint .phone-help {
+  border: 1px solid #c0ccc1;
+  border-radius: 5px;
+  background: #f2f6f1;
+  padding: .85rem 1rem;
+  overflow-wrap: anywhere;
+}
+.help-room #complaint .phone-help summary {
+  color: #203f32;
+  line-height: 1.45;
+  font-weight: 650;
+}
+.help-room #complaint .phone-help details {
+  margin-top: .85rem;
+}
+.help-room #complaint .phone-help details summary {
+  font-size: 1rem;
+  text-decoration: underline;
+  text-underline-offset: .22rem;
+}
+.help-room #complaint .phone-help video {
+  display: block;
+  margin-top: 1rem;
+  width: min(100%, 36rem);
+  aspect-ratio: 16 / 9;
+  background: #182b25;
+}
+.help-room #complaint .phone-help p {
+  max-width: 60ch;
+  line-height: 1.55;
+}
+.help-room #complaint .phone-help p:empty {
+  display: none;
+}
+.help-room #complaint .phone-help select {
+  width: min(100%, 16rem);
+  min-height: 44px;
+}
+.help-room #complaint .phone-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: .65rem;
+  margin-top: 1rem;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.help-room #complaint .phone-consent input {
+  flex: 0 0 1.25rem;
+  height: 1.25rem;
+  margin: .15rem 0 0;
+  accent-color: #213f32;
+}
+.help-room #complaint .phone-help button {
+  min-height: 44px;
+  margin-right: .5rem;
+  padding: .65rem .95rem;
+  border: 1px solid #213f32;
+  border-radius: 3px;
+  font-size: 1rem;
+  white-space: normal;
+}
+.help-room #complaint .phone-help button:not(.form-next) {
+  color: #213f32;
+  background: white;
+}
+.help-room #complaint .phone-help button:disabled {
+  cursor: default;
+  opacity: .65;
+}
+.help-room #complaint .phone-help textarea {
+  margin-bottom: .75rem;
+  background: white;
+}
+@media (max-width: 480px) {
+  .help-room #complaint .phone-help {
+    padding: .75rem;
+  }
+  .help-room #complaint .phone-help button {
+    width: 100%;
+    margin: .25rem 0;
+  }
+}
