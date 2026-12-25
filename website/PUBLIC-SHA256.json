@@ -1799,6 +1799,10 @@
     "bytes": 9103,
     "sha256": "869db4689dcf07466b7f7ebf454f80c6e8df1c4a34a3e1fe1f45c4b97ffb4a24"
   },
+  "assets/payment-links.js": {
+    "bytes": 1697,
+    "sha256": "64ac85a42fd07c4c38938fd90d868f8ca60546ef412f18391947ccbef045ca38"
+  },
   "assets/press-documents.css": {
     "bytes": 1173,
     "sha256": "c94c6faf2e97e213b946680b61fe72954f5949002f7c15c11c66a6c5f88dfe9a"
@@ -3328,8 +3332,8 @@
     "sha256": "aa440d5f47966acfa477ab7b0c9b49ed9a33624faf41a2e7c2a586776ded68e1"
   },
   "en/creative-community/index.html": {
-    "bytes": 29913,
-    "sha256": "fa714e0ee2119e8599134004cc1e8c509a0d2616e25ca9bef006a58fd30f8964"
+    "bytes": 30035,
+    "sha256": "5e6cd1380f12104fcf42b5db789890c36c1340662bdc85fe3786ef4b6b0f2a60"
   },
   "en/custody-support/index.html": {
     "bytes": 2202,
@@ -3864,8 +3868,8 @@
     "sha256": "fb5a02554ae0743c80bc01ae3c6814359847a4c392319ca98b637bc87ec7312c"
   },
   "kunstfellesskap/index.html": {
-    "bytes": 29650,
-    "sha256": "ab5d3c85b1d1a0512d00892db5eaf1c303bf0ad6c0c3f9589f50f6aaacb54157"
+    "bytes": 29772,
+    "sha256": "815a9f2f6736ff28d395a2052b67fb96879af2287c09d6dd412ff052a08cb688"
   },
   "kunstfellesskap/verk/book-page-12/index.html": {
     "bytes": 4577,
@@ -4424,12 +4428,12 @@
     "sha256": "1c985adf18b86013a907aa33514217e6988edf8c4a735ec80237ec52fad96968"
   },
   "rom/stott-fengselet/index.html": {
-    "bytes": 11292,
-    "sha256": "838d008b55701119d6552340ffca944abb225b95c062bde2c87dd51be43b8f40"
+    "bytes": 11380,
+    "sha256": "cafb49151965f156e73cef39c570544aa2d7d2d9a460e6a951d2ce76372a28a6"
   },
   "rom/stott-galleriet/index.html": {
-    "bytes": 6602,
-    "sha256": "95dfe31832038995b3d30ccb2446c610dc2a1c58f1473abd3bd30bd5d2b54d88"
+    "bytes": 6690,
+    "sha256": "f3bba87869a09d64471b92c33663f71e1db22a798b8b3f5a0416545a8cd53c2d"
   },
   "samtaleregler/index.html": {
     "bytes": 3071,
