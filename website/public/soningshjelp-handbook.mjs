@@ -1,7 +1,7 @@
-const handbook = 'https://foreninger.uio.no/jussbuss/saksomrader/fengselsrett/brosjyrer/fangehandboka-8-utgave---21.02.25.pdf';
+export const handbook = 'https://foreninger.uio.no/jussbuss/saksomrader/fengselsrett/brosjyrer/fangehandboka-8-utgave---21.02.25.pdf';
 
 // Page numbers refer to the eighth edition. Each entry lists Bokmål, English and Simplified Chinese.
-const groups = [
+export const groups = [
   {
     film: 'startcase',
     label: ["Politi, varetekt og dom","Police, remand and trial","警方、羁押与审判"],
@@ -296,86 +296,3 @@ const groups = [
     ]
   }
 ];
-
-export function renderHandbook(view, language, selectTopic, openInterview) {
-  const index = ['nb', 'en', 'zh'].indexOf(language);
-  const local = (...texts) => texts[index];
-  const section = document.createElement('section');
-  section.className = 'handbook';
-  const heading = document.createElement('h2');
-  heading.tabIndex = -1;
-  section.append(heading);
-  view.append(section);
-
-  function control(label, action, style = '') {
-    const button = document.createElement('button');
-    button.type = 'button';
-    button.textContent = label;
-    button.className = style;
-    button.addEventListener('click', action);
-    return button;
-  }
-
-  function showGroups(focus = false) {
-    heading.textContent = local('Hva gjelder det?', 'What do you need help with?', '你需要哪方面的帮助？');
-    const grid = document.createElement('div');
-    grid.className = 'handbook-groups';
-    for (const group of groups) {
-      grid.append(control(group.label[index], () => showGroup(group)));
-    }
-    const letter = control(local('Lag et brev', 'Write a letter', '写一封信'), openInterview, 'primary');
-    section.replaceChildren(heading, grid, letter);
-    if (focus) heading.focus();
-  }
-
-  function showGroup(group) {
-    heading.textContent = group.label[index];
-    const back = control(local('← Alle temaer', '← All topics', '← 所有主题'), () => showGroups(true), 'plain');
-    const film = control(local('Se kort film', 'Watch a short video', '观看短片'), () => {
-      const player = document.createElement('video');
-      player.controls = true;
-      player.playsInline = true;
-      player.setAttribute('aria-label', group.label[index]);
-      const path = '/assets/inmaite/' + group.film + '-' + language;
-      const captions = document.createElement('track');
-      captions.kind = 'captions';
-      captions.srclang = language === 'zh' ? 'zh-Hans' : language;
-      captions.label = local('Norsk', 'English', '简体中文');
-      captions.src = path + '.vtt';
-      captions.default = true;
-      player.append(captions);
-      player.src = path + '.mp4';
-      film.replaceWith(player);
-      player.focus();
-      player.play().catch(() => {});
-    });
-    const list = document.createElement('div');
-    list.className = 'handbook-chapters';
-    for (const chapter of group.chapters) {
-      const item = document.createElement('details');
-      const title = document.createElement('summary');
-      title.textContent = chapter.title[index];
-      const text = document.createElement('p');
-      text.textContent = chapter.advice[index];
-      const source = document.createElement('a');
-      source.href = handbook + '#page=' + chapter.page;
-      source.target = '_blank';
-      source.rel = 'noopener noreferrer';
-      source.textContent = local(
-        'Jussbuss · Fangehåndboka, side ' + chapter.page + ' (PDF)',
-        'Jussbuss · Prison handbook, page ' + chapter.page + ' (PDF in Norwegian)',
-        'Jussbuss · 服刑人员手册第 ' + chapter.page + ' 页（挪威语 PDF）'
-      );
-      item.append(title, text, source);
-      if (chapter.topic) {
-        item.append(control(local('Lag et brev om dette', 'Write a letter about this', '就此事写信'),
-          () => selectTopic(chapter.topic), 'primary'));
-      }
-      list.append(item);
-    }
-    section.replaceChildren(heading, back, film, list);
-    heading.focus();
-  }
-
-  showGroups();
-}
