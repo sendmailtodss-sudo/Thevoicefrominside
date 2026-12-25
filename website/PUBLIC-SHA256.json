@@ -2280,8 +2280,8 @@
     "sha256": "0e6dea286ca1014a27b444a03ebfe63a0b61b4be8ac4c67e417bb25bea61bf83"
   },
   "assets/room-player.css": {
-    "bytes": 2373,
-    "sha256": "0f84b06d0e259589f016eda8481e8820a2b003f1c381567ba2df0a47cb2eb509"
+    "bytes": 2841,
+    "sha256": "661d4eee8fdb074ddab65c4cd84442fc9bcc5b9a546563be52f9adfbb65a7f70"
   },
   "assets/room-player.js": {
     "bytes": 10066,
@@ -3864,8 +3864,8 @@
     "sha256": "8af8539bfe38ee8cba78d1c6745469ec2c1f562d9b3a606677155f6d6f2b8f80"
   },
   "galleri-3d/init.js": {
-    "bytes": 14448,
-    "sha256": "4dba386bdeafc6e4186c1d8113d1534aa7d77c1356b7250abd65fd1fed7212c5"
+    "bytes": 14851,
+    "sha256": "85e4ed2f3e4784b7fc0f221d9fc68cde99d619fd3c9678de12d04ca130cabc90"
   },
   "gallery-locomotion.mjs": {
     "bytes": 1683,

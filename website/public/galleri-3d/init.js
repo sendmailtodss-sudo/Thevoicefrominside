@@ -120,6 +120,14 @@
   link.textContent = label;
   rail.append(link);
  }
+ const options=document.createElement('details');
+ options.className='wall-options';
+ const summary=document.createElement('summary');
+ summary.textContent=text('Flere valg','More options','更多选项');
+ const choices=document.createElement('div');
+ choices.append(scope,artist,all,about,...rail.querySelectorAll('a'));
+ options.append(summary,choices);
+ rail.append(button,options,collectionLabel);
  const note=document.createElement('p');note.className='gw-note';note.setAttribute('role','status');wall.append(note);
  const unavailable=text('Gallerirommet kunne ikke lastes. Bruk bildeoversikten og søket nedenfor.','The gallery room could not load. Use the image overview and search below.','画廊空间暂时无法加载。请使用下方的图片概览与搜索。');
  const update=()=>{if(reduced.matches&&room){room.destroy();room=null}button.hidden=!catalog;button.disabled=reduced.matches;all.disabled=scope.disabled=artist.disabled=about.disabled=!catalog;note.textContent=!catalog?unavailable:reduced.matches?text('Redusert bevegelse er valgt. Galleriveggen er statisk.','Reduced motion is enabled. The gallery wall is static.','已启用减少动态效果。展墙保持静止。'):'';if(!catalog){wall.hidden=false;host.hidden=false}};update();reduced.addEventListener('change',update);
