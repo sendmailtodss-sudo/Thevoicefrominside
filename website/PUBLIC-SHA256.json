@@ -300,8 +300,8 @@
     "sha256": "7fc29089d6d73a1a73da18011afdad43bc0aafbeb2ba353733f653ed7d9f8cfe"
   },
   "assets/front/v4/sprak.mjs": {
-    "bytes": 14256,
-    "sha256": "095993383b08161c00c369f2b3f9dcec85ebd24076e018e35c558b660962f8aa"
+    "bytes": 14340,
+    "sha256": "b42908436c7b7eb58028c6269381b5aefbf3efa7f613cb5e42918867031dd904"
   },
   "assets/front/v4/steel.webp": {
     "bytes": 42426,
@@ -3364,8 +3364,8 @@
     "sha256": "67f3f2477a501a9ba9e2c77c94c656f487ec751aa4da317a0cba7a1b87d5107d"
   },
   "en/custody-support/index.html": {
-    "bytes": 2202,
-    "sha256": "497af510410916c6150ddcf9dacc3cf7d37e72042537f4b7f54a3927326b1cbf"
+    "bytes": 2269,
+    "sha256": "f563c5cd5db8602edbc977c9baf56a2d12b830d6d2bffb6552b66ec8e05b66e8"
   },
   "en/dagbok/2026-11-07-gi-joe/index.html": {
     "bytes": 19691,
@@ -4496,12 +4496,12 @@
     "sha256": "ce035feead46338bc4ffb819d7a5a748d41a4f9478728bcaa106c310effd7587"
   },
   "soningshjelp.mjs": {
-    "bytes": 25442,
-    "sha256": "c6db8f028578366c264743c7db1620e698751bf9e181a33edbfabe582611aebb"
+    "bytes": 34957,
+    "sha256": "d01a92f9cd088c43f985d47169df64d47dee2235cc45c6c09a743ff80b606ae5"
   },
   "soningshjelp/index.html": {
-    "bytes": 2207,
-    "sha256": "f26181cc0c75733c1a0fcaed188de093833f61bdd75fcc15ec428882d3a998f8"
+    "bytes": 2274,
+    "sha256": "a014d722c3ad419f5f0be319a98fd08ec4eb724173fe9ebaf7cc9881b0b44689"
   },
   "soningsplanlegger/index.html": {
     "bytes": 4231,

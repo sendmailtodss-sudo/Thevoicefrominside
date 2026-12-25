@@ -485,5 +485,6 @@ export function startLanguage(onChange = () => {}) {
   document.querySelector('.lang').hidden = false;
   let saved = 'nb';
   try { saved = localStorage.getItem('tvfi-lang') || 'nb'; } catch { /* Norsk er standard. */ }
+  if (new URLSearchParams(location.search).get('lang') === 'zh-Hans') saved = 'zh';
   if (saved !== 'nb') setLanguage(saved);
 }
