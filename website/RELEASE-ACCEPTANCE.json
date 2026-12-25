@@ -1,25 +1,25 @@
 {
   "schema": 1,
   "status": "PASS",
-  "manifest_sha256": "00ea12cabd9f7d92da1684cfb1d091bb99a8f66ef994668bd9f99c8c4144a8d4",
+  "manifest_sha256": "9a49493ecbb1fca318065fc1da345d6edad4d13bf3f1ec2e7eb6465151ea8392",
   "blockers": [],
   "physical_iPhone_verified": false,
   "proofs": [
     {
       "file": "release-evidence/chromium-nb.json",
-      "sha256": "e033465b5a629b715e2f16df1eb56714b530623f268147192bc5befa2ad96c18"
+      "sha256": "8d0b1f74bc69a45d9fbf571c340183846b75c5a9b219e6f666065cd294d70ec3"
     },
     {
       "file": "release-evidence/chromium-en.json",
-      "sha256": "39166f2f1545864881d2860a3706f6f6e55bce28faee2989b36246720fdeafba"
+      "sha256": "0b1cf1f9eb91c48735dc922785ad328c99f5843eb66424f8252aad8f321881fc"
     },
     {
       "file": "release-evidence/webkit-nb.json",
-      "sha256": "cf4c727c3f062532c194f5f69924d4610c253b39eedb8960492dad6eafe09eff"
+      "sha256": "4a87c8c3d86c9f5058462f3f823b19ec6bd2781a4cf705c360edce2eedfbdbf4"
     },
     {
       "file": "release-evidence/webkit-en.json",
-      "sha256": "a3011cdcb6066534c68b0be86946e1f9db503d2a05036799034f77ff4c2e5769"
+      "sha256": "8ef378b119a85e4a8dad2c41ab59f4d89113004d877225af8a7e63323cb52a10"
     }
   ],
   "requirements": [
@@ -123,10 +123,18 @@
         "hops",
         "new_entry"
       ]
+    },
+    {
+      "id": "SPLIT-HOMEPAGE",
+      "source": "Skisse for forsiden og oppdatering 16. desember 2026",
+      "change": "To rom, diamant, arkiv og kunstverk er kontrollert på mobil og skrivebord på begge språk.",
+      "checks": [
+        "homepage"
+      ]
     }
   ],
   "known_limitations": [
-    "Microsoft Edge (Chromium) på Windows og WebKit på Linux, mobilberøring og visningsflate er emulert. Fysisk iPhone er ikke testet.",
+    "Ekte Chromium og WebKit på Linux, mobilberøring og visningsflate er emulert. Fysisk iPhone er ikke testet.",
     "Kontrollen av de publiserte dagbokfilene verifiserer regresjon mot anonymisert referanse. Individuelle utsendinger, juridiske tjenester og statistikkmottak inngår ikke."
   ]
 }

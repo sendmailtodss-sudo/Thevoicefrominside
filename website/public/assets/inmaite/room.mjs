@@ -8,6 +8,17 @@ const home=document.getElementById('help-home');
 const appeal=document.getElementById('complaint');
 const documents=document.getElementById('case-files');
 const form=document.getElementById('complaint-form');
+const backToTools=appeal.querySelector('[data-back-to-tools]');
+if(zh){
+  backToTools.textContent='← 返回 InmAIte';
+  backToTools.href='/rom/inmaite/?lang=zh-Hans';
+}
+// Keep unfinished work in this tab when returning to the tools.
+for(const action of ['input','change']) document.querySelector('.help-room').addEventListener(action,()=>{
+  backToTools.target='_blank';
+  backToTools.rel='noopener';
+  backToTools.textContent=t('← InmAIte i ny fane','← InmAIte in a new tab','← 在新标签页打开 InmAIte');
+},{once:true});
 const forms=[...form.children].filter(el=>el.tagName==='FIELDSET');
 const [route,decision,dates,grounds,draft]=forms;
 const stages=[[decision],[route,dates],[grounds],[draft]];

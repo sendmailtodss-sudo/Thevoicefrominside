@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="noindex,nofollow,noarchive">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'none'">
-  <title>Rettsspeil – private prototype | Stemmen fra innsiden</title>
+  <title>Rettsspeil | Stemmen fra innsiden</title>
   <link rel="stylesheet" href="/assets/study.css">
   <script type="module" src="/assets/study-app.mjs"></script>
 <link rel="stylesheet" href="/assets/i18n.css"><script defer src="/assets/i18n.js"></script><link rel="stylesheet" href="/assets/room-player.css"><script defer data-room-guide="rett" data-place="#local-intro" src="/assets/room-player.js"></script></head>
@@ -15,19 +15,19 @@
 <select data-primary-language aria-label="Language"><option value="no">Norsk</option><option value="en" selected>English</option><option value="zh-Hans">简体中文</option></select>
 </header>
 <main id="main">
-  <section class="hero" aria-labelledby="hero-title"><h1 id="hero-title">Rettsspeil</h1><p id="local-intro" translate="no">Check a redacted text in this browser. Submissions and lawyer contact are closed.</p></section>
+  <section class="hero" aria-labelledby="hero-title"><h1 id="hero-title">Rettsspeil</h1><p id="local-intro" translate="no">Search a redacted text in your browser.</p></section>
 
 
   <section id="local" class="panel" aria-labelledby="local-title">
     
     <h2 id="local-title">Understand a decision</h2>
-    <p>Fixed search rules look for Norwegian wording and find potentially relevant excerpts and questions. The interface is translated; your source text stays unchanged. This is <strong>not an AI analysis or legal assessment</strong>, and a missing match does not establish non-compliance. The tool does not determine guilt, motive, appeal deadlines or compensation claims.</p>
+    <p>The search looks for Norwegian words and phrases. Matches provide no legal assessment and cannot determine guilt, motive, appeal deadlines or compensation claims.</p>
     <details id="two-examples" translate="no"><summary></summary></details>
     <form id="study-local-form" autocomplete="off">
       <p>Use a redacted text copy only. Keep the original. This tab analyses the text locally and sends nothing to Rettsspeil or a lawyer.</p>
       <label class="check"><input id="study-redacted" type="checkbox" required autocomplete="off"><span id="study-redacted-label" translate="no"></span></label>
       <div class="field-row"><label for="study-authority">Which authority does the text concern?<select id="study-authority"><option value="kriminalomsorg">Norwegian Correctional Service: prison, region or KDI</option><option value="nav">NAV</option><option value="barnevern">Child welfare services</option><option value="statsforvalteren">County Governor</option><option value="tilsynsradet">Supervisory Council</option><option value="sivilombudet">Parliamentary Ombud</option></select></label><label for="study-file">Open a local text file (.txt, maximum 1 MB)<input id="study-file" disabled type="file" accept=".txt,text/plain"></label></div>
-      <p class="small">Have several documents, a PDF or a scanned letter? <a href="/en/maite/">Open the new MAITE case workspace</a> for a document register, local OCR, receipt dates, chronology and drafts. This simpler text review keeps its own workspace.</p>
+      <p class="small">Several documents or a scanned PDF? <a href="/en/maite/">Open the document workspace</a></p>
       <label for="study-source">Decision text<textarea id="study-source" disabled rows="10" maxlength="160000" spellcheck="false" placeholder="Try the example below. For your own text, first remove unnecessary names, national identifiers and other identifying details."></textarea></label>
       <label class="check"><input id="study-verified" type="checkbox" required disabled autocomplete="off"><span id="study-verified-label" translate="no"></span></label>
       <label class="check"><input id="study-complete" type="checkbox"> I have also examined relevant attachments and earlier decisions. This is my own statement, not verified by the system.</label>
@@ -114,5 +114,5 @@
   </section>
 </details>
 </main>
-<footer><p>Rettsspeil · Stemmen fra innsiden · Private prototype</p><p>Analysis examples are fictional. Any confirmed account amounts appear only in their dedicated reporting section, without donor information.</p><a href="/en/klagehjelp/">Open existing appeal assistance</a> · <a href="/en/innsyn/">Find access-request templates</a></footer>
+<footer><p>Rettsspeil · Stemmen fra innsiden</p><p>Analysis examples are fictional. Any confirmed account amounts appear only in their dedicated reporting section, without donor information.</p><a href="/en/klagehjelp/">Open existing appeal assistance</a> · <a href="/en/innsyn/">Find access-request templates</a></footer>
 </body></html>

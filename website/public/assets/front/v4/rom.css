@@ -100,3 +100,21 @@ html:lang(zh-Hans) .room :is(h1,h2,.lead,.go,.btn,.links a,.coming,.when,.steps 
 .support .partners .way{min-height:0}
 .support .partners p{max-width:38ch}
 .support .note{font-size:15px}
+
+/* Keep metallic textures on the title and legible, solid text on controls. */
+.alt.room .half.gallery .bar .plate:not(.icon){color:#603d08;background:none!important;filter:none}
+.alt.room .half.prison .bar .plate:not(.icon){color:#111619;background:none!important;filter:none}
+.alt.room .half.prison .bar .plate:not(.icon):hover{color:#111619}
+.alt.room .half .bar .plate:not(.icon):hover{text-decoration:underline;text-underline-offset:.22em}
+body.room .wall button.listen-room{background:#192027;color:#fff;border-color:#192027}
+body.room .gallery .wall button.listen-room{background:#654407;color:#fff;border-color:#654407}
+body.room .wall button.listen-room:hover{background:#090c0e;color:white}
+@media(max-width:960px){
+ .alt.room .half .bar.top ul{flex-wrap:wrap!important;justify-content:center;row-gap:.1rem}
+ .alt.room .half .bar.top .plate:not(.icon){min-height:44px;padding-inline:.55rem!important}
+}
+
+@media(max-width:360px){
+ .alt.room .half.gallery .bar.top .plate:not(.icon){padding-inline:.32rem!important;font-size:16px}
+ .alt.room .half.gallery .bar.top li+li>.plate:not(.icon)::before{width:4px;height:4px;left:-2px}
+}

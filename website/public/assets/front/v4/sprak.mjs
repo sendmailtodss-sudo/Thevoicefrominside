@@ -3,6 +3,22 @@ export const language = () => { const l = document.documentElement.lang; return 
 
 // Språk: originalteksten huskes, så man kan bytte fram og tilbake. [engelsk, kinesisk]
 const WORDS = {
+ "Støtt galleriet": [
+  "Support the gallery",
+  "支持画廊"
+ ],
+ "Finn fristen og lag et klageutkast.": [
+  "Find the deadline and draft your appeal.",
+  "查看期限，起草申诉书。"
+ ],
+ "Skriv et brev om familie, økonomi, bolig eller helse.": [
+  "Write a letter about family, money, housing or health.",
+  "就家庭、经济、住房或健康问题写信。"
+ ],
+ "Finn temaer i en sladdet tekst.": [
+  "Find topics in a redacted text.",
+  "从已隐去个人信息的文本中找出主题。"
+ ],
  "Stem på forslag": ["Vote on proposals","为提案投票"],
  "Stemmen fra innsiden — kunst, fortellinger og forandring": ["The Voice from Inside — art, stories and change","来自内部的声音 · 艺术、故事与改变"],
  "Hovedmeny": ["Main menu","主菜单"],

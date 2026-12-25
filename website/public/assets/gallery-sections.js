@@ -2,8 +2,10 @@
   const nav = document.querySelector('.gallery-links');
   const panels = [...document.querySelectorAll('.gallery-panel')];
   const studio = nav.querySelector('[data-studio]');
+  const support = nav.querySelector('[data-support]');
   const chinese = new URLSearchParams(location.search).get('lang') === 'zh-Hans';
   if (chinese) {
+    support.href = '/rom/stott-galleriet/?lang=zh-Hans';
     studio.href = '/musikk/?lang=zh-Hans';
     for (const node of document.querySelectorAll('[data-gallery-zh]')) node.textContent = node.dataset.galleryZh;
   }
@@ -47,6 +49,7 @@
   const originalTitle = document.title;
   const communityTitle = chinese ? '互助社区' : location.pathname.startsWith('/en/') ? 'Community' : 'Fellesskapet';
   const refresh = () => {
+    if (location.hash === '#samarbeid') return location.replace(support.href);
     if (location.hash === '#musikk') return location.replace(studio.href);
     const active = panels.find(panel => '#' + panel.id === location.hash);
     const community = active?.id === 'forum';
