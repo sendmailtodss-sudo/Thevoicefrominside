@@ -332,12 +332,12 @@
     "sha256": "d8b915aa4c59754b0e54a35792fd98b55607fc5ffce03e4cfe58596f5610c292"
   },
   "assets/gallery-focus.css": {
-    "bytes": 3304,
-    "sha256": "6adc4486a37305b2c14b143c8a44d117b84b99f3396806d594c095170e142048"
+    "bytes": 3955,
+    "sha256": "a1823f651b26e1f6814b9ce6e52a316b00b1072530251a98edc9b8a9c8087fae"
   },
   "assets/gallery-sections.js": {
-    "bytes": 1787,
-    "sha256": "6a22f75197c1575f006d735d3a5ed1b77bce7bc03a65184716aa311b8d9cd60c"
+    "bytes": 2289,
+    "sha256": "29c6cb561e6f9ee27d4dc7f2a5259a6ef72095f9177e0d0b3f4dbc235ee65f92"
   },
   "assets/garments/bergen-lar.webp": {
     "bytes": 170284,
@@ -3336,8 +3336,8 @@
     "sha256": "aa440d5f47966acfa477ab7b0c9b49ed9a33624faf41a2e7c2a586776ded68e1"
   },
   "en/creative-community/index.html": {
-    "bytes": 30035,
-    "sha256": "5e6cd1380f12104fcf42b5db789890c36c1340662bdc85fe3786ef4b6b0f2a60"
+    "bytes": 30253,
+    "sha256": "afa0c80fa4abfe06ac30fb6e08b6e36374b9b86fb6a3d5802b91d16297132fc1"
   },
   "en/custody-support/index.html": {
     "bytes": 2202,
@@ -3872,8 +3872,8 @@
     "sha256": "fb5a02554ae0743c80bc01ae3c6814359847a4c392319ca98b637bc87ec7312c"
   },
   "kunstfellesskap/index.html": {
-    "bytes": 29772,
-    "sha256": "815a9f2f6736ff28d395a2052b67fb96879af2287c09d6dd412ff052a08cb688"
+    "bytes": 29988,
+    "sha256": "5fb9ae8f8e3ea3fdbe8ba743e3d98b6dc2859db2a2d69ef0301bf4aef453ba3c"
   },
   "kunstfellesskap/verk/book-page-12/index.html": {
     "bytes": 4577,
