@@ -100,8 +100,8 @@
     "sha256": "dca99d4facd500cd220f36f9af4be973bcac53e4db1202df63c560b489e4bef7"
   },
   "assets/diary-index.js": {
-    "bytes": 15890,
-    "sha256": "ef10120ffc181f1534dd6e95cd6dde5a1e17de88a1cd51c9bf2d7d56a185a9c9"
+    "bytes": 15861,
+    "sha256": "e99b44dd378dc78f854dd50fd3d30cac0ec5be202cc8ff2615a87d96cbe72d8c"
   },
   "assets/diary/2026-11-12-svar-til-regionen/page-01.webp": {
     "bytes": 94956,
@@ -2956,12 +2956,12 @@
     "sha256": "4e1c5c05d4a3b12891adf632cb9a06271ffb57db70ecefb11b862611b4346522"
   },
   "dagbok/hit-men-ikke-lenger/index.html": {
-    "bytes": 2359437,
-    "sha256": "81377bfed4afbd52d0f2aef68bfc6e76f795a9b62af09086290b081ea9645e81"
+    "bytes": 2259447,
+    "sha256": "70c036556f8f19947e878636d61249bbd6adadc307a29ca0f62c222987033faa"
   },
   "dagbok/index.html": {
-    "bytes": 26440,
-    "sha256": "c4a8d313cbd63723e6404614b9d71209eeeeae27cf8786eeb0e7f136feeb0c31"
+    "bytes": 26425,
+    "sha256": "c68cec98ed5cafc96d4a2406119a12db545fa540bf6dbcde31575bd9f080cb6e"
   },
   "dagbok/lar-bak-murene/index.html": {
     "bytes": 22870,
@@ -3808,8 +3808,8 @@
     "sha256": "744dd823eef2d46c81fc380bce997250678861afa261b6f338a7065f7a6d3058"
   },
   "en/dagbok/index.html": {
-    "bytes": 26868,
-    "sha256": "13d738a329e22b4378eb87b8e504ced66967eb9dd0b780648cae16908f622e56"
+    "bytes": 26853,
+    "sha256": "17a87c329a18b55e1f5f3d6a2c6ca583fb8b1f399577c2596eb29af0f2e172e6"
   },
   "en/dagbok/lar-bak-murene/index.html": {
     "bytes": 19916,
@@ -4888,8 +4888,8 @@
     "sha256": "ec7de4d34a23657783155158fb59e2476e74da9bd246720cf12a91a11da2ba8f"
   },
   "site-search-data.js": {
-    "bytes": 536974,
-    "sha256": "5ff1f6cd09fb9191cd3e876c29453a77dca7855726046204e1afd6d19d016871"
+    "bytes": 536959,
+    "sha256": "3ce5356074a0d2e143ce338958b8a8d0c05aff510c36bd1eef619277bd24925c"
   },
   "sitemap.xml": {
     "bytes": 11745,
