@@ -9,9 +9,7 @@
   const make = (tag, text, className) => { const node = document.createElement(tag); if (text !== undefined && text !== null) node.textContent = String(text); if (className) node.className = className; return node; };
   const count = value => new Intl.NumberFormat(en ? 'en-GB' : 'nb-NO').format(Number.isFinite(Number(value)) ? Number(value) : 0);
   const inspiration = {
-    home: {name:t('Fanger til gjenbruk','Prisoners for reuse'),path:prefix+'/'},
-    chapter9: {name:t('Kapittel 9 · Kroppen på gulvet','Chapter 9 · The body on the floor'),path:prefix+'/kapittel-9/'},
-    chapter10: {name:t('Kapittel 10 · Samme rett til å bli hørt','Chapter 10 · The same right to be heard'),path:prefix+'/kapittel-10/'}
+    home: {name:t('Forsiden','Front page'),path:prefix+'/'}
   };
   const methods = {original:t('Egenprodusert','Original'), 'ai-assisted':t('KI-assistert','AI-assisted'), 'ai-generated':t('KI-generert','AI-generated')};
   const statuses = {pending:t('Til vurdering','Awaiting review'),published:t('Publisert','Published'),rejected:t('Avvist','Rejected')};

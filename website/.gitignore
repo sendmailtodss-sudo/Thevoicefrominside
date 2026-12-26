@@ -2,9 +2,6 @@
 /dist/
 /.vercel/
 /node_modules/
-/public/assets/chapter11/brev-9-oktober-side-1.png
-/public/assets/chapter11/brev-9-oktober-side-2.png
-/public/assets/chapter11/kapittelillustrasjon.png
 /public/assets/diary/2026-11-12-svar-til-regionen/page-01.webp
 /public/assets/diary/2026-11-12-svar-til-regionen/page-03.webp
 /public/assets/diary/2026-11-12-svar-til-regionen/page-04.webp
@@ -448,8 +445,6 @@
 /public/immersive-media/stemmen-intro.mp4
 /public/inngang/media/gallery-room.webp
 /public/inngang/media/prison-night-ai.webp
-/public/kapitler/kapittel-10-original-r3.pdf
-/public/kapitler/kapittel-11-r8.pdf
 /public/nedlastinger/innsyn-alt-om-meg-en.docx
 /public/nedlastinger/innsyn-alt-om-meg-en.pdf
 /public/nedlastinger/innsyn-alt-om-meg.docx
