@@ -102,7 +102,7 @@
   const t = (...texts) => texts[lang()];
   const current = () => key === 'galleri' && Object.hasOwn(rooms,location.hash.slice(1)) && ['delta','shop','samarbeid'].includes(location.hash.slice(1)) ? location.hash.slice(1) : key;
   const place = () => {
-    const label = t('Hør forklaringen','Listen to the guide','收听介绍');
+    const label = key === 'home' ? t('Hør om prosjektet','Listen to the introduction','收听项目介绍') : t('Hør forklaringen','Listen to the guide','收听介绍');
     trigger.setAttribute('aria-label',label);
     trigger.title = label;
     trigger.innerHTML = '<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8M19 5q7 7 0 14"/></svg>';
@@ -130,6 +130,15 @@
     sync();
     film.play().catch(error => { if (error.name !== 'AbortError') film.hidden = true; });
   };
+  if (key === 'home') {
+    for (const event of ['playing','pause','ended','error','waiting']) {
+      voice.addEventListener(event, () => {
+        const active = event === 'playing';
+        trigger.classList.toggle('guide-playing', active);
+        dialog.classList.toggle('guide-playing', active);
+      });
+    }
+  }
   voice.addEventListener('playing', playFilm);
   voice.addEventListener('pause', () => film.pause());
   voice.addEventListener('waiting', () => film.pause());

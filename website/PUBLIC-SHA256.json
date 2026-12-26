@@ -84,8 +84,8 @@
     "sha256": "b25ddae264b7f24e0a51a0c624f92878b7018fca664176e46a5c139d19065fc6"
   },
   "assets/diary-index.css": {
-    "bytes": 19277,
-    "sha256": "dca99d4facd500cd220f36f9af4be973bcac53e4db1202df63c560b489e4bef7"
+    "bytes": 19440,
+    "sha256": "829835bb0ac7c7b23986e2142033cbf0d80282e91aca470142b1c585f5c19473"
   },
   "assets/diary-index.js": {
     "bytes": 15017,
@@ -223,6 +223,10 @@
     "bytes": 12936,
     "sha256": "ad0f2f483cf5e456a1aff20fd6d37589bfc99652311906c7f636579c29997926"
   },
+  "assets/front/v4/betong-port.webp": {
+    "bytes": 350460,
+    "sha256": "fac99fa63d101e6cc2c978cae5113639f565fff51620635908bd726d2b23abef"
+  },
   "assets/front/v4/bly.webp": {
     "bytes": 240326,
     "sha256": "6e9d1d168acd6f651f9d8e0180af484860908559f497d8311d7ea2bab6418682"
@@ -234,6 +238,14 @@
   "assets/front/v4/dorplate.webp": {
     "bytes": 8090,
     "sha256": "992e6cbbfd3847248e9b3ca3085a2e46ff7b114e03d1f10cc730ba77d2d5c8ae"
+  },
+  "assets/front/v4/fasade.webp": {
+    "bytes": 1826020,
+    "sha256": "58501a1aa30863a96371a973dc384e8055f47bf6b7978f9d790cafc4e1fc7e35"
+  },
+  "assets/front/v4/filmknapp.webp": {
+    "bytes": 34524,
+    "sha256": "ffa4406d4438b61ea97fca3c5d4997dc06e04b98e605e8b15044e91bbc0cf05b"
   },
   "assets/front/v4/fonts/OFL-LICENSE.txt": {
     "bytes": 4314,
@@ -248,12 +260,12 @@
     "sha256": "088f423f09136bc96b5a7cc7232d671a1ad06a5ff1cf90cd1e24a8d9809d471c"
   },
   "assets/front/v4/forside.css": {
-    "bytes": 22324,
-    "sha256": "101a3ea4a17f2f9ea4420a30dcf04f3804b73e896ad75de270640c346cc39a85"
+    "bytes": 59956,
+    "sha256": "409c7e1a441644ec583386311bf6f811267f8d59333aa62ec5045f935b50f55f"
   },
   "assets/front/v4/forside.mjs": {
-    "bytes": 6089,
-    "sha256": "01005d55b6601dbfd1c730b35bafa05e61241286430ff2305414419f587f3764"
+    "bytes": 5590,
+    "sha256": "ce0c87c7089175cca746859446a9a372957542ca6bb77c3aa60e0529601abd57"
   },
   "assets/front/v4/galleri.webp": {
     "bytes": 525410,
@@ -263,9 +275,21 @@
     "bytes": 51696,
     "sha256": "27836502bae6615dbde1739d2692a5da141573b769a01860c6626f815293fe00"
   },
+  "assets/front/v4/lysgaard.webp": {
+    "bytes": 706452,
+    "sha256": "decf28d8bfdfd3114ebbc881be6f42010052c0d75afec3d1eabcc8a2608a450c"
+  },
   "assets/front/v4/marmor-band.webp": {
     "bytes": 7324,
     "sha256": "572596dd6335c3cecc61419bc9d7a634e431150c67624ab36997d13d29438869"
+  },
+  "assets/front/v4/om.css": {
+    "bytes": 1969,
+    "sha256": "4fb4b80e01cc03609f28214a6eb4a9cfdab77582be8af2433b701e944d6cdf4b"
+  },
+  "assets/front/v4/piggtrad.svg": {
+    "bytes": 33514,
+    "sha256": "b41a005e95635dfc719896055bc0523c0f66e9d66a6cc7e1fc2d7090d05d0016"
   },
   "assets/front/v4/port-2000.webp": {
     "bytes": 206372,
@@ -288,12 +312,16 @@
     "sha256": "7fc29089d6d73a1a73da18011afdad43bc0aafbeb2ba353733f653ed7d9f8cfe"
   },
   "assets/front/v4/sprak.mjs": {
-    "bytes": 16776,
-    "sha256": "589370ddd2007d81be4a88f8188952e4c873c55e82e48a11abb01b56ab40dd7b"
+    "bytes": 37827,
+    "sha256": "0c670d3a831d9c29d50b9982c6f02a40e2ccfce78e63df1a2ea650e008b9eeae"
   },
   "assets/front/v4/steel.webp": {
     "bytes": 42426,
     "sha256": "a1864961363aa20c93b369985f3f094747bee9d986542a552cf8d5cff1a2d91a"
+  },
+  "assets/front/v4/takkant.svg": {
+    "bytes": 1688,
+    "sha256": "ee3744f48adca976bf7eb5daa1c6a0c3c3850769d17d69bdc0c1c09761531476"
   },
   "assets/front/v4/verk-gjenbruk.webp": {
     "bytes": 220634,
@@ -2460,8 +2488,8 @@
     "sha256": "0b94452dcc875aaa80e73aa69a801444d7b5a2d6aae791613fb5bbcd5bfb66cd"
   },
   "assets/room-player.js": {
-    "bytes": 9937,
-    "sha256": "8dea3360644bf678b30f692aca2a44d45f5395415dd1b976dcd98327058f61cc"
+    "bytes": 10352,
+    "sha256": "4b90d73291ab3d32b4d160a10bc31d9eeea50662d438b11061437ace5e11d54a"
   },
   "assets/section-motion/story-motion.css": {
     "bytes": 7209,
@@ -2723,6 +2751,10 @@
     "bytes": 319424,
     "sha256": "a648999e49f68113b4514e73f2e4717618b3076a3f88ca7c6916dfc6dcfede81"
   },
+  "assets/speil.css": {
+    "bytes": 2781,
+    "sha256": "4f0605461f54d18eb93b9c65a68e714beb9c32498f4c45dac97242bb03dc97ff"
+  },
   "assets/split-navigation.css": {
     "bytes": 19224,
     "sha256": "667b5b03cd85f353a53a3a0e9c8a69788705ba4c87ea2458d723da180bc98a64"
@@ -2744,8 +2776,8 @@
     "sha256": "a8dfe82d787e35a5908227814fb6900252d6e1a07bd388db9c9cbc7b3f3c14a4"
   },
   "assets/study-app.mjs": {
-    "bytes": 46938,
-    "sha256": "97fe309a794973428636dfb87bfe19d486061552226b32154e56853fcd689ee6"
+    "bytes": 19752,
+    "sha256": "a34f444d2a76fd894346a351ad8865e4c254e1c6b88c95bcca0905a1cd42ed14"
   },
   "assets/study-core.mjs": {
     "bytes": 13359,
@@ -3864,8 +3896,8 @@
     "sha256": "f2a51309ce6cc7943221ac154f84e172d7dab2ad45eb90b9a721645142d9afbd"
   },
   "en/index.html": {
-    "bytes": 16431,
-    "sha256": "d40a3426d8d45eea91d8af6f3add73e6c8c91fcdcac4fc07e4c8b9f6d94254ec"
+    "bytes": 13285,
+    "sha256": "b8edcdd2896259ae98bc418b16633ec015a59b236e7171a108f7878d1546ba0f"
   },
   "en/inmaite/index.html": {
     "bytes": 41479,
@@ -3924,8 +3956,8 @@
     "sha256": "424cb76f1be3cc02da2ce3d4c2ec2540501a1579235792b72fecfdf4818ee320"
   },
   "en/rettsspeil/index.html": {
-    "bytes": 20599,
-    "sha256": "37075ab7f2fcab8714eebedb8dc3c71a30946b913691fe42baed28bd3a209925"
+    "bytes": 4547,
+    "sha256": "792ddbed32cfa8545673749ad1667819166e1f78399287524dad07b10f17e63b"
   },
   "en/review/index.html": {
     "bytes": 5816,
@@ -4136,8 +4168,8 @@
     "sha256": "eb5c85b64002d005c4d57befd3f56f39039eb9e60884deb111250a705baa734c"
   },
   "index.html": {
-    "bytes": 16405,
-    "sha256": "abfb56829de5886a0eecb4bda7cb788674fa8a2a71ba477427e9b452ce212b3f"
+    "bytes": 13207,
+    "sha256": "707c8a05975fa1169bc410e994b0855f7e7162663ade7648313a35a52c142c11"
   },
   "inmaite/index.html": {
     "bytes": 40564,
@@ -4776,8 +4808,8 @@
     "sha256": "c0ad84319699402c7a32062d79118cb840bddcffa5f5567c58dafa09ee2b04e4"
   },
   "rettsspeil/index.html": {
-    "bytes": 20363,
-    "sha256": "d0ac8aa88ba2f35ce22e37273f62305b775e092d19a8c9d55d37d74878a330f7"
+    "bytes": 4562,
+    "sha256": "dcc614718a925e0ddc5866a79d8aaa82c361205e148d756d894e8b34b8a7d9b2"
   },
   "review-hub.css": {
     "bytes": 2804,
@@ -4792,20 +4824,28 @@
     "sha256": "36f29ceaed6f8de41100cfdf449fd20e4320c1bcfbaa066e0efae0e2bf02f899"
   },
   "rom/99-problemer/index.html": {
-    "bytes": 11902,
-    "sha256": "e8feb826115ab956a9a46412fa5b7d98fda33ba718df6cf6b6ddac80737f9d44"
+    "bytes": 12138,
+    "sha256": "84b7dd45cddf6dbf83d8913e10707dc4b024f84bd73e76cbf9085aa0c843ef13"
   },
   "rom/inmaite/index.html": {
-    "bytes": 12046,
-    "sha256": "8d348d6ac28089d35e14d08470c355749e589fe7db9920dd12887c69bfa57061"
+    "bytes": 12272,
+    "sha256": "c42d3e2be74edba398054a1cb47bf641560a1368e745f68d4c2a6fb9b223d17c"
+  },
+  "rom/om-aktivismen/index.html": {
+    "bytes": 7342,
+    "sha256": "02d0432b00eb493dcb2968b3eeb0620e1942cd0ed89fbd5c57025ecfaa57679b"
+  },
+  "rom/om-galleriet/index.html": {
+    "bytes": 2093,
+    "sha256": "fcec07c66c626a58f2eef02d019b4511d0e6c98b3bf6e418449b6a6617539ece"
   },
   "rom/stott-fengselet/index.html": {
-    "bytes": 10777,
-    "sha256": "a8457a61541043d3b49bafbd16a1da22121d4ad409e2670aeda1a844069cc2ba"
+    "bytes": 11019,
+    "sha256": "373e87eb736ea69717bb3d627b287147c11a1ec4041c5b748a5f4d2411877f06"
   },
   "rom/stott-galleriet/index.html": {
-    "bytes": 5906,
-    "sha256": "ecd00ae85e1b25dc2cb187ae3c3e6819a0e9cf3d06fa8b3300fd55345a93eccb"
+    "bytes": 6144,
+    "sha256": "ba51d716386ad5bd91c849e5c218dd7f78772e33d8797d9711ef5117050e715d"
   },
   "samtaleregler/index.html": {
     "bytes": 3071,
@@ -4824,8 +4864,8 @@
     "sha256": "7939157ce978c2406228b038928cb109c0738f00323f5555007f2939f1fb9c77"
   },
   "sitemap.xml": {
-    "bytes": 11028,
-    "sha256": "b2b057e9dd5322f4f46094f91e49f7398f37a3f7bdeff76be98fdc8e157009da"
+    "bytes": 11175,
+    "sha256": "e934be45c656828b4c13d35a201093541077fe8e1c0802954b96c120aa940905"
   },
   "soningshjelp-brevvalg.mjs": {
     "bytes": 26669,

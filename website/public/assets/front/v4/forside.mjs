@@ -20,17 +20,6 @@ const size = () => { door.style.setProperty('--dh', door.clientHeight + 'px'); r
 door.addEventListener('scroll', () => requestAnimationFrame(roll), { passive: true });
 new ResizeObserver(size).observe(door);
 
-// Tall fra Facebook vises bare når de er ekte tall. Ellers står streken.
-fetch('/api/facebook').then(r => r.ok ? r.json() : {}).catch(() => ({})).then(counts => {
-  for (const link of door.querySelectorAll('[data-fb]')) {
-    const { likes, comments } = counts[link.dataset.fb] || {};
-    for (const [slot, value] of [['likes', likes], ['comments', comments]]) if (Number.isInteger(value)) {
-      const node = link.querySelector(`[data-${slot}]`);
-      node.textContent = value;
-    }
-  }
-});
-
 // Karusellen: verkene kommer rett mot deg på midtlinjen, stopper, svinger ut og går tilbake i en oval bue.
 const WORKS = [
   { image: 'verk-gjenbruk.webp', title: 'GJENBRUK', key: 'gjenbruk' },

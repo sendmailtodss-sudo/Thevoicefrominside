@@ -42,7 +42,9 @@ test('prison navigation stays separate from the gallery in all languages', () =>
   for (const prefix of ['', 'en/']) {
     const page = source(prefix + 'index.html');
     const header = page.match(/<header class="five">([\s\S]*?)<\/header>/)[1];
-    assert.deepEqual([...header.matchAll(/<a [^>]*>([^<]*)<\/a>/g)].map(m => m[1]), names);
+    const mark = '<span>Inm<span class="ai">AI</span>te</span>';
+    assert.ok(header.includes('aria-label="InmAIte">' + mark + '</a>'));
+    assert.deepEqual([...header.replace(mark, 'InmAIte').matchAll(/<a [^>]*>([^<]*)<\/a>/g)].map(m => m[1]), names);
     for (const [attr, paths] of Object.entries({href: prefix ? english : routes, 'data-no': routes,
       'data-en': english, 'data-zh': routes.map(r => r + '?lang=zh-Hans')})) {
       assert.deepEqual([...header.matchAll(new RegExp(attr + '="([^"]+)"','g'))].map(m => m[1]), paths);
@@ -50,6 +52,25 @@ test('prison navigation stays separate from the gallery in all languages', () =>
     const prison = page.split('<section class="half gallery"')[0];
     assert.doesNotMatch(prison, /href="[^"]*(kunstfellesskap|creative-community|#forum)/);
     assert.match(page, /<section class="half gallery"/);
+    assert.match(prison, /<section class="half prison"[^>]*>\s*<header class="five">/);
+    const galleryMenu = page.match(/<section class="half gallery"[^>]*>\s*<nav class="gallery-menu"[^>]*>([\s\S]*?)<\/nav>/)[1];
+    const art = ['/kunstfellesskap/#galleri', '/musikk/', '/kunstfellesskap/#delta', '/kunstfellesskap/#shop'];
+    const artEn = ['/en/creative-community/#galleri', '/en/music/', '/en/creative-community/#delta', '/en/creative-community/#shop'];
+    const artZh = art.map(path => path.replace(/(#|$)/, '?lang=zh-Hans$1'));
+    assert.deepEqual([...galleryMenu.matchAll(/<a [^>]*>([^<]*)<\/a>/g)].map(m => m[1]),
+      ['Kunst','Musikk','Send inn','Nettbutikk']);
+    for (const [attr, paths] of Object.entries({href: prefix ? artEn : art, 'data-no': art, 'data-en': artEn, 'data-zh': artZh})) {
+      assert.deepEqual([...galleryMenu.matchAll(new RegExp(attr + '="([^"]+)"','g'))].map(m => m[1]), paths);
+    }
+    const footer = page.split('<footer class="five-foot">')[1].split('</footer>')[0];
+    const [prisonFoot, galleryFoot] = footer.split('<div class="foot-group gallery-foot">');
+    assert.ok(prisonFoot.includes('class="foot-group prison-foot"'));
+    assert.deepEqual([...prisonFoot.matchAll(/data-no="([^"]+)"/g)].map(m => m[1]), ['/rom/om-aktivismen/', '/stem/', '/rom/stott-fengselet/']);
+    assert.deepEqual([...galleryFoot.matchAll(/data-no="([^"]+)"/g)].map(m => m[1]), ['/rom/om-galleriet/', '/collaborate/', '/rom/stott-galleriet/']);
+    assert.match(galleryFoot, /data-en="\/rom\/stott-galleriet\/\?lang=en" data-zh="\/rom\/stott-galleriet\/\?lang=zh-Hans"/);
+    assert.doesNotMatch(galleryMenu, /stott-galleriet/);
+    assert.match(galleryFoot, /class="five-social"/);
+    assert.match(page, /class="scene-divider"/);
     const gallery = source(prefix ? 'en/creative-community/index.html' : 'kunstfellesskap/index.html');
     assert.doesNotMatch(gallery, /id="forum"/);
   }
@@ -73,4 +94,26 @@ test('prison navigation stays separate from the gallery in all languages', () =>
     ['/inmaite/#complaint', '/soningshjelp/', '/rettsspeil/']);
   assert.deepEqual([...help.matchAll(/class="cell" [^>]*data-en="([^"]+)"/g)].map(m => m[1]),
     ['/en/inmaite/#complaint', '/en/custody-support/', '/en/rettsspeil/']);
+});
+
+test('each about page leads to its own support room and back', () => {
+  for (const [about, support] of [['aktivismen','fengselet'], ['galleriet','galleriet']]) {
+    const info = source('rom/om-' + about + '/index.html');
+    const room = source('rom/stott-' + support + '/index.html');
+    for (const suffix of ['', '?lang=en', '?lang=zh-Hans']) {
+      assert.ok(info.includes('"/rom/stott-' + support + '/' + suffix + '"'));
+      assert.ok(room.includes('"/rom/om-' + about + '/' + suffix + '"'));
+    }
+  }
+});
+
+test('shared language and sound controls belong to the film column', () => {
+  for (const prefix of ['', 'en/']) {
+    const page = source(prefix + 'index.html');
+    const tools = page.split('<div class="five-tools">')[1].split('</a></div>')[0];
+    assert.deepEqual([...tools.matchAll(/<button [^>]*lang="([^"]+)"/g)].map(m => m[1]), ['zh','en','nb']);
+    assert.ok(tools.includes('<a class="play"'));
+    assert.ok(page.includes('data-place=".five-tools .play"'));
+    assert.doesNotMatch(page.match(/<header class="five">[\s\S]*?<\/header>/)[0], /five-tools/);
+  }
 });

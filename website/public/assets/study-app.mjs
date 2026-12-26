@@ -1,12 +1,43 @@
 import {hasRisk, topicCodes} from './study-privacy.mjs';
-import { t, uiLabel, translateWorkNote, translateProgressReport, translateCohortReport, locale, chinese } from './study-i18n.mjs';
-import { CATEGORIES, STATE_LABELS, REVIEW_STATES, MAX_TEXT, reviewLocally, makePrivateWorkNote, aggregateSyntheticCohorts, syntheticCases, productionReadiness } from './study-core.mjs';
-import { DemoLawyerAccountFund, sixCalendarMonthsAfter } from './study-funding.mjs';
-import { ProgressReleaseRegister, syntheticProgressRecords, PROGRESS_STATUS_LABELS } from './study-progress.mjs';
+import { t as tr, uiLabel as labelFor, translateWorkNote, chinese } from './study-i18n.mjs';
+import { CATEGORIES, STATE_LABELS, REVIEW_STATES, MAX_TEXT, reviewLocally, makePrivateWorkNote } from './study-core.mjs';
 
+const zhMessages = {
+  "Velg en .txt-fil på høyst 1 MB. PDF/OCR er ikke aktivert.": "请选择最大 1 MB 的 .txt 文件。",
+  "Teksten er for lang. Bruk maksimalt 160 000 tegn i én lokal gjennomgang.": "文本过长。",
+  "Tekstfilen er lest i denne fanen. Den er ikke lastet opp.": "文件仅在此页面读取，未上传。",
+  "Filen kunne ikke leses.": "无法读取文件。",
+  "Skjema, utdrag og arbeidsnotat er tømt. Dette er ikke en garanti for sikker sletting fra enheten.": "已清空表单和笔记，不保证设备上无痕迹。",
+  "Arbeidsnotat for din gjennomgang": "私人核对笔记",
+  "Treffene nedenfor er tekstutdrag, ikke konstaterte feil. Les hele dokumentet og relevante vedlegg. Ingen del av dette notatet går inn i teststatistikken.": "匹配的是原文片段。请核对全文及附件，结果不计入示例。",
+  "Mulige paragrafhenvisninger i teksten (må kontrolleres manuelt): ": "需核对的条文：",
+  "Ingen treff.": "未找到。",
+  "Datoer gjenkjent: ": "识别出的日期：",
+  "Ingen ordlyd gjenkjent med de faste søkereglene. Det betyr ikke at plikten er brutt.": "未匹配到相关词语，不能据此认定违规。",
+  "Din foreløpige registrering": "初步判断",
+  "Hva bør undersøkes, og hvorfor?": "需要核查什么？为什么？",
+  "Hva taler imot mistanken, eller mangler?": "有何反证或缺失材料？",
+  "Lokal gjennomgang er klar. Ingen juridisk sannsynlighet er beregnet.": "本地检查已完成，不提供法律判断。",
+  "Teksten overskrider 160 000 tegn.": "超过16万个字符。",
+  "Lim inn tekst eller velg en tekstfil først.": "请粘贴文字或选择文件。"
+};
+const t = key => chinese ? zhMessages[key] : tr(key);
+const zhTopics = [
+ ['法律依据与版本','请核查作出决定时适用的条文版本。'],
+ ['理由和个案评估','事实、规定与结论如何关联？有没有相反的证据？'],
+ ['通知与陈述机会','当事人何时以何种方式获得陈述机会？'],
+ ['调查依据','有哪些文件和证词？缺少哪些材料？'],
+ ['干预与替代措施','是否考虑替代方式、干预程度和持续时间？'],
+ ['通知和签收','区分决定日期、发送日期与签收日期。'],
+ ['申诉渠道和期限','核对本案适用的申诉渠道及期限。'],
+ ['公正性','有无具体事实表明可能存在利益冲突？']
+];
+const translated = new Map(CATEGORIES.flatMap((c,i)=>[[c.title,zhTopics[i][0]],[c.question,zhTopics[i][1]]]));
+for(const [i,state] of REVIEW_STATES.slice(0,3).entries()) translated.set(STATE_LABELS[state],['需进一步核查','未发现问题','材料不足'][i]);
+const uiLabel = key => chinese ? translated.get(key) : labelFor(key);
 const byId = id => document.getElementById(id);
 const element = (tag, text, className) => { const node = document.createElement(tag); if (text !== undefined) node.textContent = text; if (className) node.className = className; return node; };
-let localReview = null, readRevision = 0, currentAggregate = null;
+let localReview = null, readRevision = 0;
 const source = byId('study-source'), reviewBox = byId('study-review');
 function localStatus(message, error = false) { const node = byId('study-status'); node.textContent = message; node.classList.toggle('error', error); }
 function download(name, data) {
@@ -26,6 +57,7 @@ const verifyLabel = words('Jeg har kontrollert akkurat denne teksten på nytt f�
 byId('study-redacted-label').textContent = checkLabel;
 byId('study-verified-label').textContent = verifyLabel;
 function updateGate() {
+  byId('entry').hidden = byId('entry').disabled = !redacted.checked;
   picker.disabled = source.disabled = !redacted.checked;
   verified.disabled = !redacted.checked || !source.value.trim() || hasRisk(source.value);
   analyze.disabled = verified.disabled || !verified.checked;
@@ -60,12 +92,6 @@ byId('study-local-form').addEventListener('submit', event => event.preventDefaul
 source.addEventListener('input', checkEdits);
 byId('study-authority').addEventListener('change', invalidateReview);
 byId('study-complete').addEventListener('change', invalidateReview);
-byId('study-example').addEventListener('click', () => {
-  clearLocal();
-  source.value = 'SYNTETISK EKSEMPEL — ingen virkelig person eller sak.\nDato: 2026-10-01.\nSøknaden om en aktivitet avslås. Vi viser til sikkerhet og interne regler. Vi har lagt vekt på rapporten av 25.09.2026. Parten opplyser at rapporten inneholder en feil.\nDet kan klages på avgjørelsen. Dokumentene som omtales, følger ikke med i denne testteksten.\nTesten fastslår ikke om avgjørelsen er et enkeltvedtak eller om en lovregel er brutt.';
-  updateGate();
-  localStatus(words('Dette er et oppdiktet eksempel. Les gjennom teksten og kryss av for begge kontrollene.', 'This is a fictional example. Review the text and confirm both checks.', '这是虚构示例。请阅读文本并勾选两项检查。'));
-});
 byId('study-file').addEventListener('change', async event => {
   const file = event.target.files?.[0];
   picker.value = '';
@@ -105,8 +131,8 @@ byId('study-analyze').addEventListener('click', () => {
     summary.append(list);
     reviewBox.append(intro, summary);
     for (const category of localReview.categories) {
-      const card = element('section', undefined, 'review-card');
-      card.append(element('h3', uiLabel(category.title)), element('p', uiLabel(category.question)));
+      const card = element('details', undefined, 'review-card');
+      card.append(element('summary', uiLabel(category.title) + ' (' + category.matches.length + ')'), element('p', uiLabel(category.question)));
       if (category.matches.length) for (const quote of category.matches) card.append(element('blockquote', quote));
       else card.append(element('p', t('Ingen ordlyd gjenkjent med de faste søkereglene. Det betyr ikke at plikten er brutt.'), 'small'));
       const stateLabel = element('label', t('Din foreløpige registrering')); stateLabel.htmlFor = 'review-state-' + category.id;
@@ -125,328 +151,238 @@ byId('study-analyze').addEventListener('click', () => {
 });
 byId('study-export').addEventListener('click', () => { if (localReview) download('rettsspeil-privat-arbeidsnotat.json', translateWorkNote(makePrivateWorkNote(localReview))); });
 
-const PROGRESS_DATES = ['2026-10-01T12:00:00.000Z', '2026-10-15T12:00:00.000Z', '2026-11-01T12:00:00.000Z'];
-const progressNumber = value => Number.isSafeInteger(value) ? new Intl.NumberFormat(locale).format(value) : t('Skjult');
-const progressDate = value => new Date(value).toLocaleDateString(locale, { timeZone: 'Europe/Oslo', day: 'numeric', month: 'long', year: 'numeric' });
-let progressRegister, progressStage = 0, currentProgress = null;
-function progressDelta(value) {
-  if (!Number.isSafeInteger(value)) return t('Endringen vises ikke');
-  return value === 0 ? t('Uendret siden forrige rapport') : (value > 0 ? '+' : '') + progressNumber(value) + t(' siden forrige rapport');
-}
-function renderProgress(snapshot) {
-  const meta = byId('progress-report-meta'); meta.replaceChildren();
-  meta.append(element('span', t('SYNTETISK TESTRAPPORT'), 'pill'), element('p', t(`Rapportutgave ${progressStage} av ${PROGRESS_DATES.length} · ${progressDate(snapshot.publishedAt)}`, `Report release ${progressStage} of ${PROGRESS_DATES.length} · ${progressDate(snapshot.publishedAt)}`), 'progress-report-date'));
-  meta.append(element('p', snapshot.previousPublishedAt ? t(`Endring målt fra rapporten ${progressDate(snapshot.previousPublishedAt)} til ${progressDate(snapshot.publishedAt)}.`, `Change measured from the report of ${progressDate(snapshot.previousPublishedAt)} to ${progressDate(snapshot.publishedAt)}.`) : t('Første testutgave. Ingen tidligere rapport å sammenligne med.'), 'progress-report-period'));
-  const totals = byId('progress-totals'); totals.replaceChildren();
-  const specs = [
-    ['participants', t('Personer med vedtak'), t('Unike deltakere med akseptert vedtak')],
-    ['decisions', t('Vedtak i grunnlaget'), t('Duplikater er holdt utenfor')],
-    ['machineAnalyzedDecisions', t('Maskinanalyserte vedtak'), t('Foreløpig analyse av alle planlagte punkter; ingen advokat kreves først')],
-    ['machineFlaggedPoints', t('Maskinelle kontrollflagg'), t('Mulig kontrollbehov, ikke konstaterte lovbrudd')],
-    ['humanReviewedDecisions', t('Menneskekontrollerte vedtak'), t('Et separat kontrollsteg, ikke inngangsvilkår for maskinell fremdrift')],
-    ['lawyerReviewedDecisions', t('Advokatvurderte vedtak'), t('Senere rettslig gjennomgang vises for seg')],
-    ['provisionsReviewed', t('Lovbestemmelser vurdert'), t('Ulike bestemmelser i eksempelgrunnlaget')],
-    ['assessmentPoints', t('Kontrollpunkter vurdert'), t('En bestemmelse i ett vedtak er ett punkt')]
-  ];
-  for (const [key, title, detail] of specs) {
-    const card = element('article', undefined, 'progress-metric'); card.dataset.metric = key;
-    card.append(element('h3', title), element('strong', progressNumber(snapshot.totals[key]), 'progress-value'));
-    if (snapshot.sincePrevious && Object.hasOwn(snapshot.sincePrevious, key)) card.append(element('span', progressDelta(snapshot.sincePrevious[key]), 'progress-change'));
-    card.append(element('p', detail)); totals.append(card);
-  }
-  const statuses = byId('progress-review-status'); statuses.replaceChildren();
-  for (const row of snapshot.byStatus) {
-    const card = element('article', undefined, 'progress-status-card'); card.dataset.status = row.id;
-    card.append(element('h4', uiLabel(row.label)));
-    if (row.suppressed) card.append(element('p', t('Tallene er skjult for å beskytte små grupper.'), 'progress-suppressed'));
-    else card.append(element('strong', progressNumber(row.assessmentCount), 'progress-status-value'), element('p', t(`kontrollpunkter fordelt på ${progressNumber(row.decisionCount)} vedtak og ${progressNumber(row.participantCount)} personer.`, `checkpoints across ${progressNumber(row.decisionCount)} decisions and ${progressNumber(row.participantCount)} people.`)));
-    statuses.append(card);
-  }
-  const wrapper = byId('progress-provisions'); wrapper.replaceChildren();
-  const table = element('table', undefined, 'progress-table');
-  table.append(element('caption', t('Vurderingsstatus per lovbestemmelse · syntetiske kontrollpunkter')));
-  const head = element('thead'), heading = element('tr');
-  for (const title of [t('Bestemmelse'), t('Vurderte kontrollpunkter'), ...Object.values(PROGRESS_STATUS_LABELS)]) { const th = element('th', uiLabel(title)); th.scope = 'col'; heading.append(th); }
-  head.append(heading); table.append(head);
-  const body = element('tbody');
-  for (const row of snapshot.provisions) {
-    const tr = element('tr'), title = element('th', uiLabel(row.label)); title.scope = 'row'; tr.append(title);
-    if (row.suppressed) {
-      const cell = element('td', t('Fordelingen er skjult for å beskytte små grupper.'), 'progress-suppressed'); cell.colSpan = 1 + Object.keys(PROGRESS_STATUS_LABELS).length; tr.append(cell);
-    } else {
-      tr.append(element('td', progressNumber(row.assessmentCount)));
-      for (const id of Object.keys(PROGRESS_STATUS_LABELS)) {
-        const status = row.byStatus?.find(value => value.id === id);
-        tr.append(element('td', status && !status.suppressed ? progressNumber(status.assessmentCount) : t('Skjult'), status?.suppressed ? 'progress-suppressed' : undefined));
-      }
-    }
-    body.append(tr);
-  }
-  table.append(body); wrapper.append(table);
-  const milestones = byId('progress-milestones'); milestones.replaceChildren();
-  for (const row of snapshot.milestones) {
-    const visible = !row.suppressed && Number.isSafeInteger(row.value);
-    const card = element('article', undefined, 'progress-milestone' + (visible && row.complete ? ' complete' : ''));
-    card.append(element('span', visible ? (row.complete ? t('Nådd i testen') : t('Neste arbeidsmål')) : t('Status skjult'), 'pill'), element('h4', uiLabel(row.label)));
-    card.append(element('p', visible ? t(`${progressNumber(row.value)} av ${progressNumber(row.target)} i testgrunnlaget.`, `${progressNumber(row.value)} of ${progressNumber(row.target)} in the test dataset.`) : t('For lite publiserbart grunnlag til å vise status.')));
-    milestones.append(card);
-  }
-  byId('progress-next').disabled = progressStage >= PROGRESS_DATES.length;
-  byId('progress-export').disabled = !currentProgress;
-}
-function showProgressStage(stage) {
-  const snapshot = progressRegister.publish({ releaseId: `demo-progress-period-${stage}`, publishedAt: PROGRESS_DATES[stage - 1], records: syntheticProgressRecords(stage) });
-  currentProgress = snapshot; progressStage = stage; renderProgress(snapshot);
-}
-function resetProgress() {
-  progressRegister = new ProgressReleaseRegister(); progressStage = 0; currentProgress = null;
-  try { showProgressStage(1); byId('progress-message').textContent = t('Første testperiode vises. Ingen virkelige personer eller vedtak er registrert.'); }
-  catch { byId('progress-message').textContent = t('Testrapporten kunne ikke vises. Ingen opplysninger er sendt.'); byId('progress-export').disabled = true; }
-}
-byId('progress-next').addEventListener('click', () => {
-  if (progressStage >= PROGRESS_DATES.length) return;
-  try { showProgressStage(progressStage + 1); byId('progress-message').textContent = t('Neste kontrollerte testutgave er vist. Endringene gjelder oppdiktet materiale; ingen ny innsendelse er gjort.'); }
-  catch { byId('progress-message').textContent = t('Denne endringen kan ikke offentliggjøres i testen. Den forrige rapporten beholdes.'); }
-});
-byId('progress-reset').addEventListener('click', resetProgress);
-byId('progress-export').addEventListener('click', () => { if (currentProgress) download('rettsspeil-fremdrift-testrapport.json', translateProgressReport(currentProgress)); });
-resetProgress();
-
-const colors = { needs_review: '#a77a2c', no_issue_observed: '#2c7673', not_assessable: '#bac5c5', lawyer_confirmed_procedural_issue: '#72495a' };
-function drawCohorts(records) {
-  currentAggregate = aggregateSyntheticCohorts(records);
-  const container = byId('study-cohorts'); container.replaceChildren();
-  container.append(element('p', t('DEMO: Tallene er oppdiktet for å teste metoden. De beskriver ikke faktiske forhold ved de navngitte institusjonene.'), 'notice'));
-  for (const group of currentAggregate.cohorts) {
-    const box = element('article', undefined, 'cohort');
-    box.append(element('span', t('SYNTETISK TEST'), 'pill'), element('h3', uiLabel(group.institution)), element('p', t(`${group.role} · år ${group.year}`, `${uiLabel(group.role)} · year ${group.year}`), 'cohort-meta'));
-    if (group.suppressed) box.append(element('p', t('Tall skjult: for få ulike testsaker. Det eksakte antallet vises ikke.')));
-    else {
-      box.append(element('p', t(`${group.distinctCases} forskjellige testsaker. Kontrollerte fordelinger — ingen beregnet sannsynlighet for lovbrudd.`, `${group.distinctCases} distinct test cases. Checked distributions — no calculated probability of a breach of law.`), 'small'));
-      for (const row of group.categories) {
-        const entry = element('section', undefined, 'category-row'); entry.append(element('h4', uiLabel(row.title)));
-        if (row.suppressed) entry.append(element('p', t('Fordelingen skjules fordi små celler ellers kan avsløres.'), 'small'));
-        else {
-          const bars = element('div', undefined, 'bars'); bars.setAttribute('aria-hidden', 'true'); const legend = element('div', undefined, 'legend');
-          for (const state of REVIEW_STATES) {
-            const count = row.counts[state], bar = element('span', undefined, 'bar ' + state); bar.style.width = `${count / row.denominator * 100}%`; bars.append(bar);
-            const label = element('span', `${uiLabel(STATE_LABELS[state])}: ${count}`); label.style.setProperty('--swatch', colors[state]); legend.append(label);
-          }
-          entry.append(bars, legend);
-        }
-        box.append(entry);
-      }
-    }
-    container.append(box);
-  }
-}
-byId('study-demo-normal').addEventListener('click', () => drawCohorts([...syntheticCases(60), ...syntheticCases(60, 'Bjørgvin fengsel')]));
-byId('study-demo-small').addEventListener('click', () => drawCohorts(syntheticCases(7)));
-byId('study-aggregate-export').addEventListener('click', () => { if (currentAggregate) download('rettsspeil-syntetisk-teststatistikk.json', translateCohortReport(currentAggregate)); });
-drawCohorts([...syntheticCases(60), ...syntheticCases(60, 'Bjørgvin fengsel')]);
-
-let fund, fundNow, fundDeadline, receiptCounter = 0, statementCounter = 0, demoFundReport = null;
-const ANALYSIS_OPERATOR_ID = 'demo-analysis-operator', LEGAL_REVIEWER_ID = 'demo-case-lawyer', LAWYER_ID = 'demo-user-lawyer', TERMS_VERSION = 'demo-terms-v1', TEST_GOAL_MINOR = 500000;
-const amount = minor => new Intl.NumberFormat(locale, { style: 'currency', currency: 'NOK', maximumFractionDigits: 2 }).format(minor / 100);
-const reportTime = value => new Date(value).toLocaleString(locale, { timeZone: 'Europe/Oslo', dateStyle: 'medium', timeStyle: 'short' }) + ' (Oslo)';
-// This read-only service receives no text, files, contributor details or local drafts.
-let liveFundReport = null, liveFundPaused = false, liveFundFailure = false, fundReportSequence = 0;
-function readinessCard(title, value, target, detail, format = progressNumber) {
-  const card = element('article', undefined, 'readiness-card');
-  card.append(element('h4', title));
-  if (Number.isSafeInteger(value) && Number.isSafeInteger(target) && target > 0) {
-    const meter = element('progress'); meter.max = target; meter.value = Math.min(value, target); meter.setAttribute('aria-label', title + ': ' + format(value) + t(' av ') + format(target));
-    card.append(element('strong', format(value) + t(' av ') + format(target), 'readiness-value'), meter);
-  } else card.append(element('strong', detail, 'readiness-unknown'));
-  if (Number.isSafeInteger(value)) card.append(element('p', detail));
-  return card;
-}
-function renderLiveFund() {
-  const report = liveFundReport, box = byId('study-fund-real-report'); box.replaceChildren();
-  const readiness = byId('study-readiness-live'); readiness.replaceChildren();
-  readiness.append(readinessCard(t('Foreløpig analysegrunnlag'), null, null, t('Ingen bekreftet analyserapport ennå')));
-  if (!report) {
-    box.append(element('p', t('Ingen bekreftet kontorapport ennå'), 'fund-empty'));
-    if (liveFundFailure) box.append(element('p', t('Rapporttjenesten kunne ikke nås eller svaret kunne ikke kontrolleres. Ingen saldo er beregnet.'), 'small'));
-    readiness.append(readinessCard(t('Tilgjengelig finansiering'), null, null, t('Ingen bekreftet kontorapport ennå')));
-  } else {
-    box.append(element('span', t('SERVERENS BEKREFTEDE KONTORAPPORT'), 'pill'), element('p', t('Rapportversjon ') + report.version + t(' · beløp avstemt per ') + reportTime(report.asOf), 'fund-report-date'), element('p', t('Registrert av kontorapportøren: ') + reportTime(report.reportedAt), 'small'));
-    const grid = element('div', undefined, 'metric-grid fund-metrics');
-    for (const [title, value] of [[t('Samlet innbetalt'), report.totalReceivedMinor], [t('Tilgjengelig beløp'), report.availableMinor], [t('Samlet brukt'), report.totalDisbursedMinor], [t('Samlet tilbakebetalt'), report.totalRefundedMinor]]) {
-      const card = element('div', undefined, 'metric'); card.append(element('span', title), element('strong', amount(value))); grid.append(card);
-    }
-    box.append(grid, element('p', t('Finansieringsmål: ') + amount(report.goalMinor) + t('. Rapporten er bekreftet av den utpekte kontorapportøren. Dette er ikke en direkte banktilkobling.'), 'small'));
-    if (liveFundPaused) box.append(element('p', t('Rapporttjenesten er satt på pause. Siste daterte rapport beholdes; dette er ikke bekreftelse på at innsamling eller bruk av midler er åpen.'), 'notice'));
-    if (liveFundFailure) box.append(element('p', t('Siste henting mislyktes. Tallene er fra den tidligere daterte rapporten over og er ikke en ny bekreftelse.'), 'notice'));
-    readiness.append(readinessCard(t('Tilgjengelig finansiering'), report.availableMinor, report.goalMinor, liveFundPaused || liveFundFailure ? t('Siste daterte rapport. Ny status må avklares.') : t('Bekreftet disponibelt beløp mot avtalens mål. Dette er bare finansieringssporet.'), amount));
-  }
-  const note = element('p', t('Invitasjonsgrunnlag er ikke bekreftet. En virkelig analyserapport mangler, og en senere advokat må gjøre sin egen vurdering.'), 'readiness-conclusion');
-  readiness.append(note);
-}
-async function refreshLiveFund() {
-  const sequence = ++fundReportSequence, button = byId('fund-real-refresh'); button.disabled = true;
-  try {
-    const response = await fetch('/api/legal-fund/report', { method: 'GET', credentials: 'omit', cache: 'no-store', redirect: 'error', headers: { Accept: 'application/json' } });
-    if (!response.ok) throw new Error('REPORT_UNAVAILABLE');
-    const data = await response.json(); if (sequence !== fundReportSequence) return;
-    if (!data || typeof data.enabled !== 'boolean' || typeof data.paused !== 'boolean' || !['not_available', 'available', 'paused'].includes(data.status)) throw new Error('INVALID_REPORT');
-    if ((data.status === 'not_available') !== (data.report === null) || (!data.enabled && data.report !== null) || (data.status === 'paused' && !data.paused)) throw new Error('INVALID_REPORT');
-    if (data.report === null) { liveFundReport = null; liveFundPaused = data.paused; }
-    else {
-      const report = data.report;
-      const numbers = ['totalReceivedMinor','totalDisbursedMinor','totalRefundedMinor','availableMinor','goalMinor','version'];
-      if (!numbers.every(key => Number.isSafeInteger(report[key]) && report[key] >= 0) || report.goalMinor <= 0 || report.version <= 0 || report.source !== 'lawyer-confirmed-account-report' || !Number.isFinite(Date.parse(report.asOf)) || !Number.isFinite(Date.parse(report.reportedAt)) || report.availableMinor !== report.totalReceivedMinor - report.totalDisbursedMinor - report.totalRefundedMinor) throw new Error('INVALID_REPORT');
-      liveFundReport = Object.fromEntries([...numbers, 'asOf', 'reportedAt', 'source'].map(key => [key, report[key]])); liveFundPaused = data.paused;
-    }
-    liveFundFailure = false;
-  } catch { if (sequence !== fundReportSequence) return; liveFundFailure = true; }
-  finally { if (sequence === fundReportSequence) { button.disabled = false; renderLiveFund(); } }
-}
-byId('fund-real-refresh').addEventListener('click', refreshLiveFund);
-renderLiveFund(); refreshLiveFund();
-function renderDemoReadiness(summary) {
-  const box = byId('study-fund-readiness'); box.replaceChildren();
-  box.append(element('span', t('SYNTETISK TOSPORSBAROMETER · INGEN VIRKELIGE ANALYSER ELLER PENGER'), 'pill'));
-  const grid = element('div', undefined, 'readiness-grid'), ready = summary.readiness;
-  grid.append(readinessCard(t('Foreløpig analysert testmateriale'), summary.analyzedDistinctDecisions, summary.thresholdCases, t('Unike testvedtak. ') + summary.distinctParticipants + t(' oppdiktede deltakere; ingen advokatvurdering kreves for denne telleren.')));
-  grid.append(readinessCard(t('Avstemte, tilgjengelige testmidler'), ready.confirmedAvailableMinor, summary.goalMinor, ready.currentReconciliation ? t('Tilgjengelig etter bruk og refusjon. Brutto innbetaling alene er ikke nok.') : t('Venter på oppdatert testavstemming'), amount));
-  box.append(grid);
-  const phase = !ready.campaignEligible ? t('Testforløpet er avsluttet for nye invitasjoner. Se kontostatus og eventuell refusjonsoppfølging nedenfor.') : summary.humanReviewRecorded ? t('Fase 3 i testen: en separat advokatvurdering er registrert. Oppdrag, budsjett og eventuell bruk følger egne vilkår.') : ready.readyToInviteLawyer ? t('Fase 2 i testen: nok foreløpig analysert materiale og bekreftede disponible testmidler. En advokat kan inviteres til å vurdere grunnlaget.') : t('Fase 1 i testen: bygg analysegrunnlaget og finansieringen parallelt. Begge vilkårene må være oppfylt før invitasjon til advokatvurdering.');
-  box.append(element('p', phase, 'readiness-conclusion'), element('p', t('Oppfylte arbeidsmål er ikke bevis på lovbrudd, pålegg om å ta en sak eller fullmakt til å flytte penger.'), 'small'));
-  byId('fund-review').disabled = !ready.readyToInviteLawyer;
-}
-const states = { 'collecting-demo': t('Åpen for testregistreringer'), 'review-due-demo': t('Innsamlingsperioden er slutt – invitasjonsvilkårene må kontrolleres'), 'authorized-demo': t('Testadvokaten har vedtatt et budsjett'), 'paid-demo': t('Testutbetaling registrert'), 'disbursed-demo': t('Testutbetaling registrert'), 'refund-required-demo': t('Ubrukte testmidler skal følges opp for refusjon'), 'refund-instructions-demo': t('Refusjonsliste klar – testrefusjoner gjenstår'), 'refunded-demo': t('Testrefusjoner bekreftet'), 'closed-empty-demo': t('Testperioden er avsluttet uten midler'), 'spent-demo': t('Testmidlene er brukt til det avtalte oppdraget') };
-const reconciliationLabels = { unreported: t('Ingen kontoutskrift er avstemt'), stale: t('Nye hendelser må avstemmes'), matched: t('Testregnskap og testkontoutskrift samsvarer'), mismatch: t('Avvik må avklares før midler kan brukes') };
-function makeDemoFundReport(summary) {
-  // Explicit allowlist: neither contributor IDs nor private bank references belong in a public report.
-  return {
-    type: 'rettsspeil-advokatkonto-samlerapport', synthetic: true, realAccountEstablished: false,
-    currency: 'NOK', reportAt: summary.lastReconciledAt,
-    receivedMinor: summary.receivedDemoMinor, heldMinor: summary.heldDemoMinor,
-    disbursedMinor: summary.disbursedDemoMinor, refundedMinor: summary.refundedDemoMinor,
-    note: t('Oppdiktede testbeløp fra en simulert bankavstemming. Ingen penger er mottatt, utbetalt eller refundert.')
-  };
-}
-function renderDemoFundReport(summary) {
-  const root = byId('study-fund-report'); root.replaceChildren();
-  byId('fund-report').disabled = !demoFundReport;
-  if (!demoFundReport) {
-    root.append(element('p', t('Ingen avstemt testrapport ennå. Registrer en testinnbetaling og prøv advokatens bankavstemming.'), 'notice'));
-    return;
-  }
-  root.append(element('span', t('SYNTETISK RAPPORT · INGEN VIRKELIGE PENGER'), 'pill'), element('p', t('Sist avstemt: ') + reportTime(demoFundReport.reportAt), 'fund-report-date'));
-  const grid = element('div', undefined, 'metric-grid fund-metrics');
-  for (const [title, value, detail] of [
-    [t('Bekreftede testinnbetalinger'), demoFundReport.receivedMinor, t('Samlet før utbetaling og refusjon')],
-    [t('Ubrukte midler i testregnskapet'), demoFundReport.heldMinor, t('Ingen faktisk kontosaldo')],
-    [t('Bekreftet testutbetaling'), demoFundReport.disbursedMinor, t('Til avtalt rettslig hjelp i eksemplet')],
-    [t('Bekreftet testrefusjon'), demoFundReport.refundedMinor, t('En liste alene telles ikke')]
-  ]) {
-    const box = element('div', undefined, 'metric'); box.append(element('span', title), element('strong', amount(value)), element('span', detail)); grid.append(box);
-  }
-  root.append(grid);
-  if (summary.reconciliationStatus !== 'matched') root.append(element('p', t('Rapporten viser siste avstemte utgave. ') + reconciliationLabels[summary.reconciliationStatus] + t('. Tallene oppdateres først etter en ny avstemming.'), 'notice'));
-}
-function renderFund() {
-  const summary = fund.summary(), root = byId('study-fund-summary'); root.replaceChildren();
-  root.append(element('p', states[summary.state] || summary.state, 'fund-state'));
-  root.append(element('p', (document.documentElement.lang.startsWith('zh') ? `私人测试账目：已收到 ${amount(summary.receivedDemoMinor)}，未使用 ${amount(summary.heldDemoMinor)}，已支付 ${amount(summary.disbursedDemoMinor)}，已退款 ${amount(summary.refundedDemoMinor)}。` : t(`Privat testregistrering: mottatt ${amount(summary.receivedDemoMinor)}, ubrukt ${amount(summary.heldDemoMinor)}, utbetalt ${amount(summary.disbursedDemoMinor)} og refundert ${amount(summary.refundedDemoMinor)}.`, `Private test ledger: received ${amount(summary.receivedDemoMinor)}, unused ${amount(summary.heldDemoMinor)}, disbursed ${amount(summary.disbursedDemoMinor)} and refunded ${amount(summary.refundedDemoMinor)}.`)), 'small'));
-  root.append(element('p', reconciliationLabels[summary.reconciliationStatus] + t('. Dette er en lokal demonstrasjon av advokatens kontroll, ikke bankbekreftelse eller innlogging.'), 'small'));
-  root.append(element('p', chinese ? `测试收集截止时间：${reportTime(summary.deadline)}。评估截止时间：${reportTime(summary.reviewDeadline)}。测试付款登记的最终截止时间：${reportTime(summary.executionDeadline)}。初步分析的测试决定：${summary.analyzedDistinctDecisions}/${summary.thresholdCases}。是否已登记后续律师评估：${summary.humanReviewRecorded ? '是' : '否'}。测试预算：${amount(summary.authorizedBudgetMinor)}。测试中需要退款的金额：${amount(summary.refundDueDemoMinor)}。` : t(`Testfrist for innsamling: ${reportTime(summary.deadline)}. Vurderingsfrist: ${reportTime(summary.reviewDeadline)}. Siste testfrist for registrert utbetaling: ${reportTime(summary.executionDeadline)}. Foreløpig analyserte testvedtak: ${summary.analyzedDistinctDecisions}/${summary.thresholdCases}. Senere advokatvurdering registrert: ${summary.humanReviewRecorded ? t('ja') : t('nei')}. Testbudsjett: ${amount(summary.authorizedBudgetMinor)}. Tilbakeføringsbehov i testen: ${amount(summary.refundDueDemoMinor)}.`, `Test collection deadline: ${reportTime(summary.deadline)}. Assessment deadline: ${reportTime(summary.reviewDeadline)}. Final test deadline for registered disbursement: ${reportTime(summary.executionDeadline)}. Preliminarily analysed test decisions: ${summary.analyzedDistinctDecisions}/${summary.thresholdCases}. Later legal assessment registered: ${summary.humanReviewRecorded ? t('ja') : t('nei')}. Test budget: ${amount(summary.authorizedBudgetMinor)}. Refunds due in the test: ${amount(summary.refundDueDemoMinor)}.`), 'small'));
-  renderDemoReadiness(summary); renderDemoFundReport(summary);
-}
-function resetFund() {
-  fundNow = new Date(); fundDeadline = new Date(sixCalendarMonthsAfter(fundNow.toISOString()));
-  fund = new DemoLawyerAccountFund({ deadline: fundDeadline.toISOString(), lawyerId: LAWYER_ID, legalReviewerId: LEGAL_REVIEWER_ID, analysisOperatorId: ANALYSIS_OPERATOR_ID, thresholdCases: 100, goalMinor: TEST_GOAL_MINOR, reviewGraceDays: 7, termsVersion: TERMS_VERSION });
-  receiptCounter = 0; statementCounter = 0; demoFundReport = null;
-  renderFund(); byId('fund-status').textContent = t('Demonstrasjonen er klar. Ingen konto eller betalingstjeneste er aktiv.'); byId('fund-status').classList.remove('error');
-}
-const errorLabels = {
-  CURRENT_LAWYER_AUTHORIZATION_REQUIRED: t('Før utbetaling må advokaten vedta oppdrag og budsjett etter den senere faglige vurderingen og oppdatert avstemming.'),
-  CURRENT_LAWYER_REVIEW_REQUIRED: t('Før bruk av midler kreves den separate advokatvurderingen i fase 3. Foreløpig analyse og innsamling kan gjøres før dette.'),
-  CURRENT_ANALYSIS_REVIEW_REQUIRED: t('Analysegrunnlaget er endret. Advokaten må vurdere den nye rapporten før et budsjett for bruk av midler vedtas.'),
-  CURRENT_RECONCILIATION_REQUIRED: t('Avstem den siste testkontoutskriften først. Uavklarte eller nye kontohendelser sperrer bruk av midlene.'),
-  RECONCILIATION_MISMATCH: t('Kontoutskriften avviker fra testregnskapet. Avklar avviket og gjør en ny avstemming først.'),
-  COLLECTION_CLOSED: t('Testperioden er stengt for nye innbetalinger.'),
-  CAMPAIGN_NOT_REVIEWABLE: t('Testkampanjen er avsluttet for nye vurderinger. Start på nytt for et annet scenario.'),
-  FUNDING_GOAL_NOT_MET: t('Testmålet er ikke nådd med oppdatert, avstemt disponibelt beløp. Brutto innbetaling er ikke nok.'),
-  ANALYSIS_THRESHOLD_NOT_MET: t('Det må foreligge nok foreløpig maskinanalyserte, unike testvedtak før advokatens rettslige vurdering inviteres.'),
-  ANALYSIS_OPERATOR_REQUIRED: t('Analyserapporten må registreres av analyseoperatøren, som er en separat rolle fra kontoansvarlig advokat.'),
-  INSUFFICIENT_AVAILABLE_BUDGET: t('Det er ikke nok ubrukte testmidler til dette budsjettet.'),
-  CANCELLATION_NOT_AVAILABLE: t('Dette testforløpet kan ikke avbrytes i den nåværende tilstanden.'),
-  CAMPAIGN_NOT_COLLECTING: t('Testperioden er ikke lenger åpen for innbetaling. Start demonstrasjonen på nytt for et annet scenario.'),
-  CURRENT_HUMAN_REVIEW_REQUIRED: t('Før bruk av midler kreves den separate advokatvurderingen i fase 3. Foreløpig analyse og innsamling kan gjøres før dette.'),
-  THRESHOLD_AND_LEGAL_REVIEW_REQUIRED: t('Foreløpig analysegrunnlag og finansiering må først være oppfylt; senere bruk krever advokatens selvstendige vurdering.'),
-  NO_PAID_FUNDS: t('Registrer en bekreftet testinnbetaling først.'),
-  LAWYER_AUTHORIZATION_REQUIRED: t('Før utbetaling må advokaten vedta oppdrag og budsjett etter den senere faglige vurderingen og oppdatert avstemming.'),
-  CURRENT_AUTHORIZATION_REQUIRED: t('Før utbetaling må advokaten vedta oppdrag og budsjett etter den senere faglige vurderingen og oppdatert avstemming.'),
-  RECONCILIATION_REQUIRED: t('Avstem den siste testkontoutskriften først. Uavklarte eller nye kontohendelser sperrer bruk av midlene.'),
-  ACCOUNT_RECONCILIATION_REQUIRED: t('Avstem den siste testkontoutskriften først. Uavklarte eller nye kontohendelser sperrer bruk av midlene.'),
-  REFUNDS_NOT_DUE: t('Det er ikke grunnlag for en refusjonsliste i denne testtilstanden.'),
-  REFUND_NOT_DUE: t('Det er ikke grunnlag for en refusjonsliste i denne testtilstanden.')
+const labels = {
+  "title": [
+    "100 vedtak. 100 mennesker.",
+    "100 decisions. 100 people.",
+    "100 份决定，100 个人。"
+  ],
+  "intro": [
+    "Hva ser vi når vi legger avslag på besøk ved siden av hverandre?",
+    "What stands out when we compare refusals of prison visits?",
+    "把探视申请被拒的决定放在一起，能看出什么？"
+  ],
+  "demo": [
+    "Oppdiktet eksempel · ett vedtak per person",
+    "Fictional example · one decision per person",
+    "虚构示例 · 每人一份决定"
+  ],
+  "topics": [
+    "Velg hva du vil undersøke",
+    "Choose a pattern",
+    "选择要查看的模式"
+  ],
+  "repeat": [
+    "Sikkerhet som grunn",
+    "Security cited",
+    "安全理由"
+  ],
+  "deadline": [
+    "Ingen frist i teksten",
+    "No deadline in the text",
+    "未写明期限"
+  ],
+  "alternative": [
+    "Alternativ omtalt",
+    "Alternative mentioned",
+    "提到替代方案"
+  ],
+  "ex1": [
+    "«Besøk avslås av sikkerhetshensyn.» Hva står det om den enkelte i resten av vedtaket?",
+    "“The visit is refused for security reasons.” What does the rest of each decision say about the individual?",
+    "“出于安全考虑，拒绝探视申请。”决定书的其余部分是否考虑了个人情况？"
+  ],
+  "ex2": [
+    "Her står ingen klagefrist. Fikk personene fristen i et eget brev eller vedlegg?",
+    "No appeal deadline appears here. Was it provided in a separate letter or attachment?",
+    "这里没有写明申诉期限。是否通过其他信件或附件告知了期限？"
+  ],
+  "ex3": [
+    "Disse tekstene nevner videobesøk. Hva avgjorde hvem som fikk tilbudet?",
+    "These texts mention video visits. What determined who was offered one?",
+    "这些文本提到了视频探视。哪些因素决定了谁能获得这种安排？"
+  ],
+  "same": [
+    "Besøk avslås av sikkerhetshensyn.",
+    "The visit is refused for security reasons.",
+    "出于安全考虑，拒绝探视申请。"
+  ],
+  "other": [
+    "Besøksrommet er stengt på grunn av reparasjon.",
+    "The visiting room is closed for repairs.",
+    "探视室因维修关闭。"
+  ],
+  "time": [
+    "Klagefrist i dette eksemplet er 14 dager.",
+    "This example gives a 14-day appeal deadline.",
+    "本示例的申诉期限为14天。"
+  ],
+  "video": [
+    "Videobesøk er vurdert.",
+    "A video visit was considered.",
+    "已考虑视频探视。"
+  ],
+  "result": [
+    "av 100",
+    "of 100",
+    "/ 100"
+  ],
+  "group": [
+    "Fengsel",
+    "Prison",
+    "监狱"
+  ],
+  "read": [
+    "Les to eksempler",
+    "Compare two examples",
+    "对照两个示例"
+  ],
+  "legend": [
+    "Én rute per person. Fylte ruter viser treff. Et mønster gir grunn til å stille spørsmål, men beviser ingen feil.",
+    "One square per person. Filled squares are matches. A pattern raises questions but does not prove wrongdoing.",
+    "每格代表一人。实心格为匹配结果。规律值得追问，但不能证明存在错误。"
+  ],
+  "local": [
+    "Undersøk ditt eget vedtak",
+    "Check your own decision",
+    "查看自己的决定书"
+  ],
+  "private": [
+    "Bare i denne fanen. Søk etter norske ord og temaer. Teksten sendes ingen steder og holdes utenfor eksemplet.",
+    "Search for Norwegian terms in this tab only. Your text is never sent or added to the example.",
+    "仅在此页面搜索挪威语关键词。文本不会发送或加入示例。"
+  ],
+  "remove": [
+    "Fjern dette fra en kopi før du begynner",
+    "Remove these from a copy before you start",
+    "开始前，请从副本中删除以下信息"
+  ],
+  "who": [
+    "Navn, underskrifter, telefon, e-post og adresser. Husk andre personer, også barn.",
+    "Names, signatures, phone numbers, emails and addresses. Include other people, especially children.",
+    "姓名、签名、电话、邮箱和地址，包括他人和儿童的信息。"
+  ],
+  "ids": [
+    "Fødselsnummer, innsattnummer, saksnummer og andre ID-er.",
+    "National ID, prisoner numbers, case numbers and other identifiers.",
+    "个人身份号码、囚号、案号和其他标识。"
+  ],
+  "what": [
+    "Datoer, steder, helseopplysninger og særtrekk som sammen kan avsløre hvem det gjelder. Kontrollen finner ikke alt.",
+    "Dates, places, health details and combinations of clues that could identify someone. The check can miss details.",
+    "日期、地点、健康信息及能推断身份的细节组合。自动检查可能有遗漏。"
+  ],
+  "authority": [
+    "Hvem fattet vedtaket?",
+    "Who made the decision?",
+    "决定机构"
+  ],
+  "file": [
+    "Åpne sladdet tekstfil (.txt, maks 1 MB)",
+    "Open redacted text (.txt, max 1 MB)",
+    "打开已脱敏文本（.txt，最大 1 MB）"
+  ],
+  "source": [
+    "Lim inn sladdet tekst",
+    "Paste redacted text",
+    "粘贴已脱敏文本"
+  ],
+  "complete": [
+    "Jeg har også sett på vedlegg og tidligere avgjørelser.",
+    "I’ve also reviewed attachments and earlier decisions.",
+    "我也已查看附件和此前的决定。"
+  ],
+  "submit": [
+    "Undersøk teksten",
+    "Check text",
+    "检查文本"
+  ],
+  "clear": [
+    "Tøm",
+    "Clear",
+    "清空"
+  ],
+  "save": [
+    "Lagre privat arbeidsnotat",
+    "Save private notes",
+    "保存私人笔记"
+  ],
+  "warn": [
+    "Notatet kan inneholde tekstutdrag. Sjekk før du deler det.",
+    "Notes may contain excerpts. Review before sharing.",
+    "笔记可能包含原文片段，请在分享前核对。"
+  ],
+  "help": [
+    "Treff er søkeord, ingen juridisk vurdering.",
+    "Matches are keywords, not a legal assessment.",
+    "关键词匹配不构成法律评估。"
+  ],
+  "lang": [
+    "Språk",
+    "Language",
+    "语言"
+  ],
+  "office0": [
+    "Kriminalomsorgen",
+    "Correctional Service",
+    "惩教部门"
+  ],
+  "office1": [
+    "NAV",
+    "NAV",
+    "NAV"
+  ],
+  "office2": [
+    "Barnevernet",
+    "Child welfare",
+    "儿童福利机构"
+  ],
+  "office3": [
+    "Statsforvalteren",
+    "County Governor",
+    "郡长办公室"
+  ],
+  "office4": [
+    "Tilsynsrådet",
+    "Supervisory Council",
+    "监督委员会"
+  ],
+  "office5": [
+    "Sivilombudet",
+    "Parliamentary Ombud",
+    "议会监察专员"
+  ]
 };
-function fundAction(action, success) {
-  try { action(); renderFund(); byId('fund-status').textContent = success; byId('fund-status').classList.remove('error'); }
-  catch (error) { renderFund(); byId('fund-status').textContent = errorLabels[error.message] || t('Dette steget er ikke tilgjengelig i den nåværende testen. Kontroller analysegrunnlaget, avstemmingen, fristene og vilkårene for den valgte fasen.'); byId('fund-status').classList.add('error'); }
-}
-function reconcileFund(mismatch = false) {
-  const index = ++statementCounter;
-  fund.reconcileAccount({ statementId: `demo-statement-${index}`, balanceMinor: fund.summary().heldDemoMinor + (mismatch ? 100 : 0), actorId: LAWYER_ID, now: fundNow.toISOString(), synthetic: true });
-  if (fund.summary().reconciliationStatus === 'matched') demoFundReport = makeDemoFundReport(fund.summary());
-}
-byId('fund-analysis').addEventListener('click', () => fundAction(() => fund.recordPreliminaryAnalysis({ reportId: 'demo-preliminary-analysis-100', actorId: ANALYSIS_OPERATOR_ID, analyzedDistinctDecisions: 100, distinctParticipants: 50, flaggedDistinctDecisions: 40, asOf: fundNow.toISOString(), now: fundNow.toISOString(), synthetic: true }), t('Foreløpig analyse av 100 oppdiktede vedtak er registrert i testen. Ingen dokumenter er analysert, og ingen advokatvurdering er gjort med denne knappen.')));
-byId('fund-pay').addEventListener('click', () => fundAction(() => { const index = ++receiptCounter; fund.recordBankReceipt({ id: `demo-receipt-${index}`, eventId: `demo-receipt-event-${index}`, amountMinor: TEST_GOAL_MINOR, currency: 'NOK', actorId: LAWYER_ID, now: fundNow.toISOString(), synthetic: true }); }, t('5 000 testkroner er registrert som en advokatbekreftet innbetaling. Avstem kontoutskriften før samlerapporten oppdateres. Ingen penger er mottatt.')));
-byId('fund-reconcile').addEventListener('click', () => fundAction(() => reconcileFund(), t('Testregnskapet er avstemt mot en oppdiktet kontoutskrift. En ny samlet testrapport er klar.')));
-byId('fund-mismatch').addEventListener('click', () => fundAction(() => reconcileFund(true), t('Et avvik på én testkrone er registrert. Samlerapporten er ikke oppdatert; avviket må avklares.')));
-byId('fund-review').addEventListener('click', () => fundAction(() => fund.recordLawyerReview({ reviewId: 'demo-lawyer-review', actorId: LEGAL_REVIEWER_ID, recommendation: 'seek-legal-assistance', synthetic: true, now: fundNow.toISOString() }), t('Advokatens faglige vurdering er simulert. Den er ikke en bestilling, bankoverføring eller rettslig konklusjon.')));
-byId('fund-lawyer').addEventListener('click', () => fundAction(() => fund.authorizeLegalWork({ authorizationId: 'demo-lawyer-budget', reviewId: 'demo-lawyer-review', budgetMinor: TEST_GOAL_MINOR, termsVersion: TERMS_VERSION, mandateConfirmed: true, actorId: LAWYER_ID, now: fundNow.toISOString(), synthetic: true }), t('Et avgrenset testoppdrag og budsjett på 5 000 kr er vedtatt av testadvokaten. Ingen penger er flyttet.')));
-byId('fund-payout').addEventListener('click', () => fundAction(() => fund.recordBankDisbursement({ id: 'demo-legal-work-disbursement', eventId: 'demo-disbursement-event', authorizationId: 'demo-lawyer-budget', amountMinor: TEST_GOAL_MINOR, recipientType: 'approved-law-firm', actorId: LAWYER_ID, synthetic: true, now: fundNow.toISOString() }), t('En testutbetaling til avtalt rettslig hjelp er registrert. Ingen penger er overført. Ny bankavstemming kreves før rapporten oppdateres.')));
-byId('fund-expire').addEventListener('click', () => fundAction(() => { fundNow = new Date(Date.parse(fund.summary().executionDeadline) + 1000); fund.advance(fundNow.toISOString()); if (['refund-required-demo', 'refund-instructions-demo', 'refunded-demo'].includes(fund.summary().state)) fund.prepareRefundInstructions({ batchId: 'demo-expiry-refund-list', actorId: LAWYER_ID, now: fundNow.toISOString(), synthetic: true }); }, t('Testtiden er flyttet forbi innsamlings-, vurderings- og utbetalingsfristen. Eventuelle ubrukte midler må følges opp av advokaten; en refusjonsliste flytter ingen penger.')));
-byId('fund-cancel').addEventListener('click', () => fundAction(() => { fund.cancelAndRefund({ reason: 'legal-review-withdrawn', actorId: LAWYER_ID, now: fundNow.toISOString(), synthetic: true }); if (['refund-required-demo', 'refund-instructions-demo'].includes(fund.summary().state)) fund.prepareRefundInstructions({ batchId: 'demo-cancel-refund-list', actorId: LAWYER_ID, now: fundNow.toISOString(), synthetic: true }); }, t('Testgrunnlaget er trukket tilbake. En eventuell refusjonsliste gjelder ubrukte midler; ingen bankoverføring er utført.')));
-byId('fund-refund').addEventListener('click', () => fundAction(() => { const refunds = fund.prepareRefundInstructions({ batchId: 'demo-refund-list-retry', actorId: LAWYER_ID, now: fundNow.toISOString(), synthetic: true }); for (const item of refunds) fund.recordBankRefund({ refundId: item.refundId, eventId: `demo-confirm-${item.refundId.slice(5)}`, amountMinor: item.remainingMinor, result: 'confirmed', actorId: LAWYER_ID, now: fundNow.toISOString(), synthetic: true }); }, t('Testrefusjoner er registrert som bankbekreftet. Ingen virkelige penger er refundert. Avstem kontoutskriften for å oppdatere samlerapporten.')));
-byId('fund-report').addEventListener('click', () => { if (demoFundReport) download('rettsspeil-advokatkonto-samlerapport-demo.json', demoFundReport); });
-byId('fund-reset').addEventListener('click', resetFund); resetFund();
-
-const gateLabels = { adult_only_pilot_eligibility: t('Første pilot begrenset til personer over 18 år, med kontrollert deltakervilkår og håndtering av tredjepersoners opplysninger'), voluntary_participation_without_penalty: t('Reell frivillighet uten press, fordeler i soningen eller negative følger ved å avslå eller trekke seg'), accountable_controller: t('Navngitt behandlingsansvarlig og tydelig kontaktpunkt'), lawful_basis_articles_6_9_10: t('Vurdert rettslig grunnlag, også for helse- og straffesaksopplysninger'), dpia_and_security_review: t('Personvernkonsekvensvurdering og uavhengig sikkerhetsgjennomgang'), processor_contracts_and_regions: t('Databehandleravtaler, behandlingsregioner og underleverandører'), legal_method_validation: t('Versjonerte rettskilder og validert analysemetode'), independent_human_review: t('Metodekontroll og rutine for faglig oppfølging; advokatvurdering av en mulig sak kommer etter innsamling og foreløpig analyse'), contact_custodian_and_key_management: t('Separat kontaktforvalter, tilgangsstyring og nøkkelforvaltning'), withdrawal_and_retention_process: t('Uttak, oppbevaringsfrister, innsyn og sletting'), abuse_and_duplicate_case_controls: t('Kontroll av duplikater, falske bidrag og skadelige opplastinger'), lawyer_account_mandate_and_bank_authority: t('Avtale om kontohold, bidragsvilkår og bankfullmakt der bare kontoansvarlig advokat disponerer midlene; et senere rettslig oppdrag avtales særskilt'), refund_and_reconciliation_operations: t('Testet avstemming, advokatstyrt refusjon, kostnadsfordeling og rapportering'), user_publication_approval: t('Prosjekteierens uttrykkelige publiseringsgodkjenning') };
-for (const key of productionReadiness().missing) byId('study-gates').append(element('li', gateLabels[key]));
-
-// Only invented cases. Never derive the examples from a visitor's input.
-{
-  const background = byId('study-background');
-  if (langIndex === 2) {
-    byId('local-intro').textContent = '仅在此浏览器中检查已隐去身份信息的文本。暂不接受提交，也无法联系律师。';
-    background.querySelector('summary').textContent = '研究与法律援助 · 演示数据';
+// Synthetic texts only. Each row stands for a different fictional visitor.
+const L = key => labels[key][langIndex];
+document.documentElement.lang = ['nb','en','zh-Hans'][langIndex];
+for (const el of document.querySelectorAll('[data-label]')) el.textContent=L(el.dataset.label);
+const lang = byId('language');
+lang.value = String(langIndex);
+lang.ariaLabel=L('lang');
+lang.onchange=()=>location.assign(['/rettsspeil/','/en/rettsspeil/','/rettsspeil/?lang=zh-Hans'][lang.value]);
+byId('back').href='/rom/inmaite/'+['','?lang=en','?lang=zh-Hans'][langIndex];
+const fictional = Array.from({length:100}, (_,i)=>{
+  const group = i < 50 ? 0 : 1, n = i % 50;
+  const parts = [n*17%50 < [36,12][group] ? 'same' : 'other'];
+  if(n*7%50 >= [6,16][group]) parts.push('time');
+  if(n*11%50 < [9,27][group]) parts.push('video');
+  return {group, text:parts.map(L).join(' ')};
+});
+const choices=[...document.querySelectorAll('.patterns button')];
+function showPattern(index){
+  choices.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));
+  const hit = row=>[row.text.includes(L('same')),!row.text.includes(L('time')),row.text.includes(L('video'))][index];
+  const matches=fictional.filter(hit);
+  byId('total').textContent=matches.length+' '+L('result');
+  byId('question').textContent=L('ex'+(index+1));
+  for(const group of [0,1]){
+    const rows=fictional.filter(row=>row.group===group);
+    const count=rows.filter(hit).length;
+    byId('group'+group).textContent=L('group')+' '+['A','B'][group]+' · '+count+'/50 ('+count*2+' %)';
+    byId('grid'+group).replaceChildren(...rows.map(row=>element('i','',hit(row)?'hit':'')));
   }
-  const reveal = () => {
-    const section = document.getElementById(location.hash.slice(1));
-    if (section && background.contains(section)) {
-      background.open = true;
-      section.scrollIntoView();
-    }
-  };
-  addEventListener('hashchange', reveal);
-  reveal();
-  const demo = byId('two-examples');
-  demo.querySelector('summary').textContent = words('Prøv med to oppdiktede saker','Try two fictional cases','查看两个虚构案例');
-  const labels = {
-    appeal: words('Klage og frist','Appeal and deadline','申诉与期限'),
-    notification: words('Mottak av vedtak','Receipt of decision','收到决定书'),
-    impartiality: words('Habilitet','Impartiality','公正性')
-  };
-  const samples = [
-    ['A', 'Klagefrist etter mottatt vedtak.'],
-    ['B', 'Klage og spørsmål om habilitet.']
-  ];
-  const matches = samples.map(([key, text]) => {
-    const codes = topicCodes(text);
-    demo.append(element('p', key + ' · ' + codes.map(code => labels[code] || code).join(' · ')));
-    return codes;
-  });
-  const common = matches[0].filter(code => matches[1].includes(code));
-  demo.append(element('p', words('Felles tema', 'Shared topic', '共同主题') + ' — ' + common.map(code => labels[code]).join(', ')));
-  demo.append(element('p', words('Ordtreff sier ikke om det er gjort feil. Ingen virkelige saker er med.', 'Keyword matches do not establish wrongdoing. No real cases are included.', '关键词匹配不能证明存在错误。示例不包含真实案件。')));
+  byId('pair').replaceChildren(...[matches[0],fictional.find(r=>!hit(r))].map(r=>element('blockquote','#'+(fictional.indexOf(r)+1)+' · '+r.text)));
 }
-
-const languageSelect = document.querySelector('[data-primary-language]');
-languageSelect.setAttribute('aria-label', words('Språk','Language','语言'));
-try { localStorage.setItem('tvfi-lang', ['nb','en','zh'][langIndex]); } catch {}
+choices.forEach((b,i)=>b.onclick=()=>showPattern(i));
+showPattern(0);

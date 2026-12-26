@@ -4,7 +4,7 @@
   "engine": "webkit",
   "synthetic": false,
   "file_overrides": false,
-  "manifest_sha256": "8d57fe08bb499849c51f1a6e9e1a040380dcb3354b5f1f515705a00a033d07a4",
+  "manifest_sha256": "cac7fd1de97450a9a9094b4af9c8be336e9ddfe12c44fd6c127ff6c86e670797",
   "entry": "/en/filmreisen/",
   "browser_version": "26.5",
   "geometry": [
@@ -58,7 +58,7 @@
       ],
       "runtime_evidence": "presented-frame+seeked-estimate",
       "reference_decode": "independent HTMLVideoElement from original HTTP source",
-      "reference_media_time": 0.010416,
+      "reference_media_time": 0,
       "source_dimensions": [
         1280,
         720
@@ -95,7 +95,7 @@
         390,
         844
       ],
-      "runtime_evidence": "video-frame-callback",
+      "runtime_evidence": "presented-frame+seeked-estimate",
       "reference_decode": "independent HTMLVideoElement from original HTTP source",
       "reference_media_time": 0,
       "source_dimensions": [
@@ -106,15 +106,15 @@
         1280,
         720
       ],
-      "runtime_media_time": 0,
-      "evidence": "verified-rvfc",
+      "runtime_media_time": null,
+      "evidence": "estimated-seeked-fallback",
       "reference_sample": [
         96,
         144
       ],
       "source_sha256": "a84adfa1167fce80975916e6878105445dc85490b59ff5bd11a4d16cb17e7787",
       "ffmpeg_pts": 0.0,
-      "pts_matches": true,
+      "pts_matches": false,
       "ffmpeg_pixels": {
         "rgb_mae": 2.7109375,
         "luma_correlation": 0.9992054495500348
@@ -124,12 +124,12 @@
   ],
   "errors": [],
   "loaded_files": {
-    "assets/journey/hero.js": "066c378ef6cb214b01da9592d389d85f8d450c964375209212fbbcd6f9f72da4",
     "assets/journey/journey.css": "66d7981ba90861605cd89dbe59d66201f9ba5ce1e1abb5bcecde413a64d0e839",
+    "assets/journey/hero.js": "066c378ef6cb214b01da9592d389d85f8d450c964375209212fbbcd6f9f72da4",
     "assets/journey/journey.js": "01ecbca4434a5378f3cd1f5a344902ad2cb8de3768ed3702f7e5eef3c467f53a",
     "assets/journey/hero.css": "d9819f72db6cfb5b2368bc84a2a86e012bfd43f3728a57d65102170721fcc9f6",
-    "assets/journey/timeline.mjs": "c1c9b862290c19164f13a9fc78dbd51fe65abd195ec6324b6cf53ed58c5f4a7c",
-    "assets/journey/frame-runtime.mjs": "b5828e5cb1300771ba311176b6741b7de9ac644337b0f005149bc52a5422e6ed"
+    "assets/journey/frame-runtime.mjs": "b5828e5cb1300771ba311176b6741b7de9ac644337b0f005149bc52a5422e6ed",
+    "assets/journey/timeline.mjs": "c1c9b862290c19164f13a9fc78dbd51fe65abd195ec6324b6cf53ed58c5f4a7c"
   },
   "environment": "Headless Linux, 390 x 844 mobile viewport, touch emulation and DPR 1. No physical device.",
   "unavailable_backend": [
@@ -167,7 +167,7 @@
       "rootProgress": 0.0008277060250442536,
       "rootHeight": 15983,
       "actualTop": 0,
-      "settle_ms": 110
+      "settle_ms": 128
     },
     {
       "hero_width": 390,
@@ -179,7 +179,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 103
+      "settle_ms": 101
     }
   ],
   "viewport_resize_preserved": true,
@@ -205,7 +205,7 @@
       "rootProgress": 0.0008129831881212419,
       "rootHeight": 8539,
       "actualTop": 0,
-      "settle_ms": 152
+      "settle_ms": 222
     },
     {
       "hero_width": 390,
@@ -217,7 +217,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 76
+      "settle_ms": 200
     }
   ],
   "orientation_preserved": true,
@@ -748,31 +748,31 @@
         "page_width": 1440,
         "gate": {
           "x": 0,
-          "y": 71,
+          "y": 134.546875,
           "w": 720,
           "h": 730.859375
         },
         "gallery": {
           "x": 720,
-          "y": 71,
+          "y": 134.546875,
           "w": 720,
           "h": 730.859375
         },
         "diamond": {
           "x": 321.109375,
-          "y": 148.46875,
+          "y": 212.015625,
           "w": 82.078125,
           "h": 70.15625
         },
         "letter": {
           "x": 146.875,
-          "y": 336.296875,
+          "y": 399.84375,
           "w": 436.3125,
           "h": 413.65625
         }
       },
       "latest_published": "2026-12-03",
-      "diary_scroll": 846,
+      "diary_scroll": 874,
       "navigation": [
         "/en/dagbok/",
         "/rom/inmaite/?lang=en",
@@ -781,15 +781,15 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 250.54638671875,
-        "painted_height": 334.05657958984375,
+        "painted_width": 250.55419921875,
+        "painted_height": 334.06707763671875,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
-      "source_sha256": "d40a3426d8d45eea91d8af6f3add73e6c8c91fcdcac4fc07e4c8b9f6d94254ec",
+      "source_sha256": "b8edcdd2896259ae98bc418b16633ec015a59b236e7171a108f7878d1546ba0f",
       "screenshot": "home-webkit-en-1440.jpg",
-      "screenshot_sha256": "336b7cb02cdc9069c322cdefbd839a86b15d3c2eebc29f149c01ae330238908d",
+      "screenshot_sha256": "9641f536be629eeabe51b572f8f36ebe96380a80593ae318bacd661afbce7e3b",
       "physical_iPhone": false,
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
@@ -812,31 +812,31 @@
         "page_width": 390,
         "gate": {
           "x": 0,
-          "y": 104,
+          "y": 111.046875,
           "w": 390,
           "h": 395.875
         },
         "gallery": {
           "x": 0,
-          "y": 577.875,
+          "y": 868.96875,
           "w": 390,
           "h": 395.875
         },
         "diamond": {
           "x": 173.9375,
-          "y": 145.953125,
+          "y": 153,
           "w": 44.453125,
           "h": 38
         },
         "letter": {
           "x": 79.546875,
-          "y": 247.6875,
+          "y": 254.734375,
           "w": 236.328125,
           "h": 224.0625
         }
       },
       "latest_published": "2026-12-03",
-      "diary_scroll": 717,
+      "diary_scroll": 26,
       "navigation": [
         "/en/dagbok/",
         "/rom/inmaite/?lang=en",
@@ -845,18 +845,18 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 135.6597137451172,
-        "painted_height": 180.87445068359375,
+        "painted_width": 135.71658325195312,
+        "painted_height": 180.95025634765625,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
-      "source_sha256": "d40a3426d8d45eea91d8af6f3add73e6c8c91fcdcac4fc07e4c8b9f6d94254ec",
+      "source_sha256": "b8edcdd2896259ae98bc418b16633ec015a59b236e7171a108f7878d1546ba0f",
       "screenshot": "home-webkit-en-390.jpg",
-      "screenshot_sha256": "3b7db8f684a37fd263312bdac43e2132ea94db4faedbd53c4346a5420b3e7cdd",
+      "screenshot_sha256": "cae9bf869c7974980970e5a5f235f8ab113b91390a5c0c6cd7dac6d46bfe3a29",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-webkit-en-390.jpg",
-      "gallery_screenshot_sha256": "4c825335503779501954d2bdd6a4acbc319d80889a02d9398931bac303bfdebc",
+      "gallery_screenshot_sha256": "63d71cfd474c3c8f2ffee88187022a98018f030634b9cabdda2c06db2c24de18",
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
       "share_platform_count": 1,
@@ -877,31 +877,31 @@
         "page_width": 320,
         "gate": {
           "x": 0,
-          "y": 104,
+          "y": 105.828125,
           "w": 320,
           "h": 324.828125
         },
         "gallery": {
           "x": 0,
-          "y": 506.828125,
+          "y": 787.484375,
           "w": 320,
           "h": 324.828125
         },
         "diamond": {
           "x": 142.71875,
-          "y": 138.421875,
+          "y": 140.25,
           "w": 36.46875,
           "h": 31.171875
         },
         "letter": {
           "x": 65.265625,
-          "y": 221.90625,
+          "y": 223.734375,
           "w": 193.90625,
           "h": 183.84375
         }
       },
       "latest_published": "2026-12-03",
-      "diary_scroll": 181,
+      "diary_scroll": 996,
       "navigation": [
         "/en/dagbok/",
         "/rom/inmaite/?lang=en",
@@ -910,18 +910,18 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 111.1198501586914,
-        "painted_height": 148.1597900390625,
+        "painted_width": 111.34974670410156,
+        "painted_height": 148.46636962890625,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
-      "source_sha256": "d40a3426d8d45eea91d8af6f3add73e6c8c91fcdcac4fc07e4c8b9f6d94254ec",
+      "source_sha256": "b8edcdd2896259ae98bc418b16633ec015a59b236e7171a108f7878d1546ba0f",
       "screenshot": "home-webkit-en-320.jpg",
-      "screenshot_sha256": "f4173ee2c2a29d2c07f3411c99ccd56ba09509a8cd2aa946bd72bfd544aa9cc9",
+      "screenshot_sha256": "aac8224a8ca8b1dc9a89e9cdb650ce091b73b7e811bd11035b58e70b664fd8bb",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-webkit-en-320.jpg",
-      "gallery_screenshot_sha256": "d783c903617366f95fbe87def574a6bea716dfcf8e32b47075cafb369112b5d4",
+      "gallery_screenshot_sha256": "55c026c72fd6abcf5adf321f18778076fd051ccadde61592e200b93b5b90151d",
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
       "share_platform_count": 1,
@@ -934,5 +934,5 @@
       ]
     }
   },
-  "at": "2026-12-26T14:46:56.219247+00:00"
+  "at": "2026-12-26T17:24:57.654829+00:00"
 }
