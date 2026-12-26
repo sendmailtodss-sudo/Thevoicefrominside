@@ -51,7 +51,14 @@ async ({ scene, fps, contain }) => {
     );
     const next = () =>
       src.requestVideoFrameCallback((_, m) => {
-        if (Math.abs(src.currentTime - seek) < 0.0011) {
+        // WebKit may update currentTime before the first decoded frame is
+        // replaced. A callback for that old frame cannot prove this seek.
+        // Accept both the frame PTS and an in-frame presentation timestamp.
+        const presentedFrame = Math.floor(m.mediaTime * fps + 1e-4);
+        if (
+          Math.abs(src.currentTime - seek) < 0.0011 &&
+          presentedFrame === frame
+        ) {
           clearTimeout(timer);
           resolve(m.mediaTime);
         } else next();
