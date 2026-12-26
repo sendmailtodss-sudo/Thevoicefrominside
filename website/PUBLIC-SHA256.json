@@ -2860,8 +2860,8 @@
     "sha256": "b8b0d2ccb0941a349c04c221ade6501da23fe4d21b72e0ea64242da410ee005f"
   },
   "bergen-port/entries.js": {
-    "bytes": 86637,
-    "sha256": "745d83ab5f326276e7a9a4f05175a8d04e7d16c1a0721c0f33170653b86d9ea9"
+    "bytes": 86608,
+    "sha256": "acc878f17f4668a2075f20cfe582dd19bed81f49734dec4ed2bc447736427c77"
   },
   "bergen-port/gate.css": {
     "bytes": 7899,
@@ -2948,8 +2948,8 @@
     "sha256": "037b492e143d629ee58842f68cde6e3c05e63857c802bca51621c8d456f51d4d"
   },
   "dagbok/2026-11-09-vi-krever-svar/index.html": {
-    "bytes": 16087,
-    "sha256": "bd675be744bc981c21f707247f0cd9ee317bd5d1f8ee94b16d235362cad494cb"
+    "bytes": 16070,
+    "sha256": "cc76301197091956c8e36415cf36d93bb56c89a62d1290f3cc810407fba1e0d9"
   },
   "dagbok/2026-11-11-o-dog/index.html": {
     "bytes": 21041,
@@ -2980,8 +2980,8 @@
     "sha256": "7331b5fd16fec0642f2db831798cf4f9f469698cf7d4cf6bb5b3258764df1a31"
   },
   "dagbok/lar-bak-murene/index.html": {
-    "bytes": 22737,
-    "sha256": "e09f42025fb6b80c5b257a72044e176ea666ab729b12de552aedc31045406c09"
+    "bytes": 22742,
+    "sha256": "7c449f5a9b35677231f71c6eb846e902a1e1aae7064af5985541ab35d2692a29"
   },
   "dagbok/musikkrommet/index.html": {
     "bytes": 4507,
@@ -3000,8 +3000,8 @@
     "sha256": "ed0a8153b27c4fd16918a9b7a7064027fed672d0ab41533551f8d0a369649913"
   },
   "dagbok/trening/index.html": {
-    "bytes": 17723,
-    "sha256": "58e4c5f03a85fb0816938c34531a5ee24f107ea6e9b1edcc73f6e56a5feab8c5"
+    "bytes": 17706,
+    "sha256": "c506aee0a92f0280f986a571b04867d40480c6369704df59e4f5aae16fa10e53"
   },
   "dagbok/treningsbeltet/index.html": {
     "bytes": 12159,
@@ -3800,8 +3800,8 @@
     "sha256": "f17abadb48e4563c5b81ae0d8c5276d373b592bb57030ffd56f6aa2f03b47805"
   },
   "en/dagbok/2026-11-09-vi-krever-svar/index.html": {
-    "bytes": 16225,
-    "sha256": "b4af7ce0cb193a31dbee693a6516ac4e9ffa974d154311f17b6b9fa5c372b14b"
+    "bytes": 16208,
+    "sha256": "5e47f7c9c23a658d13e9e923cb993349a4252b50524a272381c28f5a2243302f"
   },
   "en/dagbok/2026-11-11-o-dog/index.html": {
     "bytes": 21167,
@@ -3824,8 +3824,8 @@
     "sha256": "8fe859f7b75e055e71ac61992bdca48d14cf80ea7612dfa25d92fd1148b330d9"
   },
   "en/dagbok/lar-bak-murene/index.html": {
-    "bytes": 19778,
-    "sha256": "ba1434227aff2be2cc917a305409130a629fe60902679f1c8cc00cd23f984f61"
+    "bytes": 19784,
+    "sha256": "76a354e42bf975e7203269f0a77928766f8bab87f8df4dda7864ff4c81b72ecb"
   },
   "en/dagbok/musikkrommet/index.html": {
     "bytes": 4534,
@@ -3844,8 +3844,8 @@
     "sha256": "f2e00ed3c1d80e683a7c2ed1d820a4caae8fa7e2a15dd10c727c1720c9f18f93"
   },
   "en/dagbok/trening/index.html": {
-    "bytes": 18165,
-    "sha256": "d45b1a05bbc9dcd1a0ad30ef12d754a654f0f0eed7d2a38e49a90a399fbb447a"
+    "bytes": 18148,
+    "sha256": "bffd3b85cf823336945419b519dc98d304e102fba30e973a47ef4196da88ddff"
   },
   "en/dagbok/treningsbeltet/index.html": {
     "bytes": 12328,
@@ -4104,8 +4104,8 @@
     "sha256": "5f750e21b0fe06b75ad565c83bba3425183a6cd23746dfb0585dfa54cfc7d439"
   },
   "i18n/zh-Hans-public-complete.js": {
-    "bytes": 639634,
-    "sha256": "c855982a62929a426fc285b02ce0c08cc3f1f4a30aa645510d44c97134d31a46"
+    "bytes": 639567,
+    "sha256": "c21036093aabdeb6ecd8a74a2be8771ea100079c1ebf8f9081355b27a80fd985"
   },
   "i18n/zh-Hans.js": {
     "bytes": 139309,
@@ -4860,8 +4860,8 @@
     "sha256": "ec7de4d34a23657783155158fb59e2476e74da9bd246720cf12a91a11da2ba8f"
   },
   "site-search-data.js": {
-    "bytes": 362471,
-    "sha256": "7939157ce978c2406228b038928cb109c0738f00323f5555007f2939f1fb9c77"
+    "bytes": 362414,
+    "sha256": "3ad46fec4a406f98a5de25ada0203af1ec24be091a002787af5ab749e2301ef2"
   },
   "sitemap.xml": {
     "bytes": 11175,

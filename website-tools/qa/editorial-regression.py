@@ -8,13 +8,21 @@ from playwright.async_api import expect
 
 # Exact pre-redaction and combined file hashes, independent of the generated manifest.
 PRIVACY_REVISIONS = {
+    "dagbok/lar-bak-murene/index.html": [
+        "6fe71ef9ab1570bceed77e9c6185a8d997419609d996abadbd7bf463dcaa3a50",
+        "7c449f5a9b35677231f71c6eb846e902a1e1aae7064af5985541ab35d2692a29"
+    ],
+    "en/dagbok/lar-bak-murene/index.html": [
+        "d77dad7ac9c8f0a16ab832bcdab0b99aa578f2cebc2ac40190e76fc3c7bc5154",
+        "76a354e42bf975e7203269f0a77928766f8bab87f8df4dda7864ff4c81b72ecb"
+    ],
     "dagbok/2026-11-07-gi-joe/index.html": [
         "e5521943c3b280b7bb1e9a7bc7a02ba337556042b52bca39d53a14314c65457d",
         "037b492e143d629ee58842f68cde6e3c05e63857c802bca51621c8d456f51d4d"
     ],
     "dagbok/2026-11-09-vi-krever-svar/index.html": [
         "cc6afb74d02dc8081d570bbe6c1ee7c2139619b71a5beb3020645216f2f675cd",
-        "bd675be744bc981c21f707247f0cd9ee317bd5d1f8ee94b16d235362cad494cb"
+        "cc76301197091956c8e36415cf36d93bb56c89a62d1290f3cc810407fba1e0d9"
     ],
     "dagbok/2026-11-11-o-dog/index.html": [
         "626579553e146f66451e3928dac2ea820897e85c498a82fe6c9ec45936ddcb1a",
@@ -30,7 +38,7 @@ PRIVACY_REVISIONS = {
     ],
     "dagbok/trening/index.html": [
         "da64369e5b6acd8be939060d1f369cfae54d109e5d6071c26c83806aeb67ddd0",
-        "58e4c5f03a85fb0816938c34531a5ee24f107ea6e9b1edcc73f6e56a5feab8c5"
+        "c506aee0a92f0280f986a571b04867d40480c6369704df59e4f5aae16fa10e53"
     ],
     "dagbok/treningsbeltet/index.html": [
         "854230dc4cd2ab832f549dc6447b7b008b1c90f7333b94664bb0067cc165eac1",
@@ -42,7 +50,7 @@ PRIVACY_REVISIONS = {
     ],
     "en/dagbok/2026-11-09-vi-krever-svar/index.html": [
         "54c1e0f9596532097127467fb1048ee53176db8d9aa8fe0922f9077dc3748d8c",
-        "b4af7ce0cb193a31dbee693a6516ac4e9ffa974d154311f17b6b9fa5c372b14b"
+        "5e47f7c9c23a658d13e9e923cb993349a4252b50524a272381c28f5a2243302f"
     ],
     "en/dagbok/2026-11-11-o-dog/index.html": [
         "55ad9a1ac6bf837a860117f17c987ee35ee45538102ed0005e14e20a13586177",
@@ -54,7 +62,7 @@ PRIVACY_REVISIONS = {
     ],
     "en/dagbok/trening/index.html": [
         "b2e6940c74adeb4de3ac8ecb5007d9e4b31257409d0540870fa125ffbb268cf6",
-        "d45b1a05bbc9dcd1a0ad30ef12d754a654f0f0eed7d2a38e49a90a399fbb447a"
+        "bffd3b85cf823336945419b519dc98d304e102fba30e973a47ef4196da88ddff"
     ],
     "en/dagbok/treningsbeltet/index.html": [
         "016c93d73879f7e419618c206fdb7c5406b717bef3692d438a37422515823760",
