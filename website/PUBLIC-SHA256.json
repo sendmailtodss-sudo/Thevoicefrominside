@@ -76,8 +76,8 @@
     "sha256": "fda4fd1a206f8922ae95fd7b48a234a7a394da2761e0c6dcdabb395c62114604"
   },
   "assets/contact-draft.js": {
-    "bytes": 11976,
-    "sha256": "a5caf2c22f92908d906048f9e17ea24af08bbe239337e761a44a677bd497443b"
+    "bytes": 11983,
+    "sha256": "0e1f58d3c81eab85e0a333121ed8c1c6a3e63d6266ea2d6792af6cced92e5187"
   },
   "assets/contribution-draft.css": {
     "bytes": 4431,
@@ -2000,8 +2000,8 @@
     "sha256": "0d322ff51918d92b73c05508e9e9b608a22b39bd45d1195754bcca641a15d817"
   },
   "assets/page-report.js": {
-    "bytes": 9103,
-    "sha256": "869db4689dcf07466b7f7ebf454f80c6e8df1c4a34a3e1fe1f45c4b97ffb4a24"
+    "bytes": 9110,
+    "sha256": "b2032b3cd3795a38e3af1cc7871f06e385bf81d07902a3c34cfcc271025a2979"
   },
   "assets/payment-links.js": {
     "bytes": 1697,
@@ -2916,8 +2916,8 @@
     "sha256": "2123a6013c34779d347000ffdbd059b979791262bbb556ce891cb966f2c7ac5c"
   },
   "collaborate/index.html": {
-    "bytes": 5183,
-    "sha256": "3bf23f445d2efb5f98610a8e388249504bbccb1846dfe82416e8de5739354f28"
+    "bytes": 5190,
+    "sha256": "58d5436743b5dbcb77b38aab9743cb0f9aa2cac5d7fbac687d43b64bf41ba55a"
   },
   "counsel-choice.css": {
     "bytes": 2965,
@@ -3672,8 +3672,8 @@
     "sha256": "4d736692861e564759433d2a602cead15305a6f82b3a5d14544710d0827d7f90"
   },
   "en/collaborate/index.html": {
-    "bytes": 5176,
-    "sha256": "2f1eda1a7aeda9202fc19f2e4db8f88b632a31c1f67a3ac58bcdf9b0994a025c"
+    "bytes": 5183,
+    "sha256": "4d499242d50412b41a27e8f84e0068545bf98e0a004797358c0f84ff2882702a"
   },
   "en/counsel-choice/index.html": {
     "bytes": 7740,
@@ -3788,8 +3788,8 @@
     "sha256": "21e6d54ae1b4d4eb8bb7babc5ada67ac90e25fc84a090e17d84610d9eebd921e"
   },
   "en/creative-community/index.html": {
-    "bytes": 26996,
-    "sha256": "55beb92bc74684e08f90ca1d4a4a44ba248c1428ab39c6c616aeb78b8bc3dad6"
+    "bytes": 27003,
+    "sha256": "19659cb79ab036480120e0f09e4809b1cafc72f6ccdd4e055c4130e94e95c32c"
   },
   "en/custody-support/index.html": {
     "bytes": 2495,
@@ -3952,8 +3952,8 @@
     "sha256": "9671ce04d6f37f93a2cac48e2566663efb80a9754fb74b0e5d29fec411e0b2f3"
   },
   "en/report-an-error/index.html": {
-    "bytes": 743,
-    "sha256": "f6f9adb7e662bf343a66d718005f25bd40f7df58e5ac19614579746f5d1089fb"
+    "bytes": 750,
+    "sha256": "01febfb6493ab53b186d0fc0ee83da4eb617ab13739c74e45833c770a9e07997"
   },
   "en/rettsspeil/index.html": {
     "bytes": 4604,
@@ -4004,8 +4004,8 @@
     "sha256": "e3618f65eea880473ef8a7ff279be472f8e09fb2f157ff542a9c51bff454940e"
   },
   "feilrapport/index.html": {
-    "bytes": 745,
-    "sha256": "5d7cd95ff1f60d33c2bbfa7d4e71d6fd7c3fbdab8e21045e588003bc183fdb50"
+    "bytes": 752,
+    "sha256": "a3bca2e49469ad92e5d91f1ff097ef94e81bfc2535e41e0fdd77880428a16490"
   },
   "fengslene-vest-for-loven/index.html": {
     "bytes": 9009,
@@ -4272,8 +4272,8 @@
     "sha256": "71825f8fd1e37912f2b6cdf26491730793fbd9cf969114ecca79d0ff48b4e8f1"
   },
   "kunstfellesskap/index.html": {
-    "bytes": 26675,
-    "sha256": "04a5a7456a18f270c37b7d425e37619aa8f4ed74e610bdf53fefe580847618eb"
+    "bytes": 26682,
+    "sha256": "1fe8bb538f55804d4337aec7f542916f83978b305c7e591e88e8d586e62c3644"
   },
   "kunstfellesskap/verk/book-page-12/index.html": {
     "bytes": 4795,
@@ -4824,8 +4824,8 @@
     "sha256": "36f29ceaed6f8de41100cfdf449fd20e4320c1bcfbaa066e0efae0e2bf02f899"
   },
   "rom/99-problemer/index.html": {
-    "bytes": 12195,
-    "sha256": "ea113f1d8e0ce4bf64679a7accd5b6ced4b9258a677185c858c413ff229743fc"
+    "bytes": 12202,
+    "sha256": "f8dff1d939ad7e235ded23d8860c1ea79a6e54d2ee8d3f9d7f1a4a3fb0a85659"
   },
   "rom/inmaite/index.html": {
     "bytes": 12329,
@@ -4840,12 +4840,12 @@
     "sha256": "07be3c9f3c69d749edaf4daad77f88f82be1d26c88053d87f9438318131d6433"
   },
   "rom/stott-fengselet/index.html": {
-    "bytes": 11076,
-    "sha256": "4928549904a95bf19418e7a67f3f61cc2d5e1d211292961f20ebcc4c4cabe317"
+    "bytes": 11083,
+    "sha256": "2ea0eecaa020dcb9ef3c515ebd6287f76d2be2d1d99e264316efd72bfde05a77"
   },
   "rom/stott-galleriet/index.html": {
-    "bytes": 6201,
-    "sha256": "b080585e083520771c30bdba4182d8712cbee030cd20c20d4c116cb4d7b970da"
+    "bytes": 6208,
+    "sha256": "143662acdae7984e5fa547fde804b755c8a1f6b43bdf2e8f6e4ddc14e989f8c7"
   },
   "samtaleregler/index.html": {
     "bytes": 3128,
@@ -4920,8 +4920,8 @@
     "sha256": "def2e33098401d2e418a13a99b7f3177203e8eb21596530e1ce97ce7f92d5eb3"
   },
   "stem/index.html": {
-    "bytes": 2615,
-    "sha256": "20811012330768d38f8879adeb9e4f6aa4cbcd4ebcdae8ea37e8ecd8533c5966"
+    "bytes": 2629,
+    "sha256": "70cb004d83bbb76c7e8d4d5f72e5f1a89695bcc82b3cc1a4b7c94999d50307d5"
   },
   "stem/link.js": {
     "bytes": 237,
