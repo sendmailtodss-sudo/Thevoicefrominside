@@ -356,6 +356,14 @@ async def measure(engine, browser, locale, root, origin, outdir, homepage=False)
                     "scope": "Production migration handler. No analytics delivery.",
                 }
             )
+        elif route == "/_vercel/insights/script.js" and r.status == 404:
+            proof.setdefault("unavailable_backend", []).append(
+                {
+                    "path": route,
+                    "status": r.status,
+                    "scope": "Served by Vercel in production only. Verified on the live domain.",
+                }
+            )
         else:
             proof["errors"].append(f"HTTP {r.status} {route}")
 
