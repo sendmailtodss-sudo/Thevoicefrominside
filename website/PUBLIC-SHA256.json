@@ -3916,8 +3916,8 @@
     "sha256": "ddc5b9a0ef35a5b8c342224cddb595e4ababd4bb6b217b8e391dd7e9feaa3942"
   },
   "en/kapittel-9/index.html": {
-    "bytes": 27945,
-    "sha256": "991a9adf31f269f75d3212eb69ef4eed4dc131562cea8279d18cba14667161a2"
+    "bytes": 27967,
+    "sha256": "f289f9141fc9c7f16311fa21a3f20b4f2fc0db4edafb3f9eb0ffdac00872205e"
   },
   "en/klagehjelp/index.html": {
     "bytes": 6472,
@@ -4108,8 +4108,8 @@
     "sha256": "5f750e21b0fe06b75ad565c83bba3425183a6cd23746dfb0585dfa54cfc7d439"
   },
   "i18n/zh-Hans-public-complete.js": {
-    "bytes": 949826,
-    "sha256": "b111c900e8ccf4e6bd24d1bd1a1754f804a739e118a72671c76d14f7685a8359"
+    "bytes": 949906,
+    "sha256": "4657b30dd5c608cf19956a00a21cdfea963e5d65c19a6e7ece73a46ad21c123d"
   },
   "i18n/zh-Hans.js": {
     "bytes": 147214,
@@ -4284,12 +4284,12 @@
     "sha256": "a1078fc35d2a6f55f4005359dc61c669e7dc7986acf9d4e8cc4874f10a771c50"
   },
   "kapitler/kapittel-9-og-10-original-r3.pdf": {
-    "bytes": 132659,
-    "sha256": "ffbeaf95a39300add63766214c153e4fc55507f43857e8f8f936038f9371f4a8"
+    "bytes": 133068,
+    "sha256": "c22ce9efd5abd51d85cf23acbdb0994b44f796dc62f79f0c234ae2437daf62ee"
   },
   "kapitler/kapittel-9-original-r3.pdf": {
-    "bytes": 127791,
-    "sha256": "6d479a2642a57ca3fc0b729275539fe18b678c9200a3310a89c99c7bacc396e2"
+    "bytes": 128200,
+    "sha256": "5402513b770c085eb320adedf922151d963e5433280934006aeedc3cf34b6a7c"
   },
   "kapittel-10/index.html": {
     "bytes": 18954,
@@ -4300,8 +4300,8 @@
     "sha256": "f884998d9a07a0716ce59283a74ec5e0822a9a0fecc1c19c35e85da4ae71b357"
   },
   "kapittel-9/index.html": {
-    "bytes": 26914,
-    "sha256": "2188e94f0bfcfc688c363955ca82ab1a31112759165e0bdc30f49b2c56e32f54"
+    "bytes": 26936,
+    "sha256": "7144d5993e9893ea1c0e9c3573d75fb9e11f96a651250ea573e4815a36bad682"
   },
   "klagehjelp/index.html": {
     "bytes": 6327,
@@ -4888,8 +4888,8 @@
     "sha256": "ec7de4d34a23657783155158fb59e2476e74da9bd246720cf12a91a11da2ba8f"
   },
   "site-search-data.js": {
-    "bytes": 537063,
-    "sha256": "e31cb05658aa31cc214876949baae2a3cc7fc16b75602ac4c992fa2fd7a5a648"
+    "bytes": 537107,
+    "sha256": "ca4cbb1bfe85aad0fbfb9756f6a78d9dad4d47864ad6cee076d85a0faae9133b"
   },
   "sitemap.xml": {
     "bytes": 11745,
