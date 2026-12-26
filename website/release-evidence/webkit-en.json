@@ -4,7 +4,7 @@
   "engine": "webkit",
   "synthetic": false,
   "file_overrides": false,
-  "manifest_sha256": "dabf3bd5702709cd9facf6e893265a9041a3a80676078a2a32caa55d13cbfbf5",
+  "manifest_sha256": "37b5701f612289c3e2c0b2e3cc43bff7c8dab76989e1108c9bbdc6d9b35a34f7",
   "entry": "/en/filmreisen/",
   "browser_version": "26.5",
   "geometry": [
@@ -58,7 +58,7 @@
       ],
       "runtime_evidence": "presented-frame+seeked-estimate",
       "reference_decode": "independent HTMLVideoElement from original HTTP source",
-      "reference_media_time": 0,
+      "reference_media_time": 0.010416,
       "source_dimensions": [
         1280,
         720
@@ -77,8 +77,8 @@
       "ffmpeg_pts": 0.0,
       "pts_matches": false,
       "ffmpeg_pixels": {
-        "rgb_mae": 2.8939525462962963,
-        "luma_correlation": 0.998250962423626
+        "rgb_mae": 2.8941936728395063,
+        "luma_correlation": 0.998262039853403
       },
       "picture_matches": true
     },
@@ -116,8 +116,8 @@
       "ffmpeg_pts": 0.0,
       "pts_matches": true,
       "ffmpeg_pixels": {
-        "rgb_mae": 2.712842399691358,
-        "luma_correlation": 0.9991922387451508
+        "rgb_mae": 2.7109375,
+        "luma_correlation": 0.9992054495500348
       },
       "picture_matches": true
     }
@@ -167,7 +167,7 @@
       "rootProgress": 0.0008277060250442536,
       "rootHeight": 15983,
       "actualTop": 0,
-      "settle_ms": 36
+      "settle_ms": 110
     },
     {
       "hero_width": 390,
@@ -179,7 +179,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 42
+      "settle_ms": 105
     }
   ],
   "viewport_resize_preserved": true,
@@ -205,7 +205,7 @@
       "rootProgress": 0.0008129831881212419,
       "rootHeight": 8539,
       "actualTop": 0,
-      "settle_ms": 36
+      "settle_ms": 416
     },
     {
       "hero_width": 390,
@@ -217,7 +217,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 40
+      "settle_ms": 224
     }
   ],
   "orientation_preserved": true,
@@ -234,7 +234,7 @@
     "source": "/assets/journey/cuts/gate-hero-0464eb2fe0a5.mp4",
     "reference_seek": 0.30208333333333337,
     "reference_mae": 0,
-    "nonblack_ratio": 0.9993489583333334,
+    "nonblack_ratio": 0.9994936342592593,
     "dimensions": [
       390,
       844
@@ -260,8 +260,8 @@
     "ffmpeg_pts": 0.291667,
     "pts_matches": false,
     "ffmpeg_pixels": {
-      "rgb_mae": 0.32600308641975306,
-      "luma_correlation": 0.9999258324073107
+      "rgb_mae": 0.32795621141975306,
+      "luma_correlation": 0.9999260798336151
     },
     "picture_matches": true
   },
@@ -282,7 +282,7 @@
     "source": "/assets/journey/cuts/gate-hero-0464eb2fe0a5.mp4",
     "reference_seek": 1.1354166666666667,
     "reference_mae": 0,
-    "nonblack_ratio": 0.9973958333333334,
+    "nonblack_ratio": 0.9974681712962963,
     "dimensions": [
       390,
       844
@@ -308,11 +308,11 @@
     "ffmpeg_pts": 1.125,
     "pts_matches": false,
     "ffmpeg_pixels": {
-      "rgb_mae": 0.3115354938271605,
-      "luma_correlation": 0.999380523633818
+      "rgb_mae": 0.3128858024691358,
+      "luma_correlation": 0.999404004326418
     },
     "picture_matches": true,
-    "png_sha256": "fed1d2776e25f6b2f3afaa9a542430eb5ca1a12c4706d3187507494e9706366e",
+    "png_sha256": "536257280751408d672be5d884c043bec8dccbfb4b4badd1c788d7433e154d35",
     "scrollY": 368
   },
   "reverse_changed_picture": true,
@@ -330,8 +330,8 @@
       1200,
       760
     ],
-    "forward_png_data_url_sha256": "f715d70214f07721dca95737dbe00b70c465194bfc757af1ec22414c107d8369",
-    "backward_png_data_url_sha256": "d974d06c1ec1503b774d4439f762affa60ad30771e5bc1ad344bd012b304fd77",
+    "forward_png_data_url_sha256": "c7521cc1d60d9b7e898af1c4a13d30b88e57bddce5dbaedc6fc522a950cdcde3",
+    "backward_png_data_url_sha256": "366b731220d9bc041f72bcb6a5c4c324a9ba5394ebec71c5a4e9c97c0e800b4e",
     "hold_same_png": true
   },
   "new_entry": {
@@ -786,7 +786,7 @@
         }
       },
       "latest_published": "2026-12-03",
-      "diary_scroll": 14,
+      "diary_scroll": 936,
       "navigation": [
         "/en/dagbok/",
         "/rom/inmaite/?lang=en",
@@ -795,15 +795,15 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 250.5552978515625,
-        "painted_height": 334.0685119628906,
+        "painted_width": 250.55419921875,
+        "painted_height": 334.0671081542969,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
       "source_sha256": "7437d29145861ff85df2e3712f424a83959293ac5fb72c7f4fa375e64d3ee251",
       "screenshot": "home-webkit-en-1440.jpg",
-      "screenshot_sha256": "d73b1d671d0e612abf5452b218dc8c011bf81579f6ebf1723c4ee8a7fefee46a",
+      "screenshot_sha256": "ee8042b5a1291892f4bef5b6c4756182804f0f223b42b8d853623a1e5140022a",
       "physical_iPhone": false,
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
@@ -850,7 +850,7 @@
         }
       },
       "latest_published": "2026-12-03",
-      "diary_scroll": 370,
+      "diary_scroll": 933,
       "navigation": [
         "/en/dagbok/",
         "/rom/inmaite/?lang=en",
@@ -859,18 +859,18 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 135.69602966308594,
-        "painted_height": 180.9228515625,
+        "painted_width": 135.684326171875,
+        "painted_height": 180.90728759765625,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
       "source_sha256": "7437d29145861ff85df2e3712f424a83959293ac5fb72c7f4fa375e64d3ee251",
       "screenshot": "home-webkit-en-390.jpg",
-      "screenshot_sha256": "5f4d3097739cdf503030fa710cc12483491ac616f5fc6c2e73229d2b93386bf7",
+      "screenshot_sha256": "796d606783b668acb80e4c9a7f334cdef1c84136f59d1b3967a4e27be210707c",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-webkit-en-390.jpg",
-      "gallery_screenshot_sha256": "b6702a1437af3675df915981073b635361bbed297a4d689da54ceca7ef647e2e",
+      "gallery_screenshot_sha256": "f5b7b6c44b95a2fcda1cc8ef4f221bce8d139f6b1e89d482e38615f4dbfee82e",
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
       "share_platform_count": 1,
@@ -915,7 +915,7 @@
         }
       },
       "latest_published": "2026-12-03",
-      "diary_scroll": 60,
+      "diary_scroll": 923,
       "navigation": [
         "/en/dagbok/",
         "/rom/inmaite/?lang=en",
@@ -924,18 +924,18 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 111.36849212646484,
-        "painted_height": 148.4913330078125,
+        "painted_width": 111.36963653564453,
+        "painted_height": 148.49285888671875,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
       "source_sha256": "7437d29145861ff85df2e3712f424a83959293ac5fb72c7f4fa375e64d3ee251",
       "screenshot": "home-webkit-en-320.jpg",
-      "screenshot_sha256": "85e972720c5d4a59420e8550886827fe63261e782e7068d710a506a3e2481b95",
+      "screenshot_sha256": "ee1b713a625570752d088e0f3aa660a3a61fa25022a44a54e8ad9f4cbd5a270d",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-webkit-en-320.jpg",
-      "gallery_screenshot_sha256": "bc1bd28dacee3a365e58de9b91182ba011d906bd59857a3ce3ed9f336c6d6788",
+      "gallery_screenshot_sha256": "624ab9ea9d37ec31aab686957b18d685225044bc0dd71d1d4745a6b2ab3880b7",
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
       "share_platform_count": 1,
@@ -948,5 +948,5 @@
       ]
     }
   },
-  "at": "2026-12-26T09:13:35.086458+00:00"
+  "at": "2026-12-26T11:28:07.211738+00:00"
 }
