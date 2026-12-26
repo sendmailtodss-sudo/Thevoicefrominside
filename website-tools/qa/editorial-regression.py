@@ -18,15 +18,45 @@ SUBSCRIBE_APPROVED = {
 }
 
 
+# The owner's instruction, 26 December 2026: the links to the old X and Facebook accounts
+# are removed, and "follow on Facebook" points to the new page. Each form below is exact
+# and applies at most once per article; the discussion sections are pinned by checksum.
+OLD_SECTION = re.compile(rb'<section class="social-discussion-links[^"]*"[^>]*>(?:(?!</section>).)*?</section>', re.S)
+OLD_SECTIONS_REMOVED = {
+    "10472cf95e8ca86762411c7f67c45b3215e72244c8e0064621dd8e80e5ff10bf",
+    "2c3a1d05ac74aaa0e83cd3f29c98bad43a269256614135a652b7357232b04d3c",
+    "35571423ede490ebf1185260fa976cab92dc68712de66e7febf45a8f46f21d8a",
+    "69e4f79c3421238935c6f760adb5037afb9fae9f896e0ddceff3a4c1e4019083",
+    "6cf6b0d29fb2f141f36cf567a210cdf902369231c151156d12c866f5db033b0e",
+    "a5fa7d1e231072e62c393939fe3f58855346e58a037c11504c871ec97714c810",
+    "b1443d9bd973c1829404a8d3637bc8d38c15aa8fc6185a0d20cf93723226d994",
+    "ef8eb5e6aebda3f33d90b61fd49c40e58dc3c68a977909bf88efd40dfaf0b7cb",
+}
+NEW_PAGE = b"https://www.facebook.com/profile.php?id=61598232475500"
+OLD_PAGE = b"https://facebook.com/1419948764543987"
+
+
+def without_old_accounts(content):
+    found = OLD_SECTION.search(content)
+    if found and hashlib.sha256(found.group(0)).hexdigest() in OLD_SECTIONS_REMOVED:
+        content = content.replace(found.group(0), b"", 1)
+    for label in ("Følg på", "Follow on"):
+        x = f'<a href="https://x.com/innsatt260146" target="_blank" rel="noopener noreferrer">{label} X</a>'
+        page = f'" target="_blank" rel="noopener noreferrer">{label} Facebook</a>'.encode()
+        content = content.replace(x.encode(), b"", 1)
+        content = content.replace(b'<a href="' + OLD_PAGE + page, b'<a href="' + NEW_PAGE + page, 1)
+    return content
+
+
 # Exact pre-redaction and combined file hashes, independent of the generated manifest.
 PRIVACY_REVISIONS = {
     "dagbok/lar-bak-murene/index.html": [
         "6fe71ef9ab1570bceed77e9c6185a8d997419609d996abadbd7bf463dcaa3a50",
-        "7c449f5a9b35677231f71c6eb846e902a1e1aae7064af5985541ab35d2692a29"
+        "baed32b60a5e7e4c71c560ea312cded2d109f22ccf1dc7c1913a9ae7d7515e15"
     ],
     "en/dagbok/lar-bak-murene/index.html": [
         "d77dad7ac9c8f0a16ab832bcdab0b99aa578f2cebc2ac40190e76fc3c7bc5154",
-        "76a354e42bf975e7203269f0a77928766f8bab87f8df4dda7864ff4c81b72ecb"
+        "b7ed890618d991f82948809aa7dec931adc7c6ce2ed03d19d11dd54edbcc59bb"
     ],
     "dagbok/2026-11-07-gi-joe/index.html": [
         "e5521943c3b280b7bb1e9a7bc7a02ba337556042b52bca39d53a14314c65457d",
@@ -46,15 +76,15 @@ PRIVACY_REVISIONS = {
     ],
     "dagbok/skoleplassen/index.html": [
         "cb7faa0a9e77593191b8ea78b079a619ad21a67996601c3b931c7a580a8be7b4",
-        "ed0a8153b27c4fd16918a9b7a7064027fed672d0ab41533551f8d0a369649913"
+        "1f800d5f837a9f77fe70468909acaf62d6f6d867e46f11b257ed62f94fd3c43d"
     ],
     "dagbok/trening/index.html": [
         "da64369e5b6acd8be939060d1f369cfae54d109e5d6071c26c83806aeb67ddd0",
-        "c506aee0a92f0280f986a571b04867d40480c6369704df59e4f5aae16fa10e53"
+        "5ac2694298919261299ebbef1190e366f047c13ec975d6f4d40a9db9fb24f9b5"
     ],
     "dagbok/treningsbeltet/index.html": [
         "854230dc4cd2ab832f549dc6447b7b008b1c90f7333b94664bb0067cc165eac1",
-        "306816bc17ca02c11625f0bc1e0a9f0b501ba65a6b76719141fafd77d051ecb1"
+        "82f311fea9cb7d2ec3e0f2f4c3b04439315864fbd70c52bbe9855c5d00af2cb1"
     ],
     "en/dagbok/2026-11-07-gi-joe/index.html": [
         "fecd2f68a2615704958f4c133c4236444d1d62a92f4a17e84d8ea9f6b57e40ae",
@@ -70,15 +100,15 @@ PRIVACY_REVISIONS = {
     ],
     "en/dagbok/skoleplassen/index.html": [
         "19d2a89961ead3f4b0c3482da674d6cc323d7f8faa2ada57e9087bb123d94777",
-        "f2e00ed3c1d80e683a7c2ed1d820a4caae8fa7e2a15dd10c727c1720c9f18f93"
+        "a700b9796944771346eb1f668bc06a41d0c6cec6e486489c9bf678e59c2039c2"
     ],
     "en/dagbok/trening/index.html": [
         "b2e6940c74adeb4de3ac8ecb5007d9e4b31257409d0540870fa125ffbb268cf6",
-        "bffd3b85cf823336945419b519dc98d304e102fba30e973a47ef4196da88ddff"
+        "7de936823edb75889e41070b048e237fa239f9733375a4b81011b36c825a3968"
     ],
     "en/dagbok/treningsbeltet/index.html": [
         "016c93d73879f7e419618c206fdb7c5406b717bef3692d438a37422515823760",
-        "124542afad36a4f3389f5fbb5cb5a6bfce9ccb792dde90e0d3cb60c6fe8d4b2f"
+        "87ee53b4f5d214c9cb3316628e25e9239f99c609596d9020fbdaed6ddcc69958"
     ]
 }
 
@@ -188,7 +218,7 @@ async def measure(browser, page, root, origin, manifest, baseline):
             before, after = PRIVACY_REVISIONS[path]
             if hash256(expected) != before or hash256(article) != after:
                 raise ValueError("Unexpected privacy revision " + path)
-        elif article != (expected if original else without_withdrawn(path, expected)):
+        elif article != (expected if original else without_old_accounts(without_withdrawn(path, expected))):
             raise ValueError("Unapproved article-byte change " + path)
         if checked != manifest[path]["sha256"]:
             raise ValueError("Unapproved article-byte change " + path)
