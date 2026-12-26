@@ -2,14 +2,14 @@ const lang = new URLSearchParams(location.search).get('lang');
 const i = lang==='zh-Hans'?2:lang==='en'?1:0;
 const t=(...x)=>x[i];
 const proposals=[
- ['kroppsvisitasjon','fanger-til-gjenbruk','Fanger til gjenbruk',
+ ['kroppsvisitasjon','','',
  t('Ingen avkledning på gruppemistanke','No strip searches on group suspicion alone','不得仅因集体受到怀疑就要求脱衣检查'),
  t('Bør det være forbudt å tvinge en innsatt til å kle av seg bare fordi noen på avdelingen kan ha brukt mobil eller hasj?','Should it be illegal to force someone to undress solely because someone on their wing may have used a phone or cannabis?','是否应禁止仅因怀疑同一监区有人使用手机或大麻，就强迫服刑人员脱衣？'),
  t('Krev en konkret begrunnelse for hver person. Dokumenter hvorfor et mindre inngripende tiltak ikke er nok.','Require an individual reason and a written explanation of why a less intrusive measure would not suffice.','须逐人说明具体理由，并书面解释为何侵扰更小的措施不足。')],
- ['barn','fanger-til-gjenbruk','Fanger til gjenbruk',t('Et nytt besøk for barnet','A replacement visit for the child','为孩子另约探视时间'),
+ ['barn','','',t('Et nytt besøk for barnet','A replacement visit for the child','为孩子另约探视时间'),
  t('Bør fengselet tilby en ny tid innen sju dager når det avlyser et avtalt besøk med barn?','Should the prison offer a new date within seven days when it cancels a child’s visit?','如果监狱取消了孩子的探视，是否应在七天内提出新的探视时间？'),
  t('Familien får et nytt forslag uten å måtte søke på nytt. Tidspunkt og kontaktform avtales med hensyn til barnet.','Offer a new appointment without requiring the family to reapply. Consider the child’s needs when arranging contact.','无需家属重新申请。应根据孩子的需要商定时间和联系方式。')],
- ['tvang','fanger-til-gjenbruk','Fanger til gjenbruk',t('Etter bruk av tvang','After the use of force','使用强制措施之后'),
+ ['tvang','','',t('Etter bruk av tvang','After the use of force','使用强制措施之后'),
  t('Bør alle som har vært på sikkerhetscelle, få tilbud om en uavhengig gjennomgang?','Should everyone placed in a security cell be offered an independent review?','是否应让每位被关进安全监室的人都有机会接受独立复核？'),
  t('La den innsatte legge ved sin egen forklaring. En person som ikke deltok, går gjennom hendelsen og svarer skriftlig.','Let the person add their own account. Someone uninvolved reviews the incident and replies in writing.','允许当事人补充自己的陈述，由未参与事件的人审查并书面答复。')],
  ['musikkrom','2026-11-11-o-dog','O-Dog',t('Når musikkrommet stenger','When the music room closes','音乐室关闭时'),
@@ -98,7 +98,7 @@ function show(){
  const [section,body]=rules[ids.indexOf(id)];$('rules').textContent=body;
  $('law').href='https://lovdata.no/lov/2001-05-18-21/§'+section;$('law').textContent='Lovdata § '+section+' ↗';
  $('extra').hidden=section!==28;$('extra').href='https://www.kriminalomsorgen.no/getfile.php/4749141.823.7unjmmqpstbwnj/Forel%C3%B8pige%2Bf%C3%B8ringer%2Bkroppsvisitasjon%2B-%2Bkriminalomsorgen.pdf#page=3';$('extra').textContent=t('Føringer fra KDI','KDI guidance','KDI 指引')+' ↗';
- $('source').href='/dagbok/'+row[1]+'/'+(i===2?'?lang=zh-Hans':'');$('source').textContent=row[2]+' ↗';
+ $('source').parentElement.hidden=!row[1];$('source').href='/dagbok/'+row[1]+'/'+(i===2?'?lang=zh-Hans':'');$('source').textContent=row[2]+' ↗';
  const link='https://thevoicefrominside.dev'+base+'#'+id;
  $('draft').value=row[4]+'\n\n'+row[5]+'\n\n'+t('Til justiskomiteen og partienes justispolitiske talspersoner. Vil dere støtte dette? Begrunn gjerne svaret.','To the justice committee and party spokespeople. Would you support this? Please explain.','请司法委员会和各党司法事务发言人回应。是否支持这项建议？请说明理由。')+'\n'+link+' #StemmenFraInnsiden';
  $('fb').href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(link);$('fb').textContent=t('Del forslaget på Facebook','Share proposal on Facebook','在 Facebook 分享提案')+' ↗';

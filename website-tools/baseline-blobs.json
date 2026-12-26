@@ -1,7 +1,4 @@
 {
-  "public/assets/chapter11/brev-9-oktober-side-1.png": "1f1a4dca774ba56799cecfe63c9af7839f4d681a",
-  "public/assets/chapter11/brev-9-oktober-side-2.png": "d2833fdf467e91da3202bd92388008b34f497878",
-  "public/assets/chapter11/kapittelillustrasjon.png": "c602feead586bdc366a79778f9c4d0284ef7f90c",
   "public/assets/diary/2026-11-12-svar-til-regionen/page-01.webp": "dfacaf26952e149e0b870473fb97b7ee305f1724",
   "public/assets/diary/2026-11-12-svar-til-regionen/page-03.webp": "5654d1d1b0f5e54329a7cfa8b99782bf85a7994b",
   "public/assets/diary/2026-11-12-svar-til-regionen/page-04.webp": "614ef15d41afb03d22dbe5852e9a9053e1cf913f",
@@ -419,8 +416,6 @@
   "public/immersive-media/stemmen-intro.mp4": "d0a2dd019cc1229049c42ea925f76baf547c7a72",
   "public/inngang/media/gallery-room.webp": "23200c4036c86f96a0cce53908010f1e628f8c71",
   "public/inngang/media/prison-night-ai.webp": "e74c191c6b9053c8268b0fdee233195cc916c25d",
-  "public/kapitler/kapittel-10-original-r3.pdf": "306a2ce679861ee62479f5df9f306da5ca4cd36d",
-  "public/kapitler/kapittel-11-r8.pdf": "f685ec972f062447df4860fb5ea2ab40ac63414e",
   "public/nedlastinger/innsyn-alt-om-meg-en.docx": "4e2756bff97e6cfb21692c1e98369935d4224e9e",
   "public/nedlastinger/innsyn-alt-om-meg-en.pdf": "d0a9e904d6b369d75faeb503612837dcdbf47820",
   "public/nedlastinger/innsyn-alt-om-meg.docx": "d049eb63183e3c729ecfc142e7ec60e7c6332b6c",

@@ -10,57 +10,106 @@ from playwright.async_api import expect
 PRIVACY_REVISIONS = {
     "dagbok/2026-11-07-gi-joe/index.html": [
         "e5521943c3b280b7bb1e9a7bc7a02ba337556042b52bca39d53a14314c65457d",
-        "694bdc1c535190f85c5d6739fb92bae32c533821a2e5b3552e92283cbf9b20fc"
+        "037b492e143d629ee58842f68cde6e3c05e63857c802bca51621c8d456f51d4d"
     ],
     "dagbok/2026-11-09-vi-krever-svar/index.html": [
         "cc6afb74d02dc8081d570bbe6c1ee7c2139619b71a5beb3020645216f2f675cd",
-        "209809b0c8397dc1efbfa9f2a59a489c23e6901c1c855ae210a24de8cbb8aa5c"
+        "41ee66d1f327b4d93447f470ea180ab786a268767b34b4dcfd8ebd5863c701fa"
     ],
     "dagbok/2026-11-11-o-dog/index.html": [
         "626579553e146f66451e3928dac2ea820897e85c498a82fe6c9ec45936ddcb1a",
-        "d6ce1e3a73fb37c240829188ca1944c88a4a60d589f32acae775247fdedd06de"
+        "84883dd3f002ca4d45eb8470c0287a722090c5c32253c6c7ef57b0e0590d5b0b"
     ],
     "dagbok/hit-men-ikke-lenger/index.html": [
         "0dec4ff6c941828621763145b47802f1c0d4d8b7610b12e2bf2712483a0703f1",
-        "70c036556f8f19947e878636d61249bbd6adadc307a29ca0f62c222987033faa"
+        "55c724105fd2778287f21592f71e8f66d3fb101b034ffafcf5193e81ca7698ec"
     ],
     "dagbok/skoleplassen/index.html": [
         "cb7faa0a9e77593191b8ea78b079a619ad21a67996601c3b931c7a580a8be7b4",
-        "ebb6dd8511eeb642b13532852cfbfd6c9c155bee82767908da9128cc12c7a003"
+        "ed0a8153b27c4fd16918a9b7a7064027fed672d0ab41533551f8d0a369649913"
     ],
     "dagbok/trening/index.html": [
         "da64369e5b6acd8be939060d1f369cfae54d109e5d6071c26c83806aeb67ddd0",
-        "1f5606349f3145831fa25d7ee9ea32fb0d4632ef767a1e3a3002cc4cb2eba89f"
+        "58e4c5f03a85fb0816938c34531a5ee24f107ea6e9b1edcc73f6e56a5feab8c5"
     ],
     "dagbok/treningsbeltet/index.html": [
         "854230dc4cd2ab832f549dc6447b7b008b1c90f7333b94664bb0067cc165eac1",
-        "f98093ffb1b1a4e4f47b62a3866b6351a5374fbf9a0ea31023a373ae7dd98aed"
+        "306816bc17ca02c11625f0bc1e0a9f0b501ba65a6b76719141fafd77d051ecb1"
     ],
     "en/dagbok/2026-11-07-gi-joe/index.html": [
         "fecd2f68a2615704958f4c133c4236444d1d62a92f4a17e84d8ea9f6b57e40ae",
-        "3d13195cef629f2d723727bf19e29a40d290d199942a25da36abaa4645f98a4a"
+        "f17abadb48e4563c5b81ae0d8c5276d373b592bb57030ffd56f6aa2f03b47805"
     ],
     "en/dagbok/2026-11-09-vi-krever-svar/index.html": [
         "54c1e0f9596532097127467fb1048ee53176db8d9aa8fe0922f9077dc3748d8c",
-        "775c2226f96607fd49648513ce78793b0fff07501725b28866080bab550edd9d"
+        "18f88dc9e6448826ead38528114566939e645eb17b2a3757c73d24bebdb02ab3"
     ],
     "en/dagbok/2026-11-11-o-dog/index.html": [
         "55ad9a1ac6bf837a860117f17c987ee35ee45538102ed0005e14e20a13586177",
-        "75ef990b0f6a7205f24d8b9cf44af2bb217852da00d24cff18b14c4740edf1a1"
+        "b4e568adfaa10e834d94f6186511ae7963285bf7837994a6ac1bd393d41234e4"
     ],
     "en/dagbok/skoleplassen/index.html": [
         "19d2a89961ead3f4b0c3482da674d6cc323d7f8faa2ada57e9087bb123d94777",
-        "33d9eab7a2bd9a06aa6fa29ebe3756f03e74f785c67a35013658a4807c280b2a"
+        "f2e00ed3c1d80e683a7c2ed1d820a4caae8fa7e2a15dd10c727c1720c9f18f93"
     ],
     "en/dagbok/trening/index.html": [
         "b2e6940c74adeb4de3ac8ecb5007d9e4b31257409d0540870fa125ffbb268cf6",
-        "df08902efe66ad471fc5c62ed63776af71f56eda4bd7141115e01297290abf8b"
+        "d45b1a05bbc9dcd1a0ad30ef12d754a654f0f0eed7d2a38e49a90a399fbb447a"
     ],
     "en/dagbok/treningsbeltet/index.html": [
         "016c93d73879f7e419618c206fdb7c5406b717bef3692d438a37422515823760",
-        "1c897460924ddc96cde99ee5ffa6b43dbbc7b6e5ee899971f6396384349d7520"
+        "124542afad36a4f3389f5fbb5cb5a6bfce9ccb792dde90e0d3cb60c6fe8d4b2f"
     ]
 }
+
+# Withdrawn on the owner's instruction, 26 December 2026. The pages must stay gone,
+# and other articles may differ only by losing this exact link, exactly once.
+WITHDRAWN = {
+    "dagbok/fanger-til-gjenbruk/index.html",
+    "en/dagbok/fanger-til-gjenbruk/index.html",
+}
+WITHDRAWN_LINKS = {
+    "dagbok": '<li><a data-diary-entry href="/dagbok/fanger-til-gjenbruk/">Dokumentdato 17.10.2026 · Innsatt 260146 · Fanger til gjenbruk</a></li>'.encode(),
+    "en": '<li><a data-diary-entry href="/en/dagbok/fanger-til-gjenbruk/">Document date 17.10.2026 · Prisoner 260146 · Prisoners for Reuse</a></li>'.encode(),
+}
+WITHDRAWN_REFERENCE = '<div class="refs"><a href="https://thevoicefrominside.dev/dagbok/fanger-til-gjenbruk/">Forfatterens tidligere fortelling · Fanger til gjenbruk</a></div>'.encode()
+
+# One passage withdrawn by its author on the same date: the text between two exact
+# markers must match this checksum before it is dropped. Its labels follow it.
+WITHDRAWN_PASSAGE = {
+    "dagbok/nar-dorene-til-kunnskapen-stenges/index.html": (
+        "Alle jeg har brukt?</p>", "<p>De kjenner også metoden",
+        "e9092ecb422909d3f596deb5c3e3850b442b8160cdc7c5021ef122244cebe137",
+        (("Dagbok og svart fantasi", "Dagbok"),),
+    ),
+    "en/dagbok/nar-dorene-til-kunnskapen-stenges/index.html": (
+        "unavailable at the same time.", "</p>",
+        "7d866821d461d014772f4ddf86cd8d07ed3a7cbaf541e202c33b3c9a6e5b66c8",
+        (("A diary excerpt and dark fantasy", "A diary excerpt"), ("Diary and dark fantasy", "Diary")),
+    ),
+}
+
+def without_withdrawn(path, content):
+    """Apply the one approved link removal to an otherwise exact article."""
+    if path == "dagbok/hit-men-ikke-lenger/index.html":
+        link = WITHDRAWN_REFERENCE
+    else:
+        link = WITHDRAWN_LINKS[path.split("/")[0]]
+    count = content.count(link)
+    if count > 1:
+        raise ValueError("Ambiguous withdrawn link " + path)
+    content = content.replace(link, b"")
+    if path in WITHDRAWN_PASSAGE:
+        start, end, checksum, labels = WITHDRAWN_PASSAGE[path]
+        head, rest = content.split(start.encode(), 1)
+        passage, tail = rest.split(end.encode(), 1)
+        if hash256(passage) != checksum:
+            raise ValueError("Unexpected withdrawn passage " + path)
+        content = head + start.encode() + end.encode() + tail
+        for before, after in labels:
+            content = content.replace(before.encode(), after.encode())
+    return content
+
 
 
 def hash256(data):
@@ -88,6 +137,10 @@ async def measure(browser, page, root, origin, manifest, baseline):
         old = (baseline / "public" / path).read_bytes()
         if hash256(old) != base[path]["sha256"]:
             raise ValueError("Unverified archival source " + path)
+        if not original and path in WITHDRAWN:
+            if (root / "public" / path).exists() or path in manifest:
+                raise ValueError("Withdrawn article is public again " + path)
+            continue
         expected = old if original else old.replace(b"2601-46", b"260146")
         content = (root / "public" / path).read_bytes()
         confirmed_byline = False
@@ -103,7 +156,7 @@ async def measure(browser, page, root, origin, manifest, baseline):
             before, after = PRIVACY_REVISIONS[path]
             if hash256(expected) != before or checked != after:
                 raise ValueError("Unexpected privacy revision " + path)
-        elif content != expected:
+        elif content != (expected if original else without_withdrawn(path, expected)):
             raise ValueError("Unapproved article-byte change " + path)
         if checked != manifest[path]["sha256"]:
             raise ValueError("Unapproved article-byte change " + path)

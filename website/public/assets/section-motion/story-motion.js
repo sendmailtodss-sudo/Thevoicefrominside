@@ -2,7 +2,7 @@
 (()=>{'use strict';
 const NS='http://www.w3.org/2000/svg'; let mounted=null, meter=null, cleanup=()=>{};
 const el=(tag,attrs={})=>{const n=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);return n};
-function classify(path){const p=path.replace(/^\/en(?=\/)/,'');if(/^\/(dagbok|boken|kapitler|kapittel-9|kapittel-10|kapittel-11)(\/|$)/.test(p))return 'diary';if(/^\/presse(\/|$)/.test(p))return 'press';if(/^\/juridisk-motvekt(\/|$)/.test(p))return 'justice';return null}
+function classify(path){const p=path.replace(/^\/en(?=\/)/,'');if(/^\/(dagbok|boken)(\/|$)/.test(p))return 'diary';if(/^\/presse(\/|$)/.test(p))return 'press';if(/^\/juridisk-motvekt(\/|$)/.test(p))return 'justice';return null}
 function path(svg,d,cls){svg.append(el('path',{d,class:cls}))}
 function rect(svg,x,y,w,h,cls){svg.append(el('rect',{x,y,width:w,height:h,rx:'2',class:cls}))}
 function diary(svg){
@@ -32,7 +32,7 @@ function init(){
  const labels={no:['Pause animasjon','Start animasjon','Bevegelse av'],en:['Pause animation','Start animation','Motion off'],zh:['暂停动画','启动动画','动画已关闭']}[locale];let stopped=false;try{stopped=sessionStorage.getItem('sfi-page-motion')==='off'}catch{}
  const sync=()=>{const off=motion.matches||stopped;wrap.dataset.storyPaused=String(off);if(meter)meter.dataset.quiet=String(off);button.textContent=motion.matches?labels[2]:labels[off?1:0];button.disabled=motion.matches;button.setAttribute('aria-pressed',String(off))};
  const toggle=()=>{stopped=!stopped;try{sessionStorage.setItem('sfi-page-motion',stopped?'off':'on')}catch{}sync()};button.addEventListener('click',toggle);motion.addEventListener('change',sync);wrap.append(button);sync();cleanup=()=>{button.removeEventListener('click',toggle);motion.removeEventListener('change',sync)};
- const heading=main.querySelector('h1');const book=/^\/(boken|kapitler|kapittel-9|kapittel-10|kapittel-11)(\/|$)/.test(location.pathname.replace(/^\/en(?=\/)/,''));
+ const heading=main.querySelector('h1');const book=/^\/(boken)(\/|$)/.test(location.pathname.replace(/^\/en(?=\/)/,''));
  if(book&&heading){if(!heading.id)heading.id='ss-reading-start';const skip=document.createElement('a');skip.className='ss-reading-skip';skip.href='#'+heading.id;skip.textContent=locale==='en'?'Go straight to the text ↓':locale==='zh'?'直接阅读正文 ↓':'Gå rett til teksten ↓';wrap.append(skip);
  meter=document.createElement('div');meter.className='ss-reading-meter';meter.setAttribute('aria-hidden','true');const bar=document.createElement('span');meter.append(bar);document.body.append(meter);let frame=0;
  const render=()=>{frame=0;const span=Math.max(1,document.documentElement.scrollHeight-innerHeight),value=Math.max(0,Math.min(1,scrollY/span));meter.style.setProperty('--ss-reading-progress',String(value));meter.dataset.quiet=String(motion.matches||stopped)};

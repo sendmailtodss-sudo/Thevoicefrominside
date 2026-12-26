@@ -59,25 +59,13 @@
     "bytes": 17299,
     "sha256": "b26d1e4c27ab66bf5748eaca3f9192514304baafa14c19488626529a48703c9f"
   },
-  "assets/chapter11/brev-9-oktober-side-1.png": {
-    "bytes": 324254,
-    "sha256": "59f528a61c213382803b51797c4f487b653ffed0945a39785cb1d769a8a088e4"
-  },
-  "assets/chapter11/brev-9-oktober-side-2.png": {
-    "bytes": 37107,
-    "sha256": "1a7f2bd5422deafb62ab939f4f02795de987681d2862a00cf99e3e88ccee2990"
-  },
-  "assets/chapter11/kapittelillustrasjon.png": {
-    "bytes": 2474230,
-    "sha256": "adceb9d69be95fb220b9f9e8afdb1317ff7f05b46c2bd7bb93f06912dee1474f"
-  },
   "assets/community.css": {
     "bytes": 9638,
     "sha256": "4fa08196890cec8e0a399bad5a2108a3bd0ecf3b0eb00d21da321b62f30652bc"
   },
   "assets/community.js": {
-    "bytes": 35296,
-    "sha256": "f180e89afba2e8fae083a807491593f0596133c808e81e2b5374e0ddb1658126"
+    "bytes": 35010,
+    "sha256": "18eab69cfe6fc9d9ecfc89fcf0260a5afc2535cbd81ac1a965392baaf1fb1eba"
   },
   "assets/complaints.css": {
     "bytes": 3246,
@@ -100,8 +88,8 @@
     "sha256": "dca99d4facd500cd220f36f9af4be973bcac53e4db1202df63c560b489e4bef7"
   },
   "assets/diary-index.js": {
-    "bytes": 15861,
-    "sha256": "e99b44dd378dc78f854dd50fd3d30cac0ec5be202cc8ff2615a87d96cbe72d8c"
+    "bytes": 15017,
+    "sha256": "6dadbb0ffe55e6beb31e9a4c20343db345e7eee5f9505959da1e4f994b09e16b"
   },
   "assets/diary/2026-11-12-svar-til-regionen/page-01.webp": {
     "bytes": 94956,
@@ -656,8 +644,8 @@
     "sha256": "0604f1558033f71786c6ca15e775001e79621fc625ee20189268277e9484460c"
   },
   "assets/i18n.js": {
-    "bytes": 36726,
-    "sha256": "ce68ad94ab4663893197891524f042d38866cfdde0c49e22b13a684b45bdadc3"
+    "bytes": 35965,
+    "sha256": "7fe6a8134f774df5d128717e87cf2a67dc03c8dcf3d20ff308d536418061f0a8"
   },
   "assets/inmaite-legacy-redirect.js": {
     "bytes": 275,
@@ -2464,8 +2452,8 @@
     "sha256": "ac4280ba51bf11eb65e990871a1daa738ff7f2d51a18c01c6b9808564f5f19f6"
   },
   "assets/room-guide.js": {
-    "bytes": 26752,
-    "sha256": "0e6dea286ca1014a27b444a03ebfe63a0b61b4be8ac4c67e417bb25bea61bf83"
+    "bytes": 26465,
+    "sha256": "77c45c3d1747fef801805442860b0a1df446a902c23db5820ba9de261ec3a2d1"
   },
   "assets/room-player.css": {
     "bytes": 3225,
@@ -2480,8 +2468,8 @@
     "sha256": "2808ade9d0988e4579bfe94ab819288974b845215936b990f37e1899d65077e2"
   },
   "assets/section-motion/story-motion.js": {
-    "bytes": 5572,
-    "sha256": "df609b60add80648e3b8370ea60691add17905928eca591bc40af6ec273a9cae"
+    "bytes": 5484,
+    "sha256": "5352e096fc5468d2e578d48cd5f12f32fca698916c4d2a7cd3ff22e3c1349f5b"
   },
   "assets/section-motion/support-call.webp": {
     "bytes": 103314,
@@ -2512,8 +2500,8 @@
     "sha256": "21397727a1870d2665123f997361247f7a10dde0565684bbe9a182c430b3467f"
   },
   "assets/site-navigation.js": {
-    "bytes": 43315,
-    "sha256": "3f4301f0cf27e18d6bfd3e0a86d0956913acc500cf9fb1117280d645d4cb1213"
+    "bytes": 42233,
+    "sha256": "5cb662a058fe79b48c8073c666fbc24c4c86a225a9dc3db14fdc94c72b6e72ff"
   },
   "assets/site.css": {
     "bytes": 4194,
@@ -2740,8 +2728,8 @@
     "sha256": "667b5b03cd85f353a53a3a0e9c8a69788705ba4c87ea2458d723da180bc98a64"
   },
   "assets/split-navigation.js": {
-    "bytes": 34741,
-    "sha256": "8537c3bb6e789e110507fb81b93d0f3120a59677c349bb08c4a411c823ee573e"
+    "bytes": 34059,
+    "sha256": "0479831b4ccda77f90f4d545903ec2c454f5094945d64214b297d4c7c28af484"
   },
   "assets/studio.css": {
     "bytes": 3844,
@@ -2840,8 +2828,8 @@
     "sha256": "b8b0d2ccb0941a349c04c221ade6501da23fe4d21b72e0ea64242da410ee005f"
   },
   "bergen-port/entries.js": {
-    "bytes": 124810,
-    "sha256": "5906ac1d0d05afe6b3324c831e792e5489459c746d4c7a0067cd873b18e75963"
+    "bytes": 86660,
+    "sha256": "219755f2f7d18a074c602559dc472f62a6cb462faec99ca101c97cd9752e2dcf"
   },
   "bergen-port/gate.css": {
     "bytes": 7899,
@@ -2868,16 +2856,16 @@
     "sha256": "067950505734e3a94d71080800f02d703f61aaa184631c243a9f7fb3c1ae4556"
   },
   "bidrag/index.html": {
-    "bytes": 23718,
-    "sha256": "2359622b89cbdcc4618277d8d979694df0e0a91802ef47704e5c6250620495b1"
+    "bytes": 23376,
+    "sha256": "482d3f7a3d5251f8de00807c2fc8f8da53446b35e00c72c99429c6b0fe915d70"
   },
   "boken/index.html": {
-    "bytes": 16807,
-    "sha256": "193e322e1ef1ce642e3fcb6c692e124d5a848459c1d6cf5988f9f8e6a3fa2a88"
+    "bytes": 16069,
+    "sha256": "b29f93bf7f6d939a78fcd3daa34ef32a09abecbd76e3ac4d995f4eb9d6786d42"
   },
   "boken/normalitetsprinsippet/index.html": {
-    "bytes": 12964,
-    "sha256": "7d8c4b5954a2434a5a43fec0d387627ccc0fef906d0f19d17cbc5956d79f54cf"
+    "bytes": 12831,
+    "sha256": "a69fd2be33b51baa8489e521350eba657f0e0e3cec19d0260a437d74145246b5"
   },
   "book-art-data.js": {
     "bytes": 24306,
@@ -2924,72 +2912,68 @@
     "sha256": "86259f4b28a24b456c77a04642990d08ad84817487ba249a62bf52d431b107b8"
   },
   "dagbok/2026-11-07-gi-joe/index.html": {
-    "bytes": 19559,
-    "sha256": "694bdc1c535190f85c5d6739fb92bae32c533821a2e5b3552e92283cbf9b20fc"
+    "bytes": 19426,
+    "sha256": "037b492e143d629ee58842f68cde6e3c05e63857c802bca51621c8d456f51d4d"
   },
   "dagbok/2026-11-09-vi-krever-svar/index.html": {
-    "bytes": 16243,
-    "sha256": "209809b0c8397dc1efbfa9f2a59a489c23e6901c1c855ae210a24de8cbb8aa5c"
+    "bytes": 16110,
+    "sha256": "41ee66d1f327b4d93447f470ea180ab786a268767b34b4dcfd8ebd5863c701fa"
   },
   "dagbok/2026-11-11-o-dog/index.html": {
-    "bytes": 21174,
-    "sha256": "d6ce1e3a73fb37c240829188ca1944c88a4a60d589f32acae775247fdedd06de"
+    "bytes": 21041,
+    "sha256": "84883dd3f002ca4d45eb8470c0287a722090c5c32253c6c7ef57b0e0590d5b0b"
   },
   "dagbok/2026-11-12-svar-til-regionen/index.html": {
-    "bytes": 10089,
-    "sha256": "9f5b6ffcadb1be97c4b91af20ec129022ac89f81e0aeaca0ed8c689e2e5c61f5"
+    "bytes": 9956,
+    "sha256": "64e16b53d512b6ae3722a89484db7c829530f734638a6c0b769bd43ae28a9e4f"
   },
   "dagbok/alarmen/index.html": {
-    "bytes": 12194,
-    "sha256": "83e887f8e10e04e909c86b75bb78a1c7ebbad23aee1654d681d461435aea5d43"
-  },
-  "dagbok/fanger-til-gjenbruk/index.html": {
-    "bytes": 51219,
-    "sha256": "2b0109cdc2f0e68492d7d89607f3bcd8cedd4a91c5a44768b38222053c35ebdc"
+    "bytes": 12061,
+    "sha256": "6d796172395efbadc9189953ea1f6e7aebfed61c3d9e6febb53b0355efaba0f4"
   },
   "dagbok/fem-minutter-i-skolegangen/index.html": {
-    "bytes": 20776,
-    "sha256": "4769da1810175f900d0a31573c173371d68a3d318bcc4cf26113b4c4418e386b"
+    "bytes": 20643,
+    "sha256": "af0ee4827aa9500ef4dcaa184bf9ebb57448413848252fec4208e72510e9ac34"
   },
   "dagbok/hit-men-ikke-lenger/Mottakerstatus.html": {
     "bytes": 83131,
     "sha256": "4e1c5c05d4a3b12891adf632cb9a06271ffb57db70ecefb11b862611b4346522"
   },
   "dagbok/hit-men-ikke-lenger/index.html": {
-    "bytes": 2259447,
-    "sha256": "70c036556f8f19947e878636d61249bbd6adadc307a29ca0f62c222987033faa"
+    "bytes": 2259294,
+    "sha256": "55c724105fd2778287f21592f71e8f66d3fb101b034ffafcf5193e81ca7698ec"
   },
   "dagbok/index.html": {
-    "bytes": 26425,
-    "sha256": "c68cec98ed5cafc96d4a2406119a12db545fa540bf6dbcde31575bd9f080cb6e"
+    "bytes": 25556,
+    "sha256": "f2e5e7d4cc502581428214734ccf34bbbabe633712fb9d66383f092658abdd9a"
   },
   "dagbok/lar-bak-murene/index.html": {
-    "bytes": 22870,
-    "sha256": "6fe71ef9ab1570bceed77e9c6185a8d997419609d996abadbd7bf463dcaa3a50"
+    "bytes": 22737,
+    "sha256": "e09f42025fb6b80c5b257a72044e176ea666ab729b12de552aedc31045406c09"
   },
   "dagbok/musikkrommet/index.html": {
     "bytes": 4507,
     "sha256": "18f777d0d593007b686632b035915387606ccda83695bf91f411eb66b32297a0"
   },
   "dagbok/nar-dorene-til-kunnskapen-stenges/index.html": {
-    "bytes": 11927,
-    "sha256": "e740ae3b1d9054277878bfda165b89146046b96a1a3ae74b65f4dcf3c2bc2654"
+    "bytes": 10974,
+    "sha256": "0fe780dc7179c8dcbb7faa3eec54a8ecffda945e85a69c21cc152251e94b3ac0"
   },
   "dagbok/pa-rastgarden/index.html": {
-    "bytes": 9609,
-    "sha256": "c7dc9179d5e61703d1f41dad434a2e72d7e8acaf2d8c2d66c72538af7a94d4a2"
+    "bytes": 9476,
+    "sha256": "5b4d0c52509bf772cdb9133faf32bd55116dbfaad3981822afd05f51a2a6fc8d"
   },
   "dagbok/skoleplassen/index.html": {
-    "bytes": 19648,
-    "sha256": "ebb6dd8511eeb642b13532852cfbfd6c9c155bee82767908da9128cc12c7a003"
+    "bytes": 19515,
+    "sha256": "ed0a8153b27c4fd16918a9b7a7064027fed672d0ab41533551f8d0a369649913"
   },
   "dagbok/trening/index.html": {
-    "bytes": 17856,
-    "sha256": "1f5606349f3145831fa25d7ee9ea32fb0d4632ef767a1e3a3002cc4cb2eba89f"
+    "bytes": 17723,
+    "sha256": "58e4c5f03a85fb0816938c34531a5ee24f107ea6e9b1edcc73f6e56a5feab8c5"
   },
   "dagbok/treningsbeltet/index.html": {
-    "bytes": 12292,
-    "sha256": "f98093ffb1b1a4e4f47b62a3866b6351a5374fbf9a0ea31023a373ae7dd98aed"
+    "bytes": 12159,
+    "sha256": "306816bc17ca02c11625f0bc1e0a9f0b501ba65a6b76719141fafd77d051ecb1"
   },
   "den-trojanske-hesten/index.html": {
     "bytes": 9049,
@@ -3644,16 +3628,16 @@
     "sha256": "1a56a4f7af10850d972a9edb7e1662d1d2f2993c9ab1bd77de0e1bd2658fdc2e"
   },
   "en/bidrag/index.html": {
-    "bytes": 23814,
-    "sha256": "068b069713009f5792112169df15d0a9626b611667a1a768bac0b0d469a5cc61"
+    "bytes": 23485,
+    "sha256": "74bb37deb9a34e73729123d21af8f0f303746ebbbdf5f7089840f32998355a38"
   },
   "en/boken/index.html": {
-    "bytes": 17249,
-    "sha256": "bf043a2a4560aa4b241415802dce8fb4fd606970b579cc4c8cc1b57548942988"
+    "bytes": 16469,
+    "sha256": "f63b0d5bc566c2b115bb80d6875b480dde99b182f92b218fa7031f3566f6e91b"
   },
   "en/boken/normalitetsprinsippet/index.html": {
-    "bytes": 13317,
-    "sha256": "f24abb6d4f6cb9823b23c3a9727f751aae794fd1be7dc5f9b06bc09573c20480"
+    "bytes": 13179,
+    "sha256": "d86d2612c6b5e9a723c3fb92993c962644db871cbe9d1855ebdce76c606d3330"
   },
   "en/collaborate/index.html": {
     "bytes": 5119,
@@ -3780,64 +3764,60 @@
     "sha256": "2ff042895d656a6aa73797c5e58634e58968572334c60a6ca8dc6129a259fb01"
   },
   "en/dagbok/2026-11-07-gi-joe/index.html": {
-    "bytes": 19702,
-    "sha256": "3d13195cef629f2d723727bf19e29a40d290d199942a25da36abaa4645f98a4a"
+    "bytes": 19564,
+    "sha256": "f17abadb48e4563c5b81ae0d8c5276d373b592bb57030ffd56f6aa2f03b47805"
   },
   "en/dagbok/2026-11-09-vi-krever-svar/index.html": {
-    "bytes": 16386,
-    "sha256": "775c2226f96607fd49648513ce78793b0fff07501725b28866080bab550edd9d"
+    "bytes": 16248,
+    "sha256": "18f88dc9e6448826ead38528114566939e645eb17b2a3757c73d24bebdb02ab3"
   },
   "en/dagbok/2026-11-11-o-dog/index.html": {
-    "bytes": 21305,
-    "sha256": "75ef990b0f6a7205f24d8b9cf44af2bb217852da00d24cff18b14c4740edf1a1"
+    "bytes": 21167,
+    "sha256": "b4e568adfaa10e834d94f6186511ae7963285bf7837994a6ac1bd393d41234e4"
   },
   "en/dagbok/2026-11-12-svar-til-regionen/index.html": {
-    "bytes": 10390,
-    "sha256": "28f8553e4466b891f29519348f8b3bad06ef4b00e811f51b4f353547bd76016c"
+    "bytes": 10252,
+    "sha256": "ee9c83bc14007e2414171f4154fd7029596adf1b77cccba3f1c8eadba783b032"
   },
   "en/dagbok/alarmen/index.html": {
-    "bytes": 12383,
-    "sha256": "ed9c3c39d2b2b4f3c4d29f5903b1632250bb78ed7eacaca52c3492cb2892625f"
-  },
-  "en/dagbok/fanger-til-gjenbruk/index.html": {
-    "bytes": 53462,
-    "sha256": "b3f9fb3737bf1b55ae8fc7a7170a5723effd44488e61666c64250285d3c16026"
+    "bytes": 12245,
+    "sha256": "d28194c9563e31dec1c22cf1e93866acc301d79e75ce2d44ba32a61cc00bc979"
   },
   "en/dagbok/fem-minutter-i-skolegangen/index.html": {
-    "bytes": 8844,
-    "sha256": "744dd823eef2d46c81fc380bce997250678861afa261b6f338a7065f7a6d3058"
+    "bytes": 8706,
+    "sha256": "4eb01254f99d04d87c241a815df36f8e333a60e5cddbf2c86de794b9ba372f6d"
   },
   "en/dagbok/index.html": {
-    "bytes": 26853,
-    "sha256": "17a87c329a18b55e1f5f3d6a2c6ca583fb8b1f399577c2596eb29af0f2e172e6"
+    "bytes": 25973,
+    "sha256": "3f88e13c646e15daefbca5100e292ea1916c7516b9d3165a4872585951b86657"
   },
   "en/dagbok/lar-bak-murene/index.html": {
-    "bytes": 19916,
-    "sha256": "d77dad7ac9c8f0a16ab832bcdab0b99aa578f2cebc2ac40190e76fc3c7bc5154"
+    "bytes": 19778,
+    "sha256": "ba1434227aff2be2cc917a305409130a629fe60902679f1c8cc00cd23f984f61"
   },
   "en/dagbok/musikkrommet/index.html": {
     "bytes": 4534,
     "sha256": "0897733eb7d9a8d8c73e1a65c7e54f91135745c3928efc63581d983968731152"
   },
   "en/dagbok/nar-dorene-til-kunnskapen-stenges/index.html": {
-    "bytes": 11283,
-    "sha256": "0a7fe726f92477182b4aab686acde81c564ca10d80ba47aa08958d1995aa9788"
+    "bytes": 10934,
+    "sha256": "329a340c90bec21950545373343f3ebd173fda262f2e2d99761fb7c2d9ca2152"
   },
   "en/dagbok/pa-rastgarden/index.html": {
-    "bytes": 9779,
-    "sha256": "b4e215dfd7fb2ba36e8b42cbd36330679f9b8856730bcc259d7d9eac55d744d6"
+    "bytes": 9641,
+    "sha256": "0698611c929253596d6f99f18f15ab7a3058bf131d28203ac10bb8195e2737c3"
   },
   "en/dagbok/skoleplassen/index.html": {
-    "bytes": 20541,
-    "sha256": "33d9eab7a2bd9a06aa6fa29ebe3756f03e74f785c67a35013658a4807c280b2a"
+    "bytes": 20403,
+    "sha256": "f2e00ed3c1d80e683a7c2ed1d820a4caae8fa7e2a15dd10c727c1720c9f18f93"
   },
   "en/dagbok/trening/index.html": {
-    "bytes": 18303,
-    "sha256": "df08902efe66ad471fc5c62ed63776af71f56eda4bd7141115e01297290abf8b"
+    "bytes": 18165,
+    "sha256": "d45b1a05bbc9dcd1a0ad30ef12d754a654f0f0eed7d2a38e49a90a399fbb447a"
   },
   "en/dagbok/treningsbeltet/index.html": {
-    "bytes": 12466,
-    "sha256": "1c897460924ddc96cde99ee5ffa6b43dbbc7b6e5ee899971f6396384349d7520"
+    "bytes": 12328,
+    "sha256": "124542afad36a4f3389f5fbb5cb5a6bfce9ccb792dde90e0d3cb60c6fe8d4b2f"
   },
   "en/den-trojanske-hesten/index.html": {
     "bytes": 9106,
@@ -3884,40 +3864,24 @@
     "sha256": "f2a51309ce6cc7943221ac154f84e172d7dab2ad45eb90b9a721645142d9afbd"
   },
   "en/index.html": {
-    "bytes": 16813,
-    "sha256": "7437d29145861ff85df2e3712f424a83959293ac5fb72c7f4fa375e64d3ee251"
+    "bytes": 16431,
+    "sha256": "d40a3426d8d45eea91d8af6f3add73e6c8c91fcdcac4fc07e4c8b9f6d94254ec"
   },
   "en/inmaite/index.html": {
-    "bytes": 41575,
-    "sha256": "1bebad4b18e6a2aad1f3990f14be0834956eb44168578c8c102152c177a98103"
+    "bytes": 41479,
+    "sha256": "b5145ead686906e219fd1d1fdbf80c3111e5abb2e2cca99c7a18eab18b9146f5"
   },
   "en/innsyn-i-makt/index.html": {
     "bytes": 4341,
     "sha256": "a181ce0f4dea8205808ad65711aa56a4bae6c13f7b304da9fa5cd8791f275f17"
   },
   "en/innsyn/index.html": {
-    "bytes": 18368,
-    "sha256": "56182577a604b1758775ad0d64235a31e6270cf6db51a8c01a465bae23f01ee8"
+    "bytes": 18272,
+    "sha256": "380cb142028e83ada478f649b34da683efaa8586a5ed120c15fd1215abb477ed"
   },
   "en/juridisk-motvekt/index.html": {
     "bytes": 8064,
     "sha256": "146a7f84975917f6de1baf5cf6baf8eccd58090ed3589a435d53c23639fc65f5"
-  },
-  "en/kapitler/index.html": {
-    "bytes": 14954,
-    "sha256": "236edafcd9289fae3d8a449af48505eb755234dca9cf757e61d3f154b7ea3511"
-  },
-  "en/kapittel-10/index.html": {
-    "bytes": 19514,
-    "sha256": "8d20a3c4dc605aa08afc146817cd076551bb82d7eb06b09151f521b6b93d682d"
-  },
-  "en/kapittel-11/index.html": {
-    "bytes": 39320,
-    "sha256": "ddc5b9a0ef35a5b8c342224cddb595e4ababd4bb6b217b8e391dd7e9feaa3942"
-  },
-  "en/kapittel-9/index.html": {
-    "bytes": 27967,
-    "sha256": "f289f9141fc9c7f16311fa21a3f20b4f2fc0db4edafb3f9eb0ffdac00872205e"
   },
   "en/klagehjelp/index.html": {
     "bytes": 6472,
@@ -3932,8 +3896,8 @@
     "sha256": "880afe56d574d2421813a100a48d916eb10f8f24f1c76ba40983510708826992"
   },
   "en/literature/index.html": {
-    "bytes": 11442,
-    "sha256": "ed233104239cf39e60cfb42dd9a5df498886881795c50845c9223de812e15914"
+    "bytes": 8144,
+    "sha256": "4cd3278dbd3f686640dfbc055bad3612fab6923b78c7fa6e70ca0c6ad2a2d0e0"
   },
   "en/maite/index.html": {
     "bytes": 4238,
@@ -3944,8 +3908,8 @@
     "sha256": "f5951f1f207225ba12f336a2c7c96fa8ec42121aa4e8544ff6c8f7ed25a57966"
   },
   "en/nytt/index.html": {
-    "bytes": 18278,
-    "sha256": "4a053e5a5d679d2e1587cb06113daa9753363a26c32ba870db4b7a4699caa99b"
+    "bytes": 17299,
+    "sha256": "491360b47bc09a78be84b35168a8028657ffa13dad23e713f76e0522513a6637"
   },
   "en/original-art/index.html": {
     "bytes": 4614,
@@ -3976,8 +3940,8 @@
     "sha256": "abd6e4123f3d0e23c41993a4f7cc6627189c1537b99860caa0fe35cd39bbc65b"
   },
   "en/statistikk/index.html": {
-    "bytes": 14315,
-    "sha256": "eda078b4c2653f147984fd88006e2f23a90bfebbbbc97be8212ef1d766c516d8"
+    "bytes": 14219,
+    "sha256": "a226e72fa696bd0bd920efaed57128be1569f013190fb20fc134c1488e442c22"
   },
   "en/stemmer/index.html": {
     "bytes": 7737,
@@ -3996,8 +3960,8 @@
     "sha256": "86c007137177dd2f86e761912d983795fe7615ae12d4de3c93b4c6a37f98f249"
   },
   "experience-collections.js": {
-    "bytes": 19958,
-    "sha256": "073a21014ac1c156f6d28364d53884502fa1bfa3c513560acf0b5c1e3792e534"
+    "bytes": 18262,
+    "sha256": "954e093e8d6fa17e726d0a3976ed774d60a3f1749734ff9de6c0df0f6041c0bb"
   },
   "family-path.css": {
     "bytes": 4052,
@@ -4096,8 +4060,8 @@
     "sha256": "b196c02b50039a84c34e31bd05c368a6d006c883c09d4ebde33a29cfed232076"
   },
   "i18n/yue-Hant.js": {
-    "bytes": 149062,
-    "sha256": "b45accee64a1b8a058dfad126c38c95d4d94c1aad0a4f0920029fcfab5953df4"
+    "bytes": 145692,
+    "sha256": "9acb2319c657fff0cca1e715423ae4497a3f9a3e25fded962f89425e5a0dca90"
   },
   "i18n/zh-Hans-journey.js": {
     "bytes": 30316,
@@ -4108,12 +4072,12 @@
     "sha256": "5f750e21b0fe06b75ad565c83bba3425183a6cd23746dfb0585dfa54cfc7d439"
   },
   "i18n/zh-Hans-public-complete.js": {
-    "bytes": 949906,
-    "sha256": "4657b30dd5c608cf19956a00a21cdfea963e5d65c19a6e7ece73a46ad21c123d"
+    "bytes": 640383,
+    "sha256": "608fd2270580818df29d67eb98ed41b72741f93d714b4bb56672c9f7ff5df331"
   },
   "i18n/zh-Hans.js": {
-    "bytes": 147214,
-    "sha256": "026763c49fae58ac9cded60eb5a895749a3882bfb84d2dfb3b3fde8bbd5baf0a"
+    "bytes": 140710,
+    "sha256": "e10190c60a707f18cc0e1995c168934bd00a927d9190fb64755c8acf8e9b3fd2"
   },
   "illustrasjoner/illustrasjon_02.png": {
     "bytes": 3118292,
@@ -4172,12 +4136,12 @@
     "sha256": "eb5c85b64002d005c4d57befd3f56f39039eb9e60884deb111250a705baa734c"
   },
   "index.html": {
-    "bytes": 16784,
-    "sha256": "539d5b5c52398b270bb74043073d1f3d4a4f2bc40cbf58e38924b804bdded956"
+    "bytes": 16405,
+    "sha256": "abfb56829de5886a0eecb4bda7cb788674fa8a2a71ba477427e9b452ce212b3f"
   },
   "inmaite/index.html": {
-    "bytes": 40657,
-    "sha256": "1073cdfa36f80b288fb1ded1a7fdcbb57e254191cc4f647b01fffcc3232bbcf0"
+    "bytes": 40564,
+    "sha256": "987dd122274436755b8ec9b363b69b6b2619fba71e593e2c8267172dae6821e0"
   },
   "inngang/_next/static/QTM7_CfAqMXDBOweXpQAp/_buildManifest.js": {
     "bytes": 219,
@@ -4264,44 +4228,12 @@
     "sha256": "3f8027206478e93075e9e18eb1ef3a3026c08672bb0bb77dbf57a8d949528906"
   },
   "innsyn/index.html": {
-    "bytes": 17726,
-    "sha256": "ccacf7c9b405b881372e934f876e10971cafcdc49e22b89c89194b3c8f6d6caf"
+    "bytes": 17633,
+    "sha256": "0af563c4b99bd54f7307ec997a710b222a5847b48c741aecc8aea328c70ab68d"
   },
   "juridisk-motvekt/index.html": {
     "bytes": 7914,
     "sha256": "ffbb4d6b12a04a235446e0e500c761933011e396c4228a53d7dd7fa6ec33f7f4"
-  },
-  "kapitler/index.html": {
-    "bytes": 15298,
-    "sha256": "34445676a2a40acb781ed79bb65f2c8faa7a8d1211cfbc696e5ebbed57e8aed9"
-  },
-  "kapitler/kapittel-10-original-r3.pdf": {
-    "bytes": 117158,
-    "sha256": "3d80d6104a8fce53c30202139dd980f87c2e14318358010208620e9efc1ae94f"
-  },
-  "kapitler/kapittel-11-r8.pdf": {
-    "bytes": 1767113,
-    "sha256": "a1078fc35d2a6f55f4005359dc61c669e7dc7986acf9d4e8cc4874f10a771c50"
-  },
-  "kapitler/kapittel-9-og-10-original-r3.pdf": {
-    "bytes": 133068,
-    "sha256": "c22ce9efd5abd51d85cf23acbdb0994b44f796dc62f79f0c234ae2437daf62ee"
-  },
-  "kapitler/kapittel-9-original-r3.pdf": {
-    "bytes": 128200,
-    "sha256": "5402513b770c085eb320adedf922151d963e5433280934006aeedc3cf34b6a7c"
-  },
-  "kapittel-10/index.html": {
-    "bytes": 18954,
-    "sha256": "eaa57889b592a96d9a1a15a945baf800247e25ed8b356949a41293c8ff39bfed"
-  },
-  "kapittel-11/index.html": {
-    "bytes": 38601,
-    "sha256": "f884998d9a07a0716ce59283a74ec5e0822a9a0fecc1c19c35e85da4ae71b357"
-  },
-  "kapittel-9/index.html": {
-    "bytes": 26936,
-    "sha256": "7144d5993e9893ea1c0e9c3573d75fb9e11f96a651250ea573e4815a36bad682"
   },
   "klagehjelp/index.html": {
     "bytes": 6327,
@@ -4540,8 +4472,8 @@
     "sha256": "4bdd1fa59a6b7d5954bc3b213dbc34e455c635a94bbcecf9293553797d0fad02"
   },
   "litteratur/index.html": {
-    "bytes": 11406,
-    "sha256": "28ba622c90cd4d44b1ada65af4bb33954cb2696212d9446df4877735e60adfd0"
+    "bytes": 8129,
+    "sha256": "53bb892ddd03e7d5f29e273187cf9e34f2f2304be7c91c139d5b9ca44296c6b1"
   },
   "maite/index.html": {
     "bytes": 4194,
@@ -4740,8 +4672,8 @@
     "sha256": "7092d3bb0f5e14eed8a3e7ac96b60c3d8155633c339c42cf77187773929ac16f"
   },
   "nytt/index.html": {
-    "bytes": 17900,
-    "sha256": "12559c0e686eeb164e5c1080d8c6f64616ebf25a658f89d312c50017b41032d9"
+    "bytes": 17005,
+    "sha256": "a61ccfa599194e6982cc24c83b8aefe09025b0c992941bab8a3375bf6a33a889"
   },
   "og-cover.png": {
     "bytes": 19503,
@@ -4860,8 +4792,8 @@
     "sha256": "36f29ceaed6f8de41100cfdf449fd20e4320c1bcfbaa066e0efae0e2bf02f899"
   },
   "rom/99-problemer/index.html": {
-    "bytes": 12311,
-    "sha256": "a9bc983d564240a72500d4aa7848f8735637240387a460b32fe3ee4edcb6fcf5"
+    "bytes": 11902,
+    "sha256": "e8feb826115ab956a9a46412fa5b7d98fda33ba718df6cf6b6ddac80737f9d44"
   },
   "rom/inmaite/index.html": {
     "bytes": 12046,
@@ -4888,12 +4820,12 @@
     "sha256": "ec7de4d34a23657783155158fb59e2476e74da9bd246720cf12a91a11da2ba8f"
   },
   "site-search-data.js": {
-    "bytes": 537107,
-    "sha256": "ca4cbb1bfe85aad0fbfb9756f6a78d9dad4d47864ad6cee076d85a0faae9133b"
+    "bytes": 363696,
+    "sha256": "5fcf45b72ae44ccfdb0bf210c126f943c9a31c879b2ed13d59e1ae276c20d48e"
   },
   "sitemap.xml": {
-    "bytes": 11745,
-    "sha256": "52f15c68736124bbdf73042b2d9c8fc05581f7c76b56ec2bdd7d2b3493071012"
+    "bytes": 11028,
+    "sha256": "b2b057e9dd5322f4f46094f91e49f7398f37a3f7bdeff76be98fdc8e157009da"
   },
   "soningshjelp-brevvalg.mjs": {
     "bytes": 26669,
@@ -4940,12 +4872,12 @@
     "sha256": "c15aa8b936005bf4d025f1c7b50c2ff7474779d737bfaf36319b075ea6289c60"
   },
   "statistikk/index.html": {
-    "bytes": 14208,
-    "sha256": "d1ab6d56dd711dcc5c1d59eb250f6b2d4144a6654011aa5d7c760f7f6323d8e1"
+    "bytes": 14115,
+    "sha256": "e22056a2396fcc3ae221972bda6b9cea916ee8a0310ba4384d23e076e7dab0de"
   },
   "stem/app.mjs": {
-    "bytes": 17063,
-    "sha256": "8bcfdd7705d86b1e520b5c11fd2a18f73b6bda77a338fb1911fc25e4a6256eb2"
+    "bytes": 16990,
+    "sha256": "def2e33098401d2e418a13a99b7f3177203e8eb21596530e1ce97ce7f92d5eb3"
   },
   "stem/index.html": {
     "bytes": 2558,
@@ -4968,8 +4900,8 @@
     "sha256": "470e21af25634d43c9f2b83b38689a7651dcfce9af4109d457f839475a26755e"
   },
   "unified-experience.js": {
-    "bytes": 19456,
-    "sha256": "9cc29bec0bfa884aece7624ca8e637cecca74de74dabbc69ff4e439c2b7ca1b2"
+    "bytes": 19446,
+    "sha256": "5719ce6e39e0c5be49b2b030092d06bba494119b9f15fd9f48b4dad3b1c47354"
   },
   "unified-scene.js": {
     "bytes": 26846,

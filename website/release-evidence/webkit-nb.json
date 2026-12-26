@@ -4,7 +4,7 @@
   "engine": "webkit",
   "synthetic": false,
   "file_overrides": false,
-  "manifest_sha256": "37b5701f612289c3e2c0b2e3cc43bff7c8dab76989e1108c9bbdc6d9b35a34f7",
+  "manifest_sha256": "0ff978eac18c49629ca06b8f8a8d2fb36c60af070b2fc92a3a7378a54fce0426",
   "entry": "/filmreisen/",
   "browser_version": "26.5",
   "geometry": [
@@ -95,9 +95,9 @@
         390,
         844
       ],
-      "runtime_evidence": "video-frame-callback",
+      "runtime_evidence": "presented-frame+seeked-estimate",
       "reference_decode": "independent HTMLVideoElement from original HTTP source",
-      "reference_media_time": 0,
+      "reference_media_time": 0.010416,
       "source_dimensions": [
         1280,
         720
@@ -106,15 +106,15 @@
         1280,
         720
       ],
-      "runtime_media_time": 0,
-      "evidence": "verified-rvfc",
+      "runtime_media_time": null,
+      "evidence": "estimated-seeked-fallback",
       "reference_sample": [
         96,
         144
       ],
       "source_sha256": "a84adfa1167fce80975916e6878105445dc85490b59ff5bd11a4d16cb17e7787",
       "ffmpeg_pts": 0.0,
-      "pts_matches": true,
+      "pts_matches": false,
       "ffmpeg_pixels": {
         "rgb_mae": 2.7109375,
         "luma_correlation": 0.9992054495500348
@@ -124,12 +124,12 @@
   ],
   "errors": [],
   "loaded_files": {
-    "assets/journey/hero.js": "066c378ef6cb214b01da9592d389d85f8d450c964375209212fbbcd6f9f72da4",
     "assets/journey/journey.css": "66d7981ba90861605cd89dbe59d66201f9ba5ce1e1abb5bcecde413a64d0e839",
     "assets/journey/journey.js": "01ecbca4434a5378f3cd1f5a344902ad2cb8de3768ed3702f7e5eef3c467f53a",
+    "assets/journey/hero.js": "066c378ef6cb214b01da9592d389d85f8d450c964375209212fbbcd6f9f72da4",
     "assets/journey/hero.css": "d9819f72db6cfb5b2368bc84a2a86e012bfd43f3728a57d65102170721fcc9f6",
-    "assets/journey/timeline.mjs": "c1c9b862290c19164f13a9fc78dbd51fe65abd195ec6324b6cf53ed58c5f4a7c",
-    "assets/journey/frame-runtime.mjs": "b5828e5cb1300771ba311176b6741b7de9ac644337b0f005149bc52a5422e6ed"
+    "assets/journey/frame-runtime.mjs": "b5828e5cb1300771ba311176b6741b7de9ac644337b0f005149bc52a5422e6ed",
+    "assets/journey/timeline.mjs": "c1c9b862290c19164f13a9fc78dbd51fe65abd195ec6324b6cf53ed58c5f4a7c"
   },
   "environment": "Headless Linux, 390 x 844 mobile viewport, touch emulation and DPR 1. No physical device.",
   "unavailable_backend": [
@@ -167,7 +167,7 @@
       "rootProgress": 0.0008277060250442536,
       "rootHeight": 15983,
       "actualTop": 0,
-      "settle_ms": 59
+      "settle_ms": 91
     },
     {
       "hero_width": 390,
@@ -179,7 +179,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 59
+      "settle_ms": 73
     }
   ],
   "viewport_resize_preserved": true,
@@ -205,7 +205,7 @@
       "rootProgress": 0.0008129831881212419,
       "rootHeight": 8539,
       "actualTop": 0,
-      "settle_ms": 178
+      "settle_ms": 98
     },
     {
       "hero_width": 390,
@@ -217,7 +217,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 72
+      "settle_ms": 47
     }
   ],
   "orientation_preserved": true,
@@ -513,89 +513,81 @@
     }
   ],
   "source_hashes": {
-    "dagbok/2026-11-07-gi-joe/index.html": "694bdc1c535190f85c5d6739fb92bae32c533821a2e5b3552e92283cbf9b20fc",
-    "dagbok/2026-11-09-vi-krever-svar/index.html": "209809b0c8397dc1efbfa9f2a59a489c23e6901c1c855ae210a24de8cbb8aa5c",
-    "dagbok/2026-11-11-o-dog/index.html": "d6ce1e3a73fb37c240829188ca1944c88a4a60d589f32acae775247fdedd06de",
-    "dagbok/2026-11-12-svar-til-regionen/index.html": "9f5b6ffcadb1be97c4b91af20ec129022ac89f81e0aeaca0ed8c689e2e5c61f5",
-    "dagbok/alarmen/index.html": "83e887f8e10e04e909c86b75bb78a1c7ebbad23aee1654d681d461435aea5d43",
-    "dagbok/fanger-til-gjenbruk/index.html": "2b0109cdc2f0e68492d7d89607f3bcd8cedd4a91c5a44768b38222053c35ebdc",
-    "dagbok/fem-minutter-i-skolegangen/index.html": "4769da1810175f900d0a31573c173371d68a3d318bcc4cf26113b4c4418e386b",
+    "dagbok/2026-11-07-gi-joe/index.html": "037b492e143d629ee58842f68cde6e3c05e63857c802bca51621c8d456f51d4d",
+    "dagbok/2026-11-09-vi-krever-svar/index.html": "41ee66d1f327b4d93447f470ea180ab786a268767b34b4dcfd8ebd5863c701fa",
+    "dagbok/2026-11-11-o-dog/index.html": "84883dd3f002ca4d45eb8470c0287a722090c5c32253c6c7ef57b0e0590d5b0b",
+    "dagbok/2026-11-12-svar-til-regionen/index.html": "64e16b53d512b6ae3722a89484db7c829530f734638a6c0b769bd43ae28a9e4f",
+    "dagbok/alarmen/index.html": "6d796172395efbadc9189953ea1f6e7aebfed61c3d9e6febb53b0355efaba0f4",
+    "dagbok/fem-minutter-i-skolegangen/index.html": "af0ee4827aa9500ef4dcaa184bf9ebb57448413848252fec4208e72510e9ac34",
     "dagbok/hit-men-ikke-lenger/Mottakerstatus.html": "4e1c5c05d4a3b12891adf632cb9a06271ffb57db70ecefb11b862611b4346522",
-    "dagbok/hit-men-ikke-lenger/index.html": "70c036556f8f19947e878636d61249bbd6adadc307a29ca0f62c222987033faa",
-    "dagbok/lar-bak-murene/index.html": "6fe71ef9ab1570bceed77e9c6185a8d997419609d996abadbd7bf463dcaa3a50",
+    "dagbok/hit-men-ikke-lenger/index.html": "55c724105fd2778287f21592f71e8f66d3fb101b034ffafcf5193e81ca7698ec",
+    "dagbok/lar-bak-murene/index.html": "e09f42025fb6b80c5b257a72044e176ea666ab729b12de552aedc31045406c09",
     "dagbok/musikkrommet/index.html": "18f777d0d593007b686632b035915387606ccda83695bf91f411eb66b32297a0",
-    "dagbok/nar-dorene-til-kunnskapen-stenges/index.html": "e740ae3b1d9054277878bfda165b89146046b96a1a3ae74b65f4dcf3c2bc2654",
-    "dagbok/pa-rastgarden/index.html": "c7dc9179d5e61703d1f41dad434a2e72d7e8acaf2d8c2d66c72538af7a94d4a2",
-    "dagbok/skoleplassen/index.html": "ebb6dd8511eeb642b13532852cfbfd6c9c155bee82767908da9128cc12c7a003",
-    "dagbok/trening/index.html": "1f5606349f3145831fa25d7ee9ea32fb0d4632ef767a1e3a3002cc4cb2eba89f",
-    "dagbok/treningsbeltet/index.html": "f98093ffb1b1a4e4f47b62a3866b6351a5374fbf9a0ea31023a373ae7dd98aed",
-    "en/dagbok/2026-11-07-gi-joe/index.html": "3d13195cef629f2d723727bf19e29a40d290d199942a25da36abaa4645f98a4a",
-    "en/dagbok/2026-11-09-vi-krever-svar/index.html": "775c2226f96607fd49648513ce78793b0fff07501725b28866080bab550edd9d",
-    "en/dagbok/2026-11-11-o-dog/index.html": "75ef990b0f6a7205f24d8b9cf44af2bb217852da00d24cff18b14c4740edf1a1",
-    "en/dagbok/2026-11-12-svar-til-regionen/index.html": "28f8553e4466b891f29519348f8b3bad06ef4b00e811f51b4f353547bd76016c",
-    "en/dagbok/alarmen/index.html": "ed9c3c39d2b2b4f3c4d29f5903b1632250bb78ed7eacaca52c3492cb2892625f",
-    "en/dagbok/fanger-til-gjenbruk/index.html": "b3f9fb3737bf1b55ae8fc7a7170a5723effd44488e61666c64250285d3c16026",
-    "en/dagbok/fem-minutter-i-skolegangen/index.html": "744dd823eef2d46c81fc380bce997250678861afa261b6f338a7065f7a6d3058",
-    "en/dagbok/lar-bak-murene/index.html": "d77dad7ac9c8f0a16ab832bcdab0b99aa578f2cebc2ac40190e76fc3c7bc5154",
+    "dagbok/nar-dorene-til-kunnskapen-stenges/index.html": "0fe780dc7179c8dcbb7faa3eec54a8ecffda945e85a69c21cc152251e94b3ac0",
+    "dagbok/pa-rastgarden/index.html": "5b4d0c52509bf772cdb9133faf32bd55116dbfaad3981822afd05f51a2a6fc8d",
+    "dagbok/skoleplassen/index.html": "ed0a8153b27c4fd16918a9b7a7064027fed672d0ab41533551f8d0a369649913",
+    "dagbok/trening/index.html": "58e4c5f03a85fb0816938c34531a5ee24f107ea6e9b1edcc73f6e56a5feab8c5",
+    "dagbok/treningsbeltet/index.html": "306816bc17ca02c11625f0bc1e0a9f0b501ba65a6b76719141fafd77d051ecb1",
+    "en/dagbok/2026-11-07-gi-joe/index.html": "f17abadb48e4563c5b81ae0d8c5276d373b592bb57030ffd56f6aa2f03b47805",
+    "en/dagbok/2026-11-09-vi-krever-svar/index.html": "18f88dc9e6448826ead38528114566939e645eb17b2a3757c73d24bebdb02ab3",
+    "en/dagbok/2026-11-11-o-dog/index.html": "b4e568adfaa10e834d94f6186511ae7963285bf7837994a6ac1bd393d41234e4",
+    "en/dagbok/2026-11-12-svar-til-regionen/index.html": "ee9c83bc14007e2414171f4154fd7029596adf1b77cccba3f1c8eadba783b032",
+    "en/dagbok/alarmen/index.html": "d28194c9563e31dec1c22cf1e93866acc301d79e75ce2d44ba32a61cc00bc979",
+    "en/dagbok/fem-minutter-i-skolegangen/index.html": "4eb01254f99d04d87c241a815df36f8e333a60e5cddbf2c86de794b9ba372f6d",
+    "en/dagbok/lar-bak-murene/index.html": "ba1434227aff2be2cc917a305409130a629fe60902679f1c8cc00cd23f984f61",
     "en/dagbok/musikkrommet/index.html": "0897733eb7d9a8d8c73e1a65c7e54f91135745c3928efc63581d983968731152",
-    "en/dagbok/nar-dorene-til-kunnskapen-stenges/index.html": "0a7fe726f92477182b4aab686acde81c564ca10d80ba47aa08958d1995aa9788",
-    "en/dagbok/pa-rastgarden/index.html": "b4e215dfd7fb2ba36e8b42cbd36330679f9b8856730bcc259d7d9eac55d744d6",
-    "en/dagbok/skoleplassen/index.html": "33d9eab7a2bd9a06aa6fa29ebe3756f03e74f785c67a35013658a4807c280b2a",
-    "en/dagbok/trening/index.html": "df08902efe66ad471fc5c62ed63776af71f56eda4bd7141115e01297290abf8b",
-    "en/dagbok/treningsbeltet/index.html": "1c897460924ddc96cde99ee5ffa6b43dbbc7b6e5ee899971f6396384349d7520"
+    "en/dagbok/nar-dorene-til-kunnskapen-stenges/index.html": "329a340c90bec21950545373343f3ebd173fda262f2e2d99761fb7c2d9ca2152",
+    "en/dagbok/pa-rastgarden/index.html": "0698611c929253596d6f99f18f15ab7a3058bf131d28203ac10bb8195e2737c3",
+    "en/dagbok/skoleplassen/index.html": "f2e00ed3c1d80e683a7c2ed1d820a4caae8fa7e2a15dd10c727c1720c9f18f93",
+    "en/dagbok/trening/index.html": "d45b1a05bbc9dcd1a0ad30ef12d754a654f0f0eed7d2a38e49a90a399fbb447a",
+    "en/dagbok/treningsbeltet/index.html": "124542afad36a4f3389f5fbb5cb5a6bfce9ccb792dde90e0d3cb60c6fe8d4b2f"
   },
   "approved_writer_number_correction": {
     "dagbok/2026-11-07-gi-joe/index.html": {
       "archived_sha256": "7c189667c99e9b4b8207e16b42356b75e26b77c1c2796ac610b97bf9db42543d",
-      "corrected_sha256": "694bdc1c535190f85c5d6739fb92bae32c533821a2e5b3552e92283cbf9b20fc",
+      "corrected_sha256": "037b492e143d629ee58842f68cde6e3c05e63857c802bca51621c8d456f51d4d",
       "exact_identifier_substitutions": 3,
       "approved_bergen_byline": false
     },
     "dagbok/2026-11-09-vi-krever-svar/index.html": {
       "archived_sha256": "ff3e415d872ac5bab309dabfcd21d5c065910d4a138698759e1b44f17d950edb",
-      "corrected_sha256": "209809b0c8397dc1efbfa9f2a59a489c23e6901c1c855ae210a24de8cbb8aa5c",
+      "corrected_sha256": "41ee66d1f327b4d93447f470ea180ab786a268767b34b4dcfd8ebd5863c701fa",
       "exact_identifier_substitutions": 3,
       "approved_bergen_byline": false
     },
     "dagbok/2026-11-11-o-dog/index.html": {
       "archived_sha256": "8c7fec9a55426d8986a555c18b82f54330068a06f3dae113834e55c57ca431e0",
-      "corrected_sha256": "d6ce1e3a73fb37c240829188ca1944c88a4a60d589f32acae775247fdedd06de",
+      "corrected_sha256": "84883dd3f002ca4d45eb8470c0287a722090c5c32253c6c7ef57b0e0590d5b0b",
       "exact_identifier_substitutions": 3,
       "approved_bergen_byline": false
     },
     "dagbok/2026-11-12-svar-til-regionen/index.html": {
       "archived_sha256": "d7961615395ebbe1beaab9a0c6abeda1379c1b4bb38e06da253b7653adc56f3a",
-      "corrected_sha256": "9f5b6ffcadb1be97c4b91af20ec129022ac89f81e0aeaca0ed8c689e2e5c61f5",
+      "corrected_sha256": "64e16b53d512b6ae3722a89484db7c829530f734638a6c0b769bd43ae28a9e4f",
       "exact_identifier_substitutions": 4,
       "approved_bergen_byline": false
     },
     "dagbok/alarmen/index.html": {
       "archived_sha256": "25200c5d46e0f8d148f83c344495b26af79306334211d59844b3169289432457",
-      "corrected_sha256": "83e887f8e10e04e909c86b75bb78a1c7ebbad23aee1654d681d461435aea5d43",
+      "corrected_sha256": "6d796172395efbadc9189953ea1f6e7aebfed61c3d9e6febb53b0355efaba0f4",
       "exact_identifier_substitutions": 3,
-      "approved_bergen_byline": false
-    },
-    "dagbok/fanger-til-gjenbruk/index.html": {
-      "archived_sha256": "9f0a47d50f747878e7de80af8a839d3f1e05e5b1d323e817ae5e10a2c23118ef",
-      "corrected_sha256": "2b0109cdc2f0e68492d7d89607f3bcd8cedd4a91c5a44768b38222053c35ebdc",
-      "exact_identifier_substitutions": 8,
       "approved_bergen_byline": false
     },
     "dagbok/fem-minutter-i-skolegangen/index.html": {
       "archived_sha256": "c9ef142d5ede3fc88c9bf0bf8ab9400978830bf838b51fd0d30178a141183fe0",
-      "corrected_sha256": "4769da1810175f900d0a31573c173371d68a3d318bcc4cf26113b4c4418e386b",
+      "corrected_sha256": "af0ee4827aa9500ef4dcaa184bf9ebb57448413848252fec4208e72510e9ac34",
       "exact_identifier_substitutions": 3,
       "approved_bergen_byline": false
     },
     "dagbok/hit-men-ikke-lenger/index.html": {
       "archived_sha256": "e2d0bd917e50cfc98b012860cae6d13940882efe5602cb88953a3cec32bf7174",
-      "corrected_sha256": "70c036556f8f19947e878636d61249bbd6adadc307a29ca0f62c222987033faa",
+      "corrected_sha256": "55c724105fd2778287f21592f71e8f66d3fb101b034ffafcf5193e81ca7698ec",
       "exact_identifier_substitutions": 2,
       "approved_bergen_byline": true
     },
     "dagbok/lar-bak-murene/index.html": {
       "archived_sha256": "91c00809329742e5aefdc1a0c17ebc539664275a5f5cec5b1e0f75ae82a49d26",
-      "corrected_sha256": "6fe71ef9ab1570bceed77e9c6185a8d997419609d996abadbd7bf463dcaa3a50",
+      "corrected_sha256": "e09f42025fb6b80c5b257a72044e176ea666ab729b12de552aedc31045406c09",
       "exact_identifier_substitutions": 3,
       "approved_bergen_byline": false
     },
@@ -607,79 +599,73 @@
     },
     "dagbok/nar-dorene-til-kunnskapen-stenges/index.html": {
       "archived_sha256": "941aa21b0c6eec4703d6708b896bc7122deaf6a785e49b4993e9a4e630577040",
-      "corrected_sha256": "e740ae3b1d9054277878bfda165b89146046b96a1a3ae74b65f4dcf3c2bc2654",
+      "corrected_sha256": "0fe780dc7179c8dcbb7faa3eec54a8ecffda945e85a69c21cc152251e94b3ac0",
       "exact_identifier_substitutions": 4,
       "approved_bergen_byline": false
     },
     "dagbok/pa-rastgarden/index.html": {
       "archived_sha256": "a74ce14ecba1afad83cbe982ceb49e4c5a0f305a534cbf342a242decfb40368a",
-      "corrected_sha256": "c7dc9179d5e61703d1f41dad434a2e72d7e8acaf2d8c2d66c72538af7a94d4a2",
+      "corrected_sha256": "5b4d0c52509bf772cdb9133faf32bd55116dbfaad3981822afd05f51a2a6fc8d",
       "exact_identifier_substitutions": 3,
       "approved_bergen_byline": false
     },
     "dagbok/skoleplassen/index.html": {
       "archived_sha256": "2ff3a2e5253ff55a5ab83217b3a312932215ecdf35408d83aa78194d9ecdac80",
-      "corrected_sha256": "ebb6dd8511eeb642b13532852cfbfd6c9c155bee82767908da9128cc12c7a003",
+      "corrected_sha256": "ed0a8153b27c4fd16918a9b7a7064027fed672d0ab41533551f8d0a369649913",
       "exact_identifier_substitutions": 3,
       "approved_bergen_byline": false
     },
     "dagbok/trening/index.html": {
       "archived_sha256": "373544a9b05325bc2b4773b43c862ae6ce5b07b33e511de3b8206072a5f2cc53",
-      "corrected_sha256": "1f5606349f3145831fa25d7ee9ea32fb0d4632ef767a1e3a3002cc4cb2eba89f",
+      "corrected_sha256": "58e4c5f03a85fb0816938c34531a5ee24f107ea6e9b1edcc73f6e56a5feab8c5",
       "exact_identifier_substitutions": 3,
       "approved_bergen_byline": false
     },
     "dagbok/treningsbeltet/index.html": {
       "archived_sha256": "f8c18ade2534b2f78d6965d21bb3b38e5c791b9f73862e9884f2f47521763491",
-      "corrected_sha256": "f98093ffb1b1a4e4f47b62a3866b6351a5374fbf9a0ea31023a373ae7dd98aed",
+      "corrected_sha256": "306816bc17ca02c11625f0bc1e0a9f0b501ba65a6b76719141fafd77d051ecb1",
       "exact_identifier_substitutions": 3,
       "approved_bergen_byline": false
     },
     "en/dagbok/2026-11-07-gi-joe/index.html": {
       "archived_sha256": "71142a48e9d85e9dd00ee20373ad163befba98c3aed9a08732d039dc1f542b05",
-      "corrected_sha256": "3d13195cef629f2d723727bf19e29a40d290d199942a25da36abaa4645f98a4a",
+      "corrected_sha256": "f17abadb48e4563c5b81ae0d8c5276d373b592bb57030ffd56f6aa2f03b47805",
       "exact_identifier_substitutions": 3,
       "approved_bergen_byline": false
     },
     "en/dagbok/2026-11-09-vi-krever-svar/index.html": {
       "archived_sha256": "3952d51563555a32ef7f22ceb9946aa35efc0cbf095e737cca026d8f1e216cf6",
-      "corrected_sha256": "775c2226f96607fd49648513ce78793b0fff07501725b28866080bab550edd9d",
+      "corrected_sha256": "18f88dc9e6448826ead38528114566939e645eb17b2a3757c73d24bebdb02ab3",
       "exact_identifier_substitutions": 3,
       "approved_bergen_byline": false
     },
     "en/dagbok/2026-11-11-o-dog/index.html": {
       "archived_sha256": "75a883752b6eef6710e7c3ad1db6b981415282bafc301a7dad3a529d06a72772",
-      "corrected_sha256": "75ef990b0f6a7205f24d8b9cf44af2bb217852da00d24cff18b14c4740edf1a1",
+      "corrected_sha256": "b4e568adfaa10e834d94f6186511ae7963285bf7837994a6ac1bd393d41234e4",
       "exact_identifier_substitutions": 3,
       "approved_bergen_byline": false
     },
     "en/dagbok/2026-11-12-svar-til-regionen/index.html": {
       "archived_sha256": "a1c8e6a7160f60093f6aad291290efc42915bd788244bf4a4324650b759ac45d",
-      "corrected_sha256": "28f8553e4466b891f29519348f8b3bad06ef4b00e811f51b4f353547bd76016c",
+      "corrected_sha256": "ee9c83bc14007e2414171f4154fd7029596adf1b77cccba3f1c8eadba783b032",
       "exact_identifier_substitutions": 4,
       "approved_bergen_byline": false
     },
     "en/dagbok/alarmen/index.html": {
       "archived_sha256": "0a501d14cf868d4c382cbf0aba947e9b1ef2ec234267a42dc8ad5853b1be1552",
-      "corrected_sha256": "ed9c3c39d2b2b4f3c4d29f5903b1632250bb78ed7eacaca52c3492cb2892625f",
+      "corrected_sha256": "d28194c9563e31dec1c22cf1e93866acc301d79e75ce2d44ba32a61cc00bc979",
       "exact_identifier_substitutions": 3,
-      "approved_bergen_byline": false
-    },
-    "en/dagbok/fanger-til-gjenbruk/index.html": {
-      "archived_sha256": "235d0f3ea3ac3ae56dca87b41693dbc2523a1a803d07e2bab4e18e21c2539058",
-      "corrected_sha256": "b3f9fb3737bf1b55ae8fc7a7170a5723effd44488e61666c64250285d3c16026",
-      "exact_identifier_substitutions": 8,
       "approved_bergen_byline": false
     },
     "en/dagbok/fem-minutter-i-skolegangen/index.html": {
       "archived_sha256": "609ed232bc7c26668f12a0474dfe9109f7965dfd253e5a6654d4ef8deba2b2f0",
-      "corrected_sha256": "744dd823eef2d46c81fc380bce997250678861afa261b6f338a7065f7a6d3058",
+      "corrected_sha256": "4eb01254f99d04d87c241a815df36f8e333a60e5cddbf2c86de794b9ba372f6d",
       "exact_identifier_substitutions": 3,
       "approved_bergen_byline": false
     },
     "en/dagbok/lar-bak-murene/index.html": {
       "archived_sha256": "38a0a63a48eaf63d77c7ce5139f18b030559966a80ef8f416cc5fa9623d806e2",
-      "corrected_sha256": "d77dad7ac9c8f0a16ab832bcdab0b99aa578f2cebc2ac40190e76fc3c7bc5154",
+      "corrected_sha256": "ba1434227aff2be2cc917a305409130a629fe60902679f1c8cc00cd23f984f61",
       "exact_identifier_substitutions": 3,
       "approved_bergen_byline": false
     },
@@ -691,42 +677,42 @@
     },
     "en/dagbok/nar-dorene-til-kunnskapen-stenges/index.html": {
       "archived_sha256": "49e44525875a98a04a6d0419aec1460900e126672df7a405d02a48cd795b1cea",
-      "corrected_sha256": "0a7fe726f92477182b4aab686acde81c564ca10d80ba47aa08958d1995aa9788",
+      "corrected_sha256": "329a340c90bec21950545373343f3ebd173fda262f2e2d99761fb7c2d9ca2152",
       "exact_identifier_substitutions": 4,
       "approved_bergen_byline": false
     },
     "en/dagbok/pa-rastgarden/index.html": {
       "archived_sha256": "d188336bd7a9a234581884fc005edce5c08970538d23c64cbc2f48e4b5a7bf5c",
-      "corrected_sha256": "b4e215dfd7fb2ba36e8b42cbd36330679f9b8856730bcc259d7d9eac55d744d6",
+      "corrected_sha256": "0698611c929253596d6f99f18f15ab7a3058bf131d28203ac10bb8195e2737c3",
       "exact_identifier_substitutions": 3,
       "approved_bergen_byline": false
     },
     "en/dagbok/skoleplassen/index.html": {
       "archived_sha256": "38ad1461ebb7f40c7adfccfaa95e723b6bf5d5c3de061d52d3d91991c15d5a1b",
-      "corrected_sha256": "33d9eab7a2bd9a06aa6fa29ebe3756f03e74f785c67a35013658a4807c280b2a",
+      "corrected_sha256": "f2e00ed3c1d80e683a7c2ed1d820a4caae8fa7e2a15dd10c727c1720c9f18f93",
       "exact_identifier_substitutions": 3,
       "approved_bergen_byline": false
     },
     "en/dagbok/trening/index.html": {
       "archived_sha256": "f29bfa1d6ac8ba447d9e046f027df59c083d789b3d66e61c24742452566f4df6",
-      "corrected_sha256": "df08902efe66ad471fc5c62ed63776af71f56eda4bd7141115e01297290abf8b",
+      "corrected_sha256": "d45b1a05bbc9dcd1a0ad30ef12d754a654f0f0eed7d2a38e49a90a399fbb447a",
       "exact_identifier_substitutions": 3,
       "approved_bergen_byline": false
     },
     "en/dagbok/treningsbeltet/index.html": {
       "archived_sha256": "cf538a221e924b76968abf629a6fcdc8b807c15398f19bfebd19ac4d29b9845c",
-      "corrected_sha256": "1c897460924ddc96cde99ee5ffa6b43dbbc7b6e5ee899971f6396384349d7520",
+      "corrected_sha256": "124542afad36a4f3389f5fbb5cb5a6bfce9ccb792dde90e0d3cb60c6fe8d4b2f",
       "exact_identifier_substitutions": 3,
       "approved_bergen_byline": false
     }
   },
   "bergen_writer_assignments": {
     "nb": {
-      "260146": 12,
+      "260146": 11,
       "250418": 2
     },
     "en": {
-      "260146": 12,
+      "260146": 11,
       "250418": 2
     }
   },
@@ -786,7 +772,7 @@
         }
       },
       "latest_published": "2026-12-03",
-      "diary_scroll": 5,
+      "diary_scroll": 261,
       "navigation": [
         "/dagbok/",
         "/rom/inmaite/",
@@ -795,15 +781,15 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 250.5555419921875,
-        "painted_height": 334.0688171386719,
+        "painted_width": 250.55419921875,
+        "painted_height": 334.0671081542969,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
-      "source_sha256": "539d5b5c52398b270bb74043073d1f3d4a4f2bc40cbf58e38924b804bdded956",
+      "source_sha256": "abfb56829de5886a0eecb4bda7cb788674fa8a2a71ba477427e9b452ce212b3f",
       "screenshot": "home-webkit-nb-1440.jpg",
-      "screenshot_sha256": "6b8afdbd5a45f8de5502a2a1dc72a18bdf97c6a2e74dc119ace3e3d8480b7661",
+      "screenshot_sha256": "92520e7e8b02cf6f75165e8b77a034867042170148fc915d4f0dc2300f0e58be",
       "physical_iPhone": false,
       "gallery_work": "/kunstfellesskap/verk/gjenbruk/",
       "gallery_title": "GJENBRUK",
@@ -850,7 +836,7 @@
         }
       },
       "latest_published": "2026-12-03",
-      "diary_scroll": 393,
+      "diary_scroll": 657,
       "navigation": [
         "/dagbok/",
         "/rom/inmaite/",
@@ -859,18 +845,18 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 135.70379638671875,
-        "painted_height": 180.93316650390625,
+        "painted_width": 135.63552856445312,
+        "painted_height": 180.8421630859375,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
-      "source_sha256": "539d5b5c52398b270bb74043073d1f3d4a4f2bc40cbf58e38924b804bdded956",
+      "source_sha256": "abfb56829de5886a0eecb4bda7cb788674fa8a2a71ba477427e9b452ce212b3f",
       "screenshot": "home-webkit-nb-390.jpg",
-      "screenshot_sha256": "ae4f68693845d3dbdb5c1aaf23c1d4c6016ca4e4e745e0e95b2334ee69b960f8",
+      "screenshot_sha256": "b0fb77700158118516045dd5cfc7951b073c9b0e83fe064bfe2d75c71aced95d",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-webkit-nb-390.jpg",
-      "gallery_screenshot_sha256": "ab11c17577a0fadc298758d15efa3dda98462bedc0e44cc0703f2bdea61c64ad",
+      "gallery_screenshot_sha256": "ca5e2b35b647bb3a7c385def8b5a1731835e094795c4854c83092e1a6f69c101",
       "gallery_work": "/kunstfellesskap/verk/gjenbruk/",
       "gallery_title": "GJENBRUK",
       "share_platform_count": 1,
@@ -915,7 +901,7 @@
         }
       },
       "latest_published": "2026-12-03",
-      "diary_scroll": 46,
+      "diary_scroll": 276,
       "navigation": [
         "/dagbok/",
         "/rom/inmaite/",
@@ -924,18 +910,18 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 111.37194061279297,
-        "painted_height": 148.49591064453125,
+        "painted_width": 111.3472671508789,
+        "painted_height": 148.4630126953125,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
-      "source_sha256": "539d5b5c52398b270bb74043073d1f3d4a4f2bc40cbf58e38924b804bdded956",
+      "source_sha256": "abfb56829de5886a0eecb4bda7cb788674fa8a2a71ba477427e9b452ce212b3f",
       "screenshot": "home-webkit-nb-320.jpg",
-      "screenshot_sha256": "27a3226ec7880dc0d083be1f0a593b1bb1bb1862f500522ba16cac4926edf737",
+      "screenshot_sha256": "87cd9830953ed9dd491ce033a4fd6518beb57d60667ee4afec90764c9cb47458",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-webkit-nb-320.jpg",
-      "gallery_screenshot_sha256": "2ea0e504eddc43c43fbde14c6cfe72b9492ae1d30fa85c971cf17da39b54289b",
+      "gallery_screenshot_sha256": "741694761786cb5785e96fff860a7f1dfd68f7321dd20d7f71f67445457f9249",
       "gallery_work": "/kunstfellesskap/verk/gjenbruk/",
       "gallery_title": "GJENBRUK",
       "share_platform_count": 1,
@@ -948,5 +934,5 @@
       ]
     }
   },
-  "at": "2026-12-26T11:28:48.349499+00:00"
+  "at": "2026-12-26T12:29:38.873213+00:00"
 }
