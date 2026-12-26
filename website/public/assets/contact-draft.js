@@ -10,7 +10,7 @@
  }
  const t=(no,english,chinese)=>zh?chinese:en?english:no;
  const make=(tag,value)=>{const n=document.createElement(tag);if(value)n.textContent=value;return n};
- const recipient='sendmailtodss@gmail.com',KEY='sfi:contact-draft:v1';
+ const recipient='kontakt@thevoicefrominside.dev',KEY='sfi:contact-draft:v1';
  const title=make('h2',t('Forbered en henvendelse','Prepare a message','准备联系邮件'));host.append(title);
  host.append(make('p',t('Mottaker: prosjektet ved '+recipient+'. Du sender selv fra din e-postapp.','Recipient: the project at '+recipient+'. You send the message from your own email app.','收件人：项目团队 '+recipient+'。请在您自己的邮件应用中发送。')));
  const form=make('form');form.noValidate=false;host.append(form);

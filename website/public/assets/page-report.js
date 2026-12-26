@@ -4,7 +4,7 @@
   const locale = params.get('lang') === 'zh-Hans' ? 2 : location.pathname.startsWith('/en/') ? 1 : 0;
   const t = (...words) => words[locale];
   const origin = 'https://thevoicefrominside.dev';
-  const recipient = 'sendmailtodss@gmail.com';
+  const recipient = 'kontakt@thevoicefrominside.dev';
   const el = (tag, text) => {
     const node = document.createElement(tag);
     if (text) node.textContent = text;
