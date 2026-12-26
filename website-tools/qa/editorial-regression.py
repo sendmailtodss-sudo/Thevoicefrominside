@@ -14,7 +14,7 @@ PRIVACY_REVISIONS = {
     ],
     "dagbok/2026-11-09-vi-krever-svar/index.html": [
         "cc6afb74d02dc8081d570bbe6c1ee7c2139619b71a5beb3020645216f2f675cd",
-        "41ee66d1f327b4d93447f470ea180ab786a268767b34b4dcfd8ebd5863c701fa"
+        "bd675be744bc981c21f707247f0cd9ee317bd5d1f8ee94b16d235362cad494cb"
     ],
     "dagbok/2026-11-11-o-dog/index.html": [
         "626579553e146f66451e3928dac2ea820897e85c498a82fe6c9ec45936ddcb1a",
@@ -42,7 +42,7 @@ PRIVACY_REVISIONS = {
     ],
     "en/dagbok/2026-11-09-vi-krever-svar/index.html": [
         "54c1e0f9596532097127467fb1048ee53176db8d9aa8fe0922f9077dc3748d8c",
-        "18f88dc9e6448826ead38528114566939e645eb17b2a3757c73d24bebdb02ab3"
+        "b4af7ce0cb193a31dbee693a6516ac4e9ffa974d154311f17b6b9fa5c372b14b"
     ],
     "en/dagbok/2026-11-11-o-dog/index.html": [
         "55ad9a1ac6bf837a860117f17c987ee35ee45538102ed0005e14e20a13586177",

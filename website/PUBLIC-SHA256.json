@@ -2828,8 +2828,8 @@
     "sha256": "b8b0d2ccb0941a349c04c221ade6501da23fe4d21b72e0ea64242da410ee005f"
   },
   "bergen-port/entries.js": {
-    "bytes": 86660,
-    "sha256": "219755f2f7d18a074c602559dc472f62a6cb462faec99ca101c97cd9752e2dcf"
+    "bytes": 86637,
+    "sha256": "745d83ab5f326276e7a9a4f05175a8d04e7d16c1a0721c0f33170653b86d9ea9"
   },
   "bergen-port/gate.css": {
     "bytes": 7899,
@@ -2860,8 +2860,8 @@
     "sha256": "482d3f7a3d5251f8de00807c2fc8f8da53446b35e00c72c99429c6b0fe915d70"
   },
   "boken/index.html": {
-    "bytes": 16069,
-    "sha256": "b29f93bf7f6d939a78fcd3daa34ef32a09abecbd76e3ac4d995f4eb9d6786d42"
+    "bytes": 15605,
+    "sha256": "ffd78c9e60c3154cc846a1ee9e2f40c801b5b622ed237a05d3845d179327ab33"
   },
   "boken/normalitetsprinsippet/index.html": {
     "bytes": 12831,
@@ -2916,8 +2916,8 @@
     "sha256": "037b492e143d629ee58842f68cde6e3c05e63857c802bca51621c8d456f51d4d"
   },
   "dagbok/2026-11-09-vi-krever-svar/index.html": {
-    "bytes": 16110,
-    "sha256": "41ee66d1f327b4d93447f470ea180ab786a268767b34b4dcfd8ebd5863c701fa"
+    "bytes": 16087,
+    "sha256": "bd675be744bc981c21f707247f0cd9ee317bd5d1f8ee94b16d235362cad494cb"
   },
   "dagbok/2026-11-11-o-dog/index.html": {
     "bytes": 21041,
@@ -2944,8 +2944,8 @@
     "sha256": "55c724105fd2778287f21592f71e8f66d3fb101b034ffafcf5193e81ca7698ec"
   },
   "dagbok/index.html": {
-    "bytes": 25556,
-    "sha256": "f2e5e7d4cc502581428214734ccf34bbbabe633712fb9d66383f092658abdd9a"
+    "bytes": 25419,
+    "sha256": "7331b5fd16fec0642f2db831798cf4f9f469698cf7d4cf6bb5b3258764df1a31"
   },
   "dagbok/lar-bak-murene/index.html": {
     "bytes": 22737,
@@ -2976,8 +2976,8 @@
     "sha256": "306816bc17ca02c11625f0bc1e0a9f0b501ba65a6b76719141fafd77d051ecb1"
   },
   "den-trojanske-hesten/index.html": {
-    "bytes": 9049,
-    "sha256": "aa8cf309d952de9909c52b8c132220d31abaaf636bc08e17c96b785a7fc499da"
+    "bytes": 9017,
+    "sha256": "d5e69d49aea99ca7d31d75b1e565d4156ab0907e3f5446e65dd71dd720e5beb0"
   },
   "design-20261029.css": {
     "bytes": 11951,
@@ -3632,8 +3632,8 @@
     "sha256": "74bb37deb9a34e73729123d21af8f0f303746ebbbdf5f7089840f32998355a38"
   },
   "en/boken/index.html": {
-    "bytes": 16469,
-    "sha256": "f63b0d5bc566c2b115bb80d6875b480dde99b182f92b218fa7031f3566f6e91b"
+    "bytes": 15921,
+    "sha256": "ff3fc428cd1b8f44e0e2c2a683ab937c6d02c998d2d505bbb39460384b5f7b10"
   },
   "en/boken/normalitetsprinsippet/index.html": {
     "bytes": 13179,
@@ -3768,8 +3768,8 @@
     "sha256": "f17abadb48e4563c5b81ae0d8c5276d373b592bb57030ffd56f6aa2f03b47805"
   },
   "en/dagbok/2026-11-09-vi-krever-svar/index.html": {
-    "bytes": 16248,
-    "sha256": "18f88dc9e6448826ead38528114566939e645eb17b2a3757c73d24bebdb02ab3"
+    "bytes": 16225,
+    "sha256": "b4af7ce0cb193a31dbee693a6516ac4e9ffa974d154311f17b6b9fa5c372b14b"
   },
   "en/dagbok/2026-11-11-o-dog/index.html": {
     "bytes": 21167,
@@ -3788,8 +3788,8 @@
     "sha256": "4eb01254f99d04d87c241a815df36f8e333a60e5cddbf2c86de794b9ba372f6d"
   },
   "en/dagbok/index.html": {
-    "bytes": 25973,
-    "sha256": "3f88e13c646e15daefbca5100e292ea1916c7516b9d3165a4872585951b86657"
+    "bytes": 25810,
+    "sha256": "8fe859f7b75e055e71ac61992bdca48d14cf80ea7612dfa25d92fd1148b330d9"
   },
   "en/dagbok/lar-bak-murene/index.html": {
     "bytes": 19778,
@@ -3820,8 +3820,8 @@
     "sha256": "124542afad36a4f3389f5fbb5cb5a6bfce9ccb792dde90e0d3cb60c6fe8d4b2f"
   },
   "en/den-trojanske-hesten/index.html": {
-    "bytes": 9106,
-    "sha256": "4e42b0ec7d39b5916c607bba5846cc55a060a7dd4e93687a6d1152f0fdf7d37e"
+    "bytes": 9069,
+    "sha256": "65f1951c3c6b55e4286d64bc4e8eb899c28732c32d001539f77ac3fcab71f644"
   },
   "en/discussion-rules/index.html": {
     "bytes": 2986,
@@ -4060,8 +4060,8 @@
     "sha256": "b196c02b50039a84c34e31bd05c368a6d006c883c09d4ebde33a29cfed232076"
   },
   "i18n/yue-Hant.js": {
-    "bytes": 145692,
-    "sha256": "9acb2319c657fff0cca1e715423ae4497a3f9a3e25fded962f89425e5a0dca90"
+    "bytes": 144285,
+    "sha256": "631c12a24f628239599b4fe9d6be93f62994e41f25e314bea4f531ac342ead20"
   },
   "i18n/zh-Hans-journey.js": {
     "bytes": 30316,
@@ -4072,12 +4072,12 @@
     "sha256": "5f750e21b0fe06b75ad565c83bba3425183a6cd23746dfb0585dfa54cfc7d439"
   },
   "i18n/zh-Hans-public-complete.js": {
-    "bytes": 640383,
-    "sha256": "608fd2270580818df29d67eb98ed41b72741f93d714b4bb56672c9f7ff5df331"
+    "bytes": 639634,
+    "sha256": "c855982a62929a426fc285b02ce0c08cc3f1f4a30aa645510d44c97134d31a46"
   },
   "i18n/zh-Hans.js": {
-    "bytes": 140710,
-    "sha256": "e10190c60a707f18cc0e1995c168934bd00a927d9190fb64755c8acf8e9b3fd2"
+    "bytes": 139309,
+    "sha256": "7aee297478f3a670004c0b6ce17ca77545a1638a0c3517db77eb1a12b09cb1ed"
   },
   "illustrasjoner/illustrasjon_02.png": {
     "bytes": 3118292,
@@ -4820,8 +4820,8 @@
     "sha256": "ec7de4d34a23657783155158fb59e2476e74da9bd246720cf12a91a11da2ba8f"
   },
   "site-search-data.js": {
-    "bytes": 363696,
-    "sha256": "5fcf45b72ae44ccfdb0bf210c126f943c9a31c879b2ed13d59e1ae276c20d48e"
+    "bytes": 362471,
+    "sha256": "7939157ce978c2406228b038928cb109c0738f00323f5555007f2939f1fb9c77"
   },
   "sitemap.xml": {
     "bytes": 11028,
