@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+body{margin:0;background:#1c1d1e;color:#f7f4ed;--accent:#efc486;--surface:#262728;--stone:url(betong-port.webp);font:18px/1.62 system-ui,sans-serif}
+.galleriet{background:#f9f4e9;--surface:#fffdf7;color:#302519;--accent:#775419;--stone:url(marmor-band.webp)}
+header,footer,.lang{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{justify-content:space-between;background:var(--stone) center/cover;padding:18px max(4%,calc(50% - 355px));border-bottom:2px solid var(--accent)}
+main{max-width:760px;margin:auto;padding:clamp(20px,5vw,44px) 24px}
+h1,h2,.intro{font:normal 1.65rem/1.2 Georgia,serif;text-wrap:balance}
+h1{font-size:clamp(2.3rem,6vw,4rem);margin:0}
+h2{margin:1.5em 0 .3em;color:var(--accent)}
+.intro{font-size:1.45rem;line-height:1.4}
+p{margin:.8em 0}
+a,button{font:600 15px/1.25 system-ui;text-decoration:none;color:inherit;background:var(--surface);border:1px solid var(--accent);cursor:pointer;padding:12px;min-width:44px;min-height:44px;border-radius:3px}
+button[aria-pressed=true],a:hover,footer a:first-child{background:var(--accent);color:var(--surface)}
+footer{margin-top:2em}
+[hidden]{display:none}
+:focus-visible{outline:3px solid #4299fa;outline-offset:3px}
+.aktivismen .lead,.aktivismen .quote{font:1.4rem/1.45 Georgia,serif}
+.aktivismen .quote{color:var(--accent);border-left:3px solid;padding-inline-start:1rem;margin-block:1.4em}
+.aktivismen .go{display:inline-flex;align-items:center;margin:.4em 0}
+.aktivismen h3{margin:1.65em 0 .45em;font-size:1.2rem}
+.aktivismen li{margin:.85em 0;padding-left:.35em}
+.aktivismen ol{padding-left:1.5em}
+.aktivismen li::marker{color:var(--accent);font-weight:bold}
+.aktivismen .note{padding:1em;background:#292b2d;border-top:1px solid #efc48680;font-size:1rem}
+.aktivismen:lang(zh) p{line-height:1.8}
+@media(max-width:500px){
+ .aktivismen main{padding:24px 18px;font-size:17px}
+ .aktivismen .lead,.aktivismen .quote{font-size:1.2rem}
+ .aktivismen h2{font-size:1.5rem}
+}

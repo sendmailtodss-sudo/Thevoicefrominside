@@ -70,7 +70,7 @@ async def strokes(page, diamond, count, touch_session):
 
 async def inspect_front(pg, locale, origin, manifest, film, width, height):
     mobile = width < 600
-    await pg.locator(".five .lang").wait_for()
+    await pg.locator(".five-tools .lang").wait_for()
     await pg.locator("#belt .art img").first.wait_for()
     await pg.evaluate("document.fonts.ready")
     await expect(pg.locator("html")).to_have_attribute("lang", locale)

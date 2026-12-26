@@ -1,0 +1,26 @@
+<svg class="roof-edge" viewBox="0 0 720 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="soffit" x2="0" y2="1">
+<stop stop-color="#9f8a70"/><stop offset=".08" stop-color="#d3c7b6"/><stop offset=".62" stop-color="#f5ecdf"/><stop offset="1" stop-color="#c4b099"/>
+</linearGradient>
+<linearGradient id="side" x2="1" y2="0"><stop stop-color="#fff8ed"/><stop offset=".5" stop-color="#d2c5b4"/><stop offset="1" stop-color="#aa9783"/></linearGradient>
+<linearGradient id="shade" x2="0" y2="1">
+<stop stop-color="#372512" stop-opacity=".30"/><stop offset="1" stop-color="#392817" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="beam" x2="0" y2="1">
+<stop stop-color="#fff8eb"/><stop offset=".16" stop-color="#e8dfd1"/><stop offset=".23" stop-color="#b1a18e"/><stop offset=".29" stop-color="#fff9ee"/><stop offset=".77" stop-color="#f4ede3"/><stop offset=".85" stop-color="#cfc0aa"/><stop offset="1" stop-color="#fff5e1"/>
+</linearGradient>
+</defs>
+<path fill="url(#shade)" d="M0 0H720V47H0Z"/>
+<path fill="url(#soffit)" d="M0 0H720L692 24H32Z"/>
+<path fill="url(#side)" d="M0 0H87L147 119 49 28Z"/>
+<path fill="url(#side)" d="M720 0H639L577 119 680 28Z"/>
+<g stroke-linejoin="round" fill="none">
+<path d="M144 114L87 14H638L581 114" stroke="#665441" opacity=".34" stroke-width="10"/>
+<path d="M144 114L87 14H638L581 114" stroke="#faf4eb" stroke-width="7"/>
+<path d="M144 114L87 14H638L581 114" stroke="#d5c5ad" stroke-width="2"/>
+<path stroke="#fdf9f0" stroke-width="3" d="M36 24H87M638 24H690"/>
+</g>
+<path fill="url(#beam)" d="M0 0H720L710 13H10Z"/>
+<path stroke="#9a7844" d="M0 2H720"/><path stroke="#795c38" opacity=".46" d="M10 13H710"/>
+</svg>
