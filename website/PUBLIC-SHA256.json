@@ -2092,8 +2092,8 @@
     "sha256": "3ecc3752637ac92ed3cac383d9914a138cd82d4e21cfaa6a38f98b302dc9c0e5"
   },
   "assets/public-page-tools.css": {
-    "bytes": 1442,
-    "sha256": "dc30de66ddfba80a72c7ffd19c3db09f19ca9602f01b9a26bffa611e54b3222e"
+    "bytes": 2319,
+    "sha256": "6cc72892d0a9d6e9c1ae1c774af7daf2ff600f06146e284fa5980e9c311377a5"
   },
   "assets/reader-audio.css": {
     "bytes": 1533,
@@ -2892,12 +2892,12 @@
     "sha256": "482d3f7a3d5251f8de00807c2fc8f8da53446b35e00c72c99429c6b0fe915d70"
   },
   "boken/index.html": {
-    "bytes": 15605,
-    "sha256": "ffd78c9e60c3154cc846a1ee9e2f40c801b5b622ed237a05d3845d179327ab33"
+    "bytes": 16404,
+    "sha256": "fef93f105e46a6ba3d83b6514e401395190b1f2ed8e99fde8a2d312a262676bc"
   },
   "boken/normalitetsprinsippet/index.html": {
-    "bytes": 12831,
-    "sha256": "a69fd2be33b51baa8489e521350eba657f0e0e3cec19d0260a437d74145246b5"
+    "bytes": 13630,
+    "sha256": "10550a4de5457df3eb4dc9e535a4116564dde62945a1404f589c645893aa49ed"
   },
   "book-art-data.js": {
     "bytes": 24306,
@@ -2960,8 +2960,8 @@
     "sha256": "64e16b53d512b6ae3722a89484db7c829530f734638a6c0b769bd43ae28a9e4f"
   },
   "dagbok/alarmen/index.html": {
-    "bytes": 12061,
-    "sha256": "6d796172395efbadc9189953ea1f6e7aebfed61c3d9e6febb53b0355efaba0f4"
+    "bytes": 12860,
+    "sha256": "9c5abaacbb3e9f3452e75cd40009a87c0fb6182f3e331650d0efd5aedb96048c"
   },
   "dagbok/fem-minutter-i-skolegangen/index.html": {
     "bytes": 20643,
@@ -2976,40 +2976,40 @@
     "sha256": "55c724105fd2778287f21592f71e8f66d3fb101b034ffafcf5193e81ca7698ec"
   },
   "dagbok/index.html": {
-    "bytes": 25419,
-    "sha256": "7331b5fd16fec0642f2db831798cf4f9f469698cf7d4cf6bb5b3258764df1a31"
+    "bytes": 26218,
+    "sha256": "ebd26c1e1be212218f1e7ab02977f4ad3e22371dd2fe203f6b227c6ac01c47a0"
   },
   "dagbok/lar-bak-murene/index.html": {
-    "bytes": 22742,
-    "sha256": "7c449f5a9b35677231f71c6eb846e902a1e1aae7064af5985541ab35d2692a29"
+    "bytes": 23541,
+    "sha256": "3df95131da6070682e4370c3fb06e82c0210b729eb1b3267f5e5dea66cdc5485"
   },
   "dagbok/musikkrommet/index.html": {
     "bytes": 4507,
     "sha256": "18f777d0d593007b686632b035915387606ccda83695bf91f411eb66b32297a0"
   },
   "dagbok/nar-dorene-til-kunnskapen-stenges/index.html": {
-    "bytes": 10974,
-    "sha256": "0fe780dc7179c8dcbb7faa3eec54a8ecffda945e85a69c21cc152251e94b3ac0"
+    "bytes": 11773,
+    "sha256": "872ff102e8eb8a78f470484f47996b1e3de28a1f4790c8aff4b3481ab1560238"
   },
   "dagbok/pa-rastgarden/index.html": {
-    "bytes": 9476,
-    "sha256": "5b4d0c52509bf772cdb9133faf32bd55116dbfaad3981822afd05f51a2a6fc8d"
+    "bytes": 10275,
+    "sha256": "840eb42fdf1260bdcc7e9d236592112b55fe09174f6d80c7d436080485a1cbf2"
   },
   "dagbok/skoleplassen/index.html": {
-    "bytes": 19515,
-    "sha256": "ed0a8153b27c4fd16918a9b7a7064027fed672d0ab41533551f8d0a369649913"
+    "bytes": 20314,
+    "sha256": "7cd213802d67bdd00d3548c9fdd6e618a36b375b2b17834ae35c5c16c6a7b6e0"
   },
   "dagbok/trening/index.html": {
-    "bytes": 17706,
-    "sha256": "c506aee0a92f0280f986a571b04867d40480c6369704df59e4f5aae16fa10e53"
+    "bytes": 18505,
+    "sha256": "ad491b8eed779e03f0f81c7747cf93846db9b9a7850407153e5bbcc96cce93c1"
   },
   "dagbok/treningsbeltet/index.html": {
-    "bytes": 12159,
-    "sha256": "306816bc17ca02c11625f0bc1e0a9f0b501ba65a6b76719141fafd77d051ecb1"
+    "bytes": 12958,
+    "sha256": "8e5ccf782fa0295697b37b362796e12c2f28ad6f1e77eea3db177ec07c5e87ec"
   },
   "den-trojanske-hesten/index.html": {
-    "bytes": 9017,
-    "sha256": "d5e69d49aea99ca7d31d75b1e565d4156ab0907e3f5446e65dd71dd720e5beb0"
+    "bytes": 9816,
+    "sha256": "1d0bae4168e0840062c05d9900e830e99e993ad03a5bd44bea3b39c8eade429d"
   },
   "design-20261029.css": {
     "bytes": 11951,
@@ -3664,12 +3664,12 @@
     "sha256": "74bb37deb9a34e73729123d21af8f0f303746ebbbdf5f7089840f32998355a38"
   },
   "en/boken/index.html": {
-    "bytes": 15921,
-    "sha256": "ff3fc428cd1b8f44e0e2c2a683ab937c6d02c998d2d505bbb39460384b5f7b10"
+    "bytes": 16720,
+    "sha256": "5f4ad330daae11d503c8defc45fee714792e02a1fc976a63110d31d9b85d106f"
   },
   "en/boken/normalitetsprinsippet/index.html": {
-    "bytes": 13179,
-    "sha256": "d86d2612c6b5e9a723c3fb92993c962644db871cbe9d1855ebdce76c606d3330"
+    "bytes": 13978,
+    "sha256": "f65885ae8423f7d933610faef8ac68b57af1e2d4dcac03a77d107edcad94d3f0"
   },
   "en/collaborate/index.html": {
     "bytes": 5119,
@@ -3812,48 +3812,48 @@
     "sha256": "ee9c83bc14007e2414171f4154fd7029596adf1b77cccba3f1c8eadba783b032"
   },
   "en/dagbok/alarmen/index.html": {
-    "bytes": 12245,
-    "sha256": "d28194c9563e31dec1c22cf1e93866acc301d79e75ce2d44ba32a61cc00bc979"
+    "bytes": 13044,
+    "sha256": "44b97be41613c03714e0eb8a5cf35f7ceeb8dbb31815fb10cd363fe4ea6ca93f"
   },
   "en/dagbok/fem-minutter-i-skolegangen/index.html": {
     "bytes": 8706,
     "sha256": "4eb01254f99d04d87c241a815df36f8e333a60e5cddbf2c86de794b9ba372f6d"
   },
   "en/dagbok/index.html": {
-    "bytes": 25810,
-    "sha256": "8fe859f7b75e055e71ac61992bdca48d14cf80ea7612dfa25d92fd1148b330d9"
+    "bytes": 26609,
+    "sha256": "25944fa8819f5a0d39e62511afc07c58c09620a1804f973103363b93b4fe260e"
   },
   "en/dagbok/lar-bak-murene/index.html": {
-    "bytes": 19784,
-    "sha256": "76a354e42bf975e7203269f0a77928766f8bab87f8df4dda7864ff4c81b72ecb"
+    "bytes": 20583,
+    "sha256": "a71385b3aacf1485385f6805a4a3a3587afdf54e4fbd72c1cd3fc0293c403dae"
   },
   "en/dagbok/musikkrommet/index.html": {
     "bytes": 4534,
     "sha256": "0897733eb7d9a8d8c73e1a65c7e54f91135745c3928efc63581d983968731152"
   },
   "en/dagbok/nar-dorene-til-kunnskapen-stenges/index.html": {
-    "bytes": 10934,
-    "sha256": "329a340c90bec21950545373343f3ebd173fda262f2e2d99761fb7c2d9ca2152"
+    "bytes": 11733,
+    "sha256": "6adb2eb21d982dd3d91bdc66da92d96ae831640a348b7a69d9fb33fed4f0d331"
   },
   "en/dagbok/pa-rastgarden/index.html": {
-    "bytes": 9641,
-    "sha256": "0698611c929253596d6f99f18f15ab7a3058bf131d28203ac10bb8195e2737c3"
+    "bytes": 10440,
+    "sha256": "e54ebc8a4047f1acad8f5ca751e6b4c920f4051cabda7ec1506bc5ffbc91d7ba"
   },
   "en/dagbok/skoleplassen/index.html": {
-    "bytes": 20403,
-    "sha256": "f2e00ed3c1d80e683a7c2ed1d820a4caae8fa7e2a15dd10c727c1720c9f18f93"
+    "bytes": 21202,
+    "sha256": "9a9a5fe0361f8ad5a558f3292f838c5e90c8ed94c85bac03473c72441f04d1a5"
   },
   "en/dagbok/trening/index.html": {
-    "bytes": 18148,
-    "sha256": "bffd3b85cf823336945419b519dc98d304e102fba30e973a47ef4196da88ddff"
+    "bytes": 18947,
+    "sha256": "c8c0ebe661a48af3ba5abf302ffc60b8eed10c63ebc4b2e92dee65044e20dcac"
   },
   "en/dagbok/treningsbeltet/index.html": {
-    "bytes": 12328,
-    "sha256": "124542afad36a4f3389f5fbb5cb5a6bfce9ccb792dde90e0d3cb60c6fe8d4b2f"
+    "bytes": 13127,
+    "sha256": "fb4bddf8a5ac9478e2e778650eb9e29d5c79403e0288ae3652e151afc4f370ea"
   },
   "en/den-trojanske-hesten/index.html": {
-    "bytes": 9069,
-    "sha256": "65f1951c3c6b55e4286d64bc4e8eb899c28732c32d001539f77ac3fcab71f644"
+    "bytes": 9868,
+    "sha256": "f816b5a0465ed3b4a430669ee22ded198586cff21e26ca38f59a3bd7b274b487"
   },
   "en/discussion-rules/index.html": {
     "bytes": 2986,
@@ -3948,8 +3948,8 @@
     "sha256": "87fb0c3c8836ec53a88b5d73badabce8e9c45011acad843f47017e0fd9cdb872"
   },
   "en/presse/index.html": {
-    "bytes": 17776,
-    "sha256": "610998297a2eb8bef4a0cf6af3c62e3ff78c7cae87e1795b0a6f80e523521a3d"
+    "bytes": 18575,
+    "sha256": "19f39a0e2ff391ff723f557205e322ce193016d540a6ba03c2e4ea85a55d762c"
   },
   "en/report-an-error/index.html": {
     "bytes": 686,
@@ -4792,8 +4792,8 @@
     "sha256": "05afb5e517472152fc1e077cfbb4d45b87b6a637c7dd22640e98916280f62f41"
   },
   "presse/index.html": {
-    "bytes": 18094,
-    "sha256": "7e703c128cb6135d4165671d69a91c6afaa851ea812c76704ac1d6d34dad273f"
+    "bytes": 18893,
+    "sha256": "3ff1f819dcc226dc59efbd2a4979b3c6bf7cd1ac49b9a4ae73d09508cd447278"
   },
   "preview-portal.css": {
     "bytes": 3313,
