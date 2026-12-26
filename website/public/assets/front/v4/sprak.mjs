@@ -35,17 +35,17 @@ const WORDS = {
   "What are we doing for young people before they end up in prison? And who supports you when you walk out with anxiety, PTSD or substance use problems? We want to know what kind of support after release can actually prevent overdoses and reoffending.",
   "年轻人入狱前，我们能为他们做什么？当你带着焦虑、创伤后应激障碍（PTSD）或药物依赖走出监狱，谁会继续帮你？我们想知道什么样的出狱后支持能真正预防药物过量和再次犯罪。"
  ],
- "Rundt 80 innsynskrav": [
-  "Some 80 requests for access to records",
-  "约 80 份查阅资料申请"
+ "Innsynskrav fra innsiden": [
+  "Requests for access from inside",
+  "来自狱中的查阅资料申请"
  ],
  "Noe av det vi er mest stolte av, er at så mange innsatte fikk tro på at det nytter å si fra, dokumentere det de opplever og fortelle historiene sine.": [
   "One of the things we’re proudest of is that so many people in prison came to believe that speaking up, documenting what happens to them and telling their stories can make a difference.",
   "最让我们自豪的事之一，是许多服刑人员开始相信，站出来发声、记录自己的遭遇、讲述自己的故事，确实可能带来改变。"
  ],
- "Fra innsiden ble det sendt rundt 80 innsynskrav.": [
-  "Around 80 requests for access to records were sent from inside prison.",
-  "服刑人员从狱中提交了约 80 份查阅资料申请。"
+ "Fra innsiden er det sendt flere innsynskrav.": [
+  "Several requests for access to records have been sent from inside prison.",
+  "服刑人员已从狱中提交多份查阅资料申请。"
  ],
  "Én dagbok, mange stemmer": [
   "One diary, many voices",
@@ -553,9 +553,9 @@ const WORDS = {
   "If we secure a book deal, we’ll share 80% of the book’s income among everyone who wrote a post. You’ll receive two shares for each post selected and one for each of your other posts.",
   "如果签订出版合同，我们会将本书收入的80%分给所有投稿人。每篇入选文章分得两份，每篇未入选文章分得一份。"
  ],
- "To tekster fra innsiden": [
-  "Two stories from inside",
-  "来自狱中的两篇文章"
+ "Les fra boken": [
+  "Read from the book",
+  "阅读书摘"
  ],
  "Utdrag": [
   "Excerpts",
