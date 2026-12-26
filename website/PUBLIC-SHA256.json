@@ -124,8 +124,8 @@
     "sha256": "4d9e6d2d5c9ae2ae30c5bac9c2678853c0b1d41249acce808d93e88f721abce4"
   },
   "assets/diary/2026-11-12-svar-til-regionen/page-06.webp": {
-    "bytes": 617618,
-    "sha256": "9925749af02635fbf4d99f93fff16f7255e6a2b098fac51b4d7528e9824a8aca"
+    "bytes": 616412,
+    "sha256": "ac464086c06ab24c0d2b1ba68003bdc57d7ac690ac917ea223ad66f5ed2808a2"
   },
   "assets/diary/2026-11-12-svar-til-regionen/page-07.webp": {
     "bytes": 9618,
@@ -2164,20 +2164,20 @@
     "sha256": "9bf27a50c191c36260dd9ef3c20b0691771270416e281ad084468545c858f49f"
   },
   "assets/review/music-room-notice-20260909-redacted.jpg": {
-    "bytes": 4372233,
-    "sha256": "03cdd538af8c3f7f578397fcd87cf31e2ec401eafd88e0e3ddcad769d4dd4730"
+    "bytes": 3143800,
+    "sha256": "751ac80964e30b6161fae8a2e84215c613fab649788dbbed69ab4bcdef6ed11e"
   },
   "assets/review/music-room-notice-20260909-transcript.txt": {
-    "bytes": 509,
-    "sha256": "8d52a48c70d1c7771f4d3ae0d2c3407098a9703912a59e0b48d5dd0bb3db2a7a"
+    "bytes": 519,
+    "sha256": "a77c2c26a0bab307783d5edbb2015a1ebc8e536e21c689e2e6edcf49dcc340f4"
   },
   "assets/review/o-dog-20261111-approved.webp": {
     "bytes": 229820,
     "sha256": "b0bf70b4653548c0baae5e66d12f6a1eee199dd26aa7d5ca3dedb1c0eb9f5a24"
   },
   "assets/review/redacted-originals/kampsport-avslag.png": {
-    "bytes": 906912,
-    "sha256": "7eb0e5e1682105fbb66a95785d6adf2d14db2fd300e57b0debf36d55eade430d"
+    "bytes": 815343,
+    "sha256": "2d02c88d4f98c216687f6aa7a1850e40817f46a04bf22c15c74b3a7895e01637"
   },
   "assets/review/redacted-originals/kampsport-soknad-side-1.png": {
     "bytes": 213176,
@@ -2192,8 +2192,8 @@
     "sha256": "0309e76a8c9f4f214a799b601768c5432a37053d3039d8b37712d8de4fe400eb"
   },
   "assets/review/redacted-originals/treningsbelte-avslag.png": {
-    "bytes": 319424,
-    "sha256": "a648999e49f68113b4514e73f2e4717618b3076a3f88ca7c6916dfc6dcfede81"
+    "bytes": 281435,
+    "sha256": "3ef77027508e49fab966cfe7bbc3daa1a1744760b45b059c45c9c5ef89256bef"
   },
   "assets/review/sbd-reference.png": {
     "bytes": 98901,
@@ -2840,8 +2840,8 @@
     "sha256": "b8b0d2ccb0941a349c04c221ade6501da23fe4d21b72e0ea64242da410ee005f"
   },
   "bergen-port/entries.js": {
-    "bytes": 124620,
-    "sha256": "15a9569d1527ee23c808443ff962f024f35a437d3c4e47dc46794a8d75af90b9"
+    "bytes": 124810,
+    "sha256": "5906ac1d0d05afe6b3324c831e792e5489459c746d4c7a0067cd873b18e75963"
   },
   "bergen-port/gate.css": {
     "bytes": 7899,
@@ -2924,16 +2924,16 @@
     "sha256": "86259f4b28a24b456c77a04642990d08ad84817487ba249a62bf52d431b107b8"
   },
   "dagbok/2026-11-07-gi-joe/index.html": {
-    "bytes": 19548,
-    "sha256": "e5521943c3b280b7bb1e9a7bc7a02ba337556042b52bca39d53a14314c65457d"
+    "bytes": 19559,
+    "sha256": "694bdc1c535190f85c5d6739fb92bae32c533821a2e5b3552e92283cbf9b20fc"
   },
   "dagbok/2026-11-09-vi-krever-svar/index.html": {
-    "bytes": 16194,
-    "sha256": "cc6afb74d02dc8081d570bbe6c1ee7c2139619b71a5beb3020645216f2f675cd"
+    "bytes": 16243,
+    "sha256": "209809b0c8397dc1efbfa9f2a59a489c23e6901c1c855ae210a24de8cbb8aa5c"
   },
   "dagbok/2026-11-11-o-dog/index.html": {
-    "bytes": 21125,
-    "sha256": "626579553e146f66451e3928dac2ea820897e85c498a82fe6c9ec45936ddcb1a"
+    "bytes": 21174,
+    "sha256": "d6ce1e3a73fb37c240829188ca1944c88a4a60d589f32acae775247fdedd06de"
   },
   "dagbok/2026-11-12-svar-til-regionen/index.html": {
     "bytes": 10089,
@@ -2956,8 +2956,8 @@
     "sha256": "4e1c5c05d4a3b12891adf632cb9a06271ffb57db70ecefb11b862611b4346522"
   },
   "dagbok/hit-men-ikke-lenger/index.html": {
-    "bytes": 2364119,
-    "sha256": "0dec4ff6c941828621763145b47802f1c0d4d8b7610b12e2bf2712483a0703f1"
+    "bytes": 2359437,
+    "sha256": "81377bfed4afbd52d0f2aef68bfc6e76f795a9b62af09086290b081ea9645e81"
   },
   "dagbok/index.html": {
     "bytes": 26440,
@@ -2980,16 +2980,16 @@
     "sha256": "c7dc9179d5e61703d1f41dad434a2e72d7e8acaf2d8c2d66c72538af7a94d4a2"
   },
   "dagbok/skoleplassen/index.html": {
-    "bytes": 19610,
-    "sha256": "cb7faa0a9e77593191b8ea78b079a619ad21a67996601c3b931c7a580a8be7b4"
+    "bytes": 19648,
+    "sha256": "ebb6dd8511eeb642b13532852cfbfd6c9c155bee82767908da9128cc12c7a003"
   },
   "dagbok/trening/index.html": {
-    "bytes": 17825,
-    "sha256": "da64369e5b6acd8be939060d1f369cfae54d109e5d6071c26c83806aeb67ddd0"
+    "bytes": 17856,
+    "sha256": "1f5606349f3145831fa25d7ee9ea32fb0d4632ef767a1e3a3002cc4cb2eba89f"
   },
   "dagbok/treningsbeltet/index.html": {
-    "bytes": 12270,
-    "sha256": "854230dc4cd2ab832f549dc6447b7b008b1c90f7333b94664bb0067cc165eac1"
+    "bytes": 12292,
+    "sha256": "f98093ffb1b1a4e4f47b62a3866b6351a5374fbf9a0ea31023a373ae7dd98aed"
   },
   "den-trojanske-hesten/index.html": {
     "bytes": 9049,
@@ -3780,16 +3780,16 @@
     "sha256": "2ff042895d656a6aa73797c5e58634e58968572334c60a6ca8dc6129a259fb01"
   },
   "en/dagbok/2026-11-07-gi-joe/index.html": {
-    "bytes": 19691,
-    "sha256": "fecd2f68a2615704958f4c133c4236444d1d62a92f4a17e84d8ea9f6b57e40ae"
+    "bytes": 19702,
+    "sha256": "3d13195cef629f2d723727bf19e29a40d290d199942a25da36abaa4645f98a4a"
   },
   "en/dagbok/2026-11-09-vi-krever-svar/index.html": {
-    "bytes": 16337,
-    "sha256": "54c1e0f9596532097127467fb1048ee53176db8d9aa8fe0922f9077dc3748d8c"
+    "bytes": 16386,
+    "sha256": "775c2226f96607fd49648513ce78793b0fff07501725b28866080bab550edd9d"
   },
   "en/dagbok/2026-11-11-o-dog/index.html": {
-    "bytes": 21256,
-    "sha256": "55ad9a1ac6bf837a860117f17c987ee35ee45538102ed0005e14e20a13586177"
+    "bytes": 21305,
+    "sha256": "75ef990b0f6a7205f24d8b9cf44af2bb217852da00d24cff18b14c4740edf1a1"
   },
   "en/dagbok/2026-11-12-svar-til-regionen/index.html": {
     "bytes": 10390,
@@ -3828,16 +3828,16 @@
     "sha256": "b4e215dfd7fb2ba36e8b42cbd36330679f9b8856730bcc259d7d9eac55d744d6"
   },
   "en/dagbok/skoleplassen/index.html": {
-    "bytes": 20503,
-    "sha256": "19d2a89961ead3f4b0c3482da674d6cc323d7f8faa2ada57e9087bb123d94777"
+    "bytes": 20541,
+    "sha256": "33d9eab7a2bd9a06aa6fa29ebe3756f03e74f785c67a35013658a4807c280b2a"
   },
   "en/dagbok/trening/index.html": {
-    "bytes": 18272,
-    "sha256": "b2e6940c74adeb4de3ac8ecb5007d9e4b31257409d0540870fa125ffbb268cf6"
+    "bytes": 18303,
+    "sha256": "df08902efe66ad471fc5c62ed63776af71f56eda4bd7141115e01297290abf8b"
   },
   "en/dagbok/treningsbeltet/index.html": {
-    "bytes": 12444,
-    "sha256": "016c93d73879f7e419618c206fdb7c5406b717bef3692d438a37422515823760"
+    "bytes": 12466,
+    "sha256": "1c897460924ddc96cde99ee5ffa6b43dbbc7b6e5ee899971f6396384349d7520"
   },
   "en/den-trojanske-hesten/index.html": {
     "bytes": 9106,
@@ -4096,8 +4096,8 @@
     "sha256": "b196c02b50039a84c34e31bd05c368a6d006c883c09d4ebde33a29cfed232076"
   },
   "i18n/yue-Hant.js": {
-    "bytes": 148974,
-    "sha256": "2d50995e0aae2df0e8602f82af4d3ceb9deabe5969de3d991346196508f16f1a"
+    "bytes": 149062,
+    "sha256": "b45accee64a1b8a058dfad126c38c95d4d94c1aad0a4f0920029fcfab5953df4"
   },
   "i18n/zh-Hans-journey.js": {
     "bytes": 30316,
@@ -4108,12 +4108,12 @@
     "sha256": "5f750e21b0fe06b75ad565c83bba3425183a6cd23746dfb0585dfa54cfc7d439"
   },
   "i18n/zh-Hans-public-complete.js": {
-    "bytes": 949307,
-    "sha256": "877f9e8c8666b1e30f0ee5ba713d4b9a160ee6453ecd31690f0e48c7bd3be9fa"
+    "bytes": 949653,
+    "sha256": "405418c2314e900c2b03586de1919a7ea68eb3322af1bb1b0f5ec8a770e785a7"
   },
   "i18n/zh-Hans.js": {
-    "bytes": 147126,
-    "sha256": "e147dcc660df901b23b69e8078e4bd9a5bd680d07e85b5cf49b7d381214d331f"
+    "bytes": 147214,
+    "sha256": "026763c49fae58ac9cded60eb5a895749a3882bfb84d2dfb3b3fde8bbd5baf0a"
   },
   "illustrasjoner/illustrasjon_02.png": {
     "bytes": 3118292,
@@ -4728,16 +4728,16 @@
     "sha256": "0b9a0ed782529aeb90600aaa0153d41fed3df96eff482327e565c8cf26781215"
   },
   "nedlastinger/musikkrom-oppslag-20260909-sladdet.pdf": {
-    "bytes": 1624397,
-    "sha256": "0aa7bc3b2b0a237358bc538ca02cf23368243b8077ae54962eeab83040ed02fa"
+    "bytes": 3158732,
+    "sha256": "8bc4854b6693ff024977044839f57b13595d32e5aa744ca5f13c56dee069838e"
   },
   "nedlastinger/soningshjelp-offline.zip": {
     "bytes": 1697408,
     "sha256": "17aac828ec58155679de338d60fc009eee8ecd9ae41e6fca3f1736bd82eb2d24"
   },
   "nedlastinger/svar-til-regionen-20261112-sladdet.pdf": {
-    "bytes": 4202328,
-    "sha256": "d76752ef46c0344b53d46c0a29cabae7f70dfe35066f09a371eb31151baf48ab"
+    "bytes": 5359346,
+    "sha256": "7092d3bb0f5e14eed8a3e7ac96b60c3d8155633c339c42cf77187773929ac16f"
   },
   "nytt/index.html": {
     "bytes": 17900,
@@ -4888,8 +4888,8 @@
     "sha256": "ec7de4d34a23657783155158fb59e2476e74da9bd246720cf12a91a11da2ba8f"
   },
   "site-search-data.js": {
-    "bytes": 536574,
-    "sha256": "cb4db353607af27d4c7175336f847c593648e0997cd415620030a161a391adb6"
+    "bytes": 536974,
+    "sha256": "5ff1f6cd09fb9191cd3e876c29453a77dca7855726046204e1afd6d19d016871"
   },
   "sitemap.xml": {
     "bytes": 11745,
