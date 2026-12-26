@@ -4,7 +4,7 @@
   "engine": "chromium",
   "synthetic": false,
   "file_overrides": false,
-  "manifest_sha256": "0ff978eac18c49629ca06b8f8a8d2fb36c60af070b2fc92a3a7378a54fce0426",
+  "manifest_sha256": "8d57fe08bb499849c51f1a6e9e1a040380dcb3354b5f1f515705a00a033d07a4",
   "entry": "/en/filmreisen/",
   "browser_version": "151.0.7922.34",
   "geometry": [
@@ -132,7 +132,6 @@
     "assets/journey/frame-runtime.mjs": "b5828e5cb1300771ba311176b6741b7de9ac644337b0f005149bc52a5422e6ed"
   },
   "environment": "Headless Linux, 390 x 844 mobile viewport, touch emulation and DPR 1. No physical device.",
-  "loaded_entry_sha256": "6e11911a78137f97be86ea0a8052b1291a016d3fc8cb0d9f8b649f4f9b20ef2c",
   "unavailable_backend": [
     {
       "path": "/api/events",
@@ -145,6 +144,7 @@
       "scope": "Production migration handler. No analytics delivery."
     }
   ],
+  "loaded_entry_sha256": "6e11911a78137f97be86ea0a8052b1291a016d3fc8cb0d9f8b649f4f9b20ef2c",
   "resize": [
     {
       "hero_width": 390,
@@ -167,7 +167,7 @@
       "rootProgress": 0.0008277060250442536,
       "rootHeight": 15983,
       "actualTop": 0,
-      "settle_ms": 49.6
+      "settle_ms": 47.4
     },
     {
       "hero_width": 390,
@@ -179,7 +179,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 31.2
+      "settle_ms": 57.1
     }
   ],
   "viewport_resize_preserved": true,
@@ -205,7 +205,7 @@
       "rootProgress": 0.0008129831881212419,
       "rootHeight": 8539,
       "actualTop": 0,
-      "settle_ms": 75.4
+      "settle_ms": 66.9
     },
     {
       "hero_width": 390,
@@ -217,7 +217,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 36.0
+      "settle_ms": 45.3
     }
   ],
   "orientation_preserved": true,
@@ -287,7 +287,7 @@
       390,
       844
     ],
-    "runtime_evidence": "video-frame-callback",
+    "runtime_evidence": "video-frame-callback+seeked",
     "reference_decode": "independent HTMLVideoElement from original HTTP source",
     "reference_media_time": 1.125,
     "source_dimensions": [
@@ -514,7 +514,7 @@
   ],
   "source_hashes": {
     "dagbok/2026-11-07-gi-joe/index.html": "037b492e143d629ee58842f68cde6e3c05e63857c802bca51621c8d456f51d4d",
-    "dagbok/2026-11-09-vi-krever-svar/index.html": "41ee66d1f327b4d93447f470ea180ab786a268767b34b4dcfd8ebd5863c701fa",
+    "dagbok/2026-11-09-vi-krever-svar/index.html": "bd675be744bc981c21f707247f0cd9ee317bd5d1f8ee94b16d235362cad494cb",
     "dagbok/2026-11-11-o-dog/index.html": "84883dd3f002ca4d45eb8470c0287a722090c5c32253c6c7ef57b0e0590d5b0b",
     "dagbok/2026-11-12-svar-til-regionen/index.html": "64e16b53d512b6ae3722a89484db7c829530f734638a6c0b769bd43ae28a9e4f",
     "dagbok/alarmen/index.html": "6d796172395efbadc9189953ea1f6e7aebfed61c3d9e6febb53b0355efaba0f4",
@@ -529,7 +529,7 @@
     "dagbok/trening/index.html": "58e4c5f03a85fb0816938c34531a5ee24f107ea6e9b1edcc73f6e56a5feab8c5",
     "dagbok/treningsbeltet/index.html": "306816bc17ca02c11625f0bc1e0a9f0b501ba65a6b76719141fafd77d051ecb1",
     "en/dagbok/2026-11-07-gi-joe/index.html": "f17abadb48e4563c5b81ae0d8c5276d373b592bb57030ffd56f6aa2f03b47805",
-    "en/dagbok/2026-11-09-vi-krever-svar/index.html": "18f88dc9e6448826ead38528114566939e645eb17b2a3757c73d24bebdb02ab3",
+    "en/dagbok/2026-11-09-vi-krever-svar/index.html": "b4af7ce0cb193a31dbee693a6516ac4e9ffa974d154311f17b6b9fa5c372b14b",
     "en/dagbok/2026-11-11-o-dog/index.html": "b4e568adfaa10e834d94f6186511ae7963285bf7837994a6ac1bd393d41234e4",
     "en/dagbok/2026-11-12-svar-til-regionen/index.html": "ee9c83bc14007e2414171f4154fd7029596adf1b77cccba3f1c8eadba783b032",
     "en/dagbok/alarmen/index.html": "d28194c9563e31dec1c22cf1e93866acc301d79e75ce2d44ba32a61cc00bc979",
@@ -551,7 +551,7 @@
     },
     "dagbok/2026-11-09-vi-krever-svar/index.html": {
       "archived_sha256": "ff3e415d872ac5bab309dabfcd21d5c065910d4a138698759e1b44f17d950edb",
-      "corrected_sha256": "41ee66d1f327b4d93447f470ea180ab786a268767b34b4dcfd8ebd5863c701fa",
+      "corrected_sha256": "bd675be744bc981c21f707247f0cd9ee317bd5d1f8ee94b16d235362cad494cb",
       "exact_identifier_substitutions": 3,
       "approved_bergen_byline": false
     },
@@ -635,7 +635,7 @@
     },
     "en/dagbok/2026-11-09-vi-krever-svar/index.html": {
       "archived_sha256": "3952d51563555a32ef7f22ceb9946aa35efc0cbf095e737cca026d8f1e216cf6",
-      "corrected_sha256": "18f88dc9e6448826ead38528114566939e645eb17b2a3757c73d24bebdb02ab3",
+      "corrected_sha256": "b4af7ce0cb193a31dbee693a6516ac4e9ffa974d154311f17b6b9fa5c372b14b",
       "exact_identifier_substitutions": 3,
       "approved_bergen_byline": false
     },
@@ -781,15 +781,15 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 250.325439453125,
-        "painted_height": 333.7621154785156,
+        "painted_width": 249.52557373046875,
+        "painted_height": 332.6955261230469,
         "sampled_colors": 255,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
       "source_sha256": "d40a3426d8d45eea91d8af6f3add73e6c8c91fcdcac4fc07e4c8b9f6d94254ec",
       "screenshot": "home-chromium-en-1440.jpg",
-      "screenshot_sha256": "84aa2a4897bb46b28be39d64b3f94314f10209cd9f2351df0742872a3fba7f56",
+      "screenshot_sha256": "ec1215838a5e111c64af93dba381226e791f177682f641a5f4b05594b8481d27",
       "physical_iPhone": false,
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
@@ -835,7 +835,7 @@
         }
       },
       "latest_published": "2026-12-03",
-      "diary_scroll": 2,
+      "diary_scroll": 10,
       "navigation": [
         "/en/dagbok/",
         "/rom/inmaite/?lang=en",
@@ -844,18 +844,18 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 135.3974609375,
-        "painted_height": 180.52471923828125,
+        "painted_width": 135.25253295898438,
+        "painted_height": 180.33148193359375,
         "sampled_colors": 255,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
       "source_sha256": "d40a3426d8d45eea91d8af6f3add73e6c8c91fcdcac4fc07e4c8b9f6d94254ec",
       "screenshot": "home-chromium-en-390.jpg",
-      "screenshot_sha256": "66deeb18d26d4b60181b56484ee76425cd84531038ade926eaf0ddd24652b42a",
+      "screenshot_sha256": "0a758be08a430b774135b115aa1f85de039150a986f763118ec21bb28925dfdc",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-chromium-en-390.jpg",
-      "gallery_screenshot_sha256": "90c982bac78408baa345054fb461d6297869f3c147dcfcb897c43f229c68279b",
+      "gallery_screenshot_sha256": "8bd09dfca97be3509dda6353fdce9fbe8b2fb213dbc478cce57502326b0bbf98",
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
       "share_platform_count": 1,
@@ -909,18 +909,18 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 111.28076934814453,
-        "painted_height": 148.3743896484375,
+        "painted_width": 111.15681457519531,
+        "painted_height": 148.20904541015625,
         "sampled_colors": 255,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
       "source_sha256": "d40a3426d8d45eea91d8af6f3add73e6c8c91fcdcac4fc07e4c8b9f6d94254ec",
       "screenshot": "home-chromium-en-320.jpg",
-      "screenshot_sha256": "106f20638ee7fbcbbf59603dfeebf29f863a409626cd621b266aa0df1f0f8d02",
+      "screenshot_sha256": "b10de698e60bb9e92a63f0a9fb924c1c61f4cebda622b25402cfd6d375578bdf",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-chromium-en-320.jpg",
-      "gallery_screenshot_sha256": "89d42b269bdd9d043f475a447344c5807b1bdbec692b9610c4e6867c4027fc45",
+      "gallery_screenshot_sha256": "8c02da291af12a2790b4ff9ecdb5709ddf0e83bb89c268b21bcf1210c6cb2513",
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
       "share_platform_count": 1,
@@ -933,5 +933,5 @@
       ]
     }
   },
-  "at": "2026-12-26T12:29:07.936747+00:00"
+  "at": "2026-12-26T14:46:58.412371+00:00"
 }
