@@ -1,9 +1,19 @@
 """Checks for existing December diary requirements retained in the production gate."""
 
 from pathlib import Path
-import hashlib, json
+import hashlib, json, re
 from lxml import html
 from playwright.async_api import expect
+
+
+# The approved newsletter block may be appended below an article, and nothing else.
+# Its two exact forms, Norwegian and English, are pinned here; the article bytes above it
+# stay locked against the archive exactly as before.
+SUBSCRIBE_BLOCK = re.compile(rb'<div class="ppt-subscribe">.*?</div>\n', re.S)
+SUBSCRIBE_APPROVED = {
+    "2bddec203017791a2d41d966fe279ada5b69d5f744bbd44e53208dae1ba63347",
+    "6a3e254eafde535d1ca4449332a48e9514d3dcbca59b1adcf6aac92677369e60",
+}
 
 
 # Exact pre-redaction and combined file hashes, independent of the generated manifest.
@@ -160,11 +170,20 @@ async def measure(browser, page, root, origin, manifest, baseline):
                 expected = expected.replace(byline, updated, 1)
                 confirmed_byline = True
         checked = hash256(content)
+        article = content
+        if not original:
+            found = SUBSCRIBE_BLOCK.search(article)
+            if found:
+                if hash256(found.group(0)) not in SUBSCRIBE_APPROVED:
+                    raise ValueError("Unapproved newsletter block " + path)
+                article = article.replace(found.group(0), b"", 1)
+                if SUBSCRIBE_BLOCK.search(article):
+                    raise ValueError("Repeated newsletter block " + path)
         if not original and path in PRIVACY_REVISIONS:
             before, after = PRIVACY_REVISIONS[path]
-            if hash256(expected) != before or checked != after:
+            if hash256(expected) != before or hash256(article) != after:
                 raise ValueError("Unexpected privacy revision " + path)
-        elif content != (expected if original else without_withdrawn(path, expected)):
+        elif article != (expected if original else without_withdrawn(path, expected)):
             raise ValueError("Unapproved article-byte change " + path)
         if checked != manifest[path]["sha256"]:
             raise ValueError("Unapproved article-byte change " + path)
