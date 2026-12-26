@@ -10,6 +10,8 @@ from playwright.async_api import expect
 # Its two exact forms, Norwegian and English, are pinned here; the article bytes above it
 # stay locked against the archive exactly as before.
 SUBSCRIBE_BLOCK = re.compile(rb'<div class="ppt-subscribe">.*?</div>\n', re.S)
+# The cookieless visit-count tag: this exact byte string, at most once per page.
+MEASUREMENT_TAG = b'<script defer src="/_vercel/insights/script.js"></script>'
 SUBSCRIBE_APPROVED = {
     "2bddec203017791a2d41d966fe279ada5b69d5f744bbd44e53208dae1ba63347",
     "6a3e254eafde535d1ca4449332a48e9514d3dcbca59b1adcf6aac92677369e60",
@@ -179,6 +181,9 @@ async def measure(browser, page, root, origin, manifest, baseline):
                 article = article.replace(found.group(0), b"", 1)
                 if SUBSCRIBE_BLOCK.search(article):
                     raise ValueError("Repeated newsletter block " + path)
+            if article.count(MEASUREMENT_TAG) > 1:
+                raise ValueError("Repeated measurement tag " + path)
+            article = article.replace(MEASUREMENT_TAG, b"", 1)
         if not original and path in PRIVACY_REVISIONS:
             before, after = PRIVACY_REVISIONS[path]
             if hash256(expected) != before or hash256(article) != after:
