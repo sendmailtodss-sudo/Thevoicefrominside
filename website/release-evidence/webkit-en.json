@@ -4,7 +4,7 @@
   "engine": "webkit",
   "synthetic": false,
   "file_overrides": false,
-  "manifest_sha256": "0ff978eac18c49629ca06b8f8a8d2fb36c60af070b2fc92a3a7378a54fce0426",
+  "manifest_sha256": "8d57fe08bb499849c51f1a6e9e1a040380dcb3354b5f1f515705a00a033d07a4",
   "entry": "/en/filmreisen/",
   "browser_version": "26.5",
   "geometry": [
@@ -97,7 +97,7 @@
       ],
       "runtime_evidence": "video-frame-callback",
       "reference_decode": "independent HTMLVideoElement from original HTTP source",
-      "reference_media_time": 0.010416,
+      "reference_media_time": 0,
       "source_dimensions": [
         1280,
         720
@@ -124,9 +124,9 @@
   ],
   "errors": [],
   "loaded_files": {
+    "assets/journey/hero.js": "066c378ef6cb214b01da9592d389d85f8d450c964375209212fbbcd6f9f72da4",
     "assets/journey/journey.css": "66d7981ba90861605cd89dbe59d66201f9ba5ce1e1abb5bcecde413a64d0e839",
     "assets/journey/journey.js": "01ecbca4434a5378f3cd1f5a344902ad2cb8de3768ed3702f7e5eef3c467f53a",
-    "assets/journey/hero.js": "066c378ef6cb214b01da9592d389d85f8d450c964375209212fbbcd6f9f72da4",
     "assets/journey/hero.css": "d9819f72db6cfb5b2368bc84a2a86e012bfd43f3728a57d65102170721fcc9f6",
     "assets/journey/timeline.mjs": "c1c9b862290c19164f13a9fc78dbd51fe65abd195ec6324b6cf53ed58c5f4a7c",
     "assets/journey/frame-runtime.mjs": "b5828e5cb1300771ba311176b6741b7de9ac644337b0f005149bc52a5422e6ed"
@@ -167,7 +167,7 @@
       "rootProgress": 0.0008277060250442536,
       "rootHeight": 15983,
       "actualTop": 0,
-      "settle_ms": 97
+      "settle_ms": 110
     },
     {
       "hero_width": 390,
@@ -179,7 +179,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 64
+      "settle_ms": 103
     }
   ],
   "viewport_resize_preserved": true,
@@ -205,7 +205,7 @@
       "rootProgress": 0.0008129831881212419,
       "rootHeight": 8539,
       "actualTop": 0,
-      "settle_ms": 119
+      "settle_ms": 152
     },
     {
       "hero_width": 390,
@@ -217,7 +217,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 145
+      "settle_ms": 76
     }
   ],
   "orientation_preserved": true,
@@ -514,7 +514,7 @@
   ],
   "source_hashes": {
     "dagbok/2026-11-07-gi-joe/index.html": "037b492e143d629ee58842f68cde6e3c05e63857c802bca51621c8d456f51d4d",
-    "dagbok/2026-11-09-vi-krever-svar/index.html": "41ee66d1f327b4d93447f470ea180ab786a268767b34b4dcfd8ebd5863c701fa",
+    "dagbok/2026-11-09-vi-krever-svar/index.html": "bd675be744bc981c21f707247f0cd9ee317bd5d1f8ee94b16d235362cad494cb",
     "dagbok/2026-11-11-o-dog/index.html": "84883dd3f002ca4d45eb8470c0287a722090c5c32253c6c7ef57b0e0590d5b0b",
     "dagbok/2026-11-12-svar-til-regionen/index.html": "64e16b53d512b6ae3722a89484db7c829530f734638a6c0b769bd43ae28a9e4f",
     "dagbok/alarmen/index.html": "6d796172395efbadc9189953ea1f6e7aebfed61c3d9e6febb53b0355efaba0f4",
@@ -529,7 +529,7 @@
     "dagbok/trening/index.html": "58e4c5f03a85fb0816938c34531a5ee24f107ea6e9b1edcc73f6e56a5feab8c5",
     "dagbok/treningsbeltet/index.html": "306816bc17ca02c11625f0bc1e0a9f0b501ba65a6b76719141fafd77d051ecb1",
     "en/dagbok/2026-11-07-gi-joe/index.html": "f17abadb48e4563c5b81ae0d8c5276d373b592bb57030ffd56f6aa2f03b47805",
-    "en/dagbok/2026-11-09-vi-krever-svar/index.html": "18f88dc9e6448826ead38528114566939e645eb17b2a3757c73d24bebdb02ab3",
+    "en/dagbok/2026-11-09-vi-krever-svar/index.html": "b4af7ce0cb193a31dbee693a6516ac4e9ffa974d154311f17b6b9fa5c372b14b",
     "en/dagbok/2026-11-11-o-dog/index.html": "b4e568adfaa10e834d94f6186511ae7963285bf7837994a6ac1bd393d41234e4",
     "en/dagbok/2026-11-12-svar-til-regionen/index.html": "ee9c83bc14007e2414171f4154fd7029596adf1b77cccba3f1c8eadba783b032",
     "en/dagbok/alarmen/index.html": "d28194c9563e31dec1c22cf1e93866acc301d79e75ce2d44ba32a61cc00bc979",
@@ -551,7 +551,7 @@
     },
     "dagbok/2026-11-09-vi-krever-svar/index.html": {
       "archived_sha256": "ff3e415d872ac5bab309dabfcd21d5c065910d4a138698759e1b44f17d950edb",
-      "corrected_sha256": "41ee66d1f327b4d93447f470ea180ab786a268767b34b4dcfd8ebd5863c701fa",
+      "corrected_sha256": "bd675be744bc981c21f707247f0cd9ee317bd5d1f8ee94b16d235362cad494cb",
       "exact_identifier_substitutions": 3,
       "approved_bergen_byline": false
     },
@@ -635,7 +635,7 @@
     },
     "en/dagbok/2026-11-09-vi-krever-svar/index.html": {
       "archived_sha256": "3952d51563555a32ef7f22ceb9946aa35efc0cbf095e737cca026d8f1e216cf6",
-      "corrected_sha256": "18f88dc9e6448826ead38528114566939e645eb17b2a3757c73d24bebdb02ab3",
+      "corrected_sha256": "b4af7ce0cb193a31dbee693a6516ac4e9ffa974d154311f17b6b9fa5c372b14b",
       "exact_identifier_substitutions": 3,
       "approved_bergen_byline": false
     },
@@ -772,7 +772,7 @@
         }
       },
       "latest_published": "2026-12-03",
-      "diary_scroll": 140,
+      "diary_scroll": 846,
       "navigation": [
         "/en/dagbok/",
         "/rom/inmaite/?lang=en",
@@ -781,15 +781,15 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 250.55419921875,
-        "painted_height": 334.0671081542969,
+        "painted_width": 250.54638671875,
+        "painted_height": 334.05657958984375,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
       "source_sha256": "d40a3426d8d45eea91d8af6f3add73e6c8c91fcdcac4fc07e4c8b9f6d94254ec",
       "screenshot": "home-webkit-en-1440.jpg",
-      "screenshot_sha256": "ad39c022e72557f3bcd9189628d5cdd7e38bd0ea0aa0b563d7ba9e97860e0e75",
+      "screenshot_sha256": "336b7cb02cdc9069c322cdefbd839a86b15d3c2eebc29f149c01ae330238908d",
       "physical_iPhone": false,
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
@@ -836,7 +836,7 @@
         }
       },
       "latest_published": "2026-12-03",
-      "diary_scroll": 732,
+      "diary_scroll": 717,
       "navigation": [
         "/en/dagbok/",
         "/rom/inmaite/?lang=en",
@@ -845,18 +845,18 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 135.63552856445312,
-        "painted_height": 180.8421630859375,
+        "painted_width": 135.6597137451172,
+        "painted_height": 180.87445068359375,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
       "source_sha256": "d40a3426d8d45eea91d8af6f3add73e6c8c91fcdcac4fc07e4c8b9f6d94254ec",
       "screenshot": "home-webkit-en-390.jpg",
-      "screenshot_sha256": "a0c690fb53605ac693980649a4879c219fff962552f35bc713ab9f03910fcd41",
+      "screenshot_sha256": "3b7db8f684a37fd263312bdac43e2132ea94db4faedbd53c4346a5420b3e7cdd",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-webkit-en-390.jpg",
-      "gallery_screenshot_sha256": "bc5f2d073a9bc89395bfc9bf9609a6d905e3dc8dbb0d9d9fac6c12fa48df65cf",
+      "gallery_screenshot_sha256": "4c825335503779501954d2bdd6a4acbc319d80889a02d9398931bac303bfdebc",
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
       "share_platform_count": 1,
@@ -901,7 +901,7 @@
         }
       },
       "latest_published": "2026-12-03",
-      "diary_scroll": 369,
+      "diary_scroll": 181,
       "navigation": [
         "/en/dagbok/",
         "/rom/inmaite/?lang=en",
@@ -910,18 +910,18 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 111.33486938476562,
-        "painted_height": 148.446533203125,
+        "painted_width": 111.1198501586914,
+        "painted_height": 148.1597900390625,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
       "source_sha256": "d40a3426d8d45eea91d8af6f3add73e6c8c91fcdcac4fc07e4c8b9f6d94254ec",
       "screenshot": "home-webkit-en-320.jpg",
-      "screenshot_sha256": "65d25deb34f5b8798005208224538e9589ba5216701024dcb9e1bb70aa0c66c6",
+      "screenshot_sha256": "f4173ee2c2a29d2c07f3411c99ccd56ba09509a8cd2aa946bd72bfd544aa9cc9",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-webkit-en-320.jpg",
-      "gallery_screenshot_sha256": "688f407a00f90216a2ac0a17edaf28c02798c40e5aee10ce6b4451727a6bc92d",
+      "gallery_screenshot_sha256": "d783c903617366f95fbe87def574a6bea716dfcf8e32b47075cafb369112b5d4",
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
       "share_platform_count": 1,
@@ -934,5 +934,5 @@
       ]
     }
   },
-  "at": "2026-12-26T12:29:05.213486+00:00"
+  "at": "2026-12-26T14:46:56.219247+00:00"
 }
