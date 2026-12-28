@@ -8,8 +8,7 @@ const TEXT = {
   zh: { folg: '关注我们', liker: '👍 赞', kommenter: '💬 评论', del: '↗ 分享', knapp: '分享', sted: '卑尔根监狱', ikke: '尚未在 Facebook 发布', nav: ['关注日记', '关注画廊'] },
 };
 
-// Bare skribenter der fengselet er bekreftet får det vist.
-const BERGEN = ['260146', '260294'];
+// Daniel 28.12: alle innleggene er fra Bergen fengsel.
 // Til innlegget er delt, går «Liker» og «Kommenter» til dagbokens Facebook-side. data-fb på kortet gir lenken til selve innlegget.
 const PAGE = 'https://www.facebook.com/profile.php?id=61598232475500';
 
@@ -20,7 +19,7 @@ const cards = [...document.querySelectorAll('.door .post')].map(post => {
   row.innerHTML = '<span></span><a data-liker target="_blank" rel="noopener noreferrer"></a><a data-kommenter target="_blank" rel="noopener noreferrer"></a><a data-del target="_blank" rel="noopener noreferrer"></a>';
   post.append(row);
   let place = null;
-  if (BERGEN.includes(post.querySelector('.meta b')?.textContent.trim())) {
+  if (post.querySelector('.meta time')) {
     place = document.createElement('span');
     post.querySelector('.meta time').after(place);
   }
@@ -50,6 +49,26 @@ const left = document.createElement('i');
 left.className = 'soyle-bv';
 left.setAttribute('aria-hidden', 'true');
 document.querySelector('.page').append(left);
+
+const prisonRail = document.querySelector('.kanaler-fengsel'), galleryRail = document.querySelector('.kanaler-galleri');
+const channel = (rail, host) => rail.querySelector('a[href*="' + host + '"]');
+const tiktok = channel(prisonRail, 'tiktok'), substack = channel(prisonRail, 'substack');
+if (tiktok && substack) {
+  const gap = tiktok.cloneNode(true);
+  gap.removeAttribute('href');
+  gap.removeAttribute('aria-label');
+  gap.setAttribute('aria-hidden', 'true');
+  gap.style.visibility = 'hidden';
+  channel(galleryRail, 'youtube').after(gap);
+  galleryRail.append(substack.cloneNode(true));
+}
+
+// Skjoldet i fengselet er samme merke som i galleriet, boltet på veggen
+const bolted = document.createElement('i');
+bolted.className = 'skjold boltet';
+bolted.setAttribute('aria-hidden', 'true');
+bolted.innerHTML = '<b></b><b></b><b></b><b></b>';
+document.querySelector('.half.prison').append(bolted);
 
 // Skjoldet midt over galleriet
 const crest = document.createElement('i');

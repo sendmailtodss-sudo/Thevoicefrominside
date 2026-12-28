@@ -344,12 +344,12 @@
     "sha256": "b0ab7e463e5327a5b93a2739eef64a45840c4876331aa35502da4181cc2051b6"
   },
   "assets/front/v4/pynt.css": {
-    "bytes": 16729,
-    "sha256": "4e44c805c5f114b74f10f919085cdbace27fb7577a47df379bb73b18e7104d56"
+    "bytes": 18706,
+    "sha256": "6c8287f1b06aff97df7f3f3ffa3cafa00503dc1d7e40dc5a014e8bfdb528ad4d"
   },
   "assets/front/v4/pynt.mjs": {
-    "bytes": 5189,
-    "sha256": "3503a8d7ab08c077da410b03b22291624e61509c016132d2e953e9e88cbe344f"
+    "bytes": 6015,
+    "sha256": "7bc5c73505de282ebd5a048ee0a0fc774e418b14d5749757ef39bb67a5589033"
   },
   "assets/front/v4/rom.css": {
     "bytes": 10651,
@@ -376,20 +376,20 @@
     "sha256": "da0dd4af5992d6265e9486602c1853c37e988c5e4386a767ecd651bafd928b2c"
   },
   "assets/front/v4/soyle-marmor-h.png": {
-    "bytes": 447802,
-    "sha256": "cba40b28588b928d6ea21e1b873960a105b421b5dd6c70e441fd9cf42b2498e1"
+    "bytes": 537515,
+    "sha256": "49906f9e88ed632144aadcb78bd2c45b3f1656468d84e4eb4796151a85268713"
   },
   "assets/front/v4/soyle-marmor-mob-h.png": {
-    "bytes": 192369,
-    "sha256": "2c8a8160e538b609a8edf29698dc72a84bdfd8df8d68d6dbe0ba4af2a32cdf63"
+    "bytes": 196913,
+    "sha256": "9799eb2d1b31dc5b1708e3e6668f8dd051bf536d68b87433d3afdc015fe4c685"
   },
   "assets/front/v4/soyle-marmor-mob-v.png": {
-    "bytes": 190231,
-    "sha256": "6f1202b0beaf78bba8dcb9a11927d013d519016384cf29264b2ab7b8ff0112f0"
+    "bytes": 195413,
+    "sha256": "286b1bb1d12a2f3755d05adcd29e128d707d430a476555728156d5bb24592539"
   },
   "assets/front/v4/soyle-marmor-v.png": {
-    "bytes": 435621,
-    "sha256": "11ecbbba18ea3fef701779322b88404294d0fd3a959bba1d07834fd75cc78114"
+    "bytes": 533067,
+    "sha256": "c8d4e1245e8b13dfc6aa01e5927b6458a33a97d1fc2c79abe5d5ea704c7ad4e4"
   },
   "assets/front/v4/soyle.webp": {
     "bytes": 188956,
