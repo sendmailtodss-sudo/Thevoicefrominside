@@ -961,3 +961,12 @@ body[data-site-direction="art"].movement-workshop .card button {
   }
 }
 @media print { .sfi-room-return { display: none !important; } }
+
+/* Lyse bokser på mørke sider: teksten arvet lys farge og ble usynlig (også på den publiserte siden). */
+body.sfi-editorial:not(#_) :is(section.card,.private-banner,.status,.service-state,.banner,.notice,.privacy,.review-card,.review-boundary,.witness-ledger,.wl-status,.wl-warning,.contribution-draft,.contribution-draft__notice,.wc-box){color:#1d1a16}
+body.sfi-editorial:not(#_) :is(section.card,.private-banner,.status,.service-state,.banner,.notice,.privacy,.review-card,.review-boundary,.witness-ledger,.wl-status,.wl-warning,.contribution-draft,.contribution-draft__notice,.wc-box) :is(h1,h2,h3,h4,p,li,dt,dd,label,legend,small,strong,em,span,summary,figcaption,div):not(.metric,.metric *){color:#1d1a16!important}
+body.sfi-editorial:not(#_) :is(button,a.button) :is(span,strong,small){color:inherit!important}
+body.sfi-editorial:not(#_) main table th{color:#1d1a16!important}
+body.sfi-editorial:not(#_) .resource-card p{color:#cfd2d0!important}
+body.sfi-editorial:not(#_) .resource-card a{color:#1d1a16!important}
+body.sfi-editorial:not(#_) main #status:not(#__):not(:empty){color:#1d1a16!important}
