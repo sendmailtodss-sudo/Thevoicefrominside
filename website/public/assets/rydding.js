@@ -77,7 +77,7 @@
     document.body.append(bg,kr);document.documentElement.classList.add('sfi-bilder');
     // The case page must end on its recipient status link, so the credit sits just above it.
     const status=location.pathname.endsWith('/hit-men-ikke-lenger/')&&document.querySelector('main a[href="Mottakerstatus.html"]:last-of-type');
-    if(status) (status.closest('p')||status).before(kr);
+    if(status) (status.closest('footer')||status).before(kr);
   };
   document.readyState==='loading'?addEventListener('DOMContentLoaded',go):addEventListener('load',go);
 })();
