@@ -856,3 +856,6 @@ html:lang(zh) #door [data-comments]:after{content:'评论'}
 @container (max-width:270px){#door .fb a>span:last-child{display:none}}
 #door{container-type:inline-size}
 @container (max-width:210px){#door .post.linked .fb a{gap:2px}#door .fb svg:nth-of-type(2){margin-left:2px}#door .fb svg{width:14px}}
+.front-home .page>.five-tools .music{position:absolute;left:0;top:calc(var(--reach) + 52px);transform:translateX(-50%);display:inline-flex;align-items:center;justify-content:center}
+.music[aria-pressed=false] .on,.music[aria-pressed=true] .off{display:none}
+@media(max-width:960px){.front-home .page>.five-tools .music{position:relative;top:auto;transform:none;flex:none}}

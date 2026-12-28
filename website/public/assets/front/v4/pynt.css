@@ -1,0 +1,177 @@
+/* Forsiden slik Daniel valgte den i skissen 28.12: menyplater, fire søyler, kanaler på yttersøylene,
+   flagg, diamantring rundt spillknappen, høyttaler risset inn i søylen og innlegg som på Facebook. */
+
+/* Menyplatene: panserplater med skruer og blyskrift mot fengselet, gullplater mot galleriet */
+.front-home :is(header.five nav,footer .foot-group)>a{background:radial-gradient(circle 3.5px at 9px 50%,#9aa0a3 0 22%,#15181a 24% 36%,#70777b 38% 62%,#000 68% 86%,#0000),
+    radial-gradient(circle 3.5px at calc(100% - 9px) 50%,#9aa0a3 0 22%,#15181a 24% 36%,#70777b 38% 62%,#000 68% 86%,#0000),
+    linear-gradient(180deg,#3b4043,#2a2e31 45%,#1c1f21 55%,#26292b)!important;border:1px solid #07090a!important;border-radius:2px!important;color:#dcdfdc!important;text-transform:uppercase!important;letter-spacing:.055em!important;text-shadow:0 -1px 0 #000!important;box-shadow:inset 0 1px 0 #ffffff38,inset 0 -2px 0 #0009,inset 0 0 0 3px #00000040,inset 0 0 0 4px #ffffff14,0 2px 1px #000c,0 7px 14px #0009!important}
+.front-home nav.gallery-menu>a,.front-home footer div.gallery-foot>a{background:radial-gradient(circle 3.5px at 9px 50%,#fff0c4 0 20%,#6b531f 24% 40%,#d9bd74 44% 66%,#5a4417 72% 86%,#0000),
+    radial-gradient(circle 3.5px at calc(100% - 9px) 50%,#fff0c4 0 20%,#6b531f 24% 40%,#d9bd74 44% 66%,#5a4417 72% 86%,#0000),
+    linear-gradient(104deg,#8f7232,#d8bc72 18%,#f3e2a8 34%,#c4a355 52%,#e8d08c 70%,#a2833c)!important;border:1px solid #6d531c!important;border-radius:2px!important;color:#2f2108!important;text-transform:uppercase!important;letter-spacing:.1em!important;text-shadow:0 1px 0 #fff3c8!important;font-variant-ligatures:none!important;box-shadow:inset 0 1px 0 #fff8dc,inset 0 -1px 0 #6f561f,inset 0 0 0 4px #7a5f2599,0 2px 1px #6b5424aa,0 7px 14px #4a371055!important}
+/* skruene sitter nå i selve platen */
+.front-home :is(header.five nav,footer .foot-group)>a::before,.front-home :is(header.five nav,footer .foot-group)>a::after{content:none!important}
+.front-home .nbm em{font-style:normal!important;color:#ff4550!important}
+.front-home .five .foot-group .five-social>a,.front-home .five-social>a{border-radius:2px!important}
+
+/* Søylene */
+.soyle-b,.soyle-m{position:absolute!important;display:block!important;pointer-events:none!important;background-size:100% 100%!important;background-repeat:no-repeat!important;z-index:3!important}
+.front-home :is(header.five,.gallery-menu,.five-foot){z-index:701!important}
+
+/* Kanalene, rett på yttersøylene */
+.kanaler{position:absolute!important;z-index:702!important;display:flex!important;flex-direction:column!important;align-items:center!important;gap:12px!important;width:62px!important;font:700 11px/1.2 "Big Shoulders Display","Microsoft YaHei",sans-serif!important}
+.kanaler b{font-size:12px!important;letter-spacing:.04em!important;text-transform:uppercase!important;white-space:nowrap!important}
+.kanaler a{display:flex!important;flex-direction:column!important;align-items:center!important;gap:2px!important;width:62px!important;min-height:50px!important;color:inherit!important;text-decoration:none!important;border-radius:6px!important}
+.kanaler svg{width:36px!important;height:36px!important;border-radius:9px!important;box-shadow:0 2px 5px #0007!important}
+.kanaler a:hover svg{filter:brightness(1.15)!important}
+.kanaler a:focus-visible{outline:3px solid var(--focus)!important;outline-offset:2px!important}
+.kanaler-fengsel{color:#fff!important;text-shadow:0 1px 3px #000!important}
+.kanaler-galleri{color:#3a2a08!important;text-shadow:0 1px 0 #fff8!important;font-family:Georgia,"SimSun",serif!important;font-weight:400!important}
+.ig-def{position:absolute!important}
+
+/* Flaggene */
+.front-home .page>.five-tools .lang button{width:52px!important;height:35px!important;min-width:0!important;min-height:0!important;padding:0!important;border-radius:2px!important;font-size:0!important;color:transparent!important;border:1px solid #3b3a36!important;filter:saturate(.8) brightness(.88)!important;box-shadow:0 0 0 2px #0006,0 1px 0 3px #ffffff30!important;background:none center/100% 100% no-repeat!important}
+.front-home .page>.five-tools .lang button[lang=zh]{background-image:url(flagg-zh.svg)!important}
+.front-home .page>.five-tools .lang button[lang=en]{background-image:url(flagg-en.svg)!important}
+.front-home .page>.five-tools .lang button[lang=nb]{background-image:url(flagg-no.svg)!important}
+.front-home .page>.five-tools .lang button[aria-pressed=true]{background-color:transparent!important;border:2px solid #e2bd62!important;filter:none!important;box-shadow:0 0 0 1px #5d4612,0 0 12px #f0cf7a99!important}
+.front-home .page>.five-tools .lang button:focus-visible{outline:3px solid #ffe79c!important;outline-offset:5px!important}
+
+/* Spillknappen med diamantring */
+.front-home .page>.five-tools .play{position:static!important;overflow:visible!important;margin:0!important;width:78px!important;height:78px!important;transform:none!important;border-radius:50%!important;background:url(play-diamant.svg) center/100% no-repeat!important;box-shadow:0 5px 12px #0009!important}
+.front-home .five-tools .play::before,.front-home .five-tools .play::after{content:none!important}
+
+/* Lyd: tegn risset inn i søylen, uten plate bak */
+.front-home .page>.five-tools :is(.music,.listen-room){position:static!important;transform:none!important;width:46px!important;height:46px!important;min-height:46px!important;margin:0!important;padding:2px!important;display:grid!important;place-items:center!important;background:none!important;border:0!important;border-radius:6px!important;box-shadow:none!important;color:#1d1a15!important;cursor:pointer!important;filter:drop-shadow(.6px 1.3px 0 #fff9)!important}
+.front-home .page>.five-tools .music svg{width:42px!important;height:42px!important}
+.front-home .page>.five-tools .listen-room svg{width:30px!important;height:30px!important}
+.front-home .page>.five-tools .music[aria-pressed=true]{color:#f0cd6c!important;filter:drop-shadow(0 1px 0 #4a3509) drop-shadow(0 0 2px #4a3509)!important}
+.front-home .page>.five-tools .music[aria-pressed=true] .off,.front-home .page>.five-tools .music[aria-pressed=false] .on{display:none!important}
+.front-home .page>.five-tools .music[aria-pressed=true] .on{display:inline!important}
+.front-home .page>.five-tools :is(.music,.listen-room):focus-visible{outline:3px solid #ffe79c!important;outline-offset:2px!important}
+
+/* Innleggene i porten: kort som på Facebook (skissens port C) */
+html body #door.door{background:#18191a!important;border-radius:2px!important}
+html body #door ol{display:flex!important;flex-direction:column!important;gap:8px!important;padding:8px!important}
+html body #door .post{height:auto!important;min-height:0!important;flex:0 0 auto!important;justify-content:flex-start!important;gap:6px!important;padding:9px 12px!important;border-radius:10px!important;background:#242526!important;box-shadow:none!important;color:#e4e6eb!important;font-family:"Segoe UI",Helvetica,Arial,sans-serif!important}
+html body #door .post .meta{display:flex!important;align-items:center!important;flex-wrap:wrap!important;column-gap:.4em!important;min-height:30px!important;padding-left:40px!important;background:url(../diamant.png) 0 50%/28px no-repeat!important;font:400 12px/1.35 "Segoe UI",Helvetica,Arial,sans-serif!important;letter-spacing:0!important;color:#b0b3b8!important}
+html body #door .post .meta b{color:#e4e6eb!important;font-weight:600!important}
+html body #door .post .tt{font:700 clamp(16px,1.4vw,20px)/1.2 "Segoe UI",Helvetica,Arial,sans-serif!important;color:#e4e6eb!important;letter-spacing:0!important}
+html body #door .post .handling{display:flex!important;justify-content:space-between!important;align-items:center!important;gap:8px!important;border-top:1px solid #3e4042!important;padding-top:4px!important;font-size:12px!important;color:#b0b3b8!important}
+html body #door .post .handling a{position:relative!important;z-index:1!important;display:inline-flex!important;align-items:center!important;gap:5px!important;min-height:30px!important;padding:0 6px!important;font-weight:600!important;font-size:13px!important;border-radius:4px!important}
+html body #door .post .handling a:hover{background:#3a3b3c!important}
+html body #door .post a:focus-visible{outline-color:#ffe79c!important}
+.front-home .slot.t,.front-home .grip{display:none!important}
+
+@media(min-width:961px){
+  .soyle-b{top:0!important;bottom:0!important;right:50%!important;width:7.43%!important;background-image:url(soyle-betong.png)!important}
+  .front-home .half.gallery{position:relative!important}
+  .soyle-m.v{top:0!important;bottom:calc(-82px - clamp(22px,2.45cqw,52px))!important;left:0!important;width:15.56%!important;background-image:url(soyle-marmor-v.png)!important}
+  .soyle-m.h{top:0!important;bottom:calc(-82px - clamp(22px,2.45cqw,52px))!important;right:0!important;width:15.56%!important;background-image:url(soyle-marmor-h.png)!important}
+  .front-home .page>.five-tools{position:absolute!important;left:50%!important;top:268px!important;transform:translateX(-50%)!important;display:flex!important;flex-direction:column!important;align-items:center!important;width:90px!important;height:auto!important;gap:20px!important;padding:0!important;z-index:706!important;background:none!important;border:0!important;box-shadow:none!important}
+  .front-home .page>.five-tools .lang{position:static!important;transform:none!important;flex-direction:column!important;gap:20px!important;margin:0!important}
+  .kanaler-fengsel{left:10px!important;top:285px!important}
+  .kanaler-galleri{right:10px!important;top:285px!important}
+  .front-home .five{padding-right:56px!important}
+  .front-home .gallery-menu{padding-left:56px!important}
+  .front-home header.five nav>a{font-size:18px!important;padding:0 19px!important}
+  .front-home nav.gallery-menu>a{font-size:14px!important;letter-spacing:.03em!important;padding:0 16px!important}
+}
+@media(min-width:961px) and (max-width:1300px){
+  .front-home header.five nav{gap:6px!important}
+  .front-home header.five nav>a{font-size:15px!important;padding:0 15px!important;letter-spacing:.02em!important}
+  .front-home nav.gallery-menu>a{font-size:12px!important;padding:0 15px!important;letter-spacing:0!important}
+  .front-home :is(.prison-foot,.gallery-foot)>a{padding:0 16px!important;font-size:13px!important;letter-spacing:.02em!important}
+}
+@media(max-width:960px){
+  .soyle-b{top:0!important;right:0!important;width:14.9%!important;height:157.5vw!important;background-image:url(soyle-betong-mob.png)!important}
+  .front-home .half.gallery{position:relative!important}
+  .soyle-m{top:0!important;height:calc(100% + 121px)!important;width:16.4%!important}
+  .soyle-m.v{left:0!important;background-image:url(soyle-marmor-mob-v.png)!important}
+  .soyle-m.h{right:0!important;background-image:url(soyle-marmor-mob-h.png)!important}
+  .kanaler{width:44px!important;gap:4px!important}
+  .kanaler b,.kanaler small{display:none!important}
+  .kanaler a{width:44px!important;min-height:44px!important;justify-content:center!important}
+  .kanaler svg{width:28px!important;height:28px!important;border-radius:7px!important}
+  .kanaler-fengsel{left:0!important;top:236px!important}
+  .kanaler-galleri{right:0!important;top:240px!important}
+  .front-home .page>.five-tools{gap:6px!important;padding:12px 4px!important;z-index:703!important}
+  .front-home .page>.five-tools .lang{display:flex!important;gap:7px!important;margin:0!important;padding:0!important}
+  .front-home .page>.five-tools .lang button{width:42px!important;height:30px!important}
+  .front-home .page>.five-tools .play{width:62px!important;height:62px!important}
+  .front-home .page>.five-tools .listen-room svg{width:26px!important;height:26px!important}
+  .front-home .page>.five-tools .music svg{width:34px!important;height:34px!important}
+  .front-home header.five nav>a{font-size:15px!important;padding:0 15px!important;letter-spacing:.02em!important}
+  .front-home header.five nav>a.nbm{flex:1 0 100%!important}
+  .front-home nav.gallery-menu>a{font-size:14px!important;letter-spacing:.03em!important;padding:0 14px!important}
+  html body #door .post .tt{font-size:16px!important}
+  html body #door .post .handling{font-size:11px!important}
+}
+@media(max-width:380px){
+  .front-home .page>.five-tools .lang button{width:34px!important;height:26px!important}
+  .front-home .page>.five-tools .lang{gap:6px!important}
+  .front-home .page>.five-tools .play{width:54px!important;height:54px!important}
+  .front-home .page>.five-tools :is(.music,.listen-room){width:44px!important}
+}
+
+/* ro i midten: ingen skruer eller glimt på flagg, lyd og spill */
+.front-home .page>.five-tools button::before,.front-home .page>.five-tools button::after,.front-home .page>.five-tools .play::before,.front-home .page>.five-tools .play::after{content:none!important}
+.front-home .page>.five-tools .music{order:1!important}
+.front-home .page>.five-tools .listen-room{order:2!important}
+.front-home .page>.five-tools .listen-room>*{display:none!important}
+.front-home .page>.five-tools .listen-room::before{content:""!important;position:static!important;width:28px!important;height:28px!important;border-radius:0!important;box-shadow:none!important;background:currentColor!important;-webkit-mask:url(hodetelefon.svg) center/contain no-repeat!important;mask:url(hodetelefon.svg) center/contain no-repeat!important}
+
+/* gallerisidens bunnplater og kortene på smale skjermer */
+@media(min-width:961px){.front-home .five-foot div.gallery-foot>a{padding:0 20px!important;font-size:13px!important;letter-spacing:.05em!important}}
+@media(max-width:960px){
+  .front-home .five-foot div.gallery-foot>a{padding:0 2px!important;font-size:12px!important;letter-spacing:.02em!important}
+  html body #door .post .handling{flex-wrap:wrap!important;row-gap:0!important}
+  html body #door .post .handling span{flex:1 0 100%!important}
+}
+@media(max-width:960px){.front-home .five-foot div.gallery-foot{padding-inline:17%!important}}
+@media(max-width:420px){.front-home .five-foot div.gallery-foot a{padding-inline:8px!important;font-size:12px!important;letter-spacing:0!important}}
+
+/* Identitetsmerket: ett skjold midt over galleriet, i samme høyde som i fengselet (Daniel 28.12, B) */
+.half.gallery>.skjold{position:absolute;left:0;right:0;top:172px;height:111px;z-index:4;pointer-events:none;background:url(/assets/room-top-krone.png) center/contain no-repeat;filter:drop-shadow(0 4px 5px #0006)}
+@media(max-width:960px){.half.gallery>.skjold{top:168px;height:62px}}
+html body #door .post .handling{flex-wrap:wrap!important;row-gap:0!important}
+html body #door .post .handling span{display:block!important;flex:1 0 100%!important;font-size:11px!important}
+@media(max-width:960px){
+  .front-home footer.five-foot div.foot-group.prison-foot{grid-template-columns:auto auto auto auto!important;padding-inline:8%!important}
+  .front-home footer.five-foot div.foot-group.gallery-foot{grid-template-columns:repeat(4,minmax(0,1fr))!important;padding-inline:14%!important;gap:4px!important}
+  .front-home footer.five-foot div.foot-group>a{padding-inline:7px!important;font-size:12px!important;letter-spacing:0!important;min-width:0!important}
+  html body #door .post .meta{font-size:11px!important;column-gap:.25em!important}
+  html body #door .post .meta b{font-size:11px!important}
+  html body #door .post .handling a{gap:3px!important;padding:0 2px!important;font-size:11px!important}
+}
+@media(max-width:960px){
+  .front-home footer.five-foot div.prison-foot>a{background:linear-gradient(180deg,#3b4043,#2a2e31 45%,#1c1f21 55%,#26292b)!important}
+  .front-home footer.five-foot div.gallery-foot>a{background:linear-gradient(104deg,#8f7232,#d8bc72 18%,#f3e2a8 34%,#c4a355 52%,#e8d08c 70%,#a2833c)!important}
+  html body #door .post .meta :is(time,span,b){font-size:11px!important}
+}
+/* Kanaler med lik skrift på begge sider, toppmenyene midt i sin halvdel (Daniel 28.12) */
+.front-home .kanaler-galleri{font-family:"Big Shoulders Display","Microsoft YaHei",sans-serif!important;font-weight:700!important}
+@media(min-width:961px){.front-home header.five.five{padding-inline:56px!important}.front-home nav.gallery-menu.gallery-menu{padding-inline:56px!important}}
+.front-home .kanaler.kanaler-galleri,.front-home .kanaler.kanaler-galleri :is(b,a,small){color:#3a2a08!important;text-shadow:0 1px 0 #fff!important}
+/* Utgave B: søylene er de som ligger i bakgrunnsbildene, uten noe oppå */
+.front-home .soyle-b,.front-home .soyle-m{display:none!important}
+@media(min-width:961px){
+.front-home header.five.five{gap:6px!important;padding-inline:0!important}
+.front-home header.five.five>a{font-size:18px!important;padding-inline:19px!important}
+.front-home nav.gallery-menu.gallery-menu{padding-inline:0!important}
+.front-home nav.gallery-menu.gallery-menu>a{font-size:14px!important;letter-spacing:.03em!important;padding-inline:14px!important}
+.front-home .kanaler.kanaler-galleri{top:316px!important}
+}
+@media(min-width:961px){.front-home header.five.five,.front-home nav.gallery-menu.gallery-menu{display:flex!important;justify-content:center!important}.front-home header.five.five>a,.front-home nav.gallery-menu.gallery-menu>a{flex:0 0 auto!important;width:auto!important;min-width:0!important}}
+@media(min-width:961px){
+.front-home header.five.five nav{display:flex!important;justify-content:center!important;gap:6px!important}
+.front-home header.five.five nav>a{flex:0 0 auto!important;width:auto!important;min-width:0!important;font-size:18px!important;padding-inline:19px!important}
+.front-home nav.gallery-menu.gallery-menu>a{padding-inline:21px!important}
+}
+/* Samme søyle på alle fire kanter (kopiert piksel for piksel), marmor og gull i galleriet */
+.front-home,.front-home *{--facade:url('/assets/front/v4/fasade-lik.webp')!important;--museum:url('/assets/front/v4/lysgaard-lik.webp')!important}
+.lik{display:none}
+@media(min-width:961px){
+.lik{display:block;position:absolute;top:0;bottom:0;width:7.43%;z-index:3;pointer-events:none;background:url(lik-betong.webp) 0 0/100% 100% no-repeat}
+.lik-1{left:0}.lik-2{left:42.57%;transform:scaleX(-1)}.lik-3{left:50%;background-image:url(lik-marmor.webp)}.lik-4{right:0;transform:scaleX(-1);background-image:url(lik-marmor.webp)}
+}
+@media(min-width:961px){.lik{z-index:702!important}.front-home .kanaler{z-index:704!important}.front-home header.five.five nav>a{padding-inline:13px!important}}

@@ -81,3 +81,8 @@ body.sfi-editorial-music[data-site-direction="art"] :is(.wc-main, .wc-dialog) :f
     border-color: #777;
   }
 }
+
+/* Mørke bokser i verkstedet må ha lys tekst, også når galleriets lyse tema er lagt over. */
+body .wc-main :is(.wc-status,.wc-status *,.wc-box,.wc-post,.wc-box :is(h2,h3,p,label,legend,small,li,span),.wc-post :is(h2,h3,p,small,span)){color:#f5eee1!important}
+body .wc-main :is(.wc-note,.wc-note *,.wc-reason,.wc-reason *){color:#f5eee1!important}
+body .wc-footer{color:#4a4238!important}

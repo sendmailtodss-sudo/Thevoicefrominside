@@ -67,9 +67,9 @@ const WORDS = {
   "If we secure a publishing deal, a curator will select 99 diary entries for “99 problemer og 1 ass. direktør” (99 Problems and One Assistant Director). The diary will continue online, including entries that don’t make the book.",
   "如果签下出版合同，将由一位策展人从日记中选出 99 篇文章，编入《99 problemer og 1 ass. direktør》（《99 个问题和一位副监狱长》）。网络日记将继续更新，未入选的文章也会保留。"
  ],
- "Planen er å dele 80 % av bokinntektene mellom alle som har skrevet innlegg. Hvert innlegg som kommer med i boka, gir to andeler. Hvert øvrige innlegg gir én.": [
-  "The plan is to share 80% of the book income among everyone who contributed entries. Each selected entry earns two shares. Every other entry earns one.",
-  "我们计划把图书收入的 80% 分给所有投稿者。每篇入选文章计两份，其余每篇计一份。"
+ "Planen er å dele 80 % av bokinntektene mellom alle som har skrevet innlegg. Har du minst én tekst i boka, får du to andeler til sammen, ellers én andel.": [
+  "The plan is to share 80% of the book income among everyone who contributed entries. If at least one of your texts is in the book, you get two shares in total; otherwise you get one.",
+  "我们计划把图书收入的 80% 分给所有投稿者。只要您有至少一篇文章入选本书，您总共获得两份；否则获得一份。"
  ],
  "Les om bokprosjektet": [
   "Explore the book project",
@@ -549,9 +549,9 @@ const WORDS = {
   "80% for the writers",
   "作者共享80%的收入"
  ],
- "Får vi en bokavtale, deler vi 80 % av bokinntektene mellom alle som har skrevet innlegg. Du får to andeler for hvert innlegg som blir valgt, og én for hvert av de andre.": [
-  "If we secure a book deal, we’ll share 80% of the book’s income among everyone who wrote a post. You’ll receive two shares for each post selected and one for each of your other posts.",
-  "如果签订出版合同，我们会将本书收入的80%分给所有投稿人。每篇入选文章分得两份，每篇未入选文章分得一份。"
+ "Får vi en bokavtale, deler vi 80 % av bokinntektene mellom alle som har skrevet innlegg. Har du minst én tekst i boka, får du to andeler til sammen, ellers én andel.": [
+  "If we secure a book deal, we’ll share 80% of the book’s income among everyone who wrote a post. If at least one of your texts is in the book, you get two shares in total; otherwise you get one.",
+  "如果签订出版合同，我们会将本书收入的80%分给所有投稿人。只要您有至少一篇文章入选本书，您总共获得两份；否则获得一份。"
  ],
  "Les fra boken": [
   "Read from the book",

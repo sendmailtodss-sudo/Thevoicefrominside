@@ -1,0 +1,23 @@
+body.sfi-speil{background:linear-gradient(180deg,#0b0e1085,#0b0e10d9 45%,#0b0e10f2),url('/design-assets/saksbord.webp') center/cover fixed!important;color:#eee9df}
+body.sfi-speil>header:not(.room-top){border:0;color:#f3ece1}
+.sp-intro{width:min(1240px,94%);margin:28px auto 0;display:grid;gap:22px}
+.sp-hero{padding:clamp(8px,3vw,28px) clamp(4px,2vw,20px)}
+.sp-hero h2{font:500 clamp(2.1rem,5.2vw,4.3rem)/1.08 Georgia,serif;max-width:18ch;margin:.35em 0;color:#fff;text-wrap:balance}
+.sp-ingress{font-size:clamp(1.1rem,1.8vw,1.35rem);max-width:58ch;margin:0}
+.sp-merke{display:inline-block;background:#f6ce8a;color:#172229;font-weight:800;border-radius:999px;padding:6px 16px}
+.sp-kort{background:linear-gradient(160deg,#1b2023e8,#121619f2);border:1px solid #ffffff14;border-radius:26px;box-shadow:0 24px 60px #000a;padding:clamp(20px,3vw,40px)}
+.sp-kort h3{font:500 clamp(1.5rem,2.6vw,2.2rem)/1.15 Georgia,serif;color:#f6ce8a;margin:0 0 18px}
+.sp-rutenett{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.sp-rute{background:#0d1113;border-radius:18px;padding:18px;display:grid;gap:8px;align-content:start}
+.sp-rute strong{font-size:1.15rem;color:#fff}.sp-rute span{color:#cfc9bd}
+.sp-steg{list-style:none;padding:0;margin:20px 0;display:grid;gap:10px}
+.sp-steg li{display:flex;gap:14px;align-items:center;margin:0}
+.sp-steg b{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#f6ce8a;color:#172229}
+.sp-knapp{display:inline-block;background:#f6ce8a;color:#172229!important;font-weight:750;border-radius:18px;padding:14px 22px;text-decoration:none}
+.sp-note{color:#cfc9bd;font-size:15px;margin:18px 0 0;max-width:72ch}
+body.sfi-speil main>section{border-radius:26px!important;box-shadow:0 24px 60px #000a}
+body.sfi-speil main>section.example{background:linear-gradient(160deg,#1d2a33,#131b21);border:1px solid #ffffff14}
+body.sfi-speil #local{background:linear-gradient(160deg,#1b2023e8,#121619f2);border:1px solid #ffffff14;padding:clamp(20px,2.5vw,38px);color:#eee9df}
+body.sfi-speil .check{background:#0d1113;border-radius:18px}
+body.sfi-speil #local :is(select,textarea,input[type=file],button){border-radius:18px;background:#0d1113;color:#fff;border-color:#ffffff2a}
+body.sfi-speil #study-analyze{background:#f6ce8a;color:#172229}

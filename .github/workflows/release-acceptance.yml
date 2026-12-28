@@ -38,3 +38,13 @@ jobs:
           export QA_CHROMIUM=/usr/bin/google-chrome-beta
           "$RUNNER_TEMP/venv/bin/python" website-tools/qa/journey-acceptance.py --root website --out "$RUNNER_TEMP/receipts"
           "$RUNNER_TEMP/venv/bin/python" website-tools/qa/certify-journey.py --root website --proofdir "$RUNNER_TEMP/receipts" --write
+      - name: Save the measured proof files
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: release-proof
+          path: |
+            website/RELEASE-ACCEPTANCE.json
+            website/release-evidence
+            ${{ runner.temp }}/receipts
+          if-no-files-found: warn

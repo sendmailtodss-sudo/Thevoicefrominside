@@ -1,0 +1,157 @@
+/* Rettelser etter designkritikken 28.12.2026. Ta bort denne fila og rydding.js for å angre. */
+/* 1. Uferdige rom vises ikke før de virker. Sidene ligger urørt på samme adresse. */
+a[href^="/kunstner/"],a[href^="/en/artist/"],a[href^="/originalverk/"],a[href^="/en/original-art/"],a[href^="/butikk/"],a[href^="/en/shop/"],li:has(>a:only-child[href^="/kunstner/"],>a:only-child[href^="/originalverk/"],>a:only-child[href^="/butikk/"]){display:none!important}
+/* Deler av Bidra som trenger en servertjeneste som ikke finnes. */
+#community-invitation,#community-create,#community-gallery,#community-moderation,#community-detail,#audio-letters,.al-root{display:none!important}
+/* 2. Menyen på mobil: alle valg synlige, ingenting kuttet. */
+@media(max-width:700px){
+ .room-top{position:relative!important}
+ .room-top .rt-tabs{flex-wrap:wrap!important;overflow:visible!important;-webkit-mask-image:none!important;mask-image:none!important;justify-content:center!important;gap:6px!important;padding:0 10px 10px!important}
+ .room-top .rt-tabs a,.room-top .rt-tabs button{padding:0 12px!important;font-size:15px!important}
+ .room-top .rt-bar{min-height:60px!important;padding-block:2px!important}
+ .room-top .rt-home,.room-top .rt-home img{width:36px!important;height:46px!important}
+ .room-top .rt-name>span{display:none!important}
+}
+/* 3. Løse knapper: små, rolige og på samme linje. */
+main .sfi-rg{display:inline-block!important;margin:0!important;vertical-align:middle}
+button[data-share-title-control],main .sfi-rg>button,div.sfi-rg:has(+*)>button{display:inline-flex!important;align-items:center;width:auto!important;min-height:44px;margin:6px 8px 6px 0!important;padding:0 16px!important;border:1px solid currentColor!important;border-radius:22px!important;background:transparent!important;color:inherit!important;font:600 15px/1 system-ui,sans-serif!important;opacity:.85;vertical-align:middle}
+/* 4. Større liten tekst. */
+html.has-room-top main :is(small,figcaption,.note,.meta,.eyebrow){font-size:max(15px,1em)!important;line-height:1.5}
+html.has-room-top main :is(p,li){line-height:1.65}
+/* 5. Felles mal for gallerirommene. */
+html.sfi-gallery body{background:#f8f3e8!important;color:#2b2419}
+html.sfi-gallery main :is(h1,h2,h3){font-family:"Noto Serif Display",Georgia,serif!important;font-weight:400;letter-spacing:0}
+html.sfi-gallery main :is(figure,details,img):not([class*="hero"]){border-radius:14px}
+/* 6. Dagboken: historiene først, søket under ett trykk. */
+html.sfi-diary .diary-sok{margin:8px 0 4px}
+html.sfi-diary .diary-sok>summary{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid #6b6252;border-radius:22px;cursor:pointer;font:600 16px system-ui,sans-serif;list-style:none}
+html.sfi-diary .diary-entry-row{border-radius:14px;padding-left:18px!important;padding-right:18px!important}
+html.sfi-diary .diary-entry-row :is(h2,h3,strong){font-size:clamp(26px,2.4vw,34px)!important;line-height:1.2}
+html.sfi-diary .diary-entry-row :is(p,span){font-size:max(16px,1em)!important}
+html.sfi-diary .diary-entry-row:first-child{display:block!important;margin:12px 0 26px;padding:34px clamp(18px,3vw,40px)!important;border:1px solid #6e5a36!important;background:linear-gradient(160deg,#22201c,#121315)!important}
+html.sfi-diary .diary-entry-row:first-child :is(h2,h3,strong){display:block;font-size:clamp(34px,4.6vw,56px)!important;margin:10px 0 14px}
+html.sfi-diary .diary-entry-row:first-child p{font-size:21px!important;max-width:36em}
+/* 7. Facebook og kanaler, likt forsiden. «Ikke delt» gjentas ikke på hvert kort. */
+.front-home .door .post .handling>span{display:none!important}
+html.sfi-diary .fb-linje{display:flex;justify-content:flex-end;margin:0 0 10px}
+html.sfi-diary .diary-entry-row[hidden]+.fb-linje{display:none}
+html.sfi-diary .diary-entry-row:first-child+.fb-linje{margin-top:-18px}
+html.sfi-diary .fb-linje a{display:inline-flex;align-items:center;min-height:44px;padding:0 6px;color:#e1b780!important;font:600 15px system-ui,sans-serif;text-decoration:none}
+html.sfi-diary nav.kanaler{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin:18px 0 6px}
+html.sfi-diary nav.kanaler b{font:600 15px system-ui,sans-serif;width:100%}
+html.sfi-diary nav.kanaler a{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:56px;color:inherit;text-decoration:none;font:12px system-ui,sans-serif}
+html.sfi-diary nav.kanaler svg{width:40px;height:40px}
+/* Rom som ikke er åpnet: ut av menyene, og ingen feilbokser. Sidene ligger på samme adresse. */
+a[href^="/advokatkonto/"],a[href^="/en/lawyer-account/"],a[href^="/advokatvalg/"],a[href^="/en/counsel-choice/"],a[href^="/verksted/fellesskap/"],a[href^="/en/verksted/community/"],a[href^="/signin-with-chatgpt"]{display:none!important}
+html.sfi-lukket main :is([role=status],[role=alert],.wc-status,.wc-note,.fund-status,.fund-error,#counsel-status,#creative-availability){display:none!important}
+.sfi-ikke-apnet{max-width:720px;margin:16px auto;padding:14px 20px;border-radius:14px;background:#f4ead2;color:#2b2114!important;text-align:center;font:600 16px/1.5 system-ui,sans-serif}
+body.sfi-feilrapport>.room-top{width:100vw;margin-left:calc(50% - 50vw)}
+html.kunst main .wc-intro,html.kunst main .wc-intro :is(p,h1,a){color:#2b2118!important;opacity:1!important}
+html.kunst main .wc-intro .wc-note{color:#f5eee1!important}
+a[href^="/gjennomgang/lagmannsrett/"],a[href^="/en/gjennomgang/lagmannsrett/"],a[href^="/gjennomgang/advokatkonto/"],a[href^="/en/gjennomgang/advokatkonto/"]{display:none!important}
+.sfi-vipps{display:block;border:0;background:#ff5b24!important;color:#fff!important;cursor:default;margin:16px auto}
+/* Daniel 28.12: juridiske rom finnes bare bak de tre dørene (Klagehjelp, Soningshjelp, Rettsspeil). Sidene ligger igjen, men uten lenker. */
+a[href^="/juridisk-motvekt"],a[href^="/en/juridisk-motvekt"],a[href^="/analyse/"],a[href^="/en/analysis/"],a[href^="/analyseverksted"],a[href^="/en/analyseverksted"],a[href^="/innsyn"],a[href^="/en/innsyn"]{display:none!important}
+/* Større skrift på forsiden */
+.gate-feed-item .meta,.gate-feed-item .meta *{font-size:16px!important}
+.gate-feed-item .handling a{font-size:16px!important}
+[data-folg]{font-size:17px!important;color:#fff!important;opacity:1!important;text-shadow:0 1px 3px #000}
+.sfi-illustrasjon{margin:18px 0 22px}.sfi-illustrasjon img{display:block;width:100%;height:auto;border-radius:18px;box-shadow:0 18px 50px rgba(0,0,0,.55)}.sfi-illustrasjon figcaption{font-size:13px;opacity:.8;margin-top:6px}
+/* Fengselsrom (Daniel 28.12): mørkt, fotografisk, runde flater, ingenting «papir på papir». */
+body.sfi-fengsel{background:linear-gradient(180deg,#0b0e1085,#0b0e10c4 60%,#0b0e10e0),url('/design-assets/saksbord.webp') center/cover fixed!important;color:#eee9df!important}
+body.sfi-fengsel::before,body.sfi-fengsel::after{display:none!important}
+body.sfi-fengsel main{background:transparent!important}
+body.sfi-fengsel main :is(.intro,#interview,aside,.layout>*){background:linear-gradient(160deg,#1b2023e8,#121619f2)!important;border:1px solid #ffffff14!important;border-radius:26px!important;box-shadow:0 24px 60px #000a,inset 0 1px 0 #ffffff12!important;color:#eee9df!important}
+body.sfi-fengsel main .intro{padding:28px clamp(18px,4vw,40px)!important;margin-top:18px}
+body.sfi-fengsel main .layout{border:0!important;background:none!important;box-shadow:none!important}
+body.sfi-fengsel main :is(h1,h2,h3,p,li,label,legend,summary,span,small,strong){color:#eee9df!important}
+body.sfi-fengsel main a{color:#f0c48f!important}
+body.sfi-fengsel main :is(button,a.button,input,textarea,select){border-radius:18px!important}
+body.sfi-fengsel main #interview button{background:linear-gradient(#353c40,#22272a)!important;border:1px solid #ffffff1f!important;box-shadow:0 8px 20px #0008,inset 0 1px 0 #ffffff1a!important;color:#fff!important;min-height:56px;transition:transform .15s}
+body.sfi-fengsel main #interview button:hover{transform:translateY(-2px);border-color:#c99b63!important}
+body.sfi-fengsel main #interview button *{color:inherit!important}
+body.sfi-fengsel main :is(input,textarea,select){background:#0d1113!important;color:#fff!important;border:1px solid #ffffff2a!important}
+body.sfi-fengsel main .pick{display:grid;grid-template-columns:1fr auto;align-content:center;text-align:left;row-gap:4px}
+body.sfi-fengsel main .pick small{grid-column:1;display:block;font-size:14px;font-weight:400;line-height:1.35;color:#c9c3b7!important}
+body.sfi-fengsel main .paper,body.sfi-fengsel main .paper :is(p,h2,h3){color:#1c1c1c!important}
+body.sfi-fengsel main .paper{border-radius:18px;background:#f7f4ec!important}
+body.sfi-fengsel main .rights{white-space:pre-line}
+body.sfi-fengsel main .note{background:#0d1113!important;color:#eee9df!important;border-color:#c99b63!important;border-radius:14px;padding:12px 16px}
+/* Samme mørke fengselsbakgrunn i alle fengselsrom (Daniel 28.12). */
+html body.sfi-fengsel,html.rt-stem body.sfi-fengsel,html body.sfi-fengsel.alt.room{background:linear-gradient(180deg,#0b0e1085,#0b0e10c4 60%,#0b0e10e0),url('/design-assets/saksbord.webp') center/cover fixed!important}
+body.alt.room.sfi-fengsel main.wall{background:transparent!important}
+body.alt.room.sfi-fengsel::before,body.alt.room.sfi-fengsel::after,body.alt.room.sfi-fengsel main.wall::before,body.alt.room.sfi-fengsel main.wall::after{display:none!important}
+body.alt.room.sfi-fengsel main>p,body.alt.room.sfi-fengsel main>h2{color:#eee9df!important}
+/* avstemningen */
+html.rt-stem body.sfi-fengsel main,body.sfi-fengsel.sfi-stem main{background:linear-gradient(160deg,#1b2023f2,#121619f7)!important;color:#eee9df!important;border-radius:26px!important;border:1px solid #ffffff14!important;box-shadow:0 24px 60px #000a!important;padding:clamp(18px,3vw,40px)}
+body.sfi-stem main :is(h1,h2,h3,p,label,summary,small,span){color:#eee9df!important}
+body.sfi-stem main a{color:#f0c48f!important}
+body.sfi-stem main :is(article,section,details){background:none!important;border-color:#ffffff1f!important;box-shadow:none!important}
+body.sfi-stem main :is(select,input,textarea){background:#0d1113!important;color:#fff!important;border-color:#ffffff2a!important;border-radius:18px}
+body.sfi-stem main button{border-radius:18px;background:#2c3337;color:#fff;border-color:#ffffff2a}
+body.sfi-stem main button[aria-pressed=true],body.sfi-stem main #signup{background:#f6ce8a;color:#172229}
+/* klagehjelp og InmAIte */
+body.sfi-fengsel.sfi-editorial-tool main#main{background:transparent!important}
+body.sfi-fengsel.sfi-editorial-tool main#main :is(section,article,fieldset,details,.sheet,.panel,.card){background:linear-gradient(160deg,#1b2023f2,#121619f7)!important;color:#eee9df!important;border-color:#ffffff1a!important;border-radius:22px!important}
+body.sfi-fengsel.sfi-editorial-tool main#main :is(h1,h2,h3,p,li,label,legend,summary,span,small,strong){color:#eee9df!important}
+body.sfi-fengsel.sfi-editorial-tool main#main a{color:#f0c48f!important}
+body.sfi-fengsel.sfi-editorial-tool main#main :is(input,textarea,select){background:#0d1113!important;color:#fff!important;border-radius:18px!important;border-color:#ffffff2a!important}
+body.sfi-fengsel.sfi-editorial-tool main#main button{border-radius:18px!important;background:#2c3337!important;color:#fff!important;border:1px solid #ffffff2a!important}
+body.sfi-fengsel.sfi-editorial-tool main#main button *{color:inherit!important}
+body.sfi-fengsel.sfi-editorial-tool main#main :is(legend,a,.back){background:transparent!important}
+body.alt.room.sfi-fengsel .half.prison,body.alt.room.sfi-fengsel .page{background:transparent!important}
+body.alt.room.sfi-fengsel .doors .cell,body.alt.room.sfi-fengsel .doors .cell :is(b,strong,h2,h3,p){color:#15181a!important;text-shadow:none!important}
+body.alt.room.sfi-fengsel .doors .cell{border-radius:22px!important;overflow:hidden}
+body.alt.room.sfi-fengsel .doors .way.steel,body.alt.room.sfi-fengsel .doors .way.steel :is(h2,p){color:#15181a!important;text-shadow:none!important}
+body.alt.room.sfi-fengsel .doors .way.steel{border-radius:22px!important}
+/* Daniel 28.12: bare Rettsspeil og forumet får være uferdige. Uferdige verksteder og originalsalg er ute av menyene (filene ligger igjen). */
+a[href^="/kunstner/"],a[href^="/en/artist/"],a[href^="/verksted/"],a[href^="/en/verksted/"],a[href^="/originalverk/"],a[href^="/en/original-art/"]{display:none!important}
+.availability>span{display:none}
+body.sfi-stem #msg{color:#2a1c05!important;text-shadow:none!important}
+body.sfi-stem #votes{margin:18px 0 6px}
+body.sfi-stem #votes button{min-height:56px;font-weight:700;font-size:19px;background:#efe6d2;color:#15181a;border:2px solid #efe6d2;border-radius:14px}
+body.sfi-stem #votes button[aria-pressed=true]{background:#f0c48f;border-color:#fff}
+/* Dagboken og Om aktivismen: samme fengselsbakgrunn som de andre fengselsrommene (Daniel 28.12). */
+html.sfi-murrom body{background:linear-gradient(180deg,#0b0e1085,#0b0e10c4 60%,#0b0e10e0),url('/design-assets/saksbord.webp') center/cover fixed!important}
+html.sfi-murrom body::before,html.sfi-murrom body::after{display:none!important}
+html.sfi-murrom body main{background:transparent!important}
+html.sfi-murrom.sfi-diary main#main,html.sfi-murrom body main#main>article.reading{background:linear-gradient(160deg,#1b2023f2,#121619f7)!important;border:1px solid #ffffff14!important;border-radius:26px!important;box-shadow:0 24px 60px #000a,inset 0 1px 0 #ffffff12!important}
+html.sfi-murrom.sfi-diary main#main{margin-block:22px!important;padding:clamp(16px,3vw,44px)!important;width:min(1140px,calc(100% - 24px))!important;box-sizing:border-box}
+/* Langbrevet «Hit, men ikke lenger» har egen hvit stil. Samme mørke rom, lesbar tekst. */
+html.sfi-murrom body>main:not(#main){background:linear-gradient(160deg,#1b2023f7,#121619fa)!important;color:#eee9df!important;border:1px solid #ffffff14;border-radius:26px;box-shadow:0 24px 60px #000a;margin-block:22px;width:min(53rem,calc(100% - 24px));color-scheme:dark}
+html.sfi-murrom body>main:not(#main) a{color:#f0c48f}
+html.sfi-murrom body>main:not(#main) :is(.law,.kontroll){background:#ffffff0d;border-color:#c99b63}
+html.sfi-murrom body>main:not(#main) .type{color:#f0c48f}
+/* Klagehjelp: ett mørkt felt, ikke ramme utenpå ramme (Daniel 28.12). */
+body.sfi-fengsel.sfi-editorial-tool main#main>:is(section,article,div){border:0!important;box-shadow:none}
+body.sfi-fengsel.sfi-editorial-tool main#main{border:0!important;box-shadow:none!important}
+body.sfi-fengsel.sfi-editorial-tool main#main,body.sfi-fengsel.sfi-editorial-tool main#main>*{outline:0!important}
+body.sfi-fengsel.sfi-editorial-tool main#main>:is(section,article,div){box-shadow:0 24px 60px #000a!important}
+/* 99 problemer: mindre tittel, så boken og teksten synes uten så mye rulling (Daniel 28.12). */
+body.sfi-fengsel.room main.wall h1.t99{font-size:clamp(2.1rem,4.6vw,3.7rem)!important;line-height:1.08!important;margin-block:0 .5rem!important}
+
+/* Utskrift: brevene skal alltid ut med svart tekst på hvitt papir */
+@media print{html body.sfi-fengsel,body.sfi-fengsel main,body.sfi-fengsel main #printout{background:#fff!important}body.sfi-fengsel main #printout,body.sfi-fengsel main #printout *{color:#000!important;background:none!important;border:0!important;box-shadow:none!important;text-shadow:none!important}}
+
+/* Fengselsbildene bak rommene (Daniels skisse 28.12) */
+.sfi-bg{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;background:#0b0c0e}
+.sfi-bg i{background-size:cover;background-position:center;margin:-70px;filter:grayscale(1) brightness(.6) contrast(1.15);-webkit-mask-image:radial-gradient(closest-side,#000 55%,transparent 100%);mask-image:radial-gradient(closest-side,#000 55%,transparent 100%)}
+.sfi-bg::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 62% 90% at 50% 45%,#0b0c0ee6 25%,#0b0c0e33 100%)}
+.sfi-bg b{position:absolute;z-index:1;right:-60px;bottom:-30px;width:min(620px,90vw);aspect-ratio:2/1;background-size:cover;background-position:center;filter:grayscale(1) brightness(.6);mix-blend-mode:screen;opacity:.55;-webkit-mask-image:radial-gradient(closest-side,#000 45%,transparent);mask-image:radial-gradient(closest-side,#000 45%,transparent)}
+.sfi-bg b.venstre{right:auto;left:-60px;transform:scaleX(-1)}
+@media(max-width:700px){.sfi-bg{grid-template-columns:1fr;grid-template-rows:repeat(4,1fr)}}
+html.sfi-bilder,html.sfi-bilder body,html.sfi-bilder.rt-stem body.sfi-fengsel,html.sfi-bilder body.sfi-fengsel.alt.room,html.sfi-bilder.sfi-murrom body{background:transparent!important}
+html.sfi-bilder{background:#0b0c0e!important}
+.sfi-kreditt{font:12px/1.6 system-ui,sans-serif;color:#b9b3a7;text-align:center;max-width:920px;margin:24px auto;padding:0 16px}
+.sfi-kreditt a{color:#e1b780}
+@media print{.sfi-bg,.sfi-kreditt{display:none}}
+
+/* Daniel 28.12: skjulte sider (se vercel.json) og delingstjenester uten egen konto. */
+a[href^="/statistikk/"],a[href^="/analyse/"],a[href^="/analyseverksted/"],a[href^="/gjennomgang/"],a[href^="/innsyn-i-makt/"],a[href^="/dagbok/musikkrommet/"],a[href^="/fight-for-whats-right/"],a[href^="/kunstsamfunnet/"],a[href^="/en/statistikk/"],a[href^="/en/analysis/"],a[href^="/en/analyseverksted/"],a[href^="/en/gjennomgang/"],a[href^="/en/review/"],a[href^="/en/innsyn-i-makt/"],a[href^="/en/dagbok/musikkrommet/"],a[href^="/en/fight-for-whats-right/"],a[href^="/en/art-community/"],[data-share="linkedin"],[data-share="bluesky"],[data-share="threads"],[data-share="whatsapp"],[data-share="telegram"]{display:none!important}
+.sfi-bak,.sfi-bak:visited{color:#e0372f!important;-webkit-text-fill-color:#e0372f!important}
+/* Filtered-out diary entries must stay hidden; the row styling above may not override that. */
+html.sfi-diary .diary-entry-row[data-diary-entry-row][hidden]{display:none!important}
+/* Long words in headings wrap, so phones with wider fonts do not get a sideways-scrolling page. */
+main :is(h1,h2,h3,h4){overflow-wrap:break-word;hyphens:auto}
+/* The front page script turns the English address into a full URL, so match the end of it too. */
+.hall .more a[href$="/kunstner/"],.hall .more a[href$="/en/artist/"]{display:none!important}

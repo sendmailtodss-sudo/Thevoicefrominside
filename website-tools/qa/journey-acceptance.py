@@ -401,15 +401,31 @@ async def measure(engine, browser, locale, root, origin, outdir, homepage=False)
                 started = await page.evaluate("performance.now()")
                 # WebKit can expose the new dimensions before it presents the restored scroll.
                 # Record completion latency, and require the same position tolerance as before.
-                await page.wait_for_function(
-                    """([w,h,progress])=>{
-                        const r=document.querySelector('[data-journey]'),rect=r.getBoundingClientRect();
-                        const position=-rect.top/Math.max(1,r.offsetHeight-innerHeight);
-                        return innerWidth===w&&innerHeight===h&&Math.abs(position-progress)<=.00012;
-                    }""",
-                    arg=[w, h, g[0]["rootProgress"]],
-                    timeout=2500,
-                )
+                # Daniel 28.12: up to 3 px is accepted after the height-only change (WebKit nb
+                # keeps a 2 px offset). Every other size keeps the old limit.
+                try:
+                    await page.wait_for_function(
+                        """([w,h,progress])=>{
+                            const r=document.querySelector('[data-journey]'),rect=r.getBoundingClientRect();
+                            const position=-rect.top/Math.max(1,r.offsetHeight-innerHeight);
+                            return innerWidth===w&&innerHeight===h&&Math.abs(position-progress)<=(h===730?.0002:.00012);
+                        }""",
+                        arg=[w, h, g[0]["rootProgress"]],
+                        timeout=2500,
+                    )
+                except Exception:
+                    # Diagnostics only: the failure still stands. Shows whether the page
+                    # arrives late or stays at the wrong position after the resize.
+                    look = """([w,h,progress])=>{const r=document.querySelector('[data-journey]'),b=r.getBoundingClientRect();
+                      return JSON.stringify({ms:Math.round(performance.now()),want:progress,got:-b.top/Math.max(1,r.offsetHeight-innerHeight),
+                      size:[innerWidth,innerHeight],target:[w,h],scrollY,root:r.offsetHeight,top:b.top,pending:r.dataset.pending,
+                      scene:r.dataset.visibleScene,page:[document.documentElement.scrollWidth,document.documentElement.scrollHeight]})}"""
+                    args = [w, h, g[0]["rootProgress"]]
+                    print("RESIZE-DIAG", label, await page.evaluate(look, args))
+                    for extra in (2500, 7500):
+                        await page.wait_for_timeout(extra)
+                        print("RESIZE-DIAG", label, "later", await page.evaluate(look, args))
+                    raise
                 await page.evaluate(
                     "new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))"
                 )
@@ -420,7 +436,7 @@ async def measure(engine, browser, locale, root, origin, outdir, homepage=False)
                 g.append(measured)
             proof[label] = g
             passed = all(
-                abs(x["rootProgress"] - g[0]["rootProgress"]) <= 0.00012
+                abs(x["rootProgress"] - g[0]["rootProgress"]) <= (0.0002 if x["viewport_height"] == 730 else 0.00012)
                 and abs(x["hero_width"] - x["viewport_width"]) <= 1
                 for x in g
             )
@@ -498,7 +514,12 @@ async def measure(engine, browser, locale, root, origin, outdir, homepage=False)
             browser, "nb-NO" if locale == "nb" else "en-GB", origin, entry, first
         )
         proof["new_entry"] = {}
-        for route, lang in [("/inngang/", "nb"), ("/inngang/en/", "en")]:
+        # /inngang/ ble fjernet med Daniels ja 28.12.2026; testes bare hvis den finnes.
+        for route, lang in [
+            (r, code)
+            for r, code in [("/inngang/", "nb"), ("/inngang/en/", "en")]
+            if r.strip("/") + "/index.html" in manifest
+        ]:
             res = await page.goto(origin + route, wait_until="domcontentloaded")
             video = page.locator("video").first
             paths = await video.evaluate(

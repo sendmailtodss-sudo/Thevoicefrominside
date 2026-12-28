@@ -75,8 +75,8 @@ async def inspect_front(pg, locale, origin, manifest, film, width, height):
     await pg.evaluate("document.fonts.ready")
     await expect(pg.locator("html")).to_have_attribute("lang", locale)
     routes = {
-        "nb": ["/dagbok/", "/rom/inmaite/", "/rom/99-problemer/"],
-        "en": ["/en/dagbok/", "/rom/inmaite/?lang=en", "/rom/99-problemer/?lang=en"],
+        "nb": ["/dagbok/", "/rom/inmaite/", "/rom/99-problemer/", "/norge-bak-muren/"],
+        "en": ["/en/dagbok/", "/rom/inmaite/?lang=en", "/rom/99-problemer/?lang=en", "/norge-bak-muren/?lang=en"],
     }
     links = pg.locator(".five nav a")
     expected = routes[locale]
@@ -194,7 +194,8 @@ async def inspect_gallery(pg, manifest, mobile):
     if "motiv=" not in work and work != "/kunstfellesskap/verk/gjenbruk/":
         raise ValueError(f"Sharing points to an incorrect work: {share}")
     artist = hall.locator(".more a").nth(1)
-    await expect(artist).to_be_visible()
+    # Daniel 28.12: the unfinished artist workshop stays out of view; the link must be hidden.
+    await expect(artist).to_be_hidden()
     if await artist.evaluate("a=>a.href.replace(location.origin,'')") != ("/en/artist/" if "/en/" in pg.url else "/kunstner/"):
         raise ValueError("Artist link is missing")
     card = hall.locator(".art").first

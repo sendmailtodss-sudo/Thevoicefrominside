@@ -1,0 +1,71 @@
+/* Enklere klageskjema (Daniel 28.12.2026). Hører til room.mjs. */
+body.sfi-fengsel.sfi-editorial-tool main#main #complaint{padding:clamp(1.1rem,3.5vw,2.6rem)}
+#main #complaint>h2{font-size:clamp(2rem,4.4vw,3.2rem);margin:.2rem 0 .5rem}
+#main #complaint .klage-enkel{max-width:44rem}
+#main #complaint .klage-enkel :is(label,p,button,input,select,textarea,summary,span,small,b){font-family:Inter,system-ui,"Noto Sans SC",sans-serif}
+#main #complaint .klage-enkel :is(label,summary){font-size:1.06rem;font-weight:600;line-height:1.45}
+#main #complaint .klage-enkel p{font-size:1rem;line-height:1.55}
+#main #complaint .klage-enkel .complaint-help{color:#cfc8bb!important}
+body.sfi-fengsel.sfi-editorial-tool main#main #complaint .klage-enkel>fieldset{background:none!important;border:0!important;box-shadow:none!important;padding:0;margin:1.2rem 0 0}
+body.sfi-fengsel.sfi-editorial-tool main#main #complaint .klage-enkel>fieldset>legend{font:400 clamp(1.6rem,3.4vw,2.1rem)/1.2 Georgia,serif;padding:0;margin:0 0 .4rem;outline:0}
+#main #complaint .klage-enkel .tool-stage{margin:.7rem 0 0;font-weight:400;color:#cfc8bb!important}
+/* Fremdrift */
+#main #complaint .klage-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;list-style:none;margin:1.2rem 0 0;padding:0;scroll-margin-top:150px}
+#main #complaint .klage-steps li{margin:0;padding:0}
+body.sfi-fengsel.sfi-editorial-tool main#main #complaint .klage-steps button{width:100%;min-height:48px;display:flex;align-items:center;justify-content:center;gap:.5rem;padding:.4rem .3rem;background:none!important;border:0!important;border-bottom:3px solid #ffffff38!important;border-radius:0!important;font-size:1rem;color:#d8d1c4!important;box-shadow:none}
+body.sfi-fengsel.sfi-editorial-tool main#main #complaint .klage-steps button[aria-current]{border-bottom-color:#f0c48f!important;color:#fff!important;font-weight:700}
+/* Tre veier inn */
+#main #complaint .klage-ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:.6rem 0 1.2rem}
+body.sfi-fengsel.sfi-editorial-tool main#main #complaint .klage-ways button{display:flex;flex-direction:column;align-items:flex-start;gap:.9rem;min-height:132px;padding:1.1rem;text-align:left;cursor:pointer}
+#main #complaint .klage-ways svg{width:32px;height:32px;fill:none;stroke:#f0c48f;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+#main #complaint .klage-ways :is(b,small){display:block}
+#main #complaint .klage-ways b{font-size:1.15rem}
+#main #complaint .klage-ways small{font-size:.95rem!important;font-weight:400;color:#cfc8bb!important;margin-top:.2rem}
+body.sfi-fengsel.sfi-editorial-tool main#main #complaint .klage-ways.is-chosen button{min-height:52px;flex-direction:row;align-items:center;padding:.6rem .9rem}
+#main #complaint .klage-ways.is-chosen small{display:none}
+#main #complaint .klage-ways.is-chosen svg{width:24px;height:24px}
+#main #complaint .klage-file{position:absolute;width:1px!important;height:1px;padding:0!important;opacity:0;pointer-events:none}
+/* Knapper */
+body.sfi-fengsel.sfi-editorial-tool main#main #complaint .klage-enkel button{margin:0;min-height:48px;font-size:1.05rem;cursor:pointer}
+body.sfi-fengsel.sfi-editorial-tool main#main #complaint .klage-enkel button:hover{border-color:#f0c48f!important}
+body.sfi-fengsel.sfi-editorial-tool main#main #complaint .klage-enkel button.form-next{background:#f0c48f!important;color:#17130c!important;border-color:#f0c48f!important;font-weight:700;padding:.8rem 1.6rem;justify-content:center}
+body.sfi-fengsel.sfi-editorial-tool main#main #complaint .klage-enkel button.form-next:disabled{opacity:.5}
+body.sfi-fengsel.sfi-editorial-tool main#main #complaint :is(button,input,select,textarea,summary):focus-visible{outline:3px solid #fff!important;outline-offset:3px}
+#main #complaint .klage-nav{margin:1.6rem 0 0}
+#main #complaint .klage-nav .form-next{min-width:9rem}
+body.sfi-fengsel.sfi-editorial-tool main#main #complaint #complaint-clear{background:none!important;border:0!important;text-decoration:underline;text-underline-offset:.25em;padding:.6rem 0;margin:1.4rem 0 0;font-size:1rem;color:#d8d1c4!important}
+/* Forslag fra vedtaket */
+#main #complaint .klage-chips{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:.6rem 0 .2rem}
+body.sfi-fengsel.sfi-editorial-tool main#main #complaint .klage-chips button{min-height:44px;font-size:1rem;padding:.3rem .9rem;border-color:#f0c48f80!important}
+/* Beskjeder og utvidelser */
+#main #complaint .klage-warn{margin:1rem 0;padding:.85rem 1.1rem;border-radius:14px;background:#f0c48f1f;color:#fff!important}
+#main #complaint .klage-gaps{font-weight:600;margin:1rem 0 .4rem;color:#f0c48f!important;scroll-margin-top:170px}
+#main #complaint .complaint-deadline-status{color:#f0dcc0!important;font-weight:400}
+#main #complaint .klage-enkel .complaint-status{color:#f0dcc0!important;font-weight:600}
+#main #complaint .klage-enkel .complaint-status:empty{display:none}
+body.sfi-fengsel.sfi-editorial-tool main#main #complaint .klage-enkel :is(.klage-more,.phone-help,.phone-help details){background:none!important;border:0!important;border-top:1px solid #ffffff26!important;border-radius:0!important;box-shadow:none!important;padding:0;margin:1.1rem 0 0}
+body.sfi-fengsel.sfi-editorial-tool main#main #complaint .klage-enkel :is(.klage-more,.phone-help)>summary{padding:.8rem 0;min-height:44px;box-sizing:border-box}
+#main #complaint .klage-enkel .complaint-grid{align-items:start;margin-top:1rem}
+#main #complaint .klage-enkel :is(input:not([type=checkbox]),select){min-height:50px;box-sizing:border-box}
+#main #complaint .klage-enkel :is(input,select,textarea){color-scheme:dark}
+#main #complaint .klage-enkel :is(textarea){min-height:8.5rem}
+#main #complaint .klage-enkel #complaint-output{min-height:26rem;font:1rem/1.6 Inter,system-ui,"Noto Sans SC",sans-serif}
+#main #complaint .complaint-review{background:#0d1113;border:0;border-radius:18px}
+#main #complaint .klage-enkel .complaint-actions,#main #complaint .klage-enkel .form-actions{gap:10px;margin:1.1rem 0 0}
+
+@media(max-width:600px){
+ #main #complaint>.room-back{margin-bottom:.2rem}
+ #main #complaint>.room-note{margin:.5rem 0 0}
+ #main #complaint .klage-steps{margin-top:.6rem;scroll-margin-top:12px}
+ #main #complaint .klage-gaps{scroll-margin-top:12px}
+ #main #complaint .klage-lead{display:none}
+ #main #complaint .klage-ways{grid-template-columns:1fr;gap:10px}
+ body.sfi-fengsel.sfi-editorial-tool main#main #complaint .klage-ways button{min-height:76px;flex-direction:row;align-items:center;width:100%}
+ #main #complaint .klage-ways.is-chosen{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ body.sfi-fengsel.sfi-editorial-tool main#main #complaint .klage-ways.is-chosen button{flex-direction:column;gap:.3rem;padding:.6rem .2rem;text-align:center}
+ #main #complaint .klage-ways.is-chosen b{font-size:.98rem}
+ body.sfi-fengsel.sfi-editorial-tool main#main #complaint .klage-steps button{flex-direction:column;gap:0;font-size:.875rem;padding:.3rem 0;overflow-wrap:normal;white-space:nowrap}
+ #main #complaint .klage-steps{gap:5px}
+ #main #complaint .klage-nav{flex-wrap:nowrap}
+ #main #complaint .klage-nav .form-next{flex:1}
+}

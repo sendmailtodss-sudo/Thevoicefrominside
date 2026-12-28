@@ -28,8 +28,8 @@ $('options').setAttribute('aria-label',t('Velg forslag','Choose a proposal','选
 $('label').textContent=t('Velg forslag','Choose a proposal','选择提案');
 $('why').textContent=t('Slik kan det gjøres','How it could work','具体做法');
 $('result').textContent=t('Offentlige resultater','Public results','公开结果');
-$('campaign').textContent=t('Facebook-utkast','Facebook draft','Facebook 帖子草稿');
-$('copy').textContent=t('Kopier utkast','Copy draft','复制草稿');
+$('campaign').textContent=t('Del på Facebook','Share on Facebook','分享到 Facebook');
+$('copy').textContent=t('Kopier teksten','Copy the text','复制文字');
 $('sourceLabel').textContent=t('Inspirert av','Inspired by','灵感来自');
 const ids = proposals.map(x=>x[0]);
 const rules=[
@@ -53,7 +53,13 @@ tr('consentText','Jeg samtykker uttrykkelig til at valget mitt, som kan røpe po
 tr('privacyTitle','Personvern og sletting','Privacy and deletion','隐私与删除');
 tr('privacy','Frivillig deltakelse. Kontoen brukes til å begrense dobbeltstemming. Vi lagrer kallenavn, en passordhash og en intern konto-ID. Innlogging varer i opptil 12 timer med en nødvendig informasjonskapsel. Stemme og samtykkeversjon knyttes til ID-en. Grunnlaget for avstemningen er uttrykkelig samtykke. Bare tall publiseres, men endringer i små grupper kan røpe valg. Trekk stemmen eller slett konto og stemmer når du vil. Data beholdes til da eller til målingen avsluttes og kontoene avvikles. Vercel og Supabase leverer drift og database i Frankfurt. Tekniske logger kan inneholde IP-adresse. Et avledet kjennetegn brukes til kortvarig forsøkssperre. Kontakt oss for innsyn, retting, sletting eller flytting. Du kan klage til Datatilsynet.','Participation is voluntary. We keep a nickname, password hash and internal ID to limit repeat votes. A necessary session cookie lasts up to 12 hours. Votes and consent version are linked to your ID with explicit consent. Only counts are published. Changes in small groups can reveal choices. Withdraw a vote or delete the account and its votes at any time. Data remains until then or until the poll and accounts are closed. Vercel and Supabase provide hosting and database services in Frankfurt. Technical logs may include IP addresses. A derived identifier briefly limits attempts. Contact us for access, correction, deletion or portability. You may complain to Datatilsynet.','自愿参与。为限制重复投票，保存昵称、密码哈希和内部编号。必要的登录 Cookie 最长有效12小时。经明确同意，选项及同意版本关联至账号。只公布统计数字，小群体内数字变化仍可能透露个人选择。可随时撤票或删除账号及选票。数据保留至撤回、删除或投票和账号服务结束。Vercel 和 Supabase 在法兰克福提供托管和数据库服务。技术日志可能包括 IP 地址，短期使用派生标识限制尝试次数。可联系申请查阅、更正、删除或转移，也可向挪威数据保护局投诉。');
 tr('controller','Behandlingsansvarlig · Daniel Stroenen','Controller · Daniel Stroenen','数据控制者 · Daniel Stroenen');
-let id,busy=false;
+// Stemmeknappene står rett under spørsmålet. Konto spørres det om først når noen trykker.
+const consentBox=$('consent').closest('label');
+$('question').after(consentBox,$('votes'),$('receipt'),$('msg'),$('login'));
+$('votes').setAttribute('role','group');$('votes').setAttribute('aria-label',t('Din stemme','Your vote','你的投票'));
+let id,busy=false,signedIn=false,pending=null;
+const mark=n=>[...$('votes').children].forEach((b,j)=>b.setAttribute('aria-pressed',String(j===n)));
+const signedView=on=>{signedIn=on;consentBox.hidden=!on;$('receipt').hidden=!on;$('voting').hidden=!on};
 async function run(action,fields={}){
  if(busy)return;
  busy=true;$('options').disabled=true;$('msg').textContent='';
@@ -64,18 +70,20 @@ async function run(action,fields={}){
   const state=await response.json();
   if(!response.ok||state.error){throw new Error(state.error||'unavailable')}
   if(action==='logout'||action==='erase'){location.reload();return}
-  $('login').hidden=state.signedIn;$('voting').hidden=!state.signedIn;
+  signedView(state.signedIn);$('login').hidden=state.signedIn||pending==null;
   $('password').value='';$('consent').checked=false;
   $('withdraw').hidden=state.choice==null;
   $('receipt').textContent=state.choice==null?t('Velg ett svar.','Choose one answer.','请选择一项。'):t('Registrert','Recorded','已记录')+' · '+choices[state.choice];
-  [...$('votes').children].forEach((b,j)=>b.setAttribute('aria-pressed',String(j===state.choice)));
-  $('closed').textContent=state.count+t(' stemmer',' votes',' 票')+(state.totals?'':t(' · Fordeling vises fra fem stemmer.',' · Breakdown shown from five votes.',' · 满五票后公布分布。'));
+  mark(state.signedIn?state.choice:pending);
+  $('closed').textContent=state.count+(state.count===1?t(' stemme',' vote',' 票'):t(' stemmer',' votes',' 票'))+(state.totals?'':t(' · Fordeling vises fra fem stemmer.',' · Breakdown shown from five votes.',' · 满五票后公布分布。'));
   $('bars').replaceChildren();
   state.totals?.forEach((n,j)=>{const bar=document.createElement('progress');bar.value=n;bar.max=state.count;bar.setAttribute('aria-label',choices[j]);$('bars').append(choices[j]+' · '+n+' ('+Math.round(n*100/state.count)+'%)',bar)});
   if(action==='withdraw')tr('msg','Stemmen er trukket.','Vote withdrawn.','已撤票。');
+  if((action==='login'||action==='signup')&&state.signedIn&&pending!=null){mark(pending);tr('msg','Du er inne. Kryss av samtykket og trykk «'+choices[pending]+'» for å sende stemmen.','You are signed in. Tick the consent box and press “'+choices[pending]+'” to send your vote.','已登录。请勾选同意，再按“'+choices[pending]+'”提交。')}
+  if(action==='vote')pending=null;
   if(action==='vote')tr('msg','Stemmen er telt. Du kan endre den her.','Vote counted. You can change it here.','已计票，可在此修改。');
  }catch(e){
-  if(e.message==='login'){$('voting').hidden=true;$('login').hidden=false}
+  if(e.message==='login'){signedView(false);$('login').hidden=false}
   $('msg').textContent=({account:t('Kontroller innloggingen eller velg et annet kallenavn.','Check your login or choose another nickname.','请核对登录信息或更换昵称。'),limit:t('For mange forsøk. Vent 15 minutter.','Too many attempts. Wait 15 minutes.','尝试过多，请等15分钟。'),login:t('Logg inn igjen.','Sign in again.','请重新登录。')})[e.message]||t('Fikk ikke bekreftet resultatet. Last inn på nytt.','Could not verify the result. Reload to check.','暂时无法确认结果，请刷新。');
  }finally{
   busy=false;$('options').disabled=false;document.querySelectorAll('button').forEach(b=>b.disabled=false);
@@ -85,7 +93,8 @@ async function run(action,fields={}){
 $('auth').onsubmit=e=>{e.preventDefault();run(e.submitter?.value||'login',{handle:$('handle').value.toLowerCase(),password:$('password').value})};
 $('logout').onclick=()=>run('logout');$('withdraw').onclick=()=>run('withdraw');
 $('erase').onclick=()=>{if(confirm(t('Slette kontoen og alle stemmene dine permanent?','Permanently delete your account and all your votes?','永久删除账号和所有选票？')))run('erase',{confirm:true})};
-choices.forEach((label,choice)=>{const b=document.createElement('button');b.textContent=label;b.onclick=()=>{
+choices.forEach((label,choice)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=()=>{
+ if(!signedIn){pending=choice;mark(choice);$('login').hidden=false;tr('msg','Du valgte «'+label+'». Logg inn eller opprett konto for å sende stemmen.','You chose “'+label+'”. Sign in or create an account to send your vote.','你选择了“'+label+'”。请登录或注册账号后提交。');$('handle').focus();return}
  if(!$('consent').checked){$('consent').focus();tr('msg','Les og bekreft samtykket først.','Read and confirm consent first.','请先阅读并勾选同意。');return}
  run('vote',{choice,consent:true});
 };$('votes').append(b)});
@@ -97,14 +106,14 @@ function show(){
  $('question').textContent=row[4];$('detail').textContent=row[5];
  const [section,body]=rules[ids.indexOf(id)];$('rules').textContent=body;
  $('law').href='https://lovdata.no/lov/2001-05-18-21/§'+section;$('law').textContent='Lovdata § '+section+' ↗';
- $('extra').hidden=section!==28;$('extra').href='https://www.kriminalomsorgen.no/getfile.php/4749141.823.7unjmmqpstbwnj/Forel%C3%B8pige%2Bf%C3%B8ringer%2Bkroppsvisitasjon%2B-%2Bkriminalomsorgen.pdf#page=3';$('extra').textContent=t('Føringer fra KDI','KDI guidance','KDI 指引')+' ↗';
+ $('extra').hidden=section!==28;$('extra').href='https://www.sivilombudet.no/wp-content/uploads/2020/10/Forelopig-foringer-om-undersokelse-av-innsatte-kroppsvisitasjon.pdf';$('extra').textContent=t('Føringer fra KDI','KDI guidance','KDI 指引')+' ↗';
  $('source').parentElement.hidden=!row[1];$('source').href='/dagbok/'+row[1]+'/'+(i===2?'?lang=zh-Hans':'');$('source').textContent=row[2]+' ↗';
  const link='https://thevoicefrominside.dev'+base+'#'+id;
  $('draft').value=row[4]+'\n\n'+row[5]+'\n\n'+t('Til justiskomiteen og partienes justispolitiske talspersoner. Vil dere støtte dette? Begrunn gjerne svaret.','To the justice committee and party spokespeople. Would you support this? Please explain.','请司法委员会和各党司法事务发言人回应。是否支持这项建议？请说明理由。')+'\n'+link+' #StemmenFraInnsiden';
  $('fb').href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(link);$('fb').textContent=t('Del forslaget på Facebook','Share proposal on Facebook','在 Facebook 分享提案')+' ↗';
  $('copied').textContent='';$('sharing').open=false;
  document.querySelectorAll('nav a').forEach((a,j)=>{a.href=['/stem/','/stem/?lang=en','/stem/?lang=zh-Hans'][j]+'#'+id;if(i===j)a.setAttribute('aria-current','page')});
- $('voting').hidden=true;$('login').hidden=true;$('bars').replaceChildren();$('closed').textContent='…';run('state');
+ pending=null;mark(null);signedView(false);$('login').hidden=true;$('msg').textContent='';$('bars').replaceChildren();$('closed').textContent='…';run('state');
 }
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('draft').value);$('copied').textContent=t('Kopiert','Copied','已复制')}catch{$('draft').select()}};
 addEventListener('hashchange',show);show();

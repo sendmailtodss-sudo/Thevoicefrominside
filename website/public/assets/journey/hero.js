@@ -6,7 +6,7 @@
   const stage=root.querySelector('.sj-stage'),media=root.querySelector('.sj-media');if(!stage||!media)return;
   const reduce=matchMedia('(prefers-reduced-motion: reduce)'),hover=matchMedia('(hover: hover) and (pointer: fine)');
   const T={
-    no:{left:'Stemmen',right:'fra innsiden',leftHref:'/fengslene-vest-for-loven/',rightHref:'/forebygging-og-forum/',symbol:'Åpne steintavlen: hva Stemmen fra innsiden er',tip:'Hold over symbolet',tipTouch:'Trykk på symbolet',close:'Lukk steintavlen',flags:'Velg språk',h:'Skrevet i stein',
+    no:{left:'Stemmen',right:'fra innsiden',leftHref:'/dagbok/',rightHref:'/forebygging-og-forum/',symbol:'Åpne steintavlen: hva Stemmen fra innsiden er',tip:'Hold over symbolet',tipTouch:'Trykk på symbolet',close:'Lukk steintavlen',flags:'Velg språk',h:'Skrevet i stein',
       p:[
         'Denne visjonen er todelt – foreløpig. Mulighetene er uendelige, og vi er på jakt etter samarbeidspartnere og idéskapere.',
         'Flere av dem vi ønsker dialog med, er avhengige av samarbeid med dem aktivismen retter seg mot. Da er det avgjørende at kortene ikke blandes, slik at mulighetene for de tusenvis av livene et samarbeid kan forbedre, ikke stoppes av at skillet er uklart. Vi forstår at de kortene ikke kan blandes.',
@@ -18,9 +18,9 @@
         'Juridisk motvekt samler tre verktøy: Rettspeil lar deg undersøke et vedtak og gjennomgangsmetoden. inmAIte gir et arbeidsrom for dokumenter og klageutkast, mens Innsyn gir maler for å be om dokumenter. Verktøyene sender ikke klager eller innsynskrav. Eksternt saksmottak og betaling er ikke åpnet; frister og juridiske spørsmål krever menneskelig vurdering.',
         'Dette er en ny sjanse til å skape muligheter, til å bruke ADHD til det konstruktive, det kreative, levende og inspirerende – til å forandre retningen i livet. Til å forandre alt.'],
       sig:'– Innsatt 260146',
-      tools:'<a href="/boken/">Boken</a><a href="/presse/">Fri presse</a><a href="/juridisk-motvekt/">Juridisk motvekt</a>',
+      tools:'<a href="/boken/">Boken</a><a href="/dagbok/fri-presse/">Fri presse</a><a href="/juridisk-motvekt/">Juridisk motvekt</a>',
       invite:'Scroll nedover og se hva som er mulig for deg.'},
-    en:{left:'The Voice',right:'From Inside',leftHref:'/en/fengslene-vest-for-loven/',rightHref:'/en/forebygging-og-forum/',symbol:'Open the stone tablet: what The Voice from Inside is',tip:'Hover the symbol',tipTouch:'Tap the symbol',close:'Close the stone tablet',flags:'Choose language',h:'Written in stone',
+    en:{left:'The Voice',right:'From Inside',leftHref:'/en/dagbok/',rightHref:'/en/forebygging-og-forum/',symbol:'Open the stone tablet: what The Voice from Inside is',tip:'Hover the symbol',tipTouch:'Tap the symbol',close:'Close the stone tablet',flags:'Choose language',h:'Written in stone',
       p:[
         'This vision has two sides – for now. The possibilities are endless, and we are looking for partners and people with ideas.',
         'Several of those we want to talk with depend on cooperation with the very institutions the activism addresses. That is why the cards must never be mixed, so that the chance to improve thousands of lives through cooperation is not stopped by an unclear line. We understand that those cards cannot be mixed.',
@@ -32,9 +32,9 @@
         'Legal Counterweight brings together three tools: Rettspeil lets you examine a decision and the review method. inmAIte provides a workspace for documents and complaint drafts, while Innsyn provides templates for requesting documents. The tools do not send complaints or access requests. External case intake and payments are not open; deadlines and legal questions require human review.',
         'This is a new chance to create opportunities, to use ADHD for what is constructive, creative, alive and inspiring – to change the direction of a life. To change everything.'],
       sig:'– Inmate 260146',
-      tools:'<a href="/en/boken/">The Book</a><a href="/en/presse/">Free Press</a><a href="/en/juridisk-motvekt/">Legal Counterweight</a>',
+      tools:'<a href="/en/boken/">The Book</a><a href="/en/dagbok/fri-presse/">Free Press</a><a href="/en/juridisk-motvekt/">Legal Counterweight</a>',
       invite:'Scroll down and see what is possible for you.'},
-    zh:{left:'声音',right:'来自内部',leftHref:'/fengslene-vest-for-loven/',rightHref:'/forebygging-og-forum/',symbol:'打开石碑：了解“来自内部的声音”',tip:'将鼠标移到标志上',tipTouch:'点按标志',close:'关闭石碑',flags:'选择语言',h:'刻在石上',
+    zh:{left:'声音',right:'来自内部',leftHref:'/dagbok/',rightHref:'/forebygging-og-forum/',symbol:'打开石碑：了解“来自内部的声音”',tip:'将鼠标移到标志上',tipTouch:'点按标志',close:'关闭石碑',flags:'选择语言',h:'刻在石上',
       p:[
         '这个愿景目前分为两部分。可能性无穷无尽，我们正在寻找合作伙伴和有想法的人。',
         '我们想与一些伙伴对话，而他们的工作离不开与我们所批评的机构合作。合作有机会改善成千上万人的生活，因此，必须让大家看清哪些工作属于合作，哪些属于倡议和监督。我们理解为什么双方都需要这条界线。',
@@ -46,7 +46,7 @@
         '法律抗衡汇集三个工具：Rettspeil帮助你审查决定并了解审查方法；inmAIte提供处理文件和起草申诉的工作空间；Innsyn提供申请获取文件的模板。这些工具不会发送申诉或信息公开申请。外部案件受理和支付尚未开放；期限和法律问题需要由人进行审查。',
         '这是一次新的机会：创造可能，把ADHD用于建设性的、有创造力的、鲜活而鼓舞人心的事情，改变人生的方向。改变一切。'],
       sig:'– 在押者 260146',
-      tools:'<a href="/boken/">书</a><a href="/presse/">自由新闻</a><a href="/juridisk-motvekt/">法律抗衡</a>',
+      tools:'<a href="/boken/">书</a><a href="/dagbok/fri-presse/">自由新闻</a><a href="/juridisk-motvekt/">法律抗衡</a>',
       invite:'向下滚动，看看你能创造怎样的可能。'}};
   const currentLang=()=>{const locale=new URLSearchParams(location.search).get('lang')||document.documentElement.lang||'';return locale.toLowerCase().startsWith('zh')?'zh':location.pathname.startsWith('/en')?'en':'no'};
   let lang=currentLang();
@@ -135,8 +135,8 @@
     paintChoices();
   }
   access.append(filmChoices,readVision,stillFilm);footer.append(purpose,contribute,access);shell.append(header,portals,footer);hero.append(shell);stage.append(hero);root.dataset.hero='true';
-  const paths={story:['/dagbok/','/boken/','/presse/','/juridisk-motvekt/'],art:['/galleri-3d/','/musikk/','/litteratur/','/forebygging-og-forum/#forum']};
-  function localized(path){const en={'/musikk/':'/en/music/','/litteratur/':'/en/literature/'};const u=new URL(lang==='en'?(en[path]||'/en'+path):path,location.origin);if(lang==='zh')u.searchParams.set('lang','zh-Hans');return u.pathname+u.search+u.hash}
+  const paths={story:['/dagbok/','/boken/','/dagbok/fri-presse/','/juridisk-motvekt/'],art:['/galleri-3d/','/musikk/','/dagbok/','/forebygging-og-forum/#forum']};
+  function localized(path){const en={'/musikk/':'/en/music/','/dagbok/':'/en/dagbok/'};const u=new URL(lang==='en'?(en[path]||'/en'+path):path,location.origin);if(lang==='zh')u.searchParams.set('lang','zh-Hans');return u.pathname+u.search+u.hash}
   function syncFilmEntry(){
     enterFilm.disabled=stillFilm.disabled=root.dataset.enhanced!=='true';
     paintChoices();

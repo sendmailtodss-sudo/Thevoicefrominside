@@ -162,6 +162,48 @@ def without_withdrawn(path, content):
 
 
 
+# The owner's instruction, 28 December 2026: diary pages may additionally carry the critical
+# questions, the illustration, the new menu and the two tidy-up scripts. Each form is pinned
+# by checksum per page. Removing them must give back exactly the previously approved page,
+# so the article text stays locked.
+ADDITIONS = json.loads(
+    (Path(__file__).parent / "approved-diary-additions.json").read_text(encoding="utf-8")
+)
+TIDY_SCRIPTS = (
+    b'<script defer src="/assets/room-top.js"></script>'
+    b'<link rel="stylesheet" href="/assets/rydding.css">'
+    b'<script defer src="/assets/rydding.js"></script>'
+)
+ADDITION_PATTERNS = {
+    "questions": re.compile(rb"<!-- ki-sporsmal -->.*?<!-- /ki-sporsmal -->", re.S),
+    "illustration": re.compile(rb'<figure class="sfi-illustrasjon">.*?</figure>', re.S),
+    "menu": re.compile(rb'<nav class="sfi-navigation".*?</nav>', re.S),
+}
+
+
+def without_additions(path, content):
+    """Take the approved additions, and nothing else, off one diary page."""
+    approved = ADDITIONS.get(path)
+    if approved is None:
+        return content
+    # The recipient status page carries the same scripts without room-top.js.
+    tidy = TIDY_SCRIPTS
+    if path.endswith("Mottakerstatus.html"):
+        tidy = tidy[tidy.index(b"<link"):]
+    if content.count(tidy) > 1:
+        raise ValueError("Repeated tidy-up scripts " + path)
+    content = content.replace(tidy, b"", 1)
+    for name, pattern in ADDITION_PATTERNS.items():
+        found = pattern.findall(content)
+        if not found:
+            continue
+        if len(found) > 1 or hashlib.sha256(found[0]).hexdigest() != approved.get(name):
+            raise ValueError("Unapproved " + name + " " + path)
+        previous = approved["previous_menu"].encode() if name == "menu" else b""
+        content = content.replace(found[0], previous, 1)
+    return content
+
+
 def hash256(data):
     return hashlib.sha256(data).hexdigest()
 
@@ -214,6 +256,7 @@ async def measure(browser, page, root, origin, manifest, baseline):
             if article.count(MEASUREMENT_TAG) > 1:
                 raise ValueError("Repeated measurement tag " + path)
             article = article.replace(MEASUREMENT_TAG, b"", 1)
+            article = without_additions(path, article)
         if not original and path in PRIVACY_REVISIONS:
             before, after = PRIVACY_REVISIONS[path]
             if hash256(expected) != before or hash256(article) != after:
@@ -312,6 +355,10 @@ async def measure(browser, page, root, origin, manifest, baseline):
             ]
             if dates != ["2026-12-02", "2026-12-03"]:
                 raise ValueError("Publication and diary dates changed")
+            # The filters sit folded behind "Search the diary"; open it as a reader would.
+            fold = pg.locator("details.diary-sok > summary")
+            if await fold.count():
+                await fold.click()
             author = pg.locator("#diary-author")
             await author.select_option("250418")
             await card.wait_for(state="hidden")
@@ -324,7 +371,16 @@ async def measure(browser, page, root, origin, manifest, baseline):
             link = pg.locator("a").last
             if await link.get_attribute("href") != last:
                 raise ValueError("Recipient link unavailable")
-            await link.click()
+            try:
+                await link.click()
+            except Exception:
+                # Diagnostics only: the failure still stands.
+                print("LINK-DIAG", await link.evaluate("""a=>{const b=a.getBoundingClientRect(),
+                  t=document.elementFromPoint(b.x+b.width/2,b.y+b.height/2);
+                  return JSON.stringify({link:[b.x,b.y,b.width,b.height],hit:t&&t.tagName,scrollY,inner:[innerWidth,innerHeight],
+                  page:[document.documentElement.scrollWidth,document.documentElement.scrollHeight],
+                  visual:[visualViewport.offsetTop,visualViewport.scale]})}"""))
+                raise
             await pg.wait_for_url("**/" + stem + last)
             if await pg.locator("time").first.get_attribute("datetime") != updated[0]:
                 raise ValueError("Wrong status document")

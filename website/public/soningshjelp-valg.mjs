@@ -63,6 +63,52 @@ export function deliveryNote(sender, helper, recipient, title, date) {
     'Dato og underskrift: '+line
   ]};
 }
+// Kort forklaring under hver knapp (Daniel 28.12).
+const about = {
+  categories: [
+    ['Penger, bolig, gjeld og BankID.','Money, housing, debt and BankID.','经济、住房、债务和 BankID。'],
+    ['Helsehjelp, rusbehandling og prøver.','Health care, treatment and drug tests.','医疗、戒瘾治疗和检测。'],
+    ['Kontakt med barn og familie.','Contact with children and family.','与子女和家人保持联系。'],
+    ['Møter, plan og støtte før du slippes ut.','Meetings, plans and support before release.','出狱前的会议、计划和支持。'],
+    ['Innkalling, arbeid, skole og hverdagen inne.','Summons, work, school and daily life inside.','入狱通知、工作、学习和日常生活。'],
+    ['Når du vil klage, se papirene eller sjekke et inngrep.','When you want to complain, see records or question a measure.','申诉、查阅档案或质疑某项措施。'],
+    ['Overføring, soning hjemme eller en pause.','Transfer, serving at home or a break.','转监、居家服刑或暂停服刑。'],
+    ['Avhør, varetekt, dom, anke og advokat.','Questioning, remand, judgment, appeal and lawyers.','讯问、羁押、判决、上诉和律师。']
+  ],
+  missing: {
+    housing:['Be om hjelp til å beholde eller finne et sted å bo.','Ask for help to keep or find a home.','申请帮助保住或找到住处。'],
+    'debt-pause':['Spør den du skylder om å få vente med å betale.','Ask the creditor for more time to pay.','请求债权人延期付款。'],
+    'debt-advice':['Få hjelp til å få oversikt og lage en plan.','Get help to get an overview and make a plan.','获得帮助，理清债务并制定计划。'],
+    'digital-id':['Når du ikke får logget inn eller hentet post.','When you cannot sign in or get your mail.','无法登录或收取邮件时。'],
+    authorisation:['La en du stoler på ordne en bestemt sak.','Let someone you trust handle one specific matter.','委托信任的人处理某一事项。'],
+    provider:['Skriv til den som allerede behandler deg.','Write to the person who already treats you.','写信给正在为你治疗的人。'],
+    'child-nav':['Be NAV endre bidraget når inntekten din har endret seg.','Ask NAV to change child support when your income has changed.','收入变化时请 NAV 调整抚养费。'],
+    'child-private':['Foreslå en ny avtale med den andre forelderen.','Propose a new agreement with the other parent.','向另一方家长提议新协议。'],
+    visitor:['Be om besøk av en frivillig.','Ask for visits from a volunteer.','申请志愿者探访。'],
+    meeting:['Samle dem som skal hjelpe deg rundt samme bord.','Bring the people who should help you to the same table.','让应当帮助你的人坐到一起。'],
+    network:['Få en frivillig å møte etter løslatelsen.','Get a volunteer to meet after release.','出狱后有志愿者陪伴。'],
+    wayback:['Støtte fra folk som selv kjenner overgangen ut.','Support from people who know the way out themselves.','来自有过出狱经历者的支持。'],
+    complaint:['Når noe er gjort feil og du vil ha det vurdert på nytt.','When something is wrong and you want it reconsidered.','认为处理有误、要求重新审查时。'],
+    'legal-aid':['Spør om du kan få advokat uten å betale selv.','Ask whether you can get a lawyer without paying yourself.','询问能否免费获得律师帮助。']
+  },
+  types: [
+    ['Du ber om hjelp eller om at noe blir gjort.','You ask for help or for something to be done.','请求帮助或要求办理某事。'],
+    ['Du vil vite hva som gjelder og hva du kan gjøre.','You want to know the rules and your options.','想了解规定和可选途径。'],
+    ['Du vil ha et skriftlig svar med begrunnelse.','You want a written answer with reasons.','要求附理由的书面答复。'],
+    ['Du er uenig og vil ha saken vurdert på nytt.','You disagree and want the case reconsidered.','不同意决定，要求重新审查。']
+  ]
+};
+const first = text => (text || '').split(/(?<=[.?!])\s+|(?<=[。？！])/)[0];
+export function explain(key, index) {
+  const item = entry(key);
+  return about.missing[key]?.[index] ?? first(item.advice?.[index]);
+}
+// Det brukeren ber om fra offentlige mottakere. Formulert som ønsker, uten paragrafhenvisninger.
+export function rightsFor(recipient) {
+  return /NAV|Kriminalomsorgen|Fengselet|fengsel|Kontaktbetjenten|ansvarlig|Kommunen|kommunen|Helsetjenesten|Politiet/.test(recipient || '')
+    ? 'Jeg ber også om dette:\n• Skriftlig svar med begrunnelse.\n• Veiledning om hvilke regler, ordninger og muligheter som gjelder for meg.\n• Innsyn i dokumentene i saken min.\n• Opplysning om jeg kan klage, hvem jeg klager til, og hvilken frist som gjelder.'
+    : '';
+}
 function el(tag, text = '', cls = '') {
   const node = document.createElement(tag);
   node.textContent = text;
@@ -91,21 +137,25 @@ export function startChoices(view, index, extended) {
       requestAnimationFrame(()=>{if(root.isConnected)view.scrollIntoView({block:'start'});});
     }
   }
-  function menu(items,choose) {
+  function menu(items,choose,notes=[]) {
     const grid = el('div','','pick-grid');
-    items.forEach(([label,key])=>grid.append(button(label,()=>choose(key),'pick')));
+    items.forEach(([label,key],i)=>{
+      const b=button(label,()=>choose(key),'pick');
+      if(notes[i]) b.append(el('small',notes[i]));
+      grid.append(b);
+    });
     root.append(grid);
   }
   function home() {
     screen(t('Hva trenger du hjelp med?','What do you need help with?','你需要什么帮助？'));
-    menu(categories.map(c=>[c[0][index],c]), c => { category=c; subtopics(); });
+    menu(categories.map(c=>[c[0][index],c]), c => { category=c; subtopics(); }, about.categories.map(row=>row[index]));
   }
   function subtopics() {
     screen(category[0][index],home);
     menu(category[1].map(key=>[entry(key).title[index],key]), key => {
       id=key; item=entry(key); destination=item.recipient; selected=[]; people=[]; reasons=[];
       kind=key==='complaint'?3:0; customBody=undefined; options();
-    });
+    }, category[1].map(key=>explain(key,index)));
   }
   function checks(label,items,values,changed) {
     const group=el('fieldset');
@@ -159,7 +209,7 @@ export function startChoices(view, index, extended) {
       if(kind!==i) {customBody=undefined;reasons=[];}
       kind=i;
       if(kind===3) complaint();else preview();
-    });
+    }, about.types.map(row=>row[index]));
   }
   function complaint() {
     screen(t('Hvorfor klager du?','Why are you complaining?','为什么申诉？'),id==='complaint'?options:chooseType);
@@ -206,6 +256,12 @@ export function startChoices(view, index, extended) {
     list.addEventListener('change',updateConfirmation);
     updateConfirmation();
     letter.append(confirmation);
+    const rights=el('p','','rights');
+    const updateRights=()=>{rights.textContent=rightsFor(destination);rights.hidden=!rights.textContent;};
+    manual.addEventListener('input',updateRights);
+    list.addEventListener('change',updateRights);
+    updateRights();
+    letter.append(rights);
     const edit=el('details');
     edit.append(el('summary',t('Endre brevet','Edit letter','修改信件')));
     function field(label,control,value,update) {
@@ -256,7 +312,7 @@ export function startChoices(view, index, extended) {
     list.addEventListener('change',updateNote);
     const pages=()=>{
       const doc={title:draft.title,paragraphs:['Til: '+(destination.trim()||'_____________________'),
-        'Dato: '+date,body.textContent,confirmation.textContent,'Med vennlig hilsen\n'+(name.trim()||'_____________________'),'Underskrift: _____________________']};
+        'Dato: '+date,body.textContent,confirmation.textContent,rights.textContent,'Med vennlig hilsen\n'+(name.trim()||'_____________________'),'Underskrift: _____________________']};
       return viaHelper.checked?[doc,cover()]:[doc];
     };
     const status=el('p','','progress');status.setAttribute('role','status');
@@ -284,6 +340,15 @@ export function startChoices(view, index, extended) {
         if(error.name!=='AbortError')status.textContent=t('Deling er sperret. Prøv utskrift.','Sharing blocked. Try printing.','无法分享，请尝试打印。');
       }
     }));
+    const how=el('section','','how');
+    how.append(el('h3',t('Slik sender du det','How to send it','如何提交')));
+    const steps=el('ol');
+    for (const row of [
+      ['Les gjennom og skriv navnet ditt.','Read it through and add your name.','通读全文并填写姓名。'],
+      ['Skriv ut eller lagre PDF, og signer.','Print or save the PDF, and sign.','打印或保存为 PDF 并签名。'],
+      ['I fengsel: lever brevet til kontaktbetjenten og be om at datoen føres på. Til NAV kan du også bruke «Skriv til oss» på nav.no. Ellers sender du det i posten.','In prison: hand it to your contact officer and ask for the date to be noted. For NAV you can also use “Write to us” on nav.no. Otherwise post it.','在监狱内：将信交给联络官并请其注明日期。给 NAV 也可使用 nav.no 的“Skriv til oss”。否则请邮寄。'],
+      ['Ta vare på en kopi.','Keep a copy.','保留一份副本。']]) steps.append(el('li',row[index]));
+    how.append(steps); root.append(how);
     if (kind===3) root.append(el('p',t('Legg ved vedtaket eller beskriv hendelsen på papir. Sjekk klagefrist og mottaker.','Attach the decision or describe the incident on paper. Check the deadline and recipient.','请附上决定书或在纸上说明事件，并核对申诉期限和收件人。'),'note'));
     root.append(el('p',t('Ikke sendt. Signer og lever på papir, eller bruk mottakerens sikre kanal.','Not sent. Sign and hand in on paper or use the recipient’s secure service.','尚未发送。请签名后递交纸质版，或使用收件人的安全渠道。'),'note'),actions,status);
     if (id==='nav'||id===449) {
