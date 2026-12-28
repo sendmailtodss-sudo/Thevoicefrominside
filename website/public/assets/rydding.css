@@ -1,0 +1,31 @@
+/* Rettelser etter designkritikken 28.12.2026. Ta bort denne fila og rydding.js for å angre. */
+/* 1. Uferdige rom vises ikke før de virker. Sidene ligger urørt på samme adresse. */
+a[href^="/kunstner/"],a[href^="/en/artist/"],a[href^="/originalverk/"],a[href^="/en/original-art/"],a[href^="/butikk/"],a[href^="/en/shop/"],li:has(>a:only-child[href^="/kunstner/"],>a:only-child[href^="/originalverk/"],>a:only-child[href^="/butikk/"]){display:none!important}
+/* Deler av Bidra som trenger en servertjeneste som ikke finnes. */
+#community-invitation,#community-create,#community-gallery,#community-moderation,#community-detail,#audio-letters,.al-root{display:none!important}
+/* 2. Menyen på mobil: alle valg synlige, ingenting kuttet. */
+@media(max-width:700px){
+ .room-top{position:relative!important}
+ .room-top .rt-tabs{flex-wrap:wrap!important;overflow:visible!important;-webkit-mask-image:none!important;mask-image:none!important;justify-content:center!important;gap:6px!important;padding:0 10px 10px!important}
+ .room-top .rt-tabs a,.room-top .rt-tabs button{padding:0 12px!important;font-size:15px!important}
+ .room-top .rt-bar{min-height:76px!important}
+}
+/* 3. Løse knapper: små, rolige og på samme linje. */
+main .sfi-rg{display:inline-block!important;margin:0!important;vertical-align:middle}
+button[data-share-title-control],main .sfi-rg>button,div.sfi-rg:has(+*)>button{display:inline-flex!important;align-items:center;width:auto!important;min-height:44px;margin:6px 8px 6px 0!important;padding:0 16px!important;border:1px solid currentColor!important;border-radius:22px!important;background:transparent!important;color:inherit!important;font:600 15px/1 system-ui,sans-serif!important;opacity:.85;vertical-align:middle}
+/* 4. Større liten tekst. */
+html.has-room-top main :is(small,figcaption,.note,.meta,.eyebrow){font-size:max(15px,1em)!important;line-height:1.5}
+html.has-room-top main :is(p,li){line-height:1.65}
+/* 5. Felles mal for gallerirommene. */
+html.sfi-gallery body{background:#f8f3e8!important;color:#2b2419}
+html.sfi-gallery main :is(h1,h2,h3){font-family:"Noto Serif Display",Georgia,serif!important;font-weight:400;letter-spacing:0}
+html.sfi-gallery main :is(figure,details,img):not([class*="hero"]){border-radius:14px}
+/* 6. Dagboken: historiene først, søket under ett trykk. */
+html.sfi-diary .diary-sok{margin:8px 0 4px}
+html.sfi-diary .diary-sok>summary{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid #6b6252;border-radius:22px;cursor:pointer;font:600 16px system-ui,sans-serif;list-style:none}
+html.sfi-diary .diary-entry-row{border-radius:14px;padding-left:18px!important;padding-right:18px!important}
+html.sfi-diary .diary-entry-row :is(h2,h3,strong){font-size:clamp(26px,2.4vw,34px)!important;line-height:1.2}
+html.sfi-diary .diary-entry-row :is(p,span){font-size:max(16px,1em)!important}
+html.sfi-diary .diary-entry-row:first-child{display:block!important;margin:12px 0 26px;padding:34px clamp(18px,3vw,40px)!important;border:1px solid #6e5a36!important;background:linear-gradient(160deg,#22201c,#121315)!important}
+html.sfi-diary .diary-entry-row:first-child :is(h2,h3,strong){display:block;font-size:clamp(34px,4.6vw,56px)!important;margin:10px 0 14px}
+html.sfi-diary .diary-entry-row:first-child p{font-size:21px!important;max-width:36em}
