@@ -45,7 +45,8 @@ const bar=el('div',{className:'rt-bar'}),home=el('a',{className:'rt-home',href:'
 home.append(el('img',{src:'/assets/room-top-krone.png',alt:''}));
 title.append(el('b'),el('span'));
 for(const [code,label] of [['nb','Norsk bokmål'],['en','English'],['zh','简体中文']]){const b=el('button',{type:'button',onclick:()=>choose(code)});b.dataset.l=code;b.setAttribute('aria-label',label);b.title=label;flags.append(b)}
-bar.append(home,title,flags);top.append(bar,nav);
+const all=el('div',{className:'rt-all',hidden:true});
+bar.append(home,title,flags);top.append(bar,nav,all);
 // Språket byttes med sidens egne kontroller, så hvert rom virker som før.
 function choose(code){
  const select=$('#sfi-language-select')||$('[data-primary-language]')||$('#language-select')||$('select#language');
@@ -57,12 +58,14 @@ function choose(code){
  if(code==='zh')url.searchParams.set('lang','zh-Hans');else{url.searchParams.delete('lang');if(alt)url.pathname=new URL(alt.href).pathname;else if(code==='en')url.searchParams.set('lang','en')}
  location.assign(url.href)
 }
-function link(t,attrs){const a=el(attrs.href?'a':'button',attrs);a.textContent=t;if(!attrs.href)a.type='button';return a}
+function words(node,t){const [a,b]=t.split('InmAIte');node.textContent=a;if(b!==undefined){const w=el('span');w.append('Inm',el('em',{className:'rt-ai',textContent:'AI'}),'te');node.append(w,b)}}
+function link(t,attrs){const a=el(attrs.href?'a':'button',attrs);words(a,t);if(!attrs.href)a.type='button';return a}
+function href(tab,l){const h=l==='en'&&tab.hrefEn?tab.hrefEn:tab.href;if(l!=='zh')return h;const u=new URL(h,location.origin);u.searchParams.set('lang','zh-Hans');return u.pathname+u.search+u.hash}
 function draw(){
  const l=lang();
- title.firstChild.textContent=name[l];title.lastChild.textContent=line[l];
+ words(title.firstChild,name[l]);title.lastChild.textContent=line[l];
  home.setAttribute('aria-label',{nb:'Til forsiden',en:'Front page',zh:'返回首页'}[l]);
- [...flags.children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+ [...flags.querySelectorAll('[data-l]')].forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
  nav.setAttribute('aria-label',name[l]);nav.replaceChildren();
  const parts=document.querySelectorAll('#diarymenu button');
  if(parts.length){
@@ -72,14 +75,18 @@ function draw(){
   parts.forEach((p,i)=>{const b=link(titles[i][l],{onclick:()=>{p.click();setTimeout(draw,50)}});if(i===at)b.setAttribute('aria-current','page');nav.append(b)});
   nav.append(link(PRISON[0].t[l],{href:'/dagbok/'}));
  }else for(const tab of tabs){
-  let href=l==='en'&&tab.hrefEn?tab.hrefEn:tab.href;
-  if(l==='zh'){const u=new URL(href,location.origin);u.searchParams.set('lang','zh-Hans');href=u.pathname+u.search+u.hash}
-  const a=link(tab.t[l],{href});
-  if(!tab.href.includes('#')&&path===new URL(href,location.origin).pathname)a.setAttribute('aria-current','page');
+  const to=href(tab,l),a=link(tab.t[l],{href:to});
+  if(!tab.href.includes('#')&&path===new URL(to,location.origin).pathname)a.setAttribute('aria-current','page');
   nav.append(a)
  }
- // Den gamle menyen med alle sidene og søk ligger fortsatt bak denne knappen.
- if($('.sfi-header[data-site-navigation]')){const open=document.documentElement.classList.contains('rt-menu-open');const b=link({nb:'Alle sider',en:'All pages',zh:'所有页面'}[l],{onclick:()=>{document.documentElement.classList.toggle('rt-menu-open');draw()}});b.setAttribute('aria-expanded',open);nav.append(b)}
+ // Alle sider på denne siden av huset, likt i alle rom.
+ const more=[...(side==='steel'?PRISON:GALLERY),...(side==='steel'?[L('Boken','The book','这本书','/boken/','/en/boken/'),L('Presse','Press','新闻','/presse/','/en/presse/'),L('Juridisk motvekt','Legal counterweight','法律制衡','/juridisk-motvekt/'),...INSIDE.inmaite,L('Norge bak muren','Norway behind the wall','高墙内的挪威','/norge-bak-muren/'),L('Avstemningen','The vote','投票','/stem/')]:[L('Galleri 3D','3D gallery','3D画廊','/galleri-3d/'),L('Forumet','Forum','论坛','/forebygging-og-forum/#forum','/en/forebygging-og-forum/#forum'),L('Originalverk','Original art','原作','/originalverk/','/en/original-art/'),L('Kunstnerverkstedet','Artist workshop','艺术家工作室','/kunstner/','/en/artist/'),L('Skapt fra innsiden','Made from inside','来自内部的创作','/bidrag/','/en/bidrag/'),L('Kontakt','Contact','联系','/collaborate/','/en/collaborate/')])];
+ all.replaceChildren(...more.map(x=>{const a=el('a',{href:href(x,l)});words(a,x.t[l]);return a}));
+ const b=link({nb:'Alle sider',en:'All pages',zh:'所有页面'}[l],{onclick:()=>{all.hidden=!all.hidden;draw()}});b.setAttribute('aria-expanded',!all.hidden);nav.append(b);
+ // På smal skjerm kan raden sveipes: vis det aktive rommet.
+ const on=nav.querySelector('[aria-current]');
+ if(nav.scrollWidth>nav.clientWidth+2){if(on)nav.scrollLeft+=on.getBoundingClientRect().left-nav.getBoundingClientRect().left-(nav.clientWidth-on.offsetWidth)/2}
+ const fade=()=>nav.classList.toggle('rt-more',nav.scrollLeft+nav.clientWidth<nav.scrollWidth-4);nav.onscroll=fade;fade();
 }
 function mount(){
  // Gamle topper skjules, men blir liggende så språkvalg og lyd virker.
@@ -88,7 +95,7 @@ function mount(){
  const skip=$('body>a.skip,body>.sfi-skip,body>a[href="#main"]');
  if(skip)skip.after(top);else document.body.prepend(top);
  document.documentElement.classList.add('has-room-top');draw();
- if(listen)top.append(listen);
+ if(listen){flags.prepend(listen);draw()}
  new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
  addEventListener('hashchange',draw);
  // Den gamle menyen kan bygges etter at siden er lastet.
