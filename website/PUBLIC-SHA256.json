@@ -316,16 +316,16 @@
     "sha256": "a5931617ceeecfeb4d12bc86fb622d7f8dd016ae9c5c875ff66d0de10e620f39"
   },
   "assets/front/v4/lik-betong.webp": {
-    "bytes": 148288,
-    "sha256": "e8c0eac02e36f9ae57d4e1dadebf44e239edf6454b1218952873f5c678fe062c"
+    "bytes": 130058,
+    "sha256": "01d079574e4fdf8f180ed5f975495f116a59f1f4b49337df2438f9c249ceb788"
   },
   "assets/front/v4/lik-marmor.webp": {
-    "bytes": 53384,
-    "sha256": "7008296ad702b05580a67c77d2c544879394a36df04c8303e810f75e2358f391"
+    "bytes": 52238,
+    "sha256": "6cd596734806a8bd96ad53397de71ad1496b0b75ccda36bf3e15678aff89e6f5"
   },
   "assets/front/v4/lysgaard-lik.webp": {
-    "bytes": 511860,
-    "sha256": "bd05a14e604a433748e9a9649bfd064b445168f59c5d129cbb07f7d0e902c7af"
+    "bytes": 539584,
+    "sha256": "fa361014d9059ea9345b60b07d1ca1e00fc0b2e8c36c2df4d465475b4b40c338"
   },
   "assets/front/v4/lysgaard.webp": {
     "bytes": 706452,
