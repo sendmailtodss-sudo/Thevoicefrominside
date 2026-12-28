@@ -514,6 +514,190 @@
     ]
   },
   "filmEditions": {
+    "frontPage": {
+      "id": "film-d4a40e4b22ca3eac",
+      "src": "/assets/journey/filmreisen-d4a40e4b22ca3eac.mp4",
+      "duration": 338,
+      "status": "published",
+      "chapters": [
+        {
+          "start": 0,
+          "end": 24,
+          "title": {
+            "no": "Porten",
+            "en": "The gate",
+            "zh": "大门"
+          }
+        },
+        {
+          "start": 24,
+          "end": 40.291667,
+          "title": {
+            "no": "Over skyene",
+            "en": "Above the clouds",
+            "zh": "云端之上"
+          }
+        },
+        {
+          "start": 40.291667,
+          "end": 51,
+          "title": {
+            "no": "Mot C7",
+            "en": "Towards C7",
+            "zh": "飞向 C7"
+          }
+        },
+        {
+          "start": 51,
+          "end": 76.166667,
+          "title": {
+            "no": "Fjellene på papiret",
+            "en": "Mountains on paper",
+            "zh": "纸上的群山"
+          }
+        },
+        {
+          "start": 76.166667,
+          "end": 86.5,
+          "title": {
+            "no": "LAR bak murene",
+            "en": "Opioid maintenance treatment behind bars",
+            "zh": "高墙内的阿片类药物维持治疗"
+          }
+        },
+        {
+          "start": 86.5,
+          "end": 112.375,
+          "title": {
+            "no": "Fotografiet",
+            "en": "The photograph",
+            "zh": "照片"
+          }
+        },
+        {
+          "start": 112.375,
+          "end": 140.958333,
+          "title": {
+            "no": "Boken",
+            "en": "The book",
+            "zh": "书"
+          }
+        },
+        {
+          "start": 140.958333,
+          "end": 153.625,
+          "title": {
+            "no": "Fra studio til galleri",
+            "en": "From studio to gallery",
+            "zh": "从录音室到画廊"
+          }
+        },
+        {
+          "start": 153.625,
+          "end": 168.125,
+          "title": {
+            "no": "Bryggen i regnet",
+            "en": "Bryggen in the rain",
+            "zh": "雨中的布吕根"
+          }
+        },
+        {
+          "start": 168.125,
+          "end": 181.583333,
+          "title": {
+            "no": "Trykket på ryggen",
+            "en": "The print on the back",
+            "zh": "背后的印花"
+          }
+        },
+        {
+          "start": 181.583333,
+          "end": 202.125,
+          "title": {
+            "no": "Brooklyn",
+            "en": "Brooklyn",
+            "zh": "布鲁克林"
+          }
+        },
+        {
+          "start": 202.125,
+          "end": 214.041667,
+          "title": {
+            "no": "Tokyo",
+            "en": "Tokyo",
+            "zh": "东京"
+          }
+        },
+        {
+          "start": 214.041667,
+          "end": 254.458333,
+          "title": {
+            "no": "Paris",
+            "en": "Paris",
+            "zh": "巴黎"
+          }
+        },
+        {
+          "start": 254.458333,
+          "end": 284.125,
+          "title": {
+            "no": "Det samme maleriet",
+            "en": "The same painting",
+            "zh": "同一幅画"
+          }
+        },
+        {
+          "start": 284.125,
+          "end": 292.916667,
+          "title": {
+            "no": "I lydstudioet",
+            "en": "In the recording studio",
+            "zh": "录音室里"
+          }
+        },
+        {
+          "start": 292.916667,
+          "end": 299.333333,
+          "title": {
+            "no": "Brevet",
+            "en": "The letter",
+            "zh": "信"
+          }
+        },
+        {
+          "start": 299.333333,
+          "end": 320.708333,
+          "title": {
+            "no": "Den røde løperen",
+            "en": "The red carpet",
+            "zh": "红毯"
+          }
+        },
+        {
+          "start": 320.708333,
+          "end": 329.5,
+          "title": {
+            "no": "Konvolutten",
+            "en": "The envelope",
+            "zh": "信封"
+          }
+        },
+        {
+          "start": 329.5,
+          "end": 338,
+          "title": {
+            "no": "Kulepennen",
+            "en": "The ballpoint pen",
+            "zh": "圆珠笔"
+          }
+        }
+      ],
+      "captions": {
+        "no": "/assets/journey/filmreisen-d4a40e4b22ca3eac.nb.vtt",
+        "en": "/assets/journey/filmreisen-d4a40e4b22ca3eac.en.vtt",
+        "zh": "/assets/journey/filmreisen-d4a40e4b22ca3eac.zh-Hans.vtt"
+      }
+    },
     "film": {
       "id": "film-d3f01f293f8840a0",
       "src": "/assets/journey/filmreisen-d3f01f293f8840a0.mp4",
