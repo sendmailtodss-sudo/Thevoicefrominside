@@ -259,6 +259,10 @@
     "bytes": 8090,
     "sha256": "992e6cbbfd3847248e9b3ca3085a2e46ff7b114e03d1f10cc730ba77d2d5c8ae"
   },
+  "assets/front/v4/fasade-lik.webp": {
+    "bytes": 1597918,
+    "sha256": "f84dbecd2c6b76c50d113b70a94ab84d4341de283a44cfaf41ace6c9e4387b73"
+  },
   "assets/front/v4/fasade.webp": {
     "bytes": 1826020,
     "sha256": "58501a1aa30863a96371a973dc384e8055f47bf6b7978f9d790cafc4e1fc7e35"
@@ -311,6 +315,10 @@
     "bytes": 320,
     "sha256": "a5931617ceeecfeb4d12bc86fb622d7f8dd016ae9c5c875ff66d0de10e620f39"
   },
+  "assets/front/v4/lysgaard-lik.webp": {
+    "bytes": 510932,
+    "sha256": "96cc1c3d144d0dfa5de24d47e540239e26ef6efcb1dfab567b5eb9a4d8660b26"
+  },
   "assets/front/v4/lysgaard.webp": {
     "bytes": 706452,
     "sha256": "decf28d8bfdfd3114ebbc881be6f42010052c0d75afec3d1eabcc8a2608a450c"
@@ -344,8 +352,8 @@
     "sha256": "b0ab7e463e5327a5b93a2739eef64a45840c4876331aa35502da4181cc2051b6"
   },
   "assets/front/v4/pynt.css": {
-    "bytes": 17625,
-    "sha256": "b9960b368487a6948a2c36489581ee067f8b39eb67c032d7b5ba1988915fd2a1"
+    "bytes": 17868,
+    "sha256": "de66743c766b4091f5715c458ce4aea95cd519bce4b79d3c30ae8395faebe1d4"
   },
   "assets/front/v4/pynt.mjs": {
     "bytes": 5228,

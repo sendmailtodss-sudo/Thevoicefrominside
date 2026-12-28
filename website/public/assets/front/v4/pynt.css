@@ -167,3 +167,5 @@ html body #door .post .handling span{display:block!important;flex:1 0 100%!impor
 .front-home header.five.five nav>a{flex:0 0 auto!important;width:auto!important;min-width:0!important;font-size:18px!important;padding-inline:19px!important}
 .front-home nav.gallery-menu.gallery-menu>a{padding-inline:21px!important}
 }
+/* Samme søyle på alle fire kanter (kopiert piksel for piksel), marmor og gull i galleriet */
+.front-home,.front-home *{--facade:url('/assets/front/v4/fasade-lik.webp')!important;--museum:url('/assets/front/v4/lysgaard-lik.webp')!important}
