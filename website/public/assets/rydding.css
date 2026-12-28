@@ -108,3 +108,6 @@ body.alt.room.sfi-fengsel .doors .way.steel{border-radius:22px!important}
 a[href^="/kunstner/"],a[href^="/en/artist/"],a[href^="/verksted/"],a[href^="/en/verksted/"],a[href^="/originalverk/"],a[href^="/en/original-art/"]{display:none!important}
 .availability>span{display:none}
 body.sfi-stem #msg{color:#2a1c05!important;text-shadow:none!important}
+body.sfi-stem #votes{margin:18px 0 6px}
+body.sfi-stem #votes button{min-height:56px;font-weight:700;font-size:19px;background:#efe6d2;color:#15181a;border:2px solid #efe6d2;border-radius:14px}
+body.sfi-stem #votes button[aria-pressed=true]{background:#f0c48f;border-color:#fff}
