@@ -52,8 +52,8 @@
     "sha256": "4fa08196890cec8e0a399bad5a2108a3bd0ecf3b0eb00d21da321b62f30652bc"
   },
   "assets/community.js": {
-    "bytes": 34970,
-    "sha256": "175f744c571ed77f4df14ce5ca4ccf2e97562c9376db0e493cd9dd89a741015b"
+    "bytes": 34932,
+    "sha256": "9ba932ff1d36a77cf1d8c21a2916f56d6c18274ea75b7d6fa3c625f9ee902631"
   },
   "assets/complaints.css": {
     "bytes": 3246,
@@ -2648,8 +2648,8 @@
     "sha256": "7620c4840ddcaad708ee636edf5da75d4a2ea51c4be744fa069e5a5550014ecc"
   },
   "assets/rydding.css": {
-    "bytes": 16905,
-    "sha256": "68d31b566bc2f5a375898cf9728b6aab9c61bb05f05cbb506946dbdd5d4c8a56"
+    "bytes": 17627,
+    "sha256": "8193fb6fcc2cba31ff9724328806b11553210e2f93a6666590a72e7f0c6eb03a"
   },
   "assets/rydding.js": {
     "bytes": 6698,
