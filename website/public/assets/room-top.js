@@ -40,7 +40,7 @@ const ROOMS=[
  [/^\/(en\/)?(feilrapport|report-an-error)\//,'steel',T('Meld en feil','Report an error','报告错误'),T('Si fra, så retter vi','Tell us and we fix it','告诉我们，我们来改')],
  [/^\/(en\/)?(verksted\/fellesskap|verksted\/community)\//,'gold',T('Fellesverkstedet','Community workshop','共创工作室'),T('Ikke åpnet ennå','Not open yet','尚未开放')],
  [/^\/(en\/)?(verksted)\//,'gold',T('Verkstedet','The workshop','工作室'),T('Gi det du vil endre, en form','Shape what you want to change','让你想改变的事成形')],
- [/^\/(en\/)?(forebygging-og-forum)\//,'gold',T('Forebygging og forum','Prevention and forum','预防与论坛'),T('Skaping og nye muligheter','Making things and new chances','创作与新的机会')]
+ [/^\/(en\/)?(forebygging-og-forum)\//,'gold',T('Forumet','The forum','论坛'),T('Noen å snakke med','Someone to talk to','有人可以倾诉')]
 ];
 const path=location.pathname.endsWith('/')?location.pathname:location.pathname+'/';
 const room=ROOMS.find(r=>r[0].test(path));

@@ -1,0 +1,17 @@
+body.sfi-forum{background:linear-gradient(180deg,#fbf7ee66,#fbf7eee8 45%,#f4ead6f5),url('/assets/front/v4/lysgaard.webp') center/cover fixed!important;color:#2b2212}
+body.sfi-forum::before,body.sfi-forum::after{display:none!important}
+body.sfi-forum main{background:none!important;width:min(1120px,94%);margin:0 auto;padding:28px 0 60px}
+#forum{display:grid;gap:22px}
+#forum h1{font:500 clamp(2.1rem,5vw,4rem)/1.1 Georgia,serif;max-width:19ch;margin:.35em 0;color:#2b2212;text-wrap:balance}
+.fo-hero{padding:clamp(6px,3vw,30px) 4px}
+.fo-ingress{font-size:clamp(1.1rem,1.8vw,1.35rem);max-width:60ch;margin:0;color:#3b301c}
+.fo-merke{display:inline-block;background:#5a3f0e;color:#fff;font-weight:800;border-radius:999px;padding:6px 16px}
+.fo-kort{background:linear-gradient(160deg,#fffdf8f5,#f7efdcf2);border:1px solid #b8913f55;border-radius:26px;box-shadow:0 24px 60px #5a3f0e33;padding:clamp(20px,3vw,40px)}
+#forum h2{font:500 clamp(1.5rem,2.6vw,2.1rem)/1.15 Georgia,serif;color:#6b4a0c;margin:0 0 16px}
+#forum p{color:#3b301c}
+.fo-rutenett{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.fo-rute{background:#fff;border-radius:18px;padding:18px;display:grid;gap:8px;align-content:start;box-shadow:0 8px 20px #5a3f0e1f}
+.fo-rute strong{font-size:1.15rem;color:#2b2212}.fo-rute span{color:#4a3e27}
+.fo-knapp{display:inline-block;background:#5a3f0e;color:#fff!important;font-weight:750;border-radius:18px;padding:14px 22px;text-decoration:none}
+.fo-hjelp{border-width:2px;border-color:#b8913f}
+#forum{font-family:system-ui,sans-serif}
