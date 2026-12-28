@@ -101,5 +101,6 @@ function mount(){
  // Den gamle menyen kan bygges etter at siden er lastet.
  setTimeout(draw,600);
 }
+if(side==='gold'){document.documentElement.classList.add('kunst');document.head.append(el('link',{rel:'stylesheet',href:'/assets/galleri-kunst.css'}))}
 if(!document.querySelector('link[data-room-top]')){const css=el('link',{rel:'stylesheet',href:'/assets/room-top.css',onload:mount});css.dataset.roomTop='';document.head.append(css)}
 })();

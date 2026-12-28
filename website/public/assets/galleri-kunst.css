@@ -1,0 +1,23 @@
+/* Gallerisiden: marmor, gull og penselstrøk bak rommene, og mykere former. Lastes av room-top.js. */
+html.kunst{background:#f8f3e8}
+html.kunst::before{content:"";position:fixed;inset:0;height:100lvh;z-index:-1;background:url(galleri-marmor-pc.webp) center/cover}
+@media (max-width:700px){html.kunst::before{background-image:url(galleri-marmor-mob.webp)}}
+html.kunst body,html.kunst body>main,html.kunst .ac-page,html.kunst .site-shell,html.kunst main#main{background:transparent!important;background-image:none!important}
+html.kunst body::before,html.kunst body::after,html.kunst main::before{display:none!important}
+html.kunst :is(main section,main article,main aside,main details,.share,.inn,.community-invitation,.ac-card,.hero):not(dialog *,[hidden]){border-radius:28px!important;border:1px solid #c9a75a66!important;background-color:#fffcf5d9!important;background-image:none!important;box-shadow:0 18px 50px -24px #5a42104d!important}
+html.kunst :is(main section section,main article section,main section article,main details){border-radius:18px!important;box-shadow:none!important}
+html.kunst main>:is(section,article,div)>h2:first-child{margin-top:8px}
+html.kunst main :is(button,.community-button,.ac-button,a.button,summary):not(dialog *){border-radius:999px!important}
+html.kunst main :is(input,select,textarea):not([type=checkbox],[type=radio],[type=range]){border-radius:16px!important}
+html.kunst main img:not(.rt-home img){border-radius:18px}
+/* Innsendingen står som en nisje i galleriet, med buet topp. */
+html.kunst .inn{padding:64px clamp(20px,5vw,56px) 40px;border-radius:min(50%,320px) min(50%,320px) 28px 28px/150px 150px 28px 28px!important;text-align:center}
+html.kunst .inn form{text-align:left}
+html.kunst .inn button{background:linear-gradient(120deg,#8a6318,#c99a32 45%,#7d5712);color:#fffaf0;border:0}
+html.kunst body:not(#_):not(#__),html.kunst body :is(.half.gallery,main.wall):not(#_){background:transparent!important}
+/* Musikkrommet har lys skrift og beholder sin mørke flate, som et avrundet felt på marmoren. */
+html.kunst main .artist{background:#241a10ee;border-radius:28px;padding:28px}
+/* Lesbarhet: løpende tekst får en lys flate, kort får luft, og sporlisten får mørk flate. */
+html.kunst body.galleriet main,html.kunst .hub-main{background:#fffcf5e0!important;border-radius:36px;margin-block:24px;box-shadow:0 18px 50px -24px #5a42104d;width:min(100% - 24px,820px);margin-inline:auto;box-sizing:border-box;padding-inline:clamp(18px,4vw,48px)!important}
+html.kunst .hub-main .hub-section{padding-inline:clamp(16px,3vw,32px)!important;box-sizing:border-box}
+html.kunst main ol:has(~ .deck){background:#241a10ee;border-radius:24px;padding-block:8px;padding-inline-end:16px}
