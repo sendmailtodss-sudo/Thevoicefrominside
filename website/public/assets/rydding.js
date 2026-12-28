@@ -39,3 +39,10 @@
   };
   document.readyState==='loading'?addEventListener('DOMContentLoaded',start):start();
 })();
+(()=>{const p=location.pathname;if(!/^\/(en\/)?(advokatkonto|lawyer-account|advokatvalg|counsel-choice|verksted\/fellesskap|verksted\/community)\//.test(p))return;
+ const go=()=>{const main=document.querySelector('main');if(!main||main.querySelector('.sfi-ikke-apnet'))return;document.documentElement.classList.add('sfi-lukket');
+  const n=document.createElement('p');n.className='sfi-ikke-apnet';main.prepend(n);
+  const say=()=>{const l=document.documentElement.lang;n.textContent=l.startsWith('zh')?'此房间尚未开放。这里不会发送任何内容。':l.startsWith('en')?'This room is not open yet. Nothing is sent from here.':'Dette rommet er ikke åpnet ennå. Ingenting sendes herfra.'};
+  say();new MutationObserver(say).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})};
+ document.readyState==='loading'?addEventListener('DOMContentLoaded',go):go();
+})();

@@ -24,7 +24,23 @@ const ROOMS=[
  [/^\/(en\/)?bidrag\//,'gold',T('Skapt fra innsiden','Made from inside','来自内部的创作'),T('Send inn og bidra','Submit work and take part','投稿和参与')],
  [/^\/(en\/)?collaborate\//,'gold',T('Kontakt','Contact','联系'),T('Samarbeid med oss','Work with us','与我们合作')],
  [/^\/rom\/om-galleriet\//,'gold',T('Om galleriet','About the gallery','关于画廊'),T('Hvem galleriet er for','Who the gallery is for','画廊为谁而设')],
- [/^\/rom\/stott-galleriet\//,'gold',T('Støtt galleriet','Support the gallery','支持画廊'),T('Hjelp kunsten videre','Help the art travel','帮助艺术走得更远')]
+ [/^\/rom\/stott-galleriet\//,'gold',T('Støtt galleriet','Support the gallery','支持画廊'),T('Hjelp kunsten videre','Help the art travel','帮助艺术走得更远')],
+ [/^\/(en\/)?(juridisk-motvekt)\//,'steel',T('Juridisk motvekt','Legal counterweight','法律制衡'),T('Hjelp til å si imot','Help to push back','帮助你提出异议')],
+ [/^\/(en\/)?(innsyn)\//,'steel',T('Krev innsyn','Request records','申请查阅'),T('Maler for egne dokumenter','Templates for your own records','查阅本人资料的模板')],
+ [/^\/(en\/)?(analyse|analysis)\//,'steel',T('Analyse','Analysis','分析'),T('Velg hva du deler','Choose what you share','选择你要分享的内容')],
+ [/^\/(en\/)?(analyseverksted)\//,'steel',T('Analyseverksted','Analysis workshop','分析工作台'),T('Hvert funn må ha en kilde','Every finding needs a source','每项发现都要有来源')],
+ [/^\/(en\/)?(gjennomgang\/lagmannsrett)\//,'steel',T('Lagmannsrettene','Courts of appeal','上诉法院'),T('Hva tallene viser','What the figures show','数字说明了什么')],
+ [/^\/(en\/)?(gjennomgang|review)\//,'steel',T('Gjennomgang','Overview','总览'),T('Alle deler samlet','All parts in one place','所有内容汇总')],
+ [/^\/(en\/)?(stemmer)\//,'steel',T('Vitnesbyrd','Testimonies','证词'),T('Fortell hva du opplevde','Tell what you experienced','讲述你的经历')],
+ [/^\/(en\/)?(advokatvalg|counsel-choice)\//,'steel',T('Advokatvalg','Choice of counsel','选择律师'),T('Ikke åpnet ennå','Not open yet','尚未开放')],
+ [/^\/(en\/)?(advokatkonto|lawyer-account)\//,'steel',T('Advokatkonto','Legal account','律师账户'),T('Ikke åpnet ennå','Not open yet','尚未开放')],
+ [/^\/(en\/)?(statistikk)\//,'steel',T('Besøk og deling','Visits and sharing','访问与分享'),T('Tall fra siden','Figures from the site','网站数据')],
+ [/^\/(en\/)?(den-trojanske-hesten)\//,'steel',T('Den trojanske hesten','The Trojan horse','特洛伊木马'),T('Kompass','Compass','指南针')],
+ [/^\/(en\/)?(samtaleregler|discussion-rules)\//,'steel',T('Samtaleregler','Discussion rules','讨论规则'),T('Slik snakker vi sammen','How we talk','我们如何交流')],
+ [/^\/(en\/)?(feilrapport|report-an-error)\//,'steel',T('Meld en feil','Report an error','报告错误'),T('Si fra, så retter vi','Tell us and we fix it','告诉我们，我们来改')],
+ [/^\/(en\/)?(verksted\/fellesskap|verksted\/community)\//,'gold',T('Fellesverkstedet','Community workshop','共创工作室'),T('Ikke åpnet ennå','Not open yet','尚未开放')],
+ [/^\/(en\/)?(verksted)\//,'gold',T('Verkstedet','The workshop','工作室'),T('Gi det du vil endre, en form','Shape what you want to change','让你想改变的事成形')],
+ [/^\/(en\/)?(forebygging-og-forum)\//,'gold',T('Forebygging og forum','Prevention and forum','预防与论坛'),T('Skaping og nye muligheter','Making things and new chances','创作与新的机会')]
 ];
 const path=location.pathname.endsWith('/')?location.pathname:location.pathname+'/';
 const room=ROOMS.find(r=>r[0].test(path));
