@@ -56,3 +56,6 @@ html.kunst main#main>section :is(section,article):not([hidden]){padding:clamp(16
 /* Gullrammene i kunstrommet er rammer, ikke piller: rette hjørner. */
 html.kunst main .gallery-wall .gallery-wall-pictures button{border-radius:6px!important}
 html.kunst main .gallery-wall .gallery-wall-pictures img{border-radius:2px}
+/* Verksidene: teksten får luft inne i feltet. */
+html.kunst main .ac-detail-copy{padding:clamp(20px,3vw,44px)!important;box-sizing:border-box}
+html.kunst main .ac-detail-art{border-radius:28px;overflow:hidden}

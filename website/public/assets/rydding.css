@@ -122,3 +122,8 @@ html.sfi-murrom body>main:not(#main){background:linear-gradient(160deg,#1b2023f7
 html.sfi-murrom body>main:not(#main) a{color:#f0c48f}
 html.sfi-murrom body>main:not(#main) :is(.law,.kontroll){background:#ffffff0d;border-color:#c99b63}
 html.sfi-murrom body>main:not(#main) .type{color:#f0c48f}
+/* Klagehjelp: ett mørkt felt, ikke ramme utenpå ramme (Daniel 28.12). */
+body.sfi-fengsel.sfi-editorial-tool main#main>:is(section,article,div){border:0!important;box-shadow:none}
+body.sfi-fengsel.sfi-editorial-tool main#main{border:0!important;box-shadow:none!important}
+body.sfi-fengsel.sfi-editorial-tool main#main,body.sfi-fengsel.sfi-editorial-tool main#main>*{outline:0!important}
+body.sfi-fengsel.sfi-editorial-tool main#main>:is(section,article,div){box-shadow:0 24px 60px #000a!important}
