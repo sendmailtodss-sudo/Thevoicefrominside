@@ -498,7 +498,12 @@ async def measure(engine, browser, locale, root, origin, outdir, homepage=False)
             browser, "nb-NO" if locale == "nb" else "en-GB", origin, entry, first
         )
         proof["new_entry"] = {}
-        for route, lang in [("/inngang/", "nb"), ("/inngang/en/", "en")]:
+        # /inngang/ ble fjernet med Daniels ja 28.12.2026; testes bare hvis den finnes.
+        for route, lang in [
+            (r, code)
+            for r, code in [("/inngang/", "nb"), ("/inngang/en/", "en")]
+            if r.strip("/") + "/index.html" in manifest
+        ]:
             res = await page.goto(origin + route, wait_until="domcontentloaded")
             video = page.locator("video").first
             paths = await video.evaluate(
