@@ -244,7 +244,7 @@ window.gateDiaryEntries = [
     "title": "Frihetsberøvelsen er straffen. Hva følger med på kjøpet?",
     "number": "260146",
     "prison": "bergen",
-    "url": "https://thevoicefrominside.dev/boken/normalitetsprinsippet/",
+    "url": "https://thevoicefrominside.dev/dagbok/normalitetsprinsippet/",
     "date": "2026-11-02",
     "dateKind": "Dokumentversjon",
     "note": "Ingen egen dagbokdato oppgitt. Åpner den eksisterende bokteksten.",
@@ -266,7 +266,7 @@ window.gateDiaryEntries = [
     "sections": [
       11
     ],
-    "enUrl": "https://thevoicefrominside.dev/en/boken/normalitetsprinsippet/"
+    "enUrl": "https://thevoicefrominside.dev/en/dagbok/normalitetsprinsippet/"
   },
   {
     "title": "500 fights",

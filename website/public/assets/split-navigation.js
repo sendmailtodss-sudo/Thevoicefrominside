@@ -68,7 +68,7 @@
     [4, "/dagbok/2026-11-09-vi-krever-svar/", "260146", "Vi krever svar!", "We demand answers!", "我们要求答复！"],
     [5, "/dagbok/2026-11-07-gi-joe/", "260146", "G.I. Joe", "G.I. Joe", "G.I. Joe"],
     [6, "/dagbok/fem-minutter-i-skolegangen/", "250418", "Fem minutter i skolegangen", "Five minutes in the school corridor", "学校走廊里的五分钟"],
-    [13, "/boken/normalitetsprinsippet/", "260146", "Normalitetsprinsippet", "The principle of normality", "Normalitetsprinsippet"],
+    [13, "/dagbok/normalitetsprinsippet/", "260146", "Normalitetsprinsippet", "The principle of normality", "Normalitetsprinsippet"],
     [7, "/dagbok/trening/", "260146", "Kampsportutstyr · 500 fights", "Martial arts equipment · 500 fights", "500 fights"],
     [8, "/dagbok/nar-dorene-til-kunnskapen-stenges/", "260146", "Når dørene til kunnskapen stenges", "When the doors to knowledge close", "当知识之门关闭时"],
     [9, "/dagbok/skoleplassen/", "260146", "Skolebenken", "The school desk", "10月22日"],
@@ -76,7 +76,7 @@
     [11, "/dagbok/lar-bak-murene/", "260146", "LAR bak murene", "LAR behind the walls", "监狱围墙内的替代治疗——当药物成为货币"]
   ].map(([id,path,number,no,english,zh,readingPath])=>item('diary-'+id,path,readingPath,[`Innsatt ${number} · ${no}`,`Inmate ${number} · ${english}`,`囚犯 ${number} · ${zh}`],['Les den publiserte dagbokteksten.','Read the published diary entry.','阅读已发表的日记。'],readDocs,reading));
   group('diary','story',['Dagbok fra innsiden','Diary from Inside','来自内部的日记'],['Tekster og skribenter, med siste publiserte tekster.','Entries and writers, including recent publications.','文章与作者，包括近期发表的内容。'],[item('diary-index','/dagbok/',null,['Alle dagboktekster','All diary entries','全部日记'],['Finn en publisert tekst.','Find a published entry.','查找已发表的文章。'],readDocs,reading),...diaryItems]);
-  group('press','story',['Fri presse','Free press','新闻自由'],['Saker, kildebrev og originale dokumenter.','Stories, source letters and original documents.','报道、资料信函与原始文件。'],[item('press','/presse/',null,['Fri presse','Free press','新闻自由'],['Les kildegrunnlaget og de publiserte originalene.','Read the sources and published originals.','阅读资料与已发表的原件。'],readDocs,['Originaldokumenter med bevarte sladdinger.','Original documents with redactions preserved.','保留遮盖信息的原始文件。'])]);
+  group('press','story',['Fri presse','Free press','新闻自由'],['Saker, kildebrev og originale dokumenter.','Stories, source letters and original documents.','报道、资料信函与原始文件。'],[item('press','/dagbok/fri-presse/',null,['Fri presse','Free press','新闻自由'],['Les kildegrunnlaget og de publiserte originalene.','Read the sources and published originals.','阅读资料与已发表的原件。'],readDocs,['Originaldokumenter med bevarte sladdinger.','Original documents with redactions preserved.','保留遮盖信息的原始文件。'])]);
   const localStatus=['Lokal arbeidskopi og utkast. Ingen automatisk innsending eller operativ juridisk KI.','Local working copy and drafts. No automatic submission or operational legal AI.','本地工作副本与草稿，不会自动提交，也未启用法律人工智能服务。'];
   const caseDocs=['Vedtak eller brev, saksnummer, faktiske mottaksdatoer og relevante vedlegg. Kontroller mot originalen.','Decision or letter, case reference, actual receipt dates and relevant attachments. Check against the original.','决定或信函、案件编号、实际接收日期与相关附件。请核对原件。'];
   group('legal','story',['Juridisk hjelp','Legal help','法律帮助'],['inmAIte, ferdige innsynskrav og Rettspeilet.','inmAIte, access-request templates and Justice Mirror.','inmAIte、查阅申请模板与正义之镜。'],[

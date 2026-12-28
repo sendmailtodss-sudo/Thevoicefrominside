@@ -5,6 +5,12 @@
   "installCommand": "",
   "buildCommand": "node fetch-live-media.mjs && node restore-media.mjs && node build.mjs",
   "redirects": [
+    {"source": "/presse/:path*", "destination": "/dagbok/fri-presse/:path*", "permanent": false},
+    {"source": "/en/presse/:path*", "destination": "/en/dagbok/fri-presse/:path*", "permanent": false},
+    {"source": "/den-trojanske-hesten/:path*", "destination": "/dagbok/den-trojanske-hesten/:path*", "permanent": false},
+    {"source": "/en/den-trojanske-hesten/:path*", "destination": "/en/dagbok/den-trojanske-hesten/:path*", "permanent": false},
+    {"source": "/boken/normalitetsprinsippet/:path*", "destination": "/dagbok/normalitetsprinsippet/:path*", "permanent": false},
+    {"source": "/en/boken/normalitetsprinsippet/:path*", "destination": "/en/dagbok/normalitetsprinsippet/:path*", "permanent": false},
     {"source": "/gjennomgang/lagmannsrett/:path*", "destination": "/", "permanent": false},
     {"source": "/advokatvalg/:path*", "destination": "/", "permanent": false},
     {"source": "/advokatkonto/:path*", "destination": "/", "permanent": false},
