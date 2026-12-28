@@ -14,6 +14,7 @@ const ROOMS=[
  [/^\/rom\/stott-fengselet\//,'steel',T('Støtt aktivismen','Support the advocacy','支持倡导'),T('Hjelp stemmene ut','Help the voices get out','帮助这些声音传出去')],
  [/^\/stem\//,'steel',T('Avstemningen','The vote','投票'),T('Hva bør endres i fengsel?','What should change in prison?','监狱应该改变什么？')],
  [/^\/norge-bak-muren\//,'steel',T('Norge bak muren','Norway behind the wall','高墙内的挪威'),T('Film og spørsmål om veien ut av fengsel','A film and questions about the way out','关于出狱之路的影片和问题')],
+ [/^\/(en\/)?galleri-3d\//,'gold',T('Kunstrommet','The art room','艺术展厅'),T('Verkene i gullrammer','The works in gold frames','金色画框中的作品')],
  [/^\/(en\/)?kunstfellesskap\/verk\/|^\/en\/creative-community\/art\//,'gold',T('Verket','The artwork','作品'),T('Fra kunstfellesskapet','From the art community','来自艺术社区')],
  [/^\/kunstfellesskap\/|^\/en\/creative-community\//,'gold',T('Galleriet','The gallery','画廊'),T('Kunst skapt bak og forbi murene','Art made behind and beyond the walls','高墙内外的艺术创作')],
  [/^\/musikk\/|^\/en\/music\//,'gold',T('Musikk','Music','音乐'),T('Låter og tekster fra innsiden','Songs and lyrics from inside','来自狱中的歌曲和歌词')],
@@ -32,7 +33,7 @@ const [,side,name,line]=room;
 // Fengsel og galleri har hver sine knapper og blandes aldri.
 const L=(nb,en,zh,href,hrefEn)=>({t:T(nb,en,zh),href,hrefEn});
 const PRISON=[L('Dagboken','Diary','日记','/dagbok/','/en/dagbok/'),L('InmAIte','InmAIte','InmAIte','/rom/inmaite/'),L('99 problemer','99 Problems','99个问题','/rom/99-problemer/'),L('Om aktivismen','About','关于','/rom/om-aktivismen/'),L('Støtt','Support','支持','/rom/stott-fengselet/')];
-const GALLERY=[L('Kunst','Art','美术','/kunstfellesskap/','/en/creative-community/'),L('Musikk','Music','音乐','/musikk/','/en/music/'),L('Send inn','Submit work','投稿','/kunstfellesskap/#delta','/en/creative-community/#delta'),L('Nettbutikk','Shop','网店','/kunstfellesskap/#shop','/en/creative-community/#shop'),L('Om galleriet','About','关于','/rom/om-galleriet/'),L('Støtt','Support','支持','/rom/stott-galleriet/')];
+const GALLERY=[L('Kunst','Art','美术','/kunstfellesskap/','/en/creative-community/'),L('Musikk','Music','音乐','/musikk/','/en/music/'),L('Send inn','Submit work','投稿','/bidrag/#send-inn','/en/bidrag/#send-inn'),L('Nettbutikk','Shop','网店','/kunstfellesskap/#shop','/en/creative-community/#shop'),L('Om galleriet','About','关于','/rom/om-galleriet/'),L('Støtt','Support','支持','/rom/stott-galleriet/')];
 const INSIDE={inmaite:[L('Soningshjelp','Custody support','服刑帮助','/soningshjelp/','/en/custody-support/'),L('Rettsspeil','Legal Mirror','法律之镜','/rettsspeil/','/en/rettsspeil/')],artist:[L('Bidra','Contribute','参与','/verksted/fellesskap/#creative-studio'),L('3D','3D','3D','/galleri-3d/')]};
 let tabs=side==='steel'?PRISON:GALLERY;
 if(/inmaite|soningshjelp|custody-support|rettsspeil/.test(path))tabs=tabs.concat(INSIDE.inmaite);
@@ -50,7 +51,8 @@ bar.append(home,title,flags);top.append(bar,nav,all);
 // Språket byttes med sidens egne kontroller, så hvert rom virker som før.
 function choose(code){
  const select=$('#sfi-language-select')||$('[data-primary-language]')||$('#language-select')||$('select#language');
- if(select){const want=select.id==='language'?{nb:'0',en:'1',zh:'2'}[code]:{nb:'no',en:'en',zh:'zh-Hans'}[code];select.value=want;select.dispatchEvent(new Event('change',{bubbles:true}));return setTimeout(draw,50)}
+ const want=select&&(select.id==='language'?{nb:'0',en:'1',zh:'2'}[code]:{nb:'no',en:'en',zh:'zh-Hans'}[code]);
+ if(select&&[...select.options].some(o=>o.value===want)){select.value=want;select.dispatchEvent(new Event('change',{bubbles:true}));return setTimeout(draw,50)}
  const words={nb:['NO','Norsk'],en:['EN','English'],zh:['中文']}[code];
  const old=[...document.querySelectorAll('body>header a,body>header button,nav.bar.top button,.langs button,[data-rt-old] a,[data-rt-old] button')].find(x=>words.includes(x.textContent.trim()));
  if(old){old.click();return setTimeout(draw,50)}
@@ -76,7 +78,9 @@ function draw(){
   nav.append(link(PRISON[0].t[l],{href:'/dagbok/'}));
  }else for(const tab of tabs){
   const to=href(tab,l),a=link(tab.t[l],{href:to});
-  if(!tab.href.includes('#')&&path===new URL(to,location.origin).pathname)a.setAttribute('aria-current','page');
+  const at=x=>{const u=new URL(x,location.origin);return path===u.pathname&&(!u.hash||location.hash===u.hash)};
+  // En fane med #anker går foran fanen for hele siden.
+  if(location.hash==='#delta'?tab.href.startsWith('/bidrag/'):at(to)&&(to.includes('#')||!tabs.some(x=>x!==tab&&href(x,l).includes('#')&&at(href(x,l)))))a.setAttribute('aria-current','page');
   nav.append(a)
  }
  // Alle sider på denne siden av huset, likt i alle rom.
@@ -95,12 +99,16 @@ function mount(){
  const skip=$('body>a.skip,body>.sfi-skip,body>a[href="#main"]');
  if(skip)skip.after(top);else document.body.prepend(top);
  document.documentElement.classList.add('has-room-top');draw();
+ // Lavere topp når man har bladd ned. To grenser, så den ikke blafrer.
+ addEventListener('scroll',()=>{const small=top.classList.contains('rt-small');if(small?scrollY<20:scrollY>180)top.classList.toggle('rt-small',!small)},{passive:true});
+ if(/^\/stem\//.test(path))document.documentElement.classList.add('rt-stem');
  if(listen){flags.prepend(listen);draw()}
  new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
  addEventListener('hashchange',draw);
  // Den gamle menyen kan bygges etter at siden er lastet.
  setTimeout(draw,600);
 }
+if(/kunstfellesskap|butikk|shop|galleri-3d|creative-community|original/.test(path))document.documentElement.classList.add('kunst-rolig');
 if(side==='gold'){document.documentElement.classList.add('kunst');document.head.append(el('link',{rel:'stylesheet',href:'/assets/galleri-kunst.css'}))}
 if(!document.querySelector('link[data-room-top]')){const css=el('link',{rel:'stylesheet',href:'/assets/room-top.css',onload:mount});css.dataset.roomTop='';document.head.append(css)}
 })();

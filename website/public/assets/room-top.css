@@ -34,3 +34,16 @@ html.has-room-top .sfi-skip+.sfi-header,html.has-room-top body>.sfi-header,html.
 .room-top .rt-flags [data-l="nb"]{background-image:url(/assets/room-top-nb.svg)!important}
 .room-top .rt-flags [data-l="en"]{background-image:url(/assets/room-top-en.svg)!important}
 .room-top .rt-flags [data-l="zh"]{background-image:url(/assets/room-top-zh.svg)!important}
+
+/* Rundere menyknapper, og lavere topp ved rulling på PC. */
+.room-top .rt-tabs a,.room-top .rt-tabs button{border-radius:999px!important}
+@media (min-width:701px){
+ .room-top.rt-small .rt-bar{min-height:54px;padding-block:2px}
+ .room-top.rt-small .rt-home,.room-top.rt-small .rt-home img{width:42px;height:48px}
+ .room-top.rt-small .rt-name b{font-size:24px}
+ .room-top.rt-small .rt-name>span{display:none}
+ .room-top.rt-small .rt-tabs{padding-block:4px}
+}
+/* Avstemningen får samme mørke fengselsflate som de andre rommene. */
+html.rt-stem body{background:#1c1d1e url(/assets/front/v4/betong-port.webp) center/cover fixed!important}
+html.rt-stem body>main{background:#f7f4edf5;border-radius:28px;margin:28px auto;padding:clamp(20px,4vw,44px);width:min(100% - 24px,860px);box-sizing:border-box}

@@ -49,6 +49,10 @@
     if (location.hash === '#musikk') return location.replace(studio.href);
     const active = panels.find(panel => '#' + panel.id === location.hash);
     for (const panel of panels) panel.hidden = panel !== active;
+    const title = document.querySelector('#gallery-title');
+    title.dataset.base ||= title.textContent;
+    title.textContent = active ? active.querySelector('h2')?.textContent || title.dataset.base : title.dataset.base;
+    if (active) active.querySelector('h2').hidden = true;
     document.querySelector('.art-list').hidden = !!active;
     document.querySelector('.focus-bottom').hidden = !!active && active.id !== 'delta' && active.id !== 'shop';
     document.querySelector('.gallery-intro').hidden = !!active;
