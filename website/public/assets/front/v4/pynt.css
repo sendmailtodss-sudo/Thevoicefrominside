@@ -152,10 +152,8 @@ html body #door .post .handling span{display:block!important;flex:1 0 100%!impor
 .front-home .kanaler-galleri{font-family:"Big Shoulders Display","Microsoft YaHei",sans-serif!important;font-weight:700!important}
 @media(min-width:961px){.front-home header.five.five{padding-inline:56px!important}.front-home nav.gallery-menu.gallery-menu{padding-inline:56px!important}}
 .front-home .kanaler.kanaler-galleri,.front-home .kanaler.kanaler-galleri :is(b,a,small){color:#3a2a08!important;text-shadow:0 1px 0 #fff!important}
-/* Fire søyler i samme form (godkjent av Daniel 28.12): betong i fengselet, marmor med gull i galleriet */
-@media(min-width:961px){.front-home .soyle-b.soyle-b,.front-home .half.gallery>.soyle-m,.front-home .soyle-bv{width:107px!important}}
-.soyle-bv{position:absolute;left:0;top:0;bottom:0;width:7.43%;z-index:3;pointer-events:none;background:url(soyle-betong-v.png) 0 0/100% 100% no-repeat}
-@media(max-width:960px){.soyle-bv{bottom:auto;width:14.9%;height:157.5vw;background-image:url(soyle-betong-mob-v.png)}.front-home .half.gallery>.soyle-m{width:14.9%!important}}
+/* Utgave B: søylene er de som ligger i bakgrunnsbildene, uten noe oppå */
+.front-home .soyle-b,.front-home .soyle-m{display:none!important}
 @media(min-width:961px){
 .front-home header.five.five{gap:6px!important;padding-inline:0!important}
 .front-home header.five.five>a{font-size:18px!important;padding-inline:19px!important}

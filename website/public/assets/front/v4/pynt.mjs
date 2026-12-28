@@ -51,12 +51,6 @@ if (substack) {
   galleryRail.append(substack.cloneNode(true));
 }
 
-// Venstre betongsøyle, lik de tre andre
-const left = document.createElement('i');
-left.className = 'soyle-bv';
-left.setAttribute('aria-hidden', 'true');
-document.querySelector('.page').append(left);
-
 // Skjoldet midt over galleriet
 const crest = document.createElement('i');
 crest.className = 'skjold';
