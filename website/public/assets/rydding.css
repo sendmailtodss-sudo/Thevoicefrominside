@@ -153,3 +153,5 @@ a[href^="/statistikk/"],a[href^="/analyse/"],a[href^="/analyseverksted/"],a[href
 html.sfi-diary .diary-entry-row[data-diary-entry-row][hidden]{display:none!important}
 /* Long words in headings wrap, so phones with wider fonts do not get a sideways-scrolling page. */
 main :is(h1,h2,h3,h4){overflow-wrap:break-word;hyphens:auto}
+/* The front page script turns the English address into a full URL, so match the end of it too. */
+.hall .more a[href$="/kunstner/"],.hall .more a[href$="/en/artist/"]{display:none!important}
