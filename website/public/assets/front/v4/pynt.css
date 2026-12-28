@@ -128,3 +128,4 @@ html body #door .post a:focus-visible{outline-color:#ffe79c!important}
   html body #door .post .handling span{flex:1 0 100%!important}
 }
 @media(max-width:960px){.front-home .five-foot div.gallery-foot{padding-inline:17%!important}}
+@media(max-width:420px){.front-home .five-foot div.gallery-foot a{padding-inline:8px!important;font-size:12px!important;letter-spacing:0!important}}

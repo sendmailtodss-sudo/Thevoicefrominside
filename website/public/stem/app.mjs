@@ -97,7 +97,7 @@ function show(){
  $('question').textContent=row[4];$('detail').textContent=row[5];
  const [section,body]=rules[ids.indexOf(id)];$('rules').textContent=body;
  $('law').href='https://lovdata.no/lov/2001-05-18-21/§'+section;$('law').textContent='Lovdata § '+section+' ↗';
- $('extra').hidden=section!==28;$('extra').href='https://www.kriminalomsorgen.no/getfile.php/4749141.823.7unjmmqpstbwnj/Forel%C3%B8pige%2Bf%C3%B8ringer%2Bkroppsvisitasjon%2B-%2Bkriminalomsorgen.pdf#page=3';$('extra').textContent=t('Føringer fra KDI','KDI guidance','KDI 指引')+' ↗';
+ $('extra').hidden=section!==28;$('extra').href='https://www.sivilombudet.no/wp-content/uploads/2020/10/Forelopig-foringer-om-undersokelse-av-innsatte-kroppsvisitasjon.pdf';$('extra').textContent=t('Føringer fra KDI','KDI guidance','KDI 指引')+' ↗';
  $('source').parentElement.hidden=!row[1];$('source').href='/dagbok/'+row[1]+'/'+(i===2?'?lang=zh-Hans':'');$('source').textContent=row[2]+' ↗';
  const link='https://thevoicefrominside.dev'+base+'#'+id;
  $('draft').value=row[4]+'\n\n'+row[5]+'\n\n'+t('Til justiskomiteen og partienes justispolitiske talspersoner. Vil dere støtte dette? Begrunn gjerne svaret.','To the justice committee and party spokespeople. Would you support this? Please explain.','请司法委员会和各党司法事务发言人回应。是否支持这项建议？请说明理由。')+'\n'+link+' #StemmenFraInnsiden';
