@@ -46,14 +46,8 @@ const shares = [...document.querySelectorAll('.foot-group')].map(group => {
 
 const prisonRail = document.querySelector('.kanaler-fengsel'), galleryRail = document.querySelector('.kanaler-galleri');
 const channel = (rail, host) => rail.querySelector('a[href*="' + host + '"]');
-const tiktok = channel(prisonRail, 'tiktok'), substack = channel(prisonRail, 'substack');
-if (tiktok && substack) {
-  const gap = tiktok.cloneNode(true);
-  gap.removeAttribute('href');
-  gap.removeAttribute('aria-label');
-  gap.setAttribute('aria-hidden', 'true');
-  gap.style.visibility = 'hidden';
-  channel(galleryRail, 'youtube').after(gap);
+const substack = channel(prisonRail, 'substack');
+if (substack) {
   galleryRail.append(substack.cloneNode(true));
 }
 

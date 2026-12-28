@@ -152,3 +152,18 @@ html body #door .post .handling span{display:block!important;flex:1 0 100%!impor
 .front-home .kanaler-galleri{font-family:"Big Shoulders Display","Microsoft YaHei",sans-serif!important;font-weight:700!important}
 @media(min-width:961px){.front-home header.five.five{padding-inline:56px!important}.front-home nav.gallery-menu.gallery-menu{padding-inline:56px!important}}
 .front-home .kanaler.kanaler-galleri,.front-home .kanaler.kanaler-galleri :is(b,a,small){color:#3a2a08!important;text-shadow:0 1px 0 #fff!important}
+/* Utgave B: søylene er de som ligger i bakgrunnsbildene, uten noe oppå */
+.front-home .soyle-b,.front-home .soyle-m{display:none!important}
+@media(min-width:961px){
+.front-home header.five.five{gap:6px!important;padding-inline:0!important}
+.front-home header.five.five>a{font-size:18px!important;padding-inline:19px!important}
+.front-home nav.gallery-menu.gallery-menu{padding-inline:0!important}
+.front-home nav.gallery-menu.gallery-menu>a{font-size:14px!important;letter-spacing:.03em!important;padding-inline:14px!important}
+.front-home .kanaler.kanaler-galleri{top:316px!important}
+}
+@media(min-width:961px){.front-home header.five.five,.front-home nav.gallery-menu.gallery-menu{display:flex!important;justify-content:center!important}.front-home header.five.five>a,.front-home nav.gallery-menu.gallery-menu>a{flex:0 0 auto!important;width:auto!important;min-width:0!important}}
+@media(min-width:961px){
+.front-home header.five.five nav{display:flex!important;justify-content:center!important;gap:6px!important}
+.front-home header.five.five nav>a{flex:0 0 auto!important;width:auto!important;min-width:0!important;font-size:18px!important;padding-inline:19px!important}
+.front-home nav.gallery-menu.gallery-menu>a{padding-inline:21px!important}
+}

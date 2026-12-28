@@ -344,12 +344,12 @@
     "sha256": "b0ab7e463e5327a5b93a2739eef64a45840c4876331aa35502da4181cc2051b6"
   },
   "assets/front/v4/pynt.css": {
-    "bytes": 16371,
-    "sha256": "d663a2b4896f63e0c1f76789619cdaaaf05157a5fe8c405fd798d39d194c8aa3"
+    "bytes": 17625,
+    "sha256": "b9960b368487a6948a2c36489581ee067f8b39eb67c032d7b5ba1988915fd2a1"
   },
   "assets/front/v4/pynt.mjs": {
-    "bytes": 5508,
-    "sha256": "e387c8fcc9eb2d9f94028405855707fa3dfcc554e2b57c27fed8fc90e4d7270f"
+    "bytes": 5228,
+    "sha256": "917d2684f9aaf2bfd4d6babc3993734597245398d28d1addfd4c459375d494e5"
   },
   "assets/front/v4/rom.css": {
     "bytes": 10651,
