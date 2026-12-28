@@ -25,7 +25,7 @@ function draw() {
   const layers = [el('div', 'xb-ark xb-omslag', `<b>${t[2]}</b><span>${t[3]}</span>`)];
   for (const [title, nr, href] of ARK) {
     const a = el('a', 'xb-ark', `<b lang="nb">${title}</b><span>${t[6]} ${nr}</span>`);
-    a.href = lang() === 'no' ? href : href + '?lang=' + (lang() === 'zh' ? 'zh-Hans' : 'en');
+    a.href = lang() === 'en' ? '/en' + href : href;
     layers.push(a);
   }
   const din = el('a', 'xb-ark xb-din', `<b>${t[4]}</b><span>${t[5]}</span>`);

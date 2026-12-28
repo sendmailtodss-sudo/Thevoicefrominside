@@ -32,8 +32,8 @@ const [,side,name,line]=room;
 // Fengsel og galleri har hver sine knapper og blandes aldri.
 const L=(nb,en,zh,href,hrefEn)=>({t:T(nb,en,zh),href,hrefEn});
 const PRISON=[L('Dagboken','Diary','日记','/dagbok/','/en/dagbok/'),L('InmAIte','InmAIte','InmAIte','/rom/inmaite/'),L('99 problemer','99 Problems','99个问题','/rom/99-problemer/'),L('Om aktivismen','About','关于','/rom/om-aktivismen/'),L('Støtt','Support','支持','/rom/stott-fengselet/')];
-const GALLERY=[L('Kunst','Art','美术','/kunstfellesskap/','/en/creative-community/'),L('Musikk','Music','音乐','/musikk/'),L('Send inn','Submit work','投稿','/kunstfellesskap/#delta','/en/creative-community/#delta'),L('Nettbutikk','Shop','网店','/kunstfellesskap/#shop','/en/creative-community/#shop'),L('Om galleriet','About','关于','/rom/om-galleriet/'),L('Støtt','Support','支持','/rom/stott-galleriet/')];
-const INSIDE={inmaite:[L('Soningshjelp','Custody support','服刑帮助','/soningshjelp/','/en/custody-support/'),L('Rettsspeil','Legal Mirror','法律之镜','/rettsspeil/')],artist:[L('Bidra','Contribute','参与','/verksted/fellesskap/#creative-studio'),L('3D','3D','3D','/galleri-3d/')]};
+const GALLERY=[L('Kunst','Art','美术','/kunstfellesskap/','/en/creative-community/'),L('Musikk','Music','音乐','/musikk/','/en/music/'),L('Send inn','Submit work','投稿','/kunstfellesskap/#delta','/en/creative-community/#delta'),L('Nettbutikk','Shop','网店','/kunstfellesskap/#shop','/en/creative-community/#shop'),L('Om galleriet','About','关于','/rom/om-galleriet/'),L('Støtt','Support','支持','/rom/stott-galleriet/')];
+const INSIDE={inmaite:[L('Soningshjelp','Custody support','服刑帮助','/soningshjelp/','/en/custody-support/'),L('Rettsspeil','Legal Mirror','法律之镜','/rettsspeil/','/en/rettsspeil/')],artist:[L('Bidra','Contribute','参与','/verksted/fellesskap/#creative-studio'),L('3D','3D','3D','/galleri-3d/')]};
 let tabs=side==='steel'?PRISON:GALLERY;
 if(/inmaite|soningshjelp|custody-support|rettsspeil/.test(path))tabs=tabs.concat(INSIDE.inmaite);
 if(/\/(kunstner|artist)\//.test(path))tabs=tabs.concat(INSIDE.artist);
@@ -60,7 +60,7 @@ function choose(code){
 }
 function words(node,t){const [a,b]=t.split('InmAIte');node.textContent=a;if(b!==undefined){const w=el('span');w.append('Inm',el('em',{className:'rt-ai',textContent:'AI'}),'te');node.append(w,b)}}
 function link(t,attrs){const a=el(attrs.href?'a':'button',attrs);words(a,t);if(!attrs.href)a.type='button';return a}
-function href(tab,l){const h=l==='en'&&tab.hrefEn?tab.hrefEn:tab.href;if(l!=='zh')return h;const u=new URL(h,location.origin);u.searchParams.set('lang','zh-Hans');return u.pathname+u.search+u.hash}
+function href(tab,l){const h=l==='en'&&tab.hrefEn?tab.hrefEn:l==='en'&&tab.href.startsWith('/rom/')?tab.href+'?lang=en':tab.href;if(l!=='zh')return h;const u=new URL(h,location.origin);u.searchParams.set('lang','zh-Hans');return u.pathname+u.search+u.hash}
 function draw(){
  const l=lang();
  words(title.firstChild,name[l]);title.lastChild.textContent=line[l];
