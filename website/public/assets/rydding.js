@@ -46,3 +46,11 @@
   say();new MutationObserver(say).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})};
  document.readyState==='loading'?addEventListener('DOMContentLoaded',go):go();
 })();
+(()=>{const p=location.pathname,rs=/^\/(en\/)?rettsspeil\//.test(p),st=/^\/rom\/stott-fengselet\//.test(p);if(!rs&&!st)return;
+ const T=rs?['Under utvikling. Verktøyet er ikke ferdig ennå.','Under development. The tool is not finished yet.','开发中。该工具尚未完成。']:['Støtte med Vipps kommer snart','Support with Vipps is coming soon','即将支持 Vipps 捐助'];
+ const go=()=>{const main=document.querySelector('main');if(!main||main.querySelector('[data-sfi-merke]'))return;
+  const n=document.createElement(rs?'p':'button');n.dataset.sfiMerke='';n.className='sfi-ikke-apnet'+(rs?'':' sfi-vipps');if(!rs){n.type='button';n.disabled=true}main.prepend(n);
+  const say=()=>{const l=new URL(location.href).searchParams.get('lang')||document.documentElement.lang;n.textContent=T[l.startsWith('zh')?2:l.startsWith('en')?1:0]};
+  say();new MutationObserver(say).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})};
+ document.readyState==='loading'?addEventListener('DOMContentLoaded',go):go();
+})();

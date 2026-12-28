@@ -73,7 +73,7 @@ window.gateDiaryEntries = [
     "url": "https://thevoicefrominside.dev/dagbok/2026-11-11-o-dog/",
     "date": "2026-11-11",
     "dateKind": "Dagbokdato",
-    "note": "Dagbok: forfatterens egne erfaringer, meninger og gjenfortellinger. Språkvasket med bevart ordlyd og lengde.",
+    "note": "Dagbok: forfatterens egne erfaringer, meninger og gjenfortellinger.",
     "lang": "nb",
     "paragraphs": [
       "Du kan si «å, så forferdelig», så kommer det en ny push notification fra TikTok. Du er så desensibilisert av daglige overskrifter på nyhetskanalene uansett. 15 stykker sprengt i fillebiter der, 7 stykker skutt ned utenfor en kafé her. Grusomheter er blitt rulletekster. Nye likes, ny «Short» ruller over skjermen. Hva var det jeg skulle igjen? Å, jeg har glemt å kjøpe ketchup.",
@@ -119,7 +119,7 @@ window.gateDiaryEntries = [
     "url": "https://thevoicefrominside.dev/dagbok/2026-11-09-vi-krever-svar/",
     "date": "2026-11-09",
     "dateKind": "Dagbokdato",
-    "note": "Dagbok: forfatterens egne erfaringer, meninger og gjenfortellinger. Språkvasket med bevart ordlyd og lengde.",
+    "note": "Dagbok: forfatterens egne erfaringer, meninger og gjenfortellinger.",
     "lang": "nb",
     "paragraphs": [
       "Innsatt 260146 roper i gangen. Han roper så spyttet spruter. Han er stor. Han har truende fremtoning. Nyansatte blir redde av stemmen. Flere av dem kommer til for å høre hvem som er skyld i utbruddet. De nyansatte blir redde. Juristen kan skrive: Han klarer ikke å regulere seg, han har ikke forståelse for de lovene og reglene som gjelder i et fengsel. Eller de begrensninger som settes for ham. Det øker risikoen for nye kriminelle handlinger.",
@@ -146,7 +146,7 @@ window.gateDiaryEntries = [
     "url": "https://thevoicefrominside.dev/dagbok/2026-11-07-gi-joe/",
     "date": "2026-11-07",
     "dateKind": "Dagbokdato",
-    "note": "Dagbok: forfatterens egne erfaringer, meninger og gjenfortellinger. Språkvasket med bevart ordlyd og lengde.",
+    "note": "Dagbok: forfatterens egne erfaringer, meninger og gjenfortellinger.",
     "lang": "nb",
     "paragraphs": [
       "Til 1. betjent, avdeling C. Formell klage: Betjent nummer 280915. Heretter kalt «G.I. Joe».",
