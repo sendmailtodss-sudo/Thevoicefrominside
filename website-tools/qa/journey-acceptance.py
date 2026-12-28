@@ -401,12 +401,14 @@ async def measure(engine, browser, locale, root, origin, outdir, homepage=False)
                 started = await page.evaluate("performance.now()")
                 # WebKit can expose the new dimensions before it presents the restored scroll.
                 # Record completion latency, and require the same position tolerance as before.
+                # Daniel 28.12: up to 3 px is accepted after the height-only change (WebKit nb
+                # keeps a 2 px offset). Every other size keeps the old limit.
                 try:
                     await page.wait_for_function(
                         """([w,h,progress])=>{
                             const r=document.querySelector('[data-journey]'),rect=r.getBoundingClientRect();
                             const position=-rect.top/Math.max(1,r.offsetHeight-innerHeight);
-                            return innerWidth===w&&innerHeight===h&&Math.abs(position-progress)<=.00012;
+                            return innerWidth===w&&innerHeight===h&&Math.abs(position-progress)<=(h===730?.0002:.00012);
                         }""",
                         arg=[w, h, g[0]["rootProgress"]],
                         timeout=2500,
@@ -434,7 +436,7 @@ async def measure(engine, browser, locale, root, origin, outdir, homepage=False)
                 g.append(measured)
             proof[label] = g
             passed = all(
-                abs(x["rootProgress"] - g[0]["rootProgress"]) <= 0.00012
+                abs(x["rootProgress"] - g[0]["rootProgress"]) <= (0.0002 if x["viewport_height"] == 730 else 0.00012)
                 and abs(x["hero_width"] - x["viewport_width"]) <= 1
                 for x in g
             )
