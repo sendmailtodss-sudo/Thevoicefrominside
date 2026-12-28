@@ -1328,8 +1328,8 @@
     "sha256": "34db9e3be5cd6d5c70924c8bce873f756d95899b69275b6a2900eb2488736c64"
   },
   "assets/journey/film-player.js": {
-    "sha256": "b011b94f47b22e40fab7baec49245cfd08d81c7a7eab30b26df134a5f35cc6a9",
-    "bytes": 19342
+    "bytes": 19398,
+    "sha256": "a99f00abf3d22fe210b972e0e42fa0b953d341f7149bcf227b2a3659caa8818b"
   },
   "assets/journey/filmmaker.mp4": {
     "bytes": 466130,
@@ -1379,6 +1379,10 @@
     "bytes": 84421979,
     "sha256": "470d29b1bce285c4dcf3e76053b6e16adb3494e4f455955cf7e424d26f1cd41f"
   },
+  "assets/journey/filmreisen-71e89242e838f5d7.mp4": {
+    "bytes": 229388365,
+    "sha256": "71e89242e838f5d7773b57d08f6f2258b469388d2a3c51db4c108d49685b947d"
+  },
   "assets/journey/filmreisen-d3f01f293f8840a0.en.vtt": {
     "bytes": 1490,
     "sha256": "364cabb630a43f658de4cb10771296641a4d973b5613ceb0304181b0b21fdddc"
@@ -1396,20 +1400,20 @@
     "sha256": "6a346f5246a7b74fb71d419351e831e829c3a078ad16d78dcbedff785c5709d7"
   },
   "assets/journey/filmreisen-d4a40e4b22ca3eac.en.vtt": {
-    "sha256": "087d199a74ddc6a10dab16fd84cfbf13e445fff18ef07deb10b84697fbe77ad2",
-    "bytes": 2194
+    "bytes": 2194,
+    "sha256": "087d199a74ddc6a10dab16fd84cfbf13e445fff18ef07deb10b84697fbe77ad2"
   },
   "assets/journey/filmreisen-d4a40e4b22ca3eac.mp4": {
-    "sha256": "d4a40e4b22ca3eacc2345dae683f5ec3dda3f33f7a53baf5d9bb5b5a8332e74e",
-    "bytes": 24975809
+    "bytes": 24975809,
+    "sha256": "d4a40e4b22ca3eacc2345dae683f5ec3dda3f33f7a53baf5d9bb5b5a8332e74e"
   },
   "assets/journey/filmreisen-d4a40e4b22ca3eac.nb.vtt": {
-    "sha256": "a8c594cbf1b9af1aa8893625b2d3d1e221fabe3caa129facf0f7efb84300d912",
-    "bytes": 2071
+    "bytes": 2071,
+    "sha256": "a8c594cbf1b9af1aa8893625b2d3d1e221fabe3caa129facf0f7efb84300d912"
   },
   "assets/journey/filmreisen-d4a40e4b22ca3eac.zh-Hans.vtt": {
-    "sha256": "7466e1bfc085c53597ef8bd8419bb8b8c31a7f26231d26bf719749664bfae62f",
-    "bytes": 2246
+    "bytes": 2246,
+    "sha256": "7466e1bfc085c53597ef8bd8419bb8b8c31a7f26231d26bf719749664bfae62f"
   },
   "assets/journey/finale.mjs": {
     "bytes": 448,
@@ -1724,8 +1728,8 @@
     "sha256": "b067c6adca381c4eab3d5536a2805b15309c175641b40da38f61123a2e5036fc"
   },
   "assets/journey/manifest.json": {
-    "sha256": "0c116ab7c9a98b5375e7aa57772efdbbda2acdf19dbd1ac4831ed6e1df6c391a",
-    "bytes": 23100
+    "bytes": 23100,
+    "sha256": "2340caaa4c66c8578e246b077b48317a26859baad3c4196c5ce42b7f39ee24a7"
   },
   "assets/journey/metal.mp4": {
     "bytes": 598257,
@@ -4084,8 +4088,8 @@
     "sha256": "608051d9204a3634b19b144ede47222c3d8beb1cc8baf471ef95a7557b806fc2"
   },
   "en/index.html": {
-    "sha256": "70e84c87b1b7478eea6ceec34dd2c2b5d3d1a7f2f3ff095fbf0fe2cb6a06e10c",
-    "bytes": 18284
+    "bytes": 18284,
+    "sha256": "862124c3e7b72f6b3a988e01159f6508b5f24a4cba94091a4ff9f0d42e558ca0"
   },
   "en/inmaite/index.html": {
     "bytes": 41482,
@@ -4320,8 +4324,8 @@
     "sha256": "eb5c85b64002d005c4d57befd3f56f39039eb9e60884deb111250a705baa734c"
   },
   "index.html": {
-    "sha256": "01853d0a2cb18652700434418ce40e0346417f274895fd998c0e8fc1b4573469",
-    "bytes": 18115
+    "bytes": 18115,
+    "sha256": "5a3ee170685a4f8a72c6cb102dfbabd13e55cb1ef814fbc25c92500a3e0fcb1d"
   },
   "inmaite/index.html": {
     "bytes": 40311,

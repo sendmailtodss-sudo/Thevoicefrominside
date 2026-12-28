@@ -6,8 +6,8 @@ from urllib.parse import unquote, urlsplit
 from playwright.async_api import expect
 
 # The standalone front-page film is distinct from the interactive journey.
-FRONT_FILM = "/assets/journey/filmreisen-d4a40e4b22ca3eac.mp4"
-FRONT_FILM_SHA256 = "d4a40e4b22ca3eacc2345dae683f5ec3dda3f33f7a53baf5d9bb5b5a8332e74e"
+FRONT_FILM = "/assets/journey/filmreisen-71e89242e838f5d7.mp4"
+FRONT_FILM_SHA256 = "71e89242e838f5d7773b57d08f6f2258b469388d2a3c51db4c108d49685b947d"
 
 
 async def opening_artwork(page, manifest):
@@ -147,9 +147,9 @@ async def inspect_movie(pg, film, mobile):
         if source != film:
             raise ValueError(f"Incorrect film source: {source}")
         if film == FRONT_FILM and not await video.evaluate(
-            "v=>v.duration===338 && v.videoWidth===1280 && v.videoHeight===720"
+            "v=>Math.abs(v.duration-338)<0.05 && v.videoWidth===1920 && v.videoHeight===1080"
         ):
-            raise ValueError("Unexpected V11 duration or dimensions")
+            raise ValueError("Unexpected 1080p film duration or dimensions")
         sound = pg.locator(".sj-film-dialog button[aria-pressed]").first
         await sound.click()
         await expect(sound).to_have_attribute("aria-pressed", "true")
