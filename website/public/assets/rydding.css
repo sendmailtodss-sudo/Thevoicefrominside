@@ -132,3 +132,16 @@ body.sfi-fengsel.room main.wall h1.t99{font-size:clamp(2.1rem,4.6vw,3.7rem)!impo
 
 /* Utskrift: brevene skal alltid ut med svart tekst på hvitt papir */
 @media print{html body.sfi-fengsel,body.sfi-fengsel main,body.sfi-fengsel main #printout{background:#fff!important}body.sfi-fengsel main #printout,body.sfi-fengsel main #printout *{color:#000!important;background:none!important;border:0!important;box-shadow:none!important;text-shadow:none!important}}
+
+/* Fengselsbildene bak rommene (Daniels skisse 28.12) */
+.sfi-bg{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;background:#0b0c0e}
+.sfi-bg i{background-size:cover;background-position:center;margin:-70px;filter:grayscale(1) brightness(.6) contrast(1.15);-webkit-mask-image:radial-gradient(closest-side,#000 55%,transparent 100%);mask-image:radial-gradient(closest-side,#000 55%,transparent 100%)}
+.sfi-bg::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 62% 90% at 50% 45%,#0b0c0ee6 25%,#0b0c0e33 100%)}
+.sfi-bg b{position:absolute;z-index:1;right:-60px;bottom:-30px;width:min(620px,90vw);aspect-ratio:2/1;background-size:cover;background-position:center;filter:grayscale(1) brightness(.6);mix-blend-mode:screen;opacity:.55;-webkit-mask-image:radial-gradient(closest-side,#000 45%,transparent);mask-image:radial-gradient(closest-side,#000 45%,transparent)}
+.sfi-bg b.venstre{right:auto;left:-60px;transform:scaleX(-1)}
+@media(max-width:700px){.sfi-bg{grid-template-columns:1fr;grid-template-rows:repeat(4,1fr)}}
+html.sfi-bilder,html.sfi-bilder body,html.sfi-bilder.rt-stem body.sfi-fengsel,html.sfi-bilder body.sfi-fengsel.alt.room,html.sfi-bilder.sfi-murrom body{background:transparent!important}
+html.sfi-bilder{background:#0b0c0e!important}
+.sfi-kreditt{font:12px/1.6 system-ui,sans-serif;color:#b9b3a7;text-align:center;max-width:920px;margin:24px auto;padding:0 16px}
+.sfi-kreditt a{color:#e1b780}
+@media print{.sfi-bg,.sfi-kreditt{display:none}}

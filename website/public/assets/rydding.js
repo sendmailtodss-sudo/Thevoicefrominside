@@ -56,3 +56,24 @@
   say();new MutationObserver(say).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})};
  document.readyState==='loading'?addEventListener('DOMContentLoaded',go):go();
 })();
+/* Daniel 28.12 (skissen): fengselsrommene har bilder av ulike norske fengsler og et fotjern bak innholdet. */
+(()=>{
+  const go=()=>{
+    const fengsel=document.body.classList.contains('sfi-fengsel')||document.documentElement.classList.contains('sfi-murrom');
+    if(!fengsel||document.querySelector('.sfi-bg')) return;
+    const B='https://thumb.wikimedia.org/wikipedia/commons/thumb/';
+    const bilder=['e/ec/Halden_fengsel_port_2011.jpg/1280px-Halden_fengsel_port_2011.jpg','1/11/Oslo_fengsel_%282022%29.jpg/1280px-Oslo_fengsel_%282022%29.jpg','2/21/Ullersmo_fengsel.JPG/1280px-Ullersmo_fengsel.JPG','5/50/Straffeanstalt_i_Bergen_-_FengselsstyretUa2_001_1.jpg/1280px-Straffeanstalt_i_Bergen_-_FengselsstyretUa2_001_1.jpg'];
+    const jern='b/b6/Leg-irons_%28AM_2007.5.4-2%29.jpg/1280px-Leg-irons_%28AM_2007.5.4-2%29.jpg';
+    /* hvert rom får sin egen rekkefølge, så de ikke ser like ut */
+    const nr=[...location.pathname.replace(/^\/en/,'')].reduce((s,c)=>s+c.charCodeAt(0),0)%4;
+    const bg=document.createElement('div');bg.className='sfi-bg';bg.setAttribute('aria-hidden','true');
+    for(let k=0;k<4;k++){const i=document.createElement('i');i.style.backgroundImage=`url(${B+bilder[(nr+k)%4]})`;bg.append(i);}
+    const b=document.createElement('b');b.style.backgroundImage=`url(${B+jern})`;b.className=nr%2?'venstre':'';bg.append(b);
+    const kr=document.createElement('p');kr.className='sfi-kreditt';
+    const si=()=>{const l=document.documentElement.lang,n=l.startsWith('zh')?2:l.startsWith('en')?1:0;
+      kr.innerHTML=['Bilder','Pictures','图片'][n]+': Espen Franck-Nielsen (Halden, CC BY 4.0) · Premeditated (Oslo, CC BY-SA 4.0) · Tommy Gildseth (Ullersmo, CC BY-SA 4.0) · '+['ukjent fotograf','unknown photographer','摄影者不详'][n]+' (Bergen, CC BY 4.0) · Francis White ('+['fotjern','leg irons','脚镣'][n]+', CC BY 4.0). <a href="https://commons.wikimedia.org/" rel="noopener" target="_blank">Wikimedia Commons</a>, '+['gjort svart-hvitt og tonet ned.','converted to black and white and darkened.','已转为黑白并调暗。'][n];};
+    si();new MutationObserver(si).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+    document.body.append(bg,kr);document.documentElement.classList.add('sfi-bilder');
+  };
+  document.readyState==='loading'?addEventListener('DOMContentLoaded',go):addEventListener('load',go);
+})();

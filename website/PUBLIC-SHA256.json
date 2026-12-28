@@ -2648,12 +2648,12 @@
     "sha256": "7620c4840ddcaad708ee636edf5da75d4a2ea51c4be744fa069e5a5550014ecc"
   },
   "assets/rydding.css": {
-    "bytes": 15329,
-    "sha256": "e06c52113958614b985a323d2c60d96ca86588ce6db6bb28790441c963171650"
+    "bytes": 16905,
+    "sha256": "68d31b566bc2f5a375898cf9728b6aab9c61bb05f05cbb506946dbdd5d4c8a56"
   },
   "assets/rydding.js": {
-    "bytes": 4549,
-    "sha256": "5465a3f7523d242aff613d6bcca4e9f44e7d94bd667301fb2972e89940d832d9"
+    "bytes": 6936,
+    "sha256": "c3d55ddc13ff9dba0a13d710263804561499903d9f34ab16ba2e3329e89af632"
   },
   "assets/section-motion/story-motion.css": {
     "bytes": 7209,
