@@ -1,7 +1,7 @@
 name: Release acceptance for the front page
 on:
   push:
-    branches: ['website/forside-20261221']
+    branches: ['website/qa-1080p-20261228']
     paths: ['website/public/**', 'website/PUBLIC-SHA256.json', 'website-tools/qa/**', '.github/workflows/release-acceptance.yml']
 permissions:
   contents: read
@@ -36,8 +36,8 @@ jobs:
           export JOURNEY_VERIFIED_BASELINE="$RUNNER_TEMP/baseline/website"
           # Google Chrome can decode the H.264 film; the bundled Chromium cannot.
           export QA_CHROMIUM=/usr/bin/google-chrome-beta
-          "$RUNNER_TEMP/venv/bin/python" website-tools/qa/journey-acceptance.py --root website --out "$RUNNER_TEMP/receipts"
-          "$RUNNER_TEMP/venv/bin/python" website-tools/qa/certify-journey.py --root website --proofdir "$RUNNER_TEMP/receipts" --write
+          "$RUNNER_TEMP/venv/bin/python" website-tools/qa/journey-acceptance.py --root website --out "$RUNNER_TEMP/receipts" --homepage
+          "$RUNNER_TEMP/venv/bin/python" website-tools/qa/certify-journey.py --root website --proofdir "$RUNNER_TEMP/receipts" --homepage --write
       - name: Save the measured proof files
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
