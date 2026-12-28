@@ -151,3 +151,5 @@ a[href^="/statistikk/"],a[href^="/analyse/"],a[href^="/analyseverksted/"],a[href
 .sfi-bak,.sfi-bak:visited{color:#e0372f!important;-webkit-text-fill-color:#e0372f!important}
 /* Filtered-out diary entries must stay hidden; the row styling above may not override that. */
 html.sfi-diary .diary-entry-row[data-diary-entry-row][hidden]{display:none!important}
+/* Long words in headings wrap, so phones with wider fonts do not get a sideways-scrolling page. */
+main :is(h1,h2,h3,h4){overflow-wrap:break-word;hyphens:auto}
