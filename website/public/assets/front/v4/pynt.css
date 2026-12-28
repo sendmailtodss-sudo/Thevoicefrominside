@@ -129,3 +129,7 @@ html body #door .post a:focus-visible{outline-color:#ffe79c!important}
 }
 @media(max-width:960px){.front-home .five-foot div.gallery-foot{padding-inline:17%!important}}
 @media(max-width:420px){.front-home .five-foot div.gallery-foot a{padding-inline:8px!important;font-size:12px!important;letter-spacing:0!important}}
+
+/* Identitetsmerket: skjoldet øverst på begge gallerisøylene (Daniel 28.12: «på søylen oppe») */
+.soyle-m::after{content:"";position:absolute;left:0;right:0;top:150px;height:92px;background:url(/assets/room-top-krone.png) center/contain no-repeat;filter:drop-shadow(0 4px 5px #0006)}
+@media(max-width:960px){.soyle-m::after{top:168px;height:52px}}
