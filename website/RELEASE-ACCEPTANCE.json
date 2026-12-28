@@ -1,25 +1,25 @@
 {
   "schema": 1,
   "status": "PASS",
-  "manifest_sha256": "ed8fb49122e00c9ff70d4137c94d46742b1b1a79e530cbffa0366f25c6da27a5",
+  "manifest_sha256": "cbb12067e201a049714db028fe83700fb83b214e8ce929c007e3787323d0e66a",
   "blockers": [],
   "physical_iPhone_verified": false,
   "proofs": [
     {
       "file": "release-evidence/chromium-nb.json",
-      "sha256": "330d9a3f8f6e8f3ed99241d9758fa0218ee687f5a2d459be6eac96ff23d89147"
+      "sha256": "ba59268105c1a66fd87e7d21a404bf8c6d13a847a2270c006cfdf024f0440299"
     },
     {
       "file": "release-evidence/chromium-en.json",
-      "sha256": "c9329546f173af7b4505c9f178cc5da1c36d403f25f1cce4390e73b6545bb009"
+      "sha256": "05b3a40579305689e1741854b1cb4bf68b499509022c757cea9dc27d603e8549"
     },
     {
       "file": "release-evidence/webkit-nb.json",
-      "sha256": "69818b04f98e2f7b30ce3071243443d759025d0831b3f89f51c1c3aa1f564166"
+      "sha256": "33ceb6e8ecbb86ae873b667fe104bc9a7d83a61b493d594a17b638c92643341e"
     },
     {
       "file": "release-evidence/webkit-en.json",
-      "sha256": "da1a1f999ec7b9c853213c8061174b60379fe08f29e84b3b24dae1ee06503f45"
+      "sha256": "53901f3d48d230063776089d49681cf63283043917d9d59d9b52b1006f533497"
     }
   ],
   "requirements": [

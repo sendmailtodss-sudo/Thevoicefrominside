@@ -4,7 +4,7 @@
   "engine": "chromium",
   "synthetic": false,
   "file_overrides": false,
-  "manifest_sha256": "ed8fb49122e00c9ff70d4137c94d46742b1b1a79e530cbffa0366f25c6da27a5",
+  "manifest_sha256": "cbb12067e201a049714db028fe83700fb83b214e8ce929c007e3787323d0e66a",
   "entry": "/en/filmreisen/",
   "browser_version": "161.0.8219.4",
   "geometry": [
@@ -128,8 +128,8 @@
     "assets/journey/hero.css": "d9819f72db6cfb5b2368bc84a2a86e012bfd43f3728a57d65102170721fcc9f6",
     "assets/journey/hero.js": "513646cae2e65aa637b06bdec2e8e11da1ce047c760196f10ad995e47bb83837",
     "assets/journey/journey.js": "01ecbca4434a5378f3cd1f5a344902ad2cb8de3768ed3702f7e5eef3c467f53a",
-    "assets/journey/timeline.mjs": "c1c9b862290c19164f13a9fc78dbd51fe65abd195ec6324b6cf53ed58c5f4a7c",
-    "assets/journey/frame-runtime.mjs": "b5828e5cb1300771ba311176b6741b7de9ac644337b0f005149bc52a5422e6ed"
+    "assets/journey/frame-runtime.mjs": "b5828e5cb1300771ba311176b6741b7de9ac644337b0f005149bc52a5422e6ed",
+    "assets/journey/timeline.mjs": "c1c9b862290c19164f13a9fc78dbd51fe65abd195ec6324b6cf53ed58c5f4a7c"
   },
   "environment": "Headless Linux, 390 x 844 mobile viewport, touch emulation and DPR 1. No physical device.",
   "unavailable_backend": [
@@ -172,7 +172,7 @@
       "rootProgress": 0.0008277060250442536,
       "rootHeight": 15983,
       "actualTop": 0,
-      "settle_ms": 34.6
+      "settle_ms": 45.8
     },
     {
       "hero_width": 390,
@@ -184,7 +184,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 37.6
+      "settle_ms": 40.7
     }
   ],
   "viewport_resize_preserved": true,
@@ -210,7 +210,7 @@
       "rootProgress": 0.0008129831881212419,
       "rootHeight": 8539,
       "actualTop": 0,
-      "settle_ms": 65.5
+      "settle_ms": 58.2
     },
     {
       "hero_width": 390,
@@ -222,7 +222,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 27.6
+      "settle_ms": 24.6
     }
   ],
   "orientation_preserved": true,
@@ -244,7 +244,7 @@
       390,
       844
     ],
-    "runtime_evidence": "video-frame-callback+seeked",
+    "runtime_evidence": "video-frame-callback",
     "reference_decode": "independent HTMLVideoElement from original HTTP source",
     "reference_media_time": 0.291667,
     "source_dimensions": [
@@ -292,7 +292,7 @@
       390,
       844
     ],
-    "runtime_evidence": "video-frame-callback",
+    "runtime_evidence": "video-frame-callback+seeked",
     "reference_decode": "independent HTMLVideoElement from original HTTP source",
     "reference_media_time": 1.125,
     "source_dimensions": [
@@ -778,15 +778,15 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 250.54638671875,
-        "painted_height": 334.05657958984375,
+        "painted_width": 250.552001953125,
+        "painted_height": 334.0640869140625,
         "sampled_colors": 255,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
-      "source_sha256": "60b0ebe4e73c4e5f562e2c5ba5e94b715c9b3df47747921fa8c0f2216a373c21",
+      "source_sha256": "e66e266839d875ec6fced54dbcf7122dc5a027fc96610fd2f0ec77c92707ca84",
       "screenshot": "home-chromium-en-1440.jpg",
-      "screenshot_sha256": "6a1951f24eea823fda17f33af955c3556a8fcffd29ceacf7b3745cb8afe1841c",
+      "screenshot_sha256": "45d571ee766705d1c29eb5e4d42036d6f016bdf1002646c53eb7cc381da22bb3",
       "physical_iPhone": false,
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
@@ -842,18 +842,18 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 135.71531677246094,
-        "painted_height": 180.9486083984375,
+        "painted_width": 135.71165466308594,
+        "painted_height": 180.9437255859375,
         "sampled_colors": 255,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
-      "source_sha256": "60b0ebe4e73c4e5f562e2c5ba5e94b715c9b3df47747921fa8c0f2216a373c21",
+      "source_sha256": "e66e266839d875ec6fced54dbcf7122dc5a027fc96610fd2f0ec77c92707ca84",
       "screenshot": "home-chromium-en-390.jpg",
       "screenshot_sha256": "0e8f311c0562953cbc76e822e953818a531ee0d3c12c086e35d399158cca59fb",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-chromium-en-390.jpg",
-      "gallery_screenshot_sha256": "1718302725e45347b5e2a075ac2ad2e866d5cfdec4c6ccbc306af8f39597739a",
+      "gallery_screenshot_sha256": "ced639b5ac2ddcadcacf4cdeb633b0d1f73db7dac0aa83130e3fb017df81904b",
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
       "share_platform_count": 1,
@@ -908,18 +908,18 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 111.371337890625,
-        "painted_height": 148.4951171875,
+        "painted_width": 111.36630249023438,
+        "painted_height": 148.48834228515625,
         "sampled_colors": 255,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
-      "source_sha256": "60b0ebe4e73c4e5f562e2c5ba5e94b715c9b3df47747921fa8c0f2216a373c21",
+      "source_sha256": "e66e266839d875ec6fced54dbcf7122dc5a027fc96610fd2f0ec77c92707ca84",
       "screenshot": "home-chromium-en-320.jpg",
       "screenshot_sha256": "741dda3d83382b5a3d1f59eebfb822ac65a31930fc223d72b93f299e521329f7",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-chromium-en-320.jpg",
-      "gallery_screenshot_sha256": "407f0ff05e6dc00f2686b3e0d2ffd128e156af28ad4ca05f8f2cf23ff2852d5f",
+      "gallery_screenshot_sha256": "5f3f83c45ec442c411c4480fe7576f5ef1b4f815634a602ec9edcd9aae95321a",
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
       "share_platform_count": 1,
@@ -932,5 +932,5 @@
       ]
     }
   },
-  "at": "2026-12-28T18:26:15.832073+00:00"
+  "at": "2026-12-28T20:08:54.184119+00:00"
 }

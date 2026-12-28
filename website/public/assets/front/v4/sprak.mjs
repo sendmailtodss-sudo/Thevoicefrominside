@@ -187,7 +187,8 @@ const WORDS = {
   "从已隐去个人信息的文本中找出主题。"
  ],
  "Stem på forslag": ["Vote on proposals","为提案投票"],
- "Stemmen fra innsiden — kunst, fortellinger og forandring": ["The Voice from Inside — art, stories and change","来自内部的声音 · 艺术、故事与改变"],
+ "The Voice from Inside – prison diary, book and art": ["The Voice from Inside – prison diary, book and art","来自内部的声音 · 监狱日记、书籍与艺术"],
+ "Stemmen fra innsiden – fengselsdagbok, bok og kunst": ["The Voice from Inside – prison diary, book and art","来自内部的声音 · 监狱日记、书籍与艺术"],
  "Hovedmeny": ["Main menu","主菜单"],
 
  "Boken": ["Book","书籍"],
@@ -493,9 +494,9 @@ const WORDS = {
   "Try Rettsspeil",
   "试用 Rettsspeil"
  ],
- "99 problemer og 1 ass. direktør – boken": [
-  "99 Problems and 1 Assistant Director – the book",
-  "99个问题和1个副所长 – 书"
+ "99 problemer og 1 ass. direktør – bok om livet i fengsel": [
+  "99 Problems and 1 Assistant Director – a book about prison life",
+  "99个问题和1个副所长 · 关于监狱生活的书"
  ],
  "Boken 99 problemer og 1 ass. direktør, stående på et betonggulv i en celle": [
   "The book 99 Problems and 1 Assistant Director, standing on a concrete floor in a cell",

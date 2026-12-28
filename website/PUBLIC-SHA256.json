@@ -76,8 +76,8 @@
     "sha256": "829835bb0ac7c7b23986e2142033cbf0d80282e91aca470142b1c585f5c19473"
   },
   "assets/diary-index.js": {
-    "bytes": 15019,
-    "sha256": "db7900604e799c2accce82a000d3b3d5338a7931ca114007aee15bf1812b800d"
+    "bytes": 15288,
+    "sha256": "c0ed040d5b1637385c9bbfb30398b436c174b8ba449cb9449733f6edb32dadbe"
   },
   "assets/diary/2026-11-12-svar-til-regionen/page-01.webp": {
     "bytes": 94956,
@@ -412,8 +412,8 @@
     "sha256": "7fc29089d6d73a1a73da18011afdad43bc0aafbeb2ba353733f653ed7d9f8cfe"
   },
   "assets/front/v4/sprak.mjs": {
-    "bytes": 37917,
-    "sha256": "050db6fd2f15f8421ec5b246b445d2f41fb8903ef39cf1dfc7cbe433b845445e"
+    "bytes": 38147,
+    "sha256": "0f696c857ee57ad565e571e0e50538c9df5368b87cceb0ed9ffb347e0d2ceaee"
   },
   "assets/front/v4/steel.webp": {
     "bytes": 42426,
@@ -3152,8 +3152,8 @@
     "sha256": "7634f2052654b10f19ec535be90061ad8841f13a7d58db7652ebd738843abcda"
   },
   "dagbok/index.html": {
-    "bytes": 23100,
-    "sha256": "9d78b8c0f45b71f4ced1babe9b6c137d90e2b9c894089ea5dabd3dad1c561544"
+    "bytes": 23430,
+    "sha256": "22813dafc196da769513e4fa05fbb0ca461a6693681b5cc3fa9391ae60a79914"
   },
   "dagbok/lar-bak-murene/index.html": {
     "bytes": 24553,
@@ -4004,8 +4004,8 @@
     "sha256": "2aef6acf62db90432b474bf5685c0224b4981ae2b390e8515e026b6efd895cdb"
   },
   "en/dagbok/index.html": {
-    "bytes": 23485,
-    "sha256": "b942f67f857bdeb97d38ef11060dbef5eed7616e2d17b4d99514efd520d3eed9"
+    "bytes": 23788,
+    "sha256": "7afe5a5951bc3159e3d6700410055e85b8a1536328ed7e9187b837f3181cf628"
   },
   "en/dagbok/lar-bak-murene/index.html": {
     "bytes": 21648,
@@ -4068,8 +4068,8 @@
     "sha256": "608051d9204a3634b19b144ede47222c3d8beb1cc8baf471ef95a7557b806fc2"
   },
   "en/index.html": {
-    "bytes": 18167,
-    "sha256": "60b0ebe4e73c4e5f562e2c5ba5e94b715c9b3df47747921fa8c0f2216a373c21"
+    "bytes": 18284,
+    "sha256": "e66e266839d875ec6fced54dbcf7122dc5a027fc96610fd2f0ec77c92707ca84"
   },
   "en/inmaite/index.html": {
     "bytes": 41482,
@@ -4304,8 +4304,8 @@
     "sha256": "eb5c85b64002d005c4d57befd3f56f39039eb9e60884deb111250a705baa734c"
   },
   "index.html": {
-    "bytes": 18076,
-    "sha256": "ee10a647015d9a117baf0eab651c50a4e5ce46e144c361ee5a1adc6ead1e3f11"
+    "bytes": 18115,
+    "sha256": "67173b6d171a40f62b5beed359b4b1eddbb24a970d82087fd408026d09c0bee6"
   },
   "inmaite/index.html": {
     "bytes": 40311,
@@ -4828,16 +4828,16 @@
     "sha256": "7092d3bb0f5e14eed8a3e7ac96b60c3d8155633c339c42cf77187773929ac16f"
   },
   "norge-bak-muren/folg.js": {
-    "bytes": 2288,
-    "sha256": "cb749558685bb0cd067f7a7a19bc60cb7bbe61b4c978c0bc224c28e228cec9c4"
+    "bytes": 2398,
+    "sha256": "079f3bbaa1e10817edbb674a19bd7168878cffb5633f95ed2ddf9b93eb40c802"
   },
   "norge-bak-muren/font-1.woff2": {
     "bytes": 14556,
     "sha256": "088f423f09136bc96b5a7cc7232d671a1ad06a5ff1cf90cd1e24a8d9809d471c"
   },
   "norge-bak-muren/index.html": {
-    "bytes": 107228,
-    "sha256": "ca1e6574d179450ce71e3920e87283f695421a3bc41206dfe85bb43782fe9cb8"
+    "bytes": 109686,
+    "sha256": "81068a4b54a4f4085ff1e6c0af36b7b1c75e7f28c965533ed053bca99ac66ef0"
   },
   "norge-bak-muren/lykke-til.m4a": {
     "bytes": 452667,
@@ -4972,8 +4972,8 @@
     "sha256": "36f29ceaed6f8de41100cfdf449fd20e4320c1bcfbaa066e0efae0e2bf02f899"
   },
   "rom/99-problemer/index.html": {
-    "bytes": 12762,
-    "sha256": "a94d18973cab888bc79b58b67cd9fdb5160f53e39fb41bcc8eddcd84580f41f3"
+    "bytes": 12932,
+    "sha256": "cb0c9a3b5c3ea899fc952c8cedcb63521b364d4fe4ac31a693386c1e7aaa030c"
   },
   "rom/inmaite/index.html": {
     "bytes": 12543,
@@ -5012,8 +5012,8 @@
     "sha256": "05cbd4f91650487ed5b7abcc4f08b7e2dc073600746b8d085525e0be06b61447"
   },
   "sitemap.xml": {
-    "bytes": 9364,
-    "sha256": "4b444c0f0a322180125c4b7d903f03bd36418769915f0654d915f9782014c1c1"
+    "bytes": 9436,
+    "sha256": "2b2122404d1c71fa2eec4cbf89ab2c35c987246f92d746a3ed97b745c8b75bbb"
   },
   "soningshjelp-brevvalg.mjs": {
     "bytes": 26669,

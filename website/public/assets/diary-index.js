@@ -85,6 +85,8 @@
   if(returned&&Number.isFinite(state.y)&&state.y>=0){requestAnimationFrame(()=>requestAnimationFrame(()=>{const row=rows.find(row=>row.id===selected&&!row.hidden);row?.focus({preventScroll:true});window.scrollTo({top:state.y,behavior:'instant'})}))}
  }
  if(zh){
+  document.title = "狱中日记 · 挪威监狱里的生活";
+  document.querySelector('meta[name="description"]')?.setAttribute("content", "阅读挪威监狱服刑人员记录的亲身经历，了解他们的学习、锻炼、隔离生活和出狱后的处境。");
   const labels=root.querySelectorAll('label');labels[0].textContent='作者';labels[1].textContent='主题／标题或摘要中的词语';author.options[0].textContent='所有作者';root.querySelector('[data-diary-reset]').textContent='显示全部';root.querySelector('#diary-theme-note').textContent='在现有标题和摘要中搜索。尚未登记编辑主题标签。';empty.textContent='没有符合筛选条件的文章。请更改词语或选择“显示全部”。';
   const note=document.createElement('p');note.className='diary-filter-note';note.lang='zh-Hans';note.textContent=en?'部分界面和标题已在本地翻译。未翻译的标题、摘要和日期说明保留英语原文。':'部分界面和标题已在本地翻译。未翻译的标题、摘要和日期说明保留挪威语原文。';root.insertBefore(note,controls);
  }
