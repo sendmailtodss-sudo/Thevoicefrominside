@@ -13,16 +13,14 @@
     en: {saved:'Last watched', resume:'Resume from', restart:'Start over', reset:'Reset film position', confirm:'Clear the saved position and go to the beginning?', yes:'Yes, start over', cancel:'Cancel'},
     zh: {saved:'上次观看至', resume:'从此处继续', restart:'从头开始', reset:'重置影片进度', confirm:'清除保存的进度并返回开头？', yes:'确定，从头开始', cancel:'取消'}
   };
-  // This position belongs only to this edit of the complete MP4.
-  const positionKey = 'sfi:full-film:d3f01f293f8840a0';
-  const editionDuration = 163.5;
-  function readPosition() {
+  // Each cut keeps its own position, even when two players share a page.
+  function readPosition(positionKey, editionDuration) {
     try {
       const value = Number(localStorage.getItem(positionKey));
       return Number.isFinite(value) && value > 0 && value < editionDuration ? value : 0;
     } catch { return 0; }
   }
-  function writePosition(value) {
+  function writePosition(positionKey, value) {
     try {
       if (value > 0) localStorage.setItem(positionKey, String(value));
       else localStorage.removeItem(positionKey);
@@ -52,8 +50,12 @@
     const text = labels[language];
     const wholeFilm = kind === 'journey';
     const memory = wholeFilm ? memoryLabels[language] : null;
+    const source = new URL(opener.href).pathname;
+    const editionId = source.match(/filmreisen-([a-f0-9]+)\.mp4$/)?.[1];
+    const positionKey = 'sfi:full-film:' + (editionId || source);
+    const editionDuration = editionId === 'd4a40e4b22ca3eac' ? 338 : 163.5;
     if (wholeFilm) document.dispatchEvent(new Event('sfi-full-film-open'));
-    let point = memory ? readPosition() : 0;
+    let point = memory ? readPosition(positionKey, editionDuration) : 0;
     let lastWritten = point;
     let startingAt = 0;
     let choice = null;
@@ -147,13 +149,13 @@
           video.currentTime = Number(chapter.value);
         }
       });
-      fetch('/assets/journey/manifest.json?film=' + encodeURIComponent(positionKey.split(':').at(-1)))
+      fetch('/assets/journey/manifest.json?film=' + encodeURIComponent(editionId || source))
         .then(response => response.ok ? response.json() : null)
         .then(data => {
-          const edit = data?.filmEditions?.film;
-          if (!player.open || edit?.src !== new URL(opener.href).pathname || !Array.isArray(edit.chapters)) return;
+          const edit = Object.values(data?.filmEditions || {}).find(item => item.src === source);
+          if (!player.open || !Array.isArray(edit?.chapters)) return;
           for (const item of edit.chapters) {
-            if (item.title?.[language] && Number.isFinite(item.start) && item.start < editionDuration) {
+            if (item.title?.[language] && Number.isFinite(item.start) && item.start < edit.duration) {
               chapter.add(new Option(item.title[language], String(item.start)));
             }
           }
@@ -196,7 +198,7 @@
       const position = video.ended ? 0 : Math.floor(video.currentTime * 1000) / 1000;
       if (position === lastWritten || (!final && Math.abs(position - lastWritten) < 1)) return;
       if (position > 0 || video.ended) {
-        writePosition(position);
+        writePosition(positionKey, position);
         lastWritten = point = position;
       }
     }
@@ -276,7 +278,7 @@
       reset.addEventListener('click', () => { beforeConfirm = choice; showChoice('confirm'); });
       primary.addEventListener('click', () => {
         if (choice === 'resume') { loadVideo(point, true); return; }
-        writePosition(0);
+        writePosition(positionKey, 0);
         lastWritten = point = startingAt = 0;
         loadVideo(0, false);
       });
