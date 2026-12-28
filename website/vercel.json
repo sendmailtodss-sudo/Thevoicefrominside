@@ -4,6 +4,10 @@
   "outputDirectory": "dist/public",
   "installCommand": "",
   "buildCommand": "node fetch-live-media.mjs && node restore-media.mjs && node build.mjs",
+  "redirects": [
+    {"source": "/boken", "destination": "/rom/99-problemer/", "permanent": false},
+    {"source": "/en/boken", "destination": "/rom/99-problemer/?lang=en", "permanent": false}
+  ],
   "rewrites": [
     {"source": "/stemme-api", "destination": "/api/ballot"},
     {
