@@ -10,7 +10,7 @@ const button = document.createElement('button');
 button.type = 'button';
 button.className = 'music';
 button.setAttribute('aria-pressed', 'false');
-button.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path class="off" d="M3 3l18 18"/></svg>';
+button.innerHTML = '<svg viewBox="0 0 42 42" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 16h7l10-9v28l-10-9H6z"/><path class="on" d="M28 15q5 6 0 12M32 10q10 11 0 22"/><path class="off" d="M7 7l28 29"/></svg>';
 tools.append(button);
 
 const label = () => {

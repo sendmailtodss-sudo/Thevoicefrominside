@@ -37,16 +37,19 @@ test('support rooms have separate, initially hidden payment slots and working co
 
 test('prison navigation stays separate from the gallery in all languages', () => {
   const routes = ['/dagbok/', '/rom/inmaite/', '/rom/99-problemer/'];
+  // Forsiden har i tillegg Norge bak muren (godkjent skisse 28.12). Rommenes egne menyer er uendret.
+  const front = [...routes, '/norge-bak-muren/'];
   const english = ['/en/dagbok/', '/rom/inmaite/?lang=en', '/rom/99-problemer/?lang=en'];
-  const names = ['Dagboken', 'InmAIte', '99 problemer'];
+  const frontEnglish = [...english, '/norge-bak-muren/?lang=en'];
+  const names = ['Dagboken', 'InmAIte', '99 problemer', 'Norge bak muren'];
   for (const prefix of ['', 'en/']) {
     const page = source(prefix + 'index.html');
     const header = page.match(/<header class="five">([\s\S]*?)<\/header>/)[1];
     const mark = '<span>Inm<span class="ai">AI</span>te</span>';
     assert.ok(header.includes('aria-label="InmAIte">' + mark + '</a>'));
-    assert.deepEqual([...header.replace(mark, 'InmAIte').matchAll(/<a [^>]*>([^<]*)<\/a>/g)].map(m => m[1]), names);
-    for (const [attr, paths] of Object.entries({href: prefix ? english : routes, 'data-no': routes,
-      'data-en': english, 'data-zh': routes.map(r => r + '?lang=zh-Hans')})) {
+    assert.deepEqual([...header.replace(mark, 'InmAIte').replace('<span>Norge <em>bak</em> muren</span>', 'Norge bak muren').matchAll(/<a [^>]*>([^<]*)<\/a>/g)].map(m => m[1]), names);
+    for (const [attr, paths] of Object.entries({href: prefix ? frontEnglish : front, 'data-no': front,
+      'data-en': frontEnglish, 'data-zh': front.map(r => r + '?lang=zh-Hans')})) {
       assert.deepEqual([...header.matchAll(new RegExp(attr + '="([^"]+)"','g'))].map(m => m[1]), paths);
     }
     const prison = page.split('<section class="half gallery"')[0];
