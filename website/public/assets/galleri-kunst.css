@@ -7,7 +7,7 @@ html.kunst body::before,html.kunst body::after,html.kunst main::before{display:n
 html.kunst :is(main section,main article,main aside,main details,.share,.inn,.community-invitation,.ac-card,.hero):not(dialog *,[hidden]){border-radius:28px!important;border:1px solid #c9a75a66!important;background-color:#fffcf5d9!important;background-image:none!important;box-shadow:0 18px 50px -24px #5a42104d!important}
 html.kunst :is(main section section,main article section,main section article,main details){border-radius:18px!important;box-shadow:none!important}
 html.kunst main>:is(section,article,div)>h2:first-child{margin-top:8px}
-html.kunst main :is(button,.community-button,.ac-button,a.button,summary):not(dialog *,.ig-frame,.ig-work *){border-radius:999px!important}
+html.kunst main :is(button,.community-button,.ac-button,a.button,summary):not(dialog *,.ig-frame,.ig-work,.ig-work *){border-radius:999px!important}
 html.kunst main :is(input,select,textarea):not([type=checkbox],[type=radio],[type=range]){border-radius:16px!important}
 html.kunst main img:not(.rt-home img){border-radius:18px}
 /* Innsendingen står som en nisje i galleriet, med buet topp. */
@@ -33,4 +33,8 @@ html.kunst main details>summary{padding-inline:22px}
 html.kunst main .ac-work,html.kunst main .ig-work{border:0!important;background:transparent!important;box-shadow:none!important}
 html.kunst .ac-work-link{display:block;background:transparent!important;text-align:center}
 html.kunst .ac-work-link .ac-frame{display:flex;flex-direction:column;background:transparent!important;border:0!important;padding:0!important;box-shadow:none!important}
-html.kunst .ac-work-link .ac-frame img{width:100%!important;height:auto!important;aspect-ratio:3/4;object-fit:contain;box-sizing:border-box;background:#1d1712!important;border:7px solid #b8912f!important;padding:0!important;margin:0!important;border-radius:14px!important;box-shadow:0 18px 34px -18px #3a2a0a99!important}
+html.kunst .ac-work-link .ac-frame img{width:100%!important;height:auto!important;aspect-ratio:3/4;object-fit:contain;box-sizing:border-box;background:#efe6d2!important;border:7px solid #b8912f!important;padding:0!important;margin:0!important;border-radius:14px!important;box-shadow:0 18px 34px -18px #3a2a0a99!important}
+/* Sider som var laget mørke: lys tekst må bli mørk på marmoren. */
+html.kunst main.wc-creative :is(.wc-field,.wc-box>p,.wc-posts,.wc-posts p){color:#2b2118!important}
+html.kunst body figure figcaption{color:#6b4a17!important}
+html.kunst body>footer a,html.kunst main~footer a,html.kunst footer.clean-section-footer :is(a,span){color:#5a3d10!important}
