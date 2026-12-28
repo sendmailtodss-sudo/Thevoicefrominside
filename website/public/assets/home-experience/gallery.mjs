@@ -72,7 +72,7 @@ const localPath = /^\/(?:[a-z0-9-]+\/)+$/;
 const prefixes = {
   art: ['/kunstfellesskap/verk/', '/en/creative-community/art/'],
   film: ['/', '/en/'],
-  poem: ['/litteratur/', '/en/literature/'],
+  poem: ['/dagbok/', '/en/dagbok/'],
   music: ['/musikk/', '/en/music/'],
   sculpture: ['/galleri-3d/', '/en/galleri-3d/'],
 };
