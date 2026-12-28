@@ -4,7 +4,7 @@
   "engine": "webkit",
   "synthetic": false,
   "file_overrides": false,
-  "manifest_sha256": "b56c57506ce921943c5918546e311fb28637cfd4a66e6becb8b9fcc30cfceca8",
+  "manifest_sha256": "cbb12067e201a049714db028fe83700fb83b214e8ce929c007e3787323d0e66a",
   "entry": "/filmreisen/",
   "browser_version": "26.5",
   "geometry": [
@@ -172,7 +172,7 @@
       "rootProgress": 0.0009588277715859175,
       "rootHeight": 15983,
       "actualTop": 0,
-      "settle_ms": 1854
+      "settle_ms": 2586
     },
     {
       "hero_width": 390,
@@ -184,7 +184,7 @@
       "rootProgress": 0.0009427275304791608,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 154
+      "settle_ms": 226
     }
   ],
   "viewport_resize_preserved": true,
@@ -210,7 +210,7 @@
       "rootProgress": 0.0009356976316112406,
       "rootHeight": 8539,
       "actualTop": 0,
-      "settle_ms": 741
+      "settle_ms": 668
     },
     {
       "hero_width": 390,
@@ -222,7 +222,7 @@
       "rootProgress": 0.0009427275304791608,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 195
+      "settle_ms": 446
     }
   ],
   "orientation_preserved": true,
@@ -324,7 +324,7 @@
   "stopped_picture_unchanged": true,
   "real_desktop_wheel": {
     "initial": 7,
-    "forward": 43,
+    "forward": 48,
     "backward": 30,
     "scrollY": [
       247,
@@ -335,7 +335,7 @@
       1200,
       760
     ],
-    "forward_png_data_url_sha256": "bdd902c4e418d7d8e99e8dd389354cdf1707d6cf188ae93435e79936be458518",
+    "forward_png_data_url_sha256": "4b34d4622ca002dbc3601036c2e62ee021638f4c65eb442b5fff0dc939a6ba4c",
     "backward_png_data_url_sha256": "1316c1f7a109ff93ef512576eafa7770ed3be750fe3a04a5744b7c2d1a95a5e6",
     "hold_same_png": true
   },
@@ -779,14 +779,14 @@
         "width": 675,
         "height": 900,
         "painted_width": 250.55908203125,
-        "painted_height": 334.073486328125,
+        "painted_height": 334.0734558105469,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
       "source_sha256": "67173b6d171a40f62b5beed359b4b1eddbb24a970d82087fd408026d09c0bee6",
       "screenshot": "home-webkit-nb-1440.jpg",
-      "screenshot_sha256": "84244db3e98aa7d37ca3857746e4d5b9dced34f995af9098b858f8d39b3a4856",
+      "screenshot_sha256": "2ddcdb24b7c61101199ae777b9f04ba777c3565d9bdf231ca8c53e56cad2de95",
       "physical_iPhone": false,
       "gallery_work": "/kunstfellesskap/verk/gjenbruk/",
       "gallery_title": "GJENBRUK",
@@ -843,8 +843,8 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 135.71673583984375,
-        "painted_height": 180.950439453125,
+        "painted_width": 135.71701049804688,
+        "painted_height": 180.95074462890625,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
@@ -854,7 +854,7 @@
       "screenshot_sha256": "43d9b308a8fd56c6e6f83cd97c522902cb9f4b658cacf0b448e2e0737434a17f",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-webkit-nb-390.jpg",
-      "gallery_screenshot_sha256": "12bfc5a73ed934341adbf81d660174a6862f4a94100a85f66ab0d3b3cf538490",
+      "gallery_screenshot_sha256": "a1fcc53de07312f87700739e11870c8eb9bd4743dc6e5714480b5be38a6697e7",
       "gallery_work": "/kunstfellesskap/verk/gjenbruk/",
       "gallery_title": "GJENBRUK",
       "share_platform_count": 1,
@@ -909,8 +909,8 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 111.3733901977539,
-        "painted_height": 148.497802734375,
+        "painted_width": 111.37344360351562,
+        "painted_height": 148.4979248046875,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
@@ -920,7 +920,7 @@
       "screenshot_sha256": "71c1a13d884c6156b566a4f27e380819d4fed45b2e4501e5f791037b9c20684e",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-webkit-nb-320.jpg",
-      "gallery_screenshot_sha256": "d6bd2b801c5d083f20906d40f2a2a7b270d9c228b7d64eea7c9831712256e433",
+      "gallery_screenshot_sha256": "55d0df8f00905fd0775e1bdd6169249cf220fc150e075c7cf0512db5bb7b256a",
       "gallery_work": "/kunstfellesskap/verk/gjenbruk/",
       "gallery_title": "GJENBRUK",
       "share_platform_count": 1,
@@ -933,5 +933,5 @@
       ]
     }
   },
-  "at": "2026-12-28T20:03:16.291981+00:00"
+  "at": "2026-12-28T20:09:07.610070+00:00"
 }
