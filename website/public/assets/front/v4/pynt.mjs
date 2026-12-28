@@ -3,31 +3,68 @@
 import { language } from './sprak.mjs';
 
 const TEXT = {
-  no: { folg: 'Følg oss', les: 'Les innlegget', del: '↗ Del', ikke: 'Ikke delt på Facebook ennå', nav: ['Følg dagboken', 'Følg galleriet'] },
-  en: { folg: 'Follow us', les: 'Read the entry', del: '↗ Share', ikke: 'Not shared on Facebook yet', nav: ['Follow the diary', 'Follow the gallery'] },
-  zh: { folg: '关注我们', les: '阅读全文', del: '↗ 分享', ikke: '尚未在 Facebook 发布', nav: ['关注日记', '关注画廊'] },
+  no: { folg: 'Følg oss', liker: '👍 Liker', kommenter: '💬 Kommenter', del: '↗ Del', knapp: 'Del', sted: 'Bergen fengsel', ikke: 'Ikke delt på Facebook ennå', nav: ['Følg dagboken', 'Følg galleriet'] },
+  en: { folg: 'Follow us', liker: '👍 Like', kommenter: '💬 Comment', del: '↗ Share', knapp: 'Share', sted: 'Bergen Prison', ikke: 'Not shared on Facebook yet', nav: ['Follow the diary', 'Follow the gallery'] },
+  zh: { folg: '关注我们', liker: '👍 赞', kommenter: '💬 评论', del: '↗ 分享', knapp: '分享', sted: '卑尔根监狱', ikke: '尚未在 Facebook 发布', nav: ['关注日记', '关注画廊'] },
 };
+
+// Bare skribenter der fengselet er bekreftet får det vist.
+const BERGEN = ['260146', '260294'];
+// Til innlegget er delt, går «Liker» og «Kommenter» til dagbokens Facebook-side. data-fb på kortet gir lenken til selve innlegget.
+const PAGE = 'https://www.facebook.com/profile.php?id=61598232475500';
 
 const cards = [...document.querySelectorAll('.door .post')].map(post => {
   const title = post.querySelector('.tt');
   const row = document.createElement('div');
   row.className = 'handling';
-  row.innerHTML = '<span></span><a data-les></a><a data-del target="_blank" rel="noopener noreferrer"></a>';
+  row.innerHTML = '<span></span><a data-liker target="_blank" rel="noopener noreferrer"></a><a data-kommenter target="_blank" rel="noopener noreferrer"></a><a data-del target="_blank" rel="noopener noreferrer"></a>';
   post.append(row);
-  return { title, row };
+  let place = null;
+  if (BERGEN.includes(post.querySelector('.meta b')?.textContent.trim())) {
+    place = document.createElement('span');
+    post.querySelector('.meta time').after(place);
+  }
+  return { post, title, row, place };
 });
+
+// Én «Del»-plate på hver side nederst
+const shares = [...document.querySelectorAll('.foot-group')].map(group => {
+  const gallery = group.classList.contains('gallery-foot');
+  const url = 'https://thevoicefrominside.dev/' + (gallery ? 'kunstfellesskap/#galleri' : '');
+  const link = document.createElement('a');
+  link.href = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url);
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
+  link.addEventListener('click', event => {
+    if (!navigator.share) return;
+    event.preventDefault();
+    navigator.share({ url }).catch(() => {});
+  });
+  group.querySelector('.five-social')?.remove();
+  group.append(link);
+  return link;
+});
+
+// Skjoldet midt over galleriet
+const crest = document.createElement('i');
+crest.className = 'skjold';
+crest.setAttribute('aria-hidden', 'true');
+document.querySelector('.half.gallery').append(crest);
 
 const update = () => {
   const text = TEXT[language()];
-  for (const { title, row } of cards) {
-    const [note, read, share] = row.children;
+  for (const { post, title, row, place } of cards) {
+    const [note, like, comment, share] = row.children;
     const url = new URL(title.getAttribute('href'), 'https://thevoicefrominside.dev/').href;
-    note.textContent = text.ikke;
-    read.textContent = text.les;
-    read.href = title.getAttribute('href');
+    note.textContent = post.dataset.fb ? '' : text.ikke;
+    like.textContent = text.liker;
+    comment.textContent = text.kommenter;
+    like.href = comment.href = post.dataset.fb || PAGE;
     share.textContent = text.del;
     share.href = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url);
+    if (place) place.textContent = ' · ' + text.sted;
   }
+  for (const link of shares) link.textContent = text.knapp;
   for (const label of document.querySelectorAll('[data-folg]')) label.textContent = text.folg;
   document.querySelectorAll('.kanaler').forEach((nav, i) => nav.setAttribute('aria-label', text.nav[i]));
 };

@@ -130,6 +130,21 @@ html body #door .post a:focus-visible{outline-color:#ffe79c!important}
 @media(max-width:960px){.front-home .five-foot div.gallery-foot{padding-inline:17%!important}}
 @media(max-width:420px){.front-home .five-foot div.gallery-foot a{padding-inline:8px!important;font-size:12px!important;letter-spacing:0!important}}
 
-/* Identitetsmerket: skjoldet øverst på begge gallerisøylene (Daniel 28.12: «på søylen oppe») */
-.soyle-m::after{content:"";position:absolute;left:0;right:0;top:150px;height:92px;background:url(/assets/room-top-krone.png) center/contain no-repeat;filter:drop-shadow(0 4px 5px #0006)}
-@media(max-width:960px){.soyle-m::after{top:168px;height:52px}}
+/* Identitetsmerket: ett skjold midt over galleriet, i samme høyde som i fengselet (Daniel 28.12, B) */
+.half.gallery>.skjold{position:absolute;left:0;right:0;top:172px;height:111px;z-index:4;pointer-events:none;background:url(/assets/room-top-krone.png) center/contain no-repeat;filter:drop-shadow(0 4px 5px #0006)}
+@media(max-width:960px){.half.gallery>.skjold{top:168px;height:62px}}
+html body #door .post .handling{flex-wrap:wrap!important;row-gap:0!important}
+html body #door .post .handling span{display:block!important;flex:1 0 100%!important;font-size:11px!important}
+@media(max-width:960px){
+  .front-home footer.five-foot div.foot-group.prison-foot{grid-template-columns:auto auto auto auto!important;padding-inline:8%!important}
+  .front-home footer.five-foot div.foot-group.gallery-foot{grid-template-columns:repeat(4,minmax(0,1fr))!important;padding-inline:14%!important;gap:4px!important}
+  .front-home footer.five-foot div.foot-group>a{padding-inline:7px!important;font-size:12px!important;letter-spacing:0!important;min-width:0!important}
+  html body #door .post .meta{font-size:11px!important;column-gap:.25em!important}
+  html body #door .post .meta b{font-size:11px!important}
+  html body #door .post .handling a{gap:3px!important;padding:0 2px!important;font-size:11px!important}
+}
+@media(max-width:960px){
+  .front-home footer.five-foot div.prison-foot>a{background:linear-gradient(180deg,#3b4043,#2a2e31 45%,#1c1f21 55%,#26292b)!important}
+  .front-home footer.five-foot div.gallery-foot>a{background:linear-gradient(104deg,#8f7232,#d8bc72 18%,#f3e2a8 34%,#c4a355 52%,#e8d08c 70%,#a2833c)!important}
+  html body #door .post .meta :is(time,span,b){font-size:11px!important}
+}
