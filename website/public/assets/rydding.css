@@ -8,7 +8,9 @@ a[href^="/kunstner/"],a[href^="/en/artist/"],a[href^="/originalverk/"],a[href^="
  .room-top{position:relative!important}
  .room-top .rt-tabs{flex-wrap:wrap!important;overflow:visible!important;-webkit-mask-image:none!important;mask-image:none!important;justify-content:center!important;gap:6px!important;padding:0 10px 10px!important}
  .room-top .rt-tabs a,.room-top .rt-tabs button{padding:0 12px!important;font-size:15px!important}
- .room-top .rt-bar{min-height:76px!important}
+ .room-top .rt-bar{min-height:60px!important;padding-block:2px!important}
+ .room-top .rt-home,.room-top .rt-home img{width:36px!important;height:46px!important}
+ .room-top .rt-name>span{display:none!important}
 }
 /* 3. Løse knapper: små, rolige og på samme linje. */
 main .sfi-rg{display:inline-block!important;margin:0!important;vertical-align:middle}

@@ -42,6 +42,6 @@ form.addEventListener('submit',async ev=>{
   }finally{send.disabled=false}
 });
 const css=el('link','',{rel:'stylesheet',href:'/assets/innsending.css'});document.head.append(css);
-root.before(box);root.hidden=true;
+const hero=document.querySelector('#main>.hero');hero?hero.after(box):root.before(box);root.hidden=true;
 if(location.hash==='#send-inn')addEventListener('load',()=>setTimeout(()=>box.scrollIntoView(),300));
 })();
