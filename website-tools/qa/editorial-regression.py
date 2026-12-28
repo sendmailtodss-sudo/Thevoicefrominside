@@ -371,7 +371,16 @@ async def measure(browser, page, root, origin, manifest, baseline):
             link = pg.locator("a").last
             if await link.get_attribute("href") != last:
                 raise ValueError("Recipient link unavailable")
-            await link.click()
+            try:
+                await link.click()
+            except Exception:
+                # Diagnostics only: the failure still stands.
+                print("LINK-DIAG", await link.evaluate("""a=>{const b=a.getBoundingClientRect(),
+                  t=document.elementFromPoint(b.x+b.width/2,b.y+b.height/2);
+                  return JSON.stringify({link:[b.x,b.y,b.width,b.height],hit:t&&t.tagName,scrollY,inner:[innerWidth,innerHeight],
+                  page:[document.documentElement.scrollWidth,document.documentElement.scrollHeight],
+                  visual:[visualViewport.offsetTop,visualViewport.scale]})}"""))
+                raise
             await pg.wait_for_url("**/" + stem + last)
             if await pg.locator("time").first.get_attribute("datetime") != updated[0]:
                 raise ValueError("Wrong status document")

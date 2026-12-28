@@ -194,7 +194,14 @@ async def inspect_gallery(pg, manifest, mobile):
     if "motiv=" not in work and work != "/kunstfellesskap/verk/gjenbruk/":
         raise ValueError(f"Sharing points to an incorrect work: {share}")
     artist = hall.locator(".more a").nth(1)
-    await expect(artist).to_be_visible()
+    try:
+        await expect(artist).to_be_visible()
+    except AssertionError:
+        # Diagnostics only: the failure still stands.
+        print("GALLERY-DIAG", await artist.evaluate("""a=>{const h=a.closest('.hall'),m=a.closest('.more'),
+          s=getComputedStyle(m),b=a.getBoundingClientRect();return JSON.stringify({hall:h.className,hover:h.matches(':hover'),
+          more:[s.display,s.visibility,s.opacity],link:[b.x,b.y,b.width,b.height],inner:[innerWidth,innerHeight]})}"""))
+        raise
     if await artist.evaluate("a=>a.href.replace(location.origin,'')") != ("/en/artist/" if "/en/" in pg.url else "/kunstner/"):
         raise ValueError("Artist link is missing")
     card = hall.locator(".art").first
