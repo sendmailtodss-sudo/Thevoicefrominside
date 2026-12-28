@@ -104,3 +104,6 @@ body.alt.room.sfi-fengsel .doors .cell,body.alt.room.sfi-fengsel .doors .cell :i
 body.alt.room.sfi-fengsel .doors .cell{border-radius:22px!important;overflow:hidden}
 body.alt.room.sfi-fengsel .doors .way.steel,body.alt.room.sfi-fengsel .doors .way.steel :is(h2,p){color:#15181a!important;text-shadow:none!important}
 body.alt.room.sfi-fengsel .doors .way.steel{border-radius:22px!important}
+/* Daniel 28.12: bare Rettsspeil og forumet får være uferdige. Uferdige verksteder og originalsalg er ute av menyene (filene ligger igjen). */
+a[href^="/kunstner/"],a[href^="/en/artist/"],a[href^="/verksted/"],a[href^="/en/verksted/"],a[href^="/originalverk/"],a[href^="/en/original-art/"]{display:none!important}
+.availability>span{display:none}
