@@ -3080,8 +3080,8 @@
     "sha256": "bb6a6706adff7c481411b79126b07b0f0a1b95ccfc32b8d78400ab7b2daa6e5b"
   },
   "butikk/index.html": {
-    "bytes": 4918,
-    "sha256": "87ba266c63a2114c86f52ea1177932440d173014adc253689ab129bafb2440e6"
+    "bytes": 5478,
+    "sha256": "c26c785546f2ac2e485998bd7552442d04f9b54ea1a41613689e6f8a05f80cad"
   },
   "cinema-experience.css": {
     "bytes": 6816,
@@ -3092,8 +3092,8 @@
     "sha256": "2123a6013c34779d347000ffdbd059b979791262bbb556ce891cb966f2c7ac5c"
   },
   "collaborate/index.html": {
-    "bytes": 5336,
-    "sha256": "44befed6fa795b9c95ac2a17cb251ec703f72a6d20a38575dce16a0faaba34a2"
+    "bytes": 5643,
+    "sha256": "90f42cb59f316f2d0cee3d1b42448747b979e87b846c193c2ad5bbfa9d78ce01"
   },
   "counsel-choice.css": {
     "bytes": 2965,
@@ -3860,8 +3860,8 @@
     "sha256": "afd19f8c26b876e8303c028727246cf67d47a6c231756e2d26967033e3514ac8"
   },
   "en/collaborate/index.html": {
-    "bytes": 5330,
-    "sha256": "b56ed2503f374b224213d0a0338f46d28f481c42df53f3c592f6f3e0fc9784b5"
+    "bytes": 5641,
+    "sha256": "629495011b9cdd60a5f961f2469197e06429170b79cdae3bc835f887b64ecf97"
   },
   "en/creative-community/art/book-page-12/index.html": {
     "bytes": 4957,
@@ -3976,8 +3976,8 @@
     "sha256": "8e533d1be4affd42cfa6a5a31960d84b9a24f8552153c54f8bf6b7049b7c04c4"
   },
   "en/custody-support/index.html": {
-    "bytes": 2662,
-    "sha256": "e816ecd141185471619d8cbf4e7b4aa0947fda98567d8d93cf87f704e56c38d2"
+    "bytes": 2992,
+    "sha256": "fc89e09f662ec9f72c1492c228e72707116708fc49067991d1c7559e64c97e41"
   },
   "en/dagbok/2026-11-07-gi-joe/index.html": {
     "bytes": 21763,
@@ -4040,8 +4040,8 @@
     "sha256": "49d53c06360c9ac028f8f2874f5e673230a8f7baebfe989a8794361acd4fe717"
   },
   "en/discussion-rules/index.html": {
-    "bytes": 3190,
-    "sha256": "7a1aa3d951d903394c395ca08dfceecff5b143f01e1329067f0f5a25fb4d908e"
+    "bytes": 3834,
+    "sha256": "b8eedd34be34b7ecaf5662796b2b33cc6fc06fd78cac0de6c8a251f91b7326a5"
   },
   "en/fight-for-whats-right/index.html": {
     "bytes": 3977,
@@ -4052,8 +4052,8 @@
     "sha256": "96f7ad4ebce1038fe7c1ffe1b343444aea3d4dc47962d1e1aa261b3f79df6c99"
   },
   "en/forebygging-og-forum/index.html": {
-    "bytes": 3102,
-    "sha256": "9a3683892f8f2e34e01239bf3a9531ddf4da2d8d8909d3f939565b9b3820255c"
+    "bytes": 3558,
+    "sha256": "f56809bda8333ee4d394737fea4cc32464e9c66e92bd5d1c5f9d545ecc1e8e31"
   },
   "en/galleri-3d/index.html": {
     "bytes": 3463,
@@ -4084,8 +4084,8 @@
     "sha256": "fffc3b5c37d2b3a5c459ec79a21a91533c8361186dba1c13fb9524588f52ab6f"
   },
   "en/juridisk-motvekt/index.html": {
-    "bytes": 7972,
-    "sha256": "fb0de509c093b1c317d56759bcce089249217b89a2366d1470279fe5c37d1318"
+    "bytes": 8273,
+    "sha256": "a843ad71aead529ea652ae39bdfb28e8beec14f2268b70a780ed2f8a15053746"
   },
   "en/klagehjelp/index.html": {
     "bytes": 6380,
@@ -4104,8 +4104,8 @@
     "sha256": "2f1cab0b3c0e3556b5684db590b3657a9143f6b2fe9f9cc89e3e2dd1751b6762"
   },
   "en/report-an-error/index.html": {
-    "bytes": 921,
-    "sha256": "8e76b29e7dfec4de32abdbb55c20d8050b2daed88881d50aedad63d6c697a668"
+    "bytes": 1522,
+    "sha256": "1e038d9a02a9334912c9e8427ef1a8d41892f51dc98df9b766cd66c14375bb33"
   },
   "en/rettsspeil/index.html": {
     "bytes": 4871,
@@ -4116,12 +4116,12 @@
     "sha256": "2a7dd2cfe05807cfb92b180864a7825a78e01b268096544c03f9d7d92ac7d84e"
   },
   "en/sentence-planner/index.html": {
-    "bytes": 4588,
-    "sha256": "7471baca5f9c8ee6e3a2f961588a03419c1eabd5057d8b441ec613d7c9aa749a"
+    "bytes": 4916,
+    "sha256": "273a338e9ed22a774a9204b3b7d4c2fc9215dfaee4e23965c614ef862b27bdd9"
   },
   "en/shop/index.html": {
-    "bytes": 4958,
-    "sha256": "3d802149b454ca6af392f90b5ec3e0ce0e20cc95f951d86a9e9e65ef92481315"
+    "bytes": 5532,
+    "sha256": "9cf25274f06497f90073e336d4d50c25aeb2e89476c2e917ef5583b0a77de123"
   },
   "en/statistikk/index.html": {
     "bytes": 14127,
@@ -4152,8 +4152,8 @@
     "sha256": "e3618f65eea880473ef8a7ff279be472f8e09fb2f157ff542a9c51bff454940e"
   },
   "feilrapport/index.html": {
-    "bytes": 935,
-    "sha256": "954795087d0755d031fa9d4be3f87fafd55e59a35fea2e784319d8ba7e4a4fcd"
+    "bytes": 1529,
+    "sha256": "bd720534cdac10a9aba234b763170addbed08fc70e733a2767ef754df76cd3c8"
   },
   "fight-for-whats-right/index.html": {
     "bytes": 3933,
@@ -4164,8 +4164,8 @@
     "sha256": "4d2191bf6b9cfb8fec9c4b2dcdf02cae6cbf207b299d8fb589de6b758ef05afb"
   },
   "forebygging-og-forum/index.html": {
-    "bytes": 3554,
-    "sha256": "d2817ba91ea3fc1f46850d6f099a7fd28ae28ba07aa745e19e28fb8c5db3a68e"
+    "bytes": 3912,
+    "sha256": "15adaf6e7b4ebe241803ed26a983cd24c3a0a73d96f29a28e0244c29f6394ddd"
   },
   "forum-preview.css": {
     "bytes": 2134,
@@ -4392,8 +4392,8 @@
     "sha256": "6db6181da03ba0841159a2969372813b21289b2103e548a6c085b2755c1752b9"
   },
   "juridisk-motvekt/index.html": {
-    "bytes": 7831,
-    "sha256": "2ccdc67d0c906142fdc0e5d04efdd2bbe28160784e65135e27a908f07fdcb182"
+    "bytes": 8137,
+    "sha256": "c124bf0e17d8d2a625a682a6ad7982104c96204d0152d61874940b0bd901cf6d"
   },
   "klagehjelp/index.html": {
     "bytes": 6244,
@@ -4980,12 +4980,12 @@
     "sha256": "d392691ec144c34381c08d7d3b1272b1499195e541956fb24e89a23a3d216ba2"
   },
   "rom/om-aktivismen/index.html": {
-    "bytes": 7542,
-    "sha256": "c4a9e5865990dbdfb2b713b87028a7fba80f0270fdc7b00ea8a34c63694f1e95"
+    "bytes": 7818,
+    "sha256": "e4a12c4a940a6c82ced85b1f8efcecb88500972eff2febaa29ec45be7db28c6c"
   },
   "rom/om-galleriet/index.html": {
-    "bytes": 2297,
-    "sha256": "b046dea6c8373faca8f2aa724ac0b1da6e04ba89e5d75a5679975c7e665cbbb2"
+    "bytes": 2552,
+    "sha256": "bae2c098ba5f0d83f045d6496db15716b118bb25f875d0da209f8de434e7b27e"
   },
   "rom/stott-fengselet/index.html": {
     "bytes": 11242,
@@ -4996,8 +4996,8 @@
     "sha256": "e8968d04854b76c20619a7085156e22ea05104302e881cf4b1ce70e9fbf9d690"
   },
   "samtaleregler/index.html": {
-    "bytes": 3287,
-    "sha256": "be76960f9a7b9d879444dd048c12a3cc96c4138378bf39b86f59a6d4f64c9def"
+    "bytes": 3922,
+    "sha256": "880be00db9817c344d97e14ff996754c67d2aac6617ee7f76ff681660f2ee3af"
   },
   "sentence-planner.css": {
     "bytes": 1848,
@@ -5012,8 +5012,8 @@
     "sha256": "05cbd4f91650487ed5b7abcc4f08b7e2dc073600746b8d085525e0be06b61447"
   },
   "sitemap.xml": {
-    "bytes": 10321,
-    "sha256": "475916492cea4fcd68cc6400a19d308da7278a76aca5be05019d0a37bbdb922d"
+    "bytes": 9364,
+    "sha256": "4b444c0f0a322180125c4b7d903f03bd36418769915f0654d915f9782014c1c1"
   },
   "soningshjelp-brevvalg.mjs": {
     "bytes": 26669,
@@ -5052,12 +5052,12 @@
     "sha256": "ad02137c5589fed85b1c963895a9e047ec6dc3cc6eabc8a27a119f7a58194fb0"
   },
   "soningshjelp/index.html": {
-    "bytes": 2656,
-    "sha256": "3b4ded74aa4a2219118362cd974e3d3df176f827d8aedbfb228e702b9024daeb"
+    "bytes": 2977,
+    "sha256": "2cf0b562d11ee45370dfeb0ecaf57b2624b44a2a195f2d58c5352e81486333f6"
   },
   "soningsplanlegger/index.html": {
-    "bytes": 4587,
-    "sha256": "6a6e3258f005aa48328692b725a69cb5e6877af85265b4ff1fd2591108def2ab"
+    "bytes": 4906,
+    "sha256": "082ba94a159676ad373bca02bd28de618423e3e7dad7fcadece5149af7c4d5ad"
   },
   "statistikk/index.html": {
     "bytes": 14032,
@@ -5068,8 +5068,8 @@
     "sha256": "c80e893bde4adbbac1ea13ceed20867e5e5bed94630f42025cd6232829239495"
   },
   "stem/index.html": {
-    "bytes": 2804,
-    "sha256": "8e5303971f663b6abcd61c332f4134f675aa45032e93287ca17d9b25f5026eb2"
+    "bytes": 3039,
+    "sha256": "c7c197fde267f85075f6fcafbcc2212793db4fe6b5d0f7317aacd31ee3989374"
   },
   "stem/link.js": {
     "bytes": 237,
