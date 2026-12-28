@@ -33,3 +33,27 @@ const update = () => {
 };
 new MutationObserver(() => requestAnimationFrame(update)).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
 update();
+
+// Søylene og porten er tegnet for 1440 punkter. På PC skaleres hele forsiden som ett bilde,
+// så rillene, søylene og menyene står likt i alle vindusstørrelser.
+const page = document.querySelector('.page');
+const pc = matchMedia('(min-width:961px)');
+// Reglene for smale PC-vinduer trengs ikke når siden skaleres; de ville flyttet på ting.
+const narrow = [];
+for (const sheet of document.styleSheets) {
+  if (!/\/(forside|pynt)\.css/.test(sheet.href || '')) continue;
+  for (const rule of sheet.cssRules) {
+    if (rule.media && /min-width:\s*961px\) and \(max-width/.test(rule.media.mediaText)) narrow.push([rule.media, rule.media.mediaText]);
+  }
+}
+const fit = () => {
+  for (const [media, text] of narrow) media.mediaText = pc.matches ? 'not all' : text;
+  const root = document.documentElement;
+  root.classList.toggle('skalert', pc.matches);
+  if (!pc.matches) { page.style.width = page.style.maxWidth = page.style.zoom = ''; return; }
+  const wanted = Math.min(root.clientWidth, Math.max(1440, (root.clientHeight - 100) * 1.97));
+  page.style.width = page.style.maxWidth = '1440px';
+  page.style.zoom = wanted / 1440;
+};
+addEventListener('resize', fit);
+fit();
