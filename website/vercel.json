@@ -5,6 +5,10 @@
   "installCommand": "",
   "buildCommand": "node fetch-live-media.mjs && node restore-media.mjs && node build.mjs",
   "redirects": [
+    {"source": "/dagbok/fri-presse/", "destination": "/dagbok/", "permanent": false},
+    {"source": "/dagbok/den-trojanske-hesten/", "destination": "/dagbok/", "permanent": false},
+    {"source": "/en/dagbok/fri-presse/", "destination": "/en/dagbok/", "permanent": false},
+    {"source": "/en/dagbok/den-trojanske-hesten/", "destination": "/en/dagbok/", "permanent": false},
     {"source": "/inngang", "destination": "/", "permanent": false},
     {"source": "/inngang/en", "destination": "/en/", "permanent": false},
     {"source": "/om-oss", "destination": "/rom/om-aktivismen/", "permanent": false},
