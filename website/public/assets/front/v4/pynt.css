@@ -148,28 +148,7 @@ html body #door .post .handling span{display:block!important;flex:1 0 100%!impor
   .front-home footer.five-foot div.gallery-foot>a{background:linear-gradient(104deg,#8f7232,#d8bc72 18%,#f3e2a8 34%,#c4a355 52%,#e8d08c 70%,#a2833c)!important}
   html body #door .post .meta :is(time,span,b){font-size:11px!important}
 }
-/* Venstre søyle i fengselet: samme form som de tre andre */
-.soyle-bv{position:absolute;left:0;top:0;bottom:0;width:7.43%;z-index:3;pointer-events:none;background:url(soyle-betong-v.png) 0 0/100% 100% no-repeat}
-@media(max-width:960px){.soyle-bv{bottom:auto;width:14.9%;height:157.5vw;background-image:url(soyle-betong-mob-v.png)}}
-/* Daniel 28.12: toppmenyene midt i sin halvdel som bunnmenyene, og «Følg oss» med lik skrift på begge sider */
+/* Kanaler med lik skrift på begge sider, toppmenyene midt i sin halvdel (Daniel 28.12) */
 .front-home .kanaler-galleri{font-family:"Big Shoulders Display","Microsoft YaHei",sans-serif!important;font-weight:700!important}
 @media(min-width:961px){.front-home header.five.five{padding-inline:56px!important}.front-home nav.gallery-menu.gallery-menu{padding-inline:56px!important}}
 .front-home .kanaler.kanaler-galleri,.front-home .kanaler.kanaler-galleri :is(b,a,small){color:#3a2a08!important;text-shadow:0 1px 0 #fff!important}
-
-/* Symmetri (Daniel 28.12): like søyler, like skjold, menyene felt inn i veggen */
-@media(min-width:961px){.front-home .half.gallery>.soyle-m{width:107px!important}}
-.front-home .half.prison{position:relative!important}
-.half.prison>.skjold,.half.gallery>.skjold{position:absolute;left:0;right:0;margin:auto;top:170px;width:74px;height:111px;z-index:705;pointer-events:none;background:url(/assets/room-top-krone.png) center/contain no-repeat}
-.half.prison>.skjold.boltet{filter:drop-shadow(0 2px 1px #000c)}
-.half.gallery>.skjold{filter:drop-shadow(0 16px 10px #5a430f66)}
-.skjold.boltet>b{position:absolute;width:9px;height:9px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f4f6f7,#8a9094 45%,#22262a 75%);box-shadow:0 2px 2px #000a}
-.skjold.boltet>b:nth-child(1){left:-4px;top:44%}.skjold.boltet>b:nth-child(2){right:-4px;top:44%}
-.skjold.boltet>b:nth-child(3){left:11px;bottom:8%}.skjold.boltet>b:nth-child(4){right:11px;bottom:8%}
-@media(max-width:960px){.half.prison>.skjold,.half.gallery>.skjold{top:168px;width:42px;height:63px}.skjold.boltet>b{width:5px;height:5px}.skjold.boltet>b:nth-child(3){left:6px}.skjold.boltet>b:nth-child(4){right:6px}}
-/* hver plate står i en uthugget nisje, så den hører til veggen */
-.front-home :is(header.five nav,.prison-foot)>a{box-shadow:0 0 0 4px #0b0d0ecc,0 -5px 0 1px #000a,0 5px 0 1px #ffffff4d,inset 0 2px 4px #000a!important}
-.front-home :is(nav.gallery-menu,.gallery-foot)>a{box-shadow:0 0 0 4px #8a6c2acc,0 -5px 0 1px #5d461699,0 5px 0 1px #ffffffe6,inset 0 2px 4px #5d4616aa!important}
-.front-home .kanaler{padding:8px 0!important;border-radius:4px!important}
-.front-home .kanaler-fengsel{background:#0000004d!important;box-shadow:inset 0 3px 7px #000c,inset 0 -1px 0 #ffffff40!important}
-.front-home .kanaler-galleri{background:#b9974a1f!important;box-shadow:inset 0 3px 7px #6b512073,inset 0 0 0 1px #c9a24b,0 1px 0 #fff!important}
-.front-home .kanaler svg{box-shadow:inset 0 0 0 1px #0004!important}

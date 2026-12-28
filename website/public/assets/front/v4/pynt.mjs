@@ -44,12 +44,6 @@ const shares = [...document.querySelectorAll('.foot-group')].map(group => {
   return link;
 });
 
-// Venstre betongsøyle, lik de tre andre
-const left = document.createElement('i');
-left.className = 'soyle-bv';
-left.setAttribute('aria-hidden', 'true');
-document.querySelector('.page').append(left);
-
 const prisonRail = document.querySelector('.kanaler-fengsel'), galleryRail = document.querySelector('.kanaler-galleri');
 const channel = (rail, host) => rail.querySelector('a[href*="' + host + '"]');
 const tiktok = channel(prisonRail, 'tiktok'), substack = channel(prisonRail, 'substack');
@@ -62,13 +56,6 @@ if (tiktok && substack) {
   channel(galleryRail, 'youtube').after(gap);
   galleryRail.append(substack.cloneNode(true));
 }
-
-// Skjoldet i fengselet er samme merke som i galleriet, boltet på veggen
-const bolted = document.createElement('i');
-bolted.className = 'skjold boltet';
-bolted.setAttribute('aria-hidden', 'true');
-bolted.innerHTML = '<b></b><b></b><b></b><b></b>';
-document.querySelector('.half.prison').append(bolted);
 
 // Skjoldet midt over galleriet
 const crest = document.createElement('i');
