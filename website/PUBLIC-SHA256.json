@@ -3124,12 +3124,12 @@
     "sha256": "00a6bb4e806b7c6809b6a5e62e3285e5bc29cbd704d5592ed579aea4d72045d5"
   },
   "dagbok/2026-11-09-vi-krever-svar/index.html": {
-    "bytes": 17688,
-    "sha256": "67fc219b8c72a97bc30ae3161bd5acb4c113537b8206921007977edb4577d1b0"
+    "bytes": 17736,
+    "sha256": "c1861f807fa2d3c452aa0e02141e2a5ca34d0012e696430fb514cff8ddb8d9d1"
   },
   "dagbok/2026-11-11-o-dog/index.html": {
-    "bytes": 22705,
-    "sha256": "26622e172a5554dd7d4e333073ec38a71b135cbe47663c0ca6ceeed79bf697e8"
+    "bytes": 22732,
+    "sha256": "821022825c6c43ed37c8d4744365a3b10d66d746fccbd7244b05494e75efc521"
   },
   "dagbok/2026-11-12-svar-til-regionen/index.html": {
     "bytes": 11935,
@@ -3984,12 +3984,12 @@
     "sha256": "e5676535d454cbef1cc741e9eb5dd857cab572de2658797021771c09c54a3f80"
   },
   "en/dagbok/2026-11-09-vi-krever-svar/index.html": {
-    "bytes": 18494,
-    "sha256": "8a591e158f4d5ee9e6ca0bcf2e1fe5dd2a820a35a694ed12df18497d5eb00eeb"
+    "bytes": 17887,
+    "sha256": "39289071f13caa43ce810a17b6c452fd1ddab763cda834b33dd80a2c85838b23"
   },
   "en/dagbok/2026-11-11-o-dog/index.html": {
-    "bytes": 23565,
-    "sha256": "27b1110c1ca9f628e99569f9fbd8f5cea708dec31efaaaaed9ede3629081b447"
+    "bytes": 22851,
+    "sha256": "5267f5b3cb1ca7886d3992546b0c9faf8538ddc2b4e8d2b49934c52176530f2d"
   },
   "en/dagbok/2026-11-12-svar-til-regionen/index.html": {
     "bytes": 12261,
