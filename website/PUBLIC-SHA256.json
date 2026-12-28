@@ -2652,8 +2652,8 @@
     "sha256": "68d31b566bc2f5a375898cf9728b6aab9c61bb05f05cbb506946dbdd5d4c8a56"
   },
   "assets/rydding.js": {
-    "bytes": 6936,
-    "sha256": "c3d55ddc13ff9dba0a13d710263804561499903d9f34ab16ba2e3329e89af632"
+    "bytes": 6698,
+    "sha256": "37ff482737731d98d6df5b065b919221b0ebec7f30ff01d583528ff30d320c5c"
   },
   "assets/section-motion/story-motion.css": {
     "bytes": 7209,
@@ -3630,6 +3630,26 @@
   "design-assets/fellesskap-herre-ny.png": {
     "bytes": 1875761,
     "sha256": "e00e616e0820827a9db249daed0f3f214d0d06a9a4364ce1d0dbc12c63cc6643"
+  },
+  "design-assets/fengsler/bergen.jpg": {
+    "bytes": 238835,
+    "sha256": "23d45c8712533f4a5fdccd25aa0961f6d2a473022cdafbeb51e3a84e555a823d"
+  },
+  "design-assets/fengsler/fotjern.jpg": {
+    "bytes": 136250,
+    "sha256": "7b453caef1c8cb31603e3a0fe834a01b23be975eea2cb9d2c2503b6adec71482"
+  },
+  "design-assets/fengsler/halden.jpg": {
+    "bytes": 183605,
+    "sha256": "37596221e12d39f32ca730b41d1265bd8d1ec79cb97d50f9dcdcc080b6129689"
+  },
+  "design-assets/fengsler/oslo.jpg": {
+    "bytes": 357151,
+    "sha256": "9fae99d8b77a4b2cc0586f990834af14d80f3ff6c36f0ed1f4f08f9be2057559"
+  },
+  "design-assets/fengsler/ullersmo.jpg": {
+    "bytes": 292344,
+    "sha256": "6b01059aef2fa32dd2f507b2ea1f47894272b959c6e55cc86015dd163a07d049"
   },
   "design-assets/gallery/gjenbruk-korrigert.webp": {
     "bytes": 368202,

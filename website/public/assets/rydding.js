@@ -61,9 +61,10 @@
   const go=()=>{
     const fengsel=document.body.classList.contains('sfi-fengsel')||document.documentElement.classList.contains('sfi-murrom');
     if(!fengsel||document.querySelector('.sfi-bg')) return;
-    const B='https://thumb.wikimedia.org/wikipedia/commons/thumb/';
-    const bilder=['e/ec/Halden_fengsel_port_2011.jpg/1280px-Halden_fengsel_port_2011.jpg','1/11/Oslo_fengsel_%282022%29.jpg/1280px-Oslo_fengsel_%282022%29.jpg','2/21/Ullersmo_fengsel.JPG/1280px-Ullersmo_fengsel.JPG','5/50/Straffeanstalt_i_Bergen_-_FengselsstyretUa2_001_1.jpg/1280px-Straffeanstalt_i_Bergen_-_FengselsstyretUa2_001_1.jpg'];
-    const jern='b/b6/Leg-irons_%28AM_2007.5.4-2%29.jpg/1280px-Leg-irons_%28AM_2007.5.4-2%29.jpg';
+    /* Bildene ligger på siden (lastet ned fra Wikimedia Commons 28.12), så besøk ikke meldes dit. Kreditering nederst. */
+    const B='/design-assets/fengsler/';
+    const bilder=['halden.jpg','oslo.jpg','ullersmo.jpg','bergen.jpg'];
+    const jern='fotjern.jpg';
     /* hvert rom får sin egen rekkefølge, så de ikke ser like ut */
     const nr=[...location.pathname.replace(/^\/en/,'')].reduce((s,c)=>s+c.charCodeAt(0),0)%4;
     const bg=document.createElement('div');bg.className='sfi-bg';bg.setAttribute('aria-hidden','true');
