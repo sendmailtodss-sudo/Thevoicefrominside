@@ -1086,6 +1086,15 @@ window.SFI_TRANSLATIONS = Object.assign(window.SFI_TRANSLATIONS || {}, {
     "Finn innlegget på Facebook og X.": "在 Facebook 和 X 上查看这篇帖子。",
     "Find the post on Facebook and X.": "在 Facebook 和 X 上查看这篇帖子。",
     "Emneknagger": "标签",
-    "Hashtags": "标签"
+    "Hashtags": "标签",
+    "Leseverktøy": "阅读工具",
+    "Les videre": "继续阅读",
+    "Vis delingskort": "显示分享卡片",
+    "Få neste del på e-post": "通过电子邮件接收下一部分",
+    "Nye deler kommer to ganger i uken. Du kan melde deg av når som helst.": "新内容每周发布两次。您可以随时退订。",
+    "Meld deg på": "订阅",
+    "E-postadressen går til Substack, som sender nyhetsbrevet. Nettsiden lagrer den ikke.": "您的电子邮件地址会发送给负责寄送通讯的 Substack。本网站不保存该地址。",
+    "· Hovedside / bytt retning": "· 主页 / 切换方向",
+    "Les videre fra innsatt 250418": "阅读囚犯 250418 的更多内容"
   }
 });
