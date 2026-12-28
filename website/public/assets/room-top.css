@@ -16,7 +16,8 @@
 .room-top .rt-tabs [aria-current] .rt-ai{color:#a80f0f}
 .room-top .rt-all{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;padding:4px 16px 12px}
 .room-top .rt-all[hidden]{display:none}
-.room-top .rt-all a{display:flex;align-items:center;min-height:44px;color:inherit;font-size:15px;text-decoration:underline}
+.room-top .rt-all{gap:8px}
+.room-top .rt-all a{display:flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid currentColor;border-radius:22px;color:inherit;font-size:15px;font-weight:600;text-decoration:none}
 .room-top .rt-flags .listen-room{margin:0 6px 0 0!important;width:44px!important;height:44px!important;min-height:44px!important;padding:0!important;flex:0 0 44px}
 html.has-room-top .sfi-room-return,html.has-room-top p.note:has(>a:only-child[href^="/en/"]){display:none!important}
 .room-top a:focus-visible,.room-top button:focus-visible{outline:3px solid #ffd36b;outline-offset:2px}

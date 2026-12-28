@@ -78,3 +78,14 @@
   };
   document.readyState==='loading'?addEventListener('DOMContentLoaded',go):addEventListener('load',go);
 })();
+
+/* Daniel 28.12: «bak» i «Norge bak muren» er rødt i menyer og overskrifter på alle språk. */
+(()=>{
+  const re=/(Norge )(bak)( muren)|(NORGE )(BAK)( MUREN)|(Norway )(behind)( the wall)|(NORWAY )(BEHIND)( THE WALL)|(高墙)(背后|内)(的挪威)/;
+  const merk=()=>{for(const el of document.querySelectorAll('h1,h2,h3,.room-top a,.room-top strong,.room-top b,.room-top span,nav a')){
+    for(const t of [...el.childNodes]){if(t.nodeType!==3)continue;const m=re.exec(t.data);if(!m)continue;
+      const g=m.slice(1).findIndex(x=>x!==undefined)+1,s=document.createElement('span');s.className='sfi-bak';s.textContent=m[g+1];
+      t.replaceWith(t.data.slice(0,m.index)+m[g],s,m[g+2]+t.data.slice(m.index+m[0].length));}}};
+  const start=()=>{merk();new MutationObserver(merk).observe(document.body,{childList:true,subtree:true,characterData:true});};
+  document.readyState==='loading'?addEventListener('DOMContentLoaded',start):start();
+})();

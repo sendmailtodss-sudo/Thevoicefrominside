@@ -2640,20 +2640,20 @@
     "sha256": "83d9d233abf72ca19753b2c1e4303aaa0769a65966a17f5109e192573d92bb68"
   },
   "assets/room-top.css": {
-    "bytes": 5991,
-    "sha256": "b8cb1419f7d248b2dca78a7a24ab5c6d7bdc9e90d49b4e24b0609ec062637a16"
+    "bytes": 6093,
+    "sha256": "9fac6a6896906c1f42c7225e9f0a467cd92d58a8fe64542acbfff7ff77d27cd2"
   },
   "assets/room-top.js": {
-    "bytes": 15707,
-    "sha256": "7620c4840ddcaad708ee636edf5da75d4a2ea51c4be744fa069e5a5550014ecc"
+    "bytes": 15775,
+    "sha256": "32ccc118e1ce2e086cf3305b5cc2f65a469cd95f8441eea67c18e7cfea000a09"
   },
   "assets/rydding.css": {
-    "bytes": 17627,
-    "sha256": "8193fb6fcc2cba31ff9724328806b11553210e2f93a6666590a72e7f0c6eb03a"
+    "bytes": 17720,
+    "sha256": "cc992e34afceb4bda6ee0816d5977997b025d7b1401c1c736fc62745d0c9fac0"
   },
   "assets/rydding.js": {
-    "bytes": 6698,
-    "sha256": "37ff482737731d98d6df5b065b919221b0ebec7f30ff01d583528ff30d320c5c"
+    "bytes": 7647,
+    "sha256": "78c05d2dab353c47c97788baef4a5a05478614526df83f41b531e39a754a37c6"
   },
   "assets/section-motion/story-motion.css": {
     "bytes": 7209,
@@ -4056,8 +4056,8 @@
     "sha256": "9a3683892f8f2e34e01239bf3a9531ddf4da2d8d8909d3f939565b9b3820255c"
   },
   "en/galleri-3d/index.html": {
-    "bytes": 3414,
-    "sha256": "1b438dfef6fed90ad0c28b5bb323ae170ea21683084dc9355b77154b08ddb755"
+    "bytes": 3463,
+    "sha256": "193e6835888d2fcd7494f0cb43ad1f3fec86ffa7db92c06bec21ce2644c83174"
   },
   "en/gjennomgang/fremdrift/index.html": {
     "bytes": 10013,
@@ -4088,12 +4088,12 @@
     "sha256": "fb0de509c093b1c317d56759bcce089249217b89a2366d1470279fe5c37d1318"
   },
   "en/klagehjelp/index.html": {
-    "bytes": 6331,
-    "sha256": "d54fe48e8c3da89842c920ec6f9729fdfa046c449805429bcb12893a29ae0342"
+    "bytes": 6380,
+    "sha256": "8ecf9540b5cba0d20cce7af6c21e843b097caf8e0ef2e32e46cd9421c5b39dfc"
   },
   "en/maite/index.html": {
-    "bytes": 4097,
-    "sha256": "154a1a060dc7d62abc92828c430938a4aab2a7900d1ae4fe76fa5f289f078518"
+    "bytes": 4146,
+    "sha256": "35b8df13acb3e142f1774e423f613a003dc734efcfe9fb3544afa28b2629aead"
   },
   "en/music/index.html": {
     "bytes": 1498,
@@ -4116,8 +4116,8 @@
     "sha256": "2a7dd2cfe05807cfb92b180864a7825a78e01b268096544c03f9d7d92ac7d84e"
   },
   "en/sentence-planner/index.html": {
-    "bytes": 4539,
-    "sha256": "958493b9395b266f7da1d57c0773c69290cf076d9c26e0c87208802314acd588"
+    "bytes": 4588,
+    "sha256": "7471baca5f9c8ee6e3a2f961588a03419c1eabd5057d8b441ec613d7c9aa749a"
   },
   "en/shop/index.html": {
     "bytes": 4958,
@@ -4396,8 +4396,8 @@
     "sha256": "2ccdc67d0c906142fdc0e5d04efdd2bbe28160784e65135e27a908f07fdcb182"
   },
   "klagehjelp/index.html": {
-    "bytes": 6195,
-    "sha256": "489316cd7dfff029936631ebefebc52271ceeed267ef1ff44990b0208c2d763e"
+    "bytes": 6244,
+    "sha256": "2568531706a0eb7fef21bac09cc8bf6398305631357e82088011eb4a410da58b"
   },
   "kunstfellesskap/index.html": {
     "bytes": 26621,
@@ -4632,8 +4632,8 @@
     "sha256": "4bdd1fa59a6b7d5954bc3b213dbc34e455c635a94bbcecf9293553797d0fad02"
   },
   "maite/index.html": {
-    "bytes": 4062,
-    "sha256": "967a63a9d3adff3bfcb3dd143296e904cd58e0bb0fd35d81d5d50a9104e18972"
+    "bytes": 4111,
+    "sha256": "b8095fabf3941a533573d4ccba02a190a258ebf458a32de5b45113b42a15ad6b"
   },
   "merch-designer-core.mjs": {
     "bytes": 8046,
@@ -5056,8 +5056,8 @@
     "sha256": "3b4ded74aa4a2219118362cd974e3d3df176f827d8aedbfb228e702b9024daeb"
   },
   "soningsplanlegger/index.html": {
-    "bytes": 4538,
-    "sha256": "c40e9338fb19c7cc7ecf98800b0ac2d319a24bcbfcb90b969987ff0cbc341385"
+    "bytes": 4587,
+    "sha256": "6a6e3258f005aa48328692b725a69cb5e6877af85265b4ff1fd2591108def2ab"
   },
   "statistikk/index.html": {
     "bytes": 14032,
