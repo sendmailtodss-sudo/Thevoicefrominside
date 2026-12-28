@@ -1,0 +1,12 @@
+.inn{scroll-margin-top:160px;max-width:640px;margin:24px auto 56px;padding:0 20px;color:#2b241c;font:17px/1.5 system-ui,sans-serif}
+.inn h2{font:700 30px/1.2 Georgia,serif;margin:0 0 8px}
+.inn form{display:grid;gap:16px;margin-top:20px}
+.inn label{display:grid;gap:6px;font-weight:600}
+.inn input,.inn select,.inn textarea{box-sizing:border-box;width:100%;min-height:48px;padding:10px 12px;border:1px solid #8a7a5c;border-radius:4px;background:#fffdf8;color:#1c1813;font:400 17px system-ui,sans-serif}
+.inn .inn-ok{display:flex;gap:12px;align-items:flex-start;font-weight:400}
+.inn .inn-ok input{width:24px;min-width:24px;min-height:24px;height:24px;margin:0}
+.inn button{min-height:52px;border:1px solid #6f5618;border-radius:4px;background:#2b241c;color:#f6e3ae;font:700 18px system-ui,sans-serif;cursor:pointer}
+.inn button:disabled{opacity:.6;cursor:wait}
+.inn :focus-visible{outline:3px solid #a77b17;outline-offset:2px}
+.inn-status{margin:0;font-weight:600;color:#1f5b32}
+.inn-status.bad{color:#9c1c1c}
