@@ -315,6 +315,14 @@
     "bytes": 320,
     "sha256": "a5931617ceeecfeb4d12bc86fb622d7f8dd016ae9c5c875ff66d0de10e620f39"
   },
+  "assets/front/v4/lik-betong.webp": {
+    "bytes": 148288,
+    "sha256": "e8c0eac02e36f9ae57d4e1dadebf44e239edf6454b1218952873f5c678fe062c"
+  },
+  "assets/front/v4/lik-marmor.webp": {
+    "bytes": 45326,
+    "sha256": "f8db90a4446a1b4eeca9e16a186c4ab536483fbec90d75633d4595e4c46e5a3b"
+  },
   "assets/front/v4/lysgaard-lik.webp": {
     "bytes": 510932,
     "sha256": "96cc1c3d144d0dfa5de24d47e540239e26ef6efcb1dfab567b5eb9a4d8660b26"
@@ -352,12 +360,12 @@
     "sha256": "b0ab7e463e5327a5b93a2739eef64a45840c4876331aa35502da4181cc2051b6"
   },
   "assets/front/v4/pynt.css": {
-    "bytes": 17868,
-    "sha256": "de66743c766b4091f5715c458ce4aea95cd519bce4b79d3c30ae8395faebe1d4"
+    "bytes": 18409,
+    "sha256": "67ec752f51fe1f4c0d1fb02d950e8e4b7787fbcc082eedcf6e4445c13774ed9d"
   },
   "assets/front/v4/pynt.mjs": {
-    "bytes": 5228,
-    "sha256": "917d2684f9aaf2bfd4d6babc3993734597245398d28d1addfd4c459375d494e5"
+    "bytes": 5536,
+    "sha256": "672264d335c8147be4b70c7b794773e7da02244b4c0216093b3e5bed4493d227"
   },
   "assets/front/v4/rom.css": {
     "bytes": 10651,

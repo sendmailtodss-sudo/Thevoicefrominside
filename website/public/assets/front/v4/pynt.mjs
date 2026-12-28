@@ -51,6 +51,14 @@ if (substack) {
   galleryRail.append(substack.cloneNode(true));
 }
 
+// Fire søyler i full høyde og samme mål: betong, betong speilet, marmor, marmor speilet
+for (const nr of [1, 2, 3, 4]) {
+  const pillar = document.createElement('i');
+  pillar.className = 'lik lik-' + nr;
+  pillar.setAttribute('aria-hidden', 'true');
+  document.querySelector('.page').append(pillar);
+}
+
 // Skjoldet midt over galleriet
 const crest = document.createElement('i');
 crest.className = 'skjold';
