@@ -344,12 +344,12 @@
     "sha256": "b0ab7e463e5327a5b93a2739eef64a45840c4876331aa35502da4181cc2051b6"
   },
   "assets/front/v4/pynt.css": {
-    "bytes": 15842,
-    "sha256": "19eed277b912a1e8765fc9ef594e7f94aa61da8e195b605b9a3390bf5c9912a4"
+    "bytes": 16729,
+    "sha256": "4e44c805c5f114b74f10f919085cdbace27fb7577a47df379bb73b18e7104d56"
   },
   "assets/front/v4/pynt.mjs": {
-    "bytes": 4987,
-    "sha256": "8220d934ccb4d1e00b40bdffd0e1b900c345859f76c4e3ababd007e977cbba6d"
+    "bytes": 5189,
+    "sha256": "3503a8d7ab08c077da410b03b22291624e61509c016132d2e953e9e88cbe344f"
   },
   "assets/front/v4/rom.css": {
     "bytes": 10651,
@@ -359,29 +359,37 @@
     "bytes": 647,
     "sha256": "3205bc918e9fb6b0836e004300577350b5666b6ed8bf12a02ef557ad64f163ad"
   },
+  "assets/front/v4/soyle-betong-mob-v.png": {
+    "bytes": 207860,
+    "sha256": "5b8630a461c9ab75262a8f64aa2a836e632365879d14370435115fdb4ef27a3d"
+  },
   "assets/front/v4/soyle-betong-mob.png": {
-    "bytes": 64884,
-    "sha256": "ecb645a2107187ca40ce3c30740bd856b2626e75de717331d45b7d51d194b75e"
+    "bytes": 207919,
+    "sha256": "8487c927835c439beb023a4e5007308f09287b0b8f5902a44bcbaf0514266a9e"
+  },
+  "assets/front/v4/soyle-betong-v.png": {
+    "bytes": 581160,
+    "sha256": "b3cec60c73e1168e76b51d1c60b6b3790d48617c497971e5350c665f707587cc"
   },
   "assets/front/v4/soyle-betong.png": {
-    "bytes": 186127,
-    "sha256": "9eb43cf8a52170373a19e8f4ab7adc1bfb50df9acda31e0f20be77885e3a886b"
+    "bytes": 581679,
+    "sha256": "da0dd4af5992d6265e9486602c1853c37e988c5e4386a767ecd651bafd928b2c"
   },
   "assets/front/v4/soyle-marmor-h.png": {
-    "bytes": 147805,
-    "sha256": "10a387c0b6ccd83f8fd867fc51e624c1149bb22cd203775d1530ffd4a5960710"
+    "bytes": 447802,
+    "sha256": "cba40b28588b928d6ea21e1b873960a105b421b5dd6c70e441fd9cf42b2498e1"
   },
   "assets/front/v4/soyle-marmor-mob-h.png": {
-    "bytes": 70537,
-    "sha256": "92c5052383652ae6aac277dfe0c253d57e97084fb593c324d2a60bafe7e3ac0f"
+    "bytes": 192369,
+    "sha256": "2c8a8160e538b609a8edf29698dc72a84bdfd8df8d68d6dbe0ba4af2a32cdf63"
   },
   "assets/front/v4/soyle-marmor-mob-v.png": {
-    "bytes": 70308,
-    "sha256": "e67be88e17d462f5e27a96180a9a41fab757a18415870a4fbd63e9bbc608afa3"
+    "bytes": 190231,
+    "sha256": "6f1202b0beaf78bba8dcb9a11927d013d519016384cf29264b2ab7b8ff0112f0"
   },
   "assets/front/v4/soyle-marmor-v.png": {
-    "bytes": 146503,
-    "sha256": "02b26e6e6ef9760b0055b25edc54fa12b68c5709840895d36bc1740cf9f360db"
+    "bytes": 435621,
+    "sha256": "11ecbbba18ea3fef701779322b88404294d0fd3a959bba1d07834fd75cc78114"
   },
   "assets/front/v4/soyle.webp": {
     "bytes": 188956,

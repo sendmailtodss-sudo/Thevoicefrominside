@@ -45,6 +45,12 @@ const shares = [...document.querySelectorAll('.foot-group')].map(group => {
   return link;
 });
 
+// Venstre betongsøyle, lik de tre andre
+const left = document.createElement('i');
+left.className = 'soyle-bv';
+left.setAttribute('aria-hidden', 'true');
+document.querySelector('.page').append(left);
+
 // Skjoldet midt over galleriet
 const crest = document.createElement('i');
 crest.className = 'skjold';
