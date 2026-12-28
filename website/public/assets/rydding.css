@@ -77,3 +77,30 @@ body.sfi-fengsel main .paper,body.sfi-fengsel main .paper :is(p,h2,h3){color:#1c
 body.sfi-fengsel main .paper{border-radius:18px;background:#f7f4ec!important}
 body.sfi-fengsel main .rights{white-space:pre-line}
 body.sfi-fengsel main .note{background:#0d1113!important;color:#eee9df!important;border-color:#c99b63!important;border-radius:14px;padding:12px 16px}
+/* Samme mørke fengselsbakgrunn i alle fengselsrom (Daniel 28.12). */
+html body.sfi-fengsel,html.rt-stem body.sfi-fengsel,html body.sfi-fengsel.alt.room{background:linear-gradient(180deg,#0b0e1085,#0b0e10c4 60%,#0b0e10e0),url('/design-assets/saksbord.webp') center/cover fixed!important}
+body.alt.room.sfi-fengsel main.wall{background:transparent!important}
+body.alt.room.sfi-fengsel::before,body.alt.room.sfi-fengsel::after,body.alt.room.sfi-fengsel main.wall::before,body.alt.room.sfi-fengsel main.wall::after{display:none!important}
+body.alt.room.sfi-fengsel main>p,body.alt.room.sfi-fengsel main>h2{color:#eee9df!important}
+/* avstemningen */
+html.rt-stem body.sfi-fengsel main,body.sfi-fengsel.sfi-stem main{background:linear-gradient(160deg,#1b2023f2,#121619f7)!important;color:#eee9df!important;border-radius:26px!important;border:1px solid #ffffff14!important;box-shadow:0 24px 60px #000a!important;padding:clamp(18px,3vw,40px)}
+body.sfi-stem main :is(h1,h2,h3,p,label,summary,small,span){color:#eee9df!important}
+body.sfi-stem main a{color:#f0c48f!important}
+body.sfi-stem main :is(article,section,details){background:none!important;border-color:#ffffff1f!important;box-shadow:none!important}
+body.sfi-stem main :is(select,input,textarea){background:#0d1113!important;color:#fff!important;border-color:#ffffff2a!important;border-radius:18px}
+body.sfi-stem main button{border-radius:18px;background:#2c3337;color:#fff;border-color:#ffffff2a}
+body.sfi-stem main button[aria-pressed=true],body.sfi-stem main #signup{background:#f6ce8a;color:#172229}
+/* klagehjelp og InmAIte */
+body.sfi-fengsel.sfi-editorial-tool main#main{background:transparent!important}
+body.sfi-fengsel.sfi-editorial-tool main#main :is(section,article,fieldset,details,.sheet,.panel,.card){background:linear-gradient(160deg,#1b2023f2,#121619f7)!important;color:#eee9df!important;border-color:#ffffff1a!important;border-radius:22px!important}
+body.sfi-fengsel.sfi-editorial-tool main#main :is(h1,h2,h3,p,li,label,legend,summary,span,small,strong){color:#eee9df!important}
+body.sfi-fengsel.sfi-editorial-tool main#main a{color:#f0c48f!important}
+body.sfi-fengsel.sfi-editorial-tool main#main :is(input,textarea,select){background:#0d1113!important;color:#fff!important;border-radius:18px!important;border-color:#ffffff2a!important}
+body.sfi-fengsel.sfi-editorial-tool main#main button{border-radius:18px!important;background:#2c3337!important;color:#fff!important;border:1px solid #ffffff2a!important}
+body.sfi-fengsel.sfi-editorial-tool main#main button *{color:inherit!important}
+body.sfi-fengsel.sfi-editorial-tool main#main :is(legend,a,.back){background:transparent!important}
+body.alt.room.sfi-fengsel .half.prison,body.alt.room.sfi-fengsel .page{background:transparent!important}
+body.alt.room.sfi-fengsel .doors .cell,body.alt.room.sfi-fengsel .doors .cell :is(b,strong,h2,h3,p){color:#15181a!important;text-shadow:none!important}
+body.alt.room.sfi-fengsel .doors .cell{border-radius:22px!important;overflow:hidden}
+body.alt.room.sfi-fengsel .doors .way.steel,body.alt.room.sfi-fengsel .doors .way.steel :is(h2,p){color:#15181a!important;text-shadow:none!important}
+body.alt.room.sfi-fengsel .doors .way.steel{border-radius:22px!important}
