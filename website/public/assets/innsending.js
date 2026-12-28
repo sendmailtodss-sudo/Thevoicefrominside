@@ -41,6 +41,10 @@ form.addEventListener('submit',async ev=>{
       :t('Ikke sendt. Teksten din står fortsatt her. Prøv igjen senere.','Not sent. Your text is still here. Try again later.','未提交成功。您的内容仍保留在此，请稍后再试。'),true);
   }finally{send.disabled=false}
 });
+// Mottakeren finnes bare i den lokale forhåndsvisningen. På nettet er skjemaet stengt til den er på plass.
+if(!['localhost','127.0.0.1'].includes(location.hostname))box.replaceChildren(
+  el('h2',t('Innsending er ikke åpnet ennå','Submissions are not open yet','投稿功能尚未开放')),
+  el('p',t('Behold teksten din hos deg så lenge. Ingenting kan sendes herfra ennå.','Please keep your work with you for now. Nothing can be sent from this page yet.','请暂时自行保存好您的稿件。目前无法从本页提交任何内容。')));
 const css=el('link','',{rel:'stylesheet',href:'/assets/innsending.css'});document.head.append(css);
 const hero=document.querySelector('#main>.hero');hero?hero.after(box):root.before(box);root.hidden=true;
 if(location.hash==='#send-inn')addEventListener('load',()=>setTimeout(()=>box.scrollIntoView(),300));

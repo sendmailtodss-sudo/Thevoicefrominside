@@ -252,8 +252,8 @@
     "sha256": "2c9d09b78ec7a7714e033c1937af3c303603e63edd1605e89d8aab5020591019"
   },
   "assets/front/v4/boken-eksplodert.mjs": {
-    "bytes": 3664,
-    "sha256": "3eba651f44b88f18525a5e9f3f41529c6a432a460ec5555e9f174366119a7be2"
+    "bytes": 3707,
+    "sha256": "d5ce29299e30c7b601585d25e7a855c19a8b6af587d969c97e2fd395de947ed3"
   },
   "assets/front/v4/dorplate.webp": {
     "bytes": 8090,
@@ -1128,8 +1128,8 @@
     "sha256": "32eb31d0146387980a510a2805e413c4972b1356c80233381ef81f4e15561432"
   },
   "assets/innsending.js": {
-    "bytes": 5279,
-    "sha256": "3675cd4fbb5007aec9537231704e3bab8b142e0d375372fe487370e47e902ce0"
+    "bytes": 5832,
+    "sha256": "db0aa2b67815b8c547d9158ad0e75b3dda559974b3be5efbb7c4abff96b84f78"
   },
   "assets/journey/ai.mp4": {
     "bytes": 770016,
@@ -2648,8 +2648,8 @@
     "sha256": "34969333111967b6a66472e7d17ca4b12cf73bf78a89891faede1510c9f6649c"
   },
   "assets/rydding.css": {
-    "bytes": 14955,
-    "sha256": "a3835a80c2c601a353f6e7e9c9bfd7147fa3c3942950864522ce9e77f898bd44"
+    "bytes": 15329,
+    "sha256": "e06c52113958614b985a323d2c60d96ca86588ce6db6bb28790441c963171650"
   },
   "assets/rydding.js": {
     "bytes": 4549,
