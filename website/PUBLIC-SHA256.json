@@ -1328,8 +1328,8 @@
     "sha256": "34db9e3be5cd6d5c70924c8bce873f756d95899b69275b6a2900eb2488736c64"
   },
   "assets/journey/film-player.js": {
-    "bytes": 19072,
-    "sha256": "0298da7025e9055ccee6c1a574c974c150d83d8c2948177f6853c789b52d1e9d"
+    "sha256": "b011b94f47b22e40fab7baec49245cfd08d81c7a7eab30b26df134a5f35cc6a9",
+    "bytes": 19342
   },
   "assets/journey/filmmaker.mp4": {
     "bytes": 466130,
@@ -1394,6 +1394,22 @@
   "assets/journey/filmreisen-d3f01f293f8840a0.zh-Hans.vtt": {
     "bytes": 1428,
     "sha256": "6a346f5246a7b74fb71d419351e831e829c3a078ad16d78dcbedff785c5709d7"
+  },
+  "assets/journey/filmreisen-d4a40e4b22ca3eac.en.vtt": {
+    "sha256": "087d199a74ddc6a10dab16fd84cfbf13e445fff18ef07deb10b84697fbe77ad2",
+    "bytes": 2194
+  },
+  "assets/journey/filmreisen-d4a40e4b22ca3eac.mp4": {
+    "sha256": "d4a40e4b22ca3eacc2345dae683f5ec3dda3f33f7a53baf5d9bb5b5a8332e74e",
+    "bytes": 24975809
+  },
+  "assets/journey/filmreisen-d4a40e4b22ca3eac.nb.vtt": {
+    "sha256": "a8c594cbf1b9af1aa8893625b2d3d1e221fabe3caa129facf0f7efb84300d912",
+    "bytes": 2071
+  },
+  "assets/journey/filmreisen-d4a40e4b22ca3eac.zh-Hans.vtt": {
+    "sha256": "7466e1bfc085c53597ef8bd8419bb8b8c31a7f26231d26bf719749664bfae62f",
+    "bytes": 2246
   },
   "assets/journey/finale.mjs": {
     "bytes": 448,
@@ -1708,8 +1724,8 @@
     "sha256": "b067c6adca381c4eab3d5536a2805b15309c175641b40da38f61123a2e5036fc"
   },
   "assets/journey/manifest.json": {
-    "bytes": 18634,
-    "sha256": "be56ae3ec8a7bdee1864905f0d096ded0fd1eaf9b18617f758b6be99cca7958b"
+    "sha256": "0c116ab7c9a98b5375e7aa57772efdbbda2acdf19dbd1ac4831ed6e1df6c391a",
+    "bytes": 23100
   },
   "assets/journey/metal.mp4": {
     "bytes": 598257,
@@ -4068,8 +4084,8 @@
     "sha256": "608051d9204a3634b19b144ede47222c3d8beb1cc8baf471ef95a7557b806fc2"
   },
   "en/index.html": {
-    "bytes": 18284,
-    "sha256": "e66e266839d875ec6fced54dbcf7122dc5a027fc96610fd2f0ec77c92707ca84"
+    "sha256": "70e84c87b1b7478eea6ceec34dd2c2b5d3d1a7f2f3ff095fbf0fe2cb6a06e10c",
+    "bytes": 18284
   },
   "en/inmaite/index.html": {
     "bytes": 41482,
@@ -4304,8 +4320,8 @@
     "sha256": "eb5c85b64002d005c4d57befd3f56f39039eb9e60884deb111250a705baa734c"
   },
   "index.html": {
-    "bytes": 18115,
-    "sha256": "67173b6d171a40f62b5beed359b4b1eddbb24a970d82087fd408026d09c0bee6"
+    "sha256": "01853d0a2cb18652700434418ce40e0346417f274895fd998c0e8fc1b4573469",
+    "bytes": 18115
   },
   "inmaite/index.html": {
     "bytes": 40311,
