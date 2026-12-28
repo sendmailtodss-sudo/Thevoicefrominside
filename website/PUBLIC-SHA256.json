@@ -320,12 +320,12 @@
     "sha256": "e8c0eac02e36f9ae57d4e1dadebf44e239edf6454b1218952873f5c678fe062c"
   },
   "assets/front/v4/lik-marmor.webp": {
-    "bytes": 45326,
-    "sha256": "f8db90a4446a1b4eeca9e16a186c4ab536483fbec90d75633d4595e4c46e5a3b"
+    "bytes": 53384,
+    "sha256": "7008296ad702b05580a67c77d2c544879394a36df04c8303e810f75e2358f391"
   },
   "assets/front/v4/lysgaard-lik.webp": {
-    "bytes": 510932,
-    "sha256": "96cc1c3d144d0dfa5de24d47e540239e26ef6efcb1dfab567b5eb9a4d8660b26"
+    "bytes": 511860,
+    "sha256": "bd05a14e604a433748e9a9649bfd064b445168f59c5d129cbb07f7d0e902c7af"
   },
   "assets/front/v4/lysgaard.webp": {
     "bytes": 706452,
