@@ -5,6 +5,10 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from playwright.async_api import expect
 
+# The standalone front-page film is distinct from the interactive journey.
+FRONT_FILM = "/assets/journey/filmreisen-d4a40e4b22ca3eac.mp4"
+FRONT_FILM_SHA256 = "d4a40e4b22ca3eacc2345dae683f5ec3dda3f33f7a53baf5d9bb5b5a8332e74e"
+
 
 async def opening_artwork(page, manifest):
     """Sample the decoded image shown inside the front frame of this release."""
@@ -142,6 +146,10 @@ async def inspect_movie(pg, film, mobile):
         source = await video.evaluate("v=>new URL(v.currentSrc).pathname")
         if source != film:
             raise ValueError(f"Incorrect film source: {source}")
+        if film == FRONT_FILM and not await video.evaluate(
+            "v=>v.duration===338 && v.videoWidth===1280 && v.videoHeight===720"
+        ):
+            raise ValueError("Unexpected V11 duration or dimensions")
         sound = pg.locator(".sj-film-dialog button[aria-pressed]").first
         await sound.click()
         await expect(sound).to_have_attribute("aria-pressed", "true")
@@ -260,7 +268,9 @@ async def measure_front(browser, engine, locale, origin, manifest, film, outdir)
 
 async def measure(browser, engine, locale, origin, manifest, film, outdir):
     if "assets/front/v4/forside.mjs" in manifest:
-        return await measure_front(browser, engine, locale, origin, manifest, film, outdir)
+        if manifest[FRONT_FILM.lstrip("/")]["sha256"] != FRONT_FILM_SHA256:
+            raise ValueError("The front-page film differs from the approved V11 file")
+        return await measure_front(browser, engine, locale, origin, manifest, FRONT_FILM, outdir)
     route = "/en/" if locale == "en" else "/"
     archive = {}
     gate_test = (
