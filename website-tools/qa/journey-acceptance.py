@@ -401,15 +401,29 @@ async def measure(engine, browser, locale, root, origin, outdir, homepage=False)
                 started = await page.evaluate("performance.now()")
                 # WebKit can expose the new dimensions before it presents the restored scroll.
                 # Record completion latency, and require the same position tolerance as before.
-                await page.wait_for_function(
-                    """([w,h,progress])=>{
-                        const r=document.querySelector('[data-journey]'),rect=r.getBoundingClientRect();
-                        const position=-rect.top/Math.max(1,r.offsetHeight-innerHeight);
-                        return innerWidth===w&&innerHeight===h&&Math.abs(position-progress)<=.00012;
-                    }""",
-                    arg=[w, h, g[0]["rootProgress"]],
-                    timeout=2500,
-                )
+                try:
+                    await page.wait_for_function(
+                        """([w,h,progress])=>{
+                            const r=document.querySelector('[data-journey]'),rect=r.getBoundingClientRect();
+                            const position=-rect.top/Math.max(1,r.offsetHeight-innerHeight);
+                            return innerWidth===w&&innerHeight===h&&Math.abs(position-progress)<=.00012;
+                        }""",
+                        arg=[w, h, g[0]["rootProgress"]],
+                        timeout=2500,
+                    )
+                except Exception:
+                    # Diagnostics only: the failure still stands. Shows whether the page
+                    # arrives late or stays at the wrong position after the resize.
+                    look = """([w,h,progress])=>{const r=document.querySelector('[data-journey]'),b=r.getBoundingClientRect();
+                      return JSON.stringify({ms:Math.round(performance.now()),want:progress,got:-b.top/Math.max(1,r.offsetHeight-innerHeight),
+                      size:[innerWidth,innerHeight],target:[w,h],scrollY,root:r.offsetHeight,top:b.top,pending:r.dataset.pending,
+                      scene:r.dataset.visibleScene,page:[document.documentElement.scrollWidth,document.documentElement.scrollHeight]})}"""
+                    args = [w, h, g[0]["rootProgress"]]
+                    print("RESIZE-DIAG", label, await page.evaluate(look, args))
+                    for extra in (2500, 7500):
+                        await page.wait_for_timeout(extra)
+                        print("RESIZE-DIAG", label, "later", await page.evaluate(look, args))
+                    raise
                 await page.evaluate(
                     "new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))"
                 )
