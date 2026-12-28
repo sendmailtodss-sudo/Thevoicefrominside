@@ -149,3 +149,5 @@ html.sfi-bilder{background:#0b0c0e!important}
 /* Daniel 28.12: skjulte sider (se vercel.json) og delingstjenester uten egen konto. */
 a[href^="/statistikk/"],a[href^="/analyse/"],a[href^="/analyseverksted/"],a[href^="/gjennomgang/"],a[href^="/innsyn-i-makt/"],a[href^="/dagbok/musikkrommet/"],a[href^="/fight-for-whats-right/"],a[href^="/kunstsamfunnet/"],a[href^="/en/statistikk/"],a[href^="/en/analysis/"],a[href^="/en/analyseverksted/"],a[href^="/en/gjennomgang/"],a[href^="/en/review/"],a[href^="/en/innsyn-i-makt/"],a[href^="/en/dagbok/musikkrommet/"],a[href^="/en/fight-for-whats-right/"],a[href^="/en/art-community/"],[data-share="linkedin"],[data-share="bluesky"],[data-share="threads"],[data-share="whatsapp"],[data-share="telegram"]{display:none!important}
 .sfi-bak,.sfi-bak:visited{color:#e0372f!important;-webkit-text-fill-color:#e0372f!important}
+/* Filtered-out diary entries must stay hidden; the row styling above may not override that. */
+html.sfi-diary .diary-entry-row[data-diary-entry-row][hidden]{display:none!important}
