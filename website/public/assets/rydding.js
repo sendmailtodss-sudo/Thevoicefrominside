@@ -3,6 +3,8 @@
   const diary=/^\/(en\/)?dagbok\/(index\.html)?$/;
   const html=document.documentElement;
   if(gallery.test(location.pathname)) html.classList.add('sfi-gallery');
+  /* Daniel 28.12: dagboken og Om aktivismen har samme fengselsbakgrunn som de andre fengselsrommene. */
+  if(/^\/(en\/)?(dagbok|rom\/om-aktivismen)\//.test(location.pathname)) html.classList.add('sfi-murrom');
   if(!diary.test(location.pathname)) return;
   html.classList.add('sfi-diary');
 

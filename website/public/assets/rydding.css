@@ -111,3 +111,14 @@ body.sfi-stem #msg{color:#2a1c05!important;text-shadow:none!important}
 body.sfi-stem #votes{margin:18px 0 6px}
 body.sfi-stem #votes button{min-height:56px;font-weight:700;font-size:19px;background:#efe6d2;color:#15181a;border:2px solid #efe6d2;border-radius:14px}
 body.sfi-stem #votes button[aria-pressed=true]{background:#f0c48f;border-color:#fff}
+/* Dagboken og Om aktivismen: samme fengselsbakgrunn som de andre fengselsrommene (Daniel 28.12). */
+html.sfi-murrom body{background:linear-gradient(180deg,#0b0e1085,#0b0e10c4 60%,#0b0e10e0),url('/design-assets/saksbord.webp') center/cover fixed!important}
+html.sfi-murrom body::before,html.sfi-murrom body::after{display:none!important}
+html.sfi-murrom body main{background:transparent!important}
+html.sfi-murrom.sfi-diary main#main,html.sfi-murrom body main#main>article.reading{background:linear-gradient(160deg,#1b2023f2,#121619f7)!important;border:1px solid #ffffff14!important;border-radius:26px!important;box-shadow:0 24px 60px #000a,inset 0 1px 0 #ffffff12!important}
+html.sfi-murrom.sfi-diary main#main{margin-block:22px!important;padding:clamp(16px,3vw,44px)!important;width:min(1140px,calc(100% - 24px))!important;box-sizing:border-box}
+/* Langbrevet «Hit, men ikke lenger» har egen hvit stil. Samme mørke rom, lesbar tekst. */
+html.sfi-murrom body>main:not(#main){background:linear-gradient(160deg,#1b2023f7,#121619fa)!important;color:#eee9df!important;border:1px solid #ffffff14;border-radius:26px;box-shadow:0 24px 60px #000a;margin-block:22px;width:min(53rem,calc(100% - 24px));color-scheme:dark}
+html.sfi-murrom body>main:not(#main) a{color:#f0c48f}
+html.sfi-murrom body>main:not(#main) :is(.law,.kontroll){background:#ffffff0d;border-color:#c99b63}
+html.sfi-murrom body>main:not(#main) .type{color:#f0c48f}
