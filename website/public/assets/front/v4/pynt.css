@@ -173,8 +173,3 @@ html body #door .post .handling span{display:block!important;flex:1 0 100%!impor
 .front-home .kanaler-fengsel{background:#0000004d!important;box-shadow:inset 0 3px 7px #000c,inset 0 -1px 0 #ffffff40!important}
 .front-home .kanaler-galleri{background:#b9974a1f!important;box-shadow:inset 0 3px 7px #6b512073,inset 0 0 0 1px #c9a24b,0 1px 0 #fff!important}
 .front-home .kanaler svg{box-shadow:inset 0 0 0 1px #0004!important}
-/* Midten er EN søyleform over skillet: venstre halvdel betong, høyre halvdel marmor, samme utskjæringer */
-@media(min-width:961px){
-.front-home .soyle-b.soyle-b{width:214px!important;right:calc(50% - 107px)!important;background:url(soyle-betong-v.png) 0 0/100% 100% no-repeat!important;clip-path:inset(0 50% 0 0)}
-.front-home .half.gallery>.soyle-m.v{width:214px!important;left:-107px!important;background-size:100% 100%!important;clip-path:inset(0 0 0 50%)}
-}
