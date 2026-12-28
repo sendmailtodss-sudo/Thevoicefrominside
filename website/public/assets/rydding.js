@@ -75,6 +75,9 @@
       kr.innerHTML=['Bilder','Pictures','图片'][n]+': Espen Franck-Nielsen (Halden, CC BY 4.0) · Premeditated (Oslo, CC BY-SA 4.0) · Tommy Gildseth (Ullersmo, CC BY-SA 4.0) · '+['ukjent fotograf','unknown photographer','摄影者不详'][n]+' (Bergen, CC BY 4.0) · Francis White ('+['fotjern','leg irons','脚镣'][n]+', CC BY 4.0). <a href="https://commons.wikimedia.org/" rel="noopener" target="_blank">Wikimedia Commons</a>, '+['gjort svart-hvitt og tonet ned.','converted to black and white and darkened.','已转为黑白并调暗。'][n];};
     si();new MutationObserver(si).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
     document.body.append(bg,kr);document.documentElement.classList.add('sfi-bilder');
+    // The case page must end on its recipient status link, so the credit sits just above it.
+    const status=location.pathname.endsWith('/hit-men-ikke-lenger/')&&document.querySelector('main a[href="Mottakerstatus.html"]:last-of-type');
+    if(status) (status.closest('p')||status).before(kr);
   };
   document.readyState==='loading'?addEventListener('DOMContentLoaded',go):addEventListener('load',go);
 })();

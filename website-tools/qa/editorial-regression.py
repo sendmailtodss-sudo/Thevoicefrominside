@@ -355,6 +355,10 @@ async def measure(browser, page, root, origin, manifest, baseline):
             ]
             if dates != ["2026-12-02", "2026-12-03"]:
                 raise ValueError("Publication and diary dates changed")
+            # The filters sit folded behind "Search the diary"; open it as a reader would.
+            fold = pg.locator("details.diary-sok > summary")
+            if await fold.count():
+                await fold.click()
             author = pg.locator("#diary-author")
             await author.select_option("250418")
             await card.wait_for(state="hidden")
