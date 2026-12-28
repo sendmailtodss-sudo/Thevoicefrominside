@@ -127,3 +127,5 @@ body.sfi-fengsel.sfi-editorial-tool main#main>:is(section,article,div){border:0!
 body.sfi-fengsel.sfi-editorial-tool main#main{border:0!important;box-shadow:none!important}
 body.sfi-fengsel.sfi-editorial-tool main#main,body.sfi-fengsel.sfi-editorial-tool main#main>*{outline:0!important}
 body.sfi-fengsel.sfi-editorial-tool main#main>:is(section,article,div){box-shadow:0 24px 60px #000a!important}
+/* 99 problemer: mindre tittel, så boken og teksten synes uten så mye rulling (Daniel 28.12). */
+body.sfi-fengsel.room main.wall h1.t99{font-size:clamp(2.1rem,4.6vw,3.7rem)!important;line-height:1.08!important;margin-block:0 .5rem!important}
