@@ -49,3 +49,10 @@ html.kunst body>footer a,html.kunst main~footer a,html.kunst footer.clean-sectio
 html.kunst #main>.hero{padding-block:16px!important;text-align:center;min-height:0!important}
 html.kunst #main>.hero :is(.eyebrow,.rule){display:none!important}
 html.kunst #main>.hero :is(h1,p){margin-block:6px!important}
+/* Daniel 28.12: tekst skal aldri klistre seg til kanten. Ytterfeltene får luft og midtstilles. */
+html.kunst main#main>:is(section,article,div.hero):not(.inn,[hidden]){width:min(100% - 24px,1040px);margin-inline:auto!important;box-sizing:border-box;padding-inline:clamp(18px,4vw,48px)!important}
+html.kunst main#main>:is(section,article,div.hero):not(.inn,[hidden])+:is(section,article,div){margin-top:20px!important}
+html.kunst main#main>section :is(section,article):not([hidden]){padding:clamp(16px,3vw,30px)!important}
+/* Gullrammene i kunstrommet er rammer, ikke piller: rette hjørner. */
+html.kunst main .gallery-wall .gallery-wall-pictures button{border-radius:6px!important}
+html.kunst main .gallery-wall .gallery-wall-pictures img{border-radius:2px}
