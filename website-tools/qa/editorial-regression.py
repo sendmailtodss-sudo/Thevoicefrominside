@@ -49,10 +49,12 @@ def without_old_accounts(content):
 
 
 # Exact pre-redaction and combined file hashes, independent of the generated manifest.
+# 29 December 2026, owner's instruction: in the LAR entry the initial is replaced by an
+# alias and the reference to chapter 9 is removed. Approved by the owner as final.
 PRIVACY_REVISIONS = {
     "dagbok/lar-bak-murene/index.html": [
         "6fe71ef9ab1570bceed77e9c6185a8d997419609d996abadbd7bf463dcaa3a50",
-        "baed32b60a5e7e4c71c560ea312cded2d109f22ccf1dc7c1913a9ae7d7515e15"
+        "3a782d4e7a6b04acf4c8c24186488461a9d5d408ba18ad6cece47bb29dc127cd"
     ],
     "en/dagbok/lar-bak-murene/index.html": [
         "d77dad7ac9c8f0a16ab832bcdab0b99aa578f2cebc2ac40190e76fc3c7bc5154",

@@ -3060,8 +3060,8 @@
     "sha256": "b8b0d2ccb0941a349c04c221ade6501da23fe4d21b72e0ea64242da410ee005f"
   },
   "bergen-port/entries.js": {
-    "bytes": 86597,
-    "sha256": "aee6f6ef9b2a2df7712d37f660ea4a5b4de14b9bb951e56bae50eaf983a765c0"
+    "bytes": 86594,
+    "sha256": "25ce321a7d359697135ee59c83f19a1476b8396f1a085cb65281b629564cdf5e"
   },
   "bergen-port/gate.css": {
     "bytes": 7899,
@@ -3176,8 +3176,8 @@
     "sha256": "22813dafc196da769513e4fa05fbb0ca461a6693681b5cc3fa9391ae60a79914"
   },
   "dagbok/lar-bak-murene/index.html": {
-    "bytes": 24553,
-    "sha256": "6999082ac23a3d5fa0c5c5d9ad68633216133dcb946b364566afc2adc418765a"
+    "bytes": 24550,
+    "sha256": "11d9cece59812ff420ff8e37c893ee8803eb1a00c6fae4a5aba05b9b1b7a457b"
   },
   "dagbok/musikkrommet/index.html": {
     "bytes": 4424,
@@ -4260,8 +4260,8 @@
     "sha256": "5f750e21b0fe06b75ad565c83bba3425183a6cd23746dfb0585dfa54cfc7d439"
   },
   "i18n/zh-Hans-public-complete.js": {
-    "bytes": 642186,
-    "sha256": "e36d590ea602366a627386683d7b077956dddf196ed4b33410f706fde35b24a0"
+    "bytes": 642161,
+    "sha256": "b94de09f4052d3f04d8b68c27a192d9392124f63b31927dcc23ff0b9b85f0a1b"
   },
   "i18n/zh-Hans.js": {
     "bytes": 140187,
@@ -5028,8 +5028,8 @@
     "sha256": "ec7de4d34a23657783155158fb59e2476e74da9bd246720cf12a91a11da2ba8f"
   },
   "site-search-data.js": {
-    "bytes": 316347,
-    "sha256": "05cbd4f91650487ed5b7abcc4f08b7e2dc073600746b8d085525e0be06b61447"
+    "bytes": 316344,
+    "sha256": "5a4e45c03720e451f79b1da2f22dac513bbff06644193706225672aa5cd9adf9"
   },
   "sitemap.xml": {
     "bytes": 9436,
