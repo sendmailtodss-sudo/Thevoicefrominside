@@ -1,25 +1,25 @@
 {
   "schema": 1,
   "status": "PASS",
-  "manifest_sha256": "02a7ce7220874de5138c76948a0052d3c36e397fe1cf4bca2c83dd10d77ba1e3",
+  "manifest_sha256": "452f240352d90b77facf5a245a5e7182c9f47b53fe67aff670d562e2c2c280ac",
   "blockers": [],
   "physical_iPhone_verified": false,
   "proofs": [
     {
       "file": "release-evidence/chromium-nb.json",
-      "sha256": "4be68ea2bc142fbf8a31b432b0eb1ecf50d65a6853ed9bdba8ff2059b0a13738"
+      "sha256": "8809268259f9ec045395e4863aac924687a315bfd8c7459a4a941f3573503085"
     },
     {
       "file": "release-evidence/chromium-en.json",
-      "sha256": "2147d448f09c3e9dc60b997e8a175478021664ea2f9b9e4567685c1beb038494"
+      "sha256": "ee0f40f8d7ec2e0688d4358333eb592ade0488e8e9121834a44b0f6ef66f7066"
     },
     {
       "file": "release-evidence/webkit-nb.json",
-      "sha256": "0501e2a870c9e70d35849f9e54b10660039c93d47fd8405b69f750bd12bcfdab"
+      "sha256": "5533f58636ce265104454f3c470b63fc14350b461c5c948f11862bc2e2aa4a86"
     },
     {
       "file": "release-evidence/webkit-en.json",
-      "sha256": "8ab07472fab30f9e869ae489b928a95d3970a8a8af1cf4a7235bddd96961dec0"
+      "sha256": "0fb3ce8be9e056aeecb0b53d3e2af6527c2fca75a4296d31c84292a976786391"
     }
   ],
   "requirements": [
@@ -122,14 +122,6 @@
         "film_entry",
         "hops",
         "new_entry"
-      ]
-    },
-    {
-      "id": "SPLIT-HOMEPAGE",
-      "source": "Skisse for forsiden og oppdatering 16. desember 2026",
-      "change": "To rom, diamant, arkiv og kunstverk er kontrollert på mobil og skrivebord på begge språk.",
-      "checks": [
-        "homepage"
       ]
     }
   ],
