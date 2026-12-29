@@ -3088,8 +3088,8 @@
     "sha256": "067950505734e3a94d71080800f02d703f61aaa184631c243a9f7fb3c1ae4556"
   },
   "bidrag/index.html": {
-    "bytes": 23434,
-    "sha256": "a1c16761b60c304232a04f2f611d4bfb94dfdd4fd6f43637cd7191f15c732a9b"
+    "bytes": 23535,
+    "sha256": "b383f3b49b7e4924608f9f880774ee95705ef7e5ea8b76ee411da759e5a1f7a1"
   },
   "boken/index.html": {
     "bytes": 534,
@@ -4992,16 +4992,16 @@
     "sha256": "36f29ceaed6f8de41100cfdf449fd20e4320c1bcfbaa066e0efae0e2bf02f899"
   },
   "rom/99-problemer/index.html": {
-    "bytes": 12932,
-    "sha256": "cb0c9a3b5c3ea899fc952c8cedcb63521b364d4fe4ac31a693386c1e7aaa030c"
+    "bytes": 13343,
+    "sha256": "3cbf4f48337c6d627f5119ae381727aeee12c9f2ea3341cc14119095c0b4c436"
   },
   "rom/inmaite/index.html": {
-    "bytes": 12543,
-    "sha256": "d392691ec144c34381c08d7d3b1272b1499195e541956fb24e89a23a3d216ba2"
+    "bytes": 12929,
+    "sha256": "1cf5dc89ddf7f9a7e3901cfbc3d4f48ed3b23724d0f4272e9e91c641140e8f58"
   },
   "rom/om-aktivismen/index.html": {
-    "bytes": 7818,
-    "sha256": "e4a12c4a940a6c82ced85b1f8efcecb88500972eff2febaa29ec45be7db28c6c"
+    "bytes": 8228,
+    "sha256": "07cf3f738364462b6af06ec38d90391ad69c5e08e2b4fd13a42f677cabab9b66"
   },
   "rom/om-galleriet/index.html": {
     "bytes": 2552,
@@ -5012,8 +5012,8 @@
     "sha256": "ecbb2581acea5ebac870229b609220293792c4de3b4a1651ddcf223a13f06231"
   },
   "rom/stott-galleriet/index.html": {
-    "bytes": 6355,
-    "sha256": "e8968d04854b76c20619a7085156e22ea05104302e881cf4b1ce70e9fbf9d690"
+    "bytes": 6773,
+    "sha256": "94c11bf57d0851df56500e1a4a52be637f8e9a341bbcd62b279b01b23a3ec060"
   },
   "samtaleregler/index.html": {
     "bytes": 3922,
