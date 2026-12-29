@@ -1124,12 +1124,12 @@
     "sha256": "0460a60937e4b8b98217167c353606cc61b63426985f830cb8cb50c9318e3747"
   },
   "assets/innsending.css": {
-    "bytes": 1009,
-    "sha256": "32eb31d0146387980a510a2805e413c4972b1356c80233381ef81f4e15561432"
+    "bytes": 1280,
+    "sha256": "c9e466a695166a52891d0950b121998cda2cd946d355b055eeeac4d2c5e17253"
   },
   "assets/innsending.js": {
-    "bytes": 5832,
-    "sha256": "db0aa2b67815b8c547d9158ad0e75b3dda559974b3be5efbb7c4abff96b84f78"
+    "bytes": 9613,
+    "sha256": "7989f18dea5c057952b6f31344ec661736a52318a98ee6787cefe8d17ed12c8e"
   },
   "assets/journey/ai.mp4": {
     "bytes": 770016,

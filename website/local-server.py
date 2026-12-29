@@ -23,6 +23,10 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(raw)
 
+    def do_GET(self):
+        if self.path == '/api/innsending': return self.reply(200, {'open': True})
+        super().do_GET()
+
     def do_POST(self):
         here = {f'http://127.0.0.1:{PORT}', f'http://localhost:{PORT}'}
         if self.path != '/api/innsending': return self.reply(404, {'error': 'ukjent'})

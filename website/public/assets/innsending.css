@@ -10,3 +10,6 @@
 .inn :focus-visible{outline:3px solid #a77b17;outline-offset:2px}
 .inn-status{margin:0;font-weight:600;color:#1f5b32}
 .inn-status.bad{color:#9c1c1c}
+.inn .inn-felle{position:absolute;left:-9999px;width:1px;min-height:1px;height:1px;opacity:0}
+.inn summary{min-height:44px;padding:10px 0;font-weight:600;cursor:pointer}
+.inn details{padding:2px 16px}.inn details p{margin:0 0 10px;font-weight:400;overflow-wrap:anywhere}
