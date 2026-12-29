@@ -3088,8 +3088,8 @@
     "sha256": "067950505734e3a94d71080800f02d703f61aaa184631c243a9f7fb3c1ae4556"
   },
   "bidrag/index.html": {
-    "bytes": 23392,
-    "sha256": "64ad9de3f201726dd54abeb8d52a98b660142108bcae579feba8f0f6d103e4a7"
+    "bytes": 23434,
+    "sha256": "a1c16761b60c304232a04f2f611d4bfb94dfdd4fd6f43637cd7191f15c732a9b"
   },
   "boken/index.html": {
     "bytes": 534,
@@ -3872,8 +3872,8 @@
     "sha256": "27fa443e58851db43f0f6429988b368644dfe2f6bfd126eda1d5306abbebe0c5"
   },
   "en/bidrag/index.html": {
-    "bytes": 23498,
-    "sha256": "8925392e56c6282061680f43366814d0eaeafc12996eb2a12899a1d559ea9aa8"
+    "bytes": 23546,
+    "sha256": "c29031dfd8dce04a6143c32e9af6f5b2e5a1b51681af996d19a92cf1cac65fd7"
   },
   "en/boken/index.html": {
     "bytes": 548,
