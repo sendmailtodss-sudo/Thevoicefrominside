@@ -4,7 +4,7 @@
   "engine": "webkit",
   "synthetic": false,
   "file_overrides": false,
-  "manifest_sha256": "15bc3176e11e6c75e11b133dd8910e1c2ff41997724425b5a472d89df7362f36",
+  "manifest_sha256": "0dd966d5012364d5a7044d0b389136d8f54031ad97297067e79b060a293bb0b5",
   "entry": "/en/filmreisen/",
   "browser_version": "26.5",
   "geometry": [
@@ -172,7 +172,7 @@
       "rootProgress": 0.0008277060250442536,
       "rootHeight": 15983,
       "actualTop": 0,
-      "settle_ms": 77
+      "settle_ms": 80
     },
     {
       "hero_width": 390,
@@ -184,7 +184,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 65
+      "settle_ms": 57
     }
   ],
   "viewport_resize_preserved": true,
@@ -210,7 +210,7 @@
       "rootProgress": 0.0008129831881212419,
       "rootHeight": 8539,
       "actualTop": 0,
-      "settle_ms": 183
+      "settle_ms": 173
     },
     {
       "hero_width": 390,
@@ -222,7 +222,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 56
+      "settle_ms": 149
     }
   ],
   "orientation_preserved": true,
@@ -768,7 +768,7 @@
         }
       },
       "latest_published": "2026-12-03",
-      "diary_scroll": 12,
+      "diary_scroll": 8,
       "navigation": [
         "/en/dagbok/",
         "/rom/inmaite/?lang=en",
@@ -778,15 +778,15 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 250.55615234375,
-        "painted_height": 334.0696716308594,
+        "painted_width": 250.55908203125,
+        "painted_height": 334.0734558105469,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
       "source_sha256": "862124c3e7b72f6b3a988e01159f6508b5f24a4cba94091a4ff9f0d42e558ca0",
       "screenshot": "home-webkit-en-1440.jpg",
-      "screenshot_sha256": "26aef96ddce441505d9b8df1b35f232914c3167446721ff0bf4950eb1119f217",
+      "screenshot_sha256": "774adc1ecc071574cd14874e0b36819041a3ec3d24fd5a7daecd96cd10f5079c",
       "physical_iPhone": false,
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
@@ -843,8 +843,8 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 135.71681213378906,
-        "painted_height": 180.9505615234375,
+        "painted_width": 135.71719360351562,
+        "painted_height": 180.9510498046875,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
@@ -854,7 +854,7 @@
       "screenshot_sha256": "dd27142261ac1a5bfeef5c1b332e0d8933de3f63dd9938391ed3ea8ca86fbcf2",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-webkit-en-390.jpg",
-      "gallery_screenshot_sha256": "b69bb001d90397f819269e3988d09b8f730751bb6467e6b3b5ec4ae4c74a2379",
+      "gallery_screenshot_sha256": "926a36ccfc91d0d5eb4b479ac945239c86259d1a1af5ca8f12131dac2445ee70",
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
       "share_platform_count": 1,
@@ -899,7 +899,7 @@
         }
       },
       "latest_published": "2026-12-03",
-      "diary_scroll": 8,
+      "diary_scroll": 27,
       "navigation": [
         "/en/dagbok/",
         "/rom/inmaite/?lang=en",
@@ -909,8 +909,8 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 111.3733901977539,
-        "painted_height": 148.49786376953125,
+        "painted_width": 111.3736572265625,
+        "painted_height": 148.49822998046875,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
@@ -920,7 +920,7 @@
       "screenshot_sha256": "a3dea8fb3ae29225c30c01a294ea6619129dc73585fc91dbfce793307cc9bcc9",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-webkit-en-320.jpg",
-      "gallery_screenshot_sha256": "acd0daa9219e7cf1744187f133f13a65f52731dfa382a052f58636bd3052556b",
+      "gallery_screenshot_sha256": "146c8515bb1c1f8d5b8efec2cb9d99cb04123d22d3da0a1aa01218e44e755a75",
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
       "share_platform_count": 1,
@@ -933,5 +933,5 @@
       ]
     }
   },
-  "at": "2026-12-29T01:50:30.090417+00:00"
+  "at": "2026-12-29T02:22:06.577865+00:00"
 }
