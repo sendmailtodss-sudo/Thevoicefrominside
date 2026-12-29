@@ -33,9 +33,9 @@
     const row = document.createElement('p');
     row.className = 'alarmen-meta';
     const date = heading.querySelector('time').cloneNode(true);
-    row.append(english ? 'Published ' : 'Publisert ', date, ' · ', heading.querySelector('.diary-author').textContent);
+    row.append(english ? 'Published ' : 'Publisert ', date, document.createElement('br'), heading.querySelector('.diary-author').textContent);
     heading.prepend(section);
-    heading.append(row);
+    heading.querySelector('h1').before(row);
     const narrow = matchMedia('(max-width: 600px)');
     const banner = document.querySelector('.sfi-header');
     article.classList.add('alarmen-ready');

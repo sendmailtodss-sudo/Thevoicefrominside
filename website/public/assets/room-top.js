@@ -63,7 +63,15 @@ home.append(el('img',{src:'/assets/room-top-krone.png',alt:''}));
 title.append(el('b'),el('span'));
 for(const [code,label] of [['nb','Norsk bokmål'],['en','English'],['zh','简体中文']]){const b=el('button',{type:'button',onclick:()=>choose(code)});b.dataset.l=code;b.setAttribute('aria-label',label);b.title=label;flags.append(b)}
 const all=el('div',{className:'rt-all',hidden:true});
-bar.append(home,title,flags);top.append(bar,nav,all);
+const diaryEntry=/^\/(en\/)?dagbok\/(?!index\.html\/)[^/]+\//.test(path);
+if(diaryEntry){
+ top.classList.add('rt-entry');
+ bar.append(home,el('a',{className:'rt-back'}),flags);
+ top.append(bar);
+}else{
+ bar.append(home,title,flags);
+ top.append(bar,nav,all);
+}
 // Språket byttes med sidens egne kontroller, så hvert rom virker som før.
 function choose(code){
  const select=$('#sfi-language-select')||$('[data-primary-language]')||$('#language-select')||$('select#language');
@@ -80,10 +88,18 @@ function words(node,t){const [a,b]=t.split('InmAIte');node.textContent=a;if(b!==
 function link(t,attrs){const a=el(attrs.href?'a':'button',attrs);words(a,t);if(!attrs.href)a.type='button';return a}
 function href(tab,l){const h=l==='en'&&tab.hrefEn?tab.hrefEn:l==='en'&&tab.href.startsWith('/rom/')?tab.href+'?lang=en':tab.href;if(l!=='zh')return h;const u=new URL(h,location.origin);u.searchParams.set('lang','zh-Hans');return u.pathname+u.search+u.hash}
 function draw(){
- const l=lang();
+ // An entry with no English edition can still use the English menu.
+ const l=diaryEntry && new URLSearchParams(location.search).get('lang')==='en'?'en':lang();
  words(title.firstChild,name[l]);title.lastChild.textContent=line[l];
  home.setAttribute('aria-label',{nb:'Til forsiden',en:'Front page',zh:'返回首页'}[l]);
  [...flags.querySelectorAll('[data-l]')].forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+ if(diaryEntry){
+  const back=bar.querySelector('.rt-back');
+  back.href=href(PRISON[0],l);
+  back.textContent='← '+PRISON[0].t[l];
+  home.href=href({href:'/',hrefEn:'/en/'},l);
+  return;
+ }
  nav.setAttribute('aria-label',name[l]);nav.replaceChildren();
  const parts=document.querySelectorAll('#diarymenu button');
  if(parts.length){

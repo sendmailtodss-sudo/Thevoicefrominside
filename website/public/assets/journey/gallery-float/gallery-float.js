@@ -15,13 +15,13 @@
   const intoRoom = {transform: 'translate3d(-31%, -8%, -245px) rotateY(14deg) scale(.65)', opacity: 0};
   const strings = {
     nb: {gallery: 'Smakebiter fra galleriet', music: 'Musikk', next: 'Neste uttrykk', previous: 'Forrige uttrykk',
-      source: 'KI-assistert illustrasjon', musicDesc: 'Utforsk musikkrommet', share: 'Del', copy: 'Kopier lenke',
+      musicDesc: 'Utforsk musikkrommet', share: 'Del', copy: 'Kopier lenke',
       mail: 'E-post', device: 'Flere valg', copied: 'Lenken er kopiert.', manual: 'Kopier nettadressen i feltet.'},
     en: {gallery: 'A glimpse of the gallery', music: 'Music', next: 'Next work', previous: 'Previous work',
-      source: 'AI-assisted illustration', musicDesc: 'Explore the music room', share: 'Share', copy: 'Copy link',
+      musicDesc: 'Explore the music room', share: 'Share', copy: 'Copy link',
       mail: 'Email', device: 'More options', copied: 'Link copied.', manual: 'Copy the address from the field.'},
     zh: {gallery: '画廊一瞥', music: '音乐', next: '下一个作品', previous: '上一个作品',
-      source: 'KI辅助插画', musicDesc: '探索音乐室', share: '分享', copy: '复制链接',
+      musicDesc: '探索音乐室', share: '分享', copy: '复制链接',
       mail: '电子邮件', device: '更多选项', copied: '链接已复制。', manual: '请复制输入框中的网址。'}
   };
 
@@ -39,7 +39,7 @@
     const t = strings[key];
     const localized = path => key === 'zh' ? `${path}?lang=zh-Hans` : path;
     const views = [
-      {title: 'Gjenbruk / Reuse', detail: t.source, kind: 'art',
+      {title: 'Gjenbruk / Reuse', detail: "", kind: 'art',
         href: localized(key === 'en' ? '/en/creative-community/art/gjenbruk/' : '/kunstfellesskap/verk/gjenbruk/')},
       {title: t.music, detail: t.musicDesc, kind: 'music', href: localized(key === 'en' ? '/en/music/' : '/musikk/')}
     ];
@@ -115,6 +115,7 @@
       work.href = view.href;
       work.dataset.kind = view.kind;
       name.textContent = view.title;
+      note.hidden = !view.detail;
       note.textContent = view.detail;
       const url = shareUrl();
       mail.href = `mailto:?subject=${encodeURIComponent(view.title)}&body=${encodeURIComponent(url)}`;

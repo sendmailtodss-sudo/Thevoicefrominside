@@ -1,7 +1,7 @@
 """Checks for existing December diary requirements retained in the production gate."""
 
 from pathlib import Path
-import hashlib, json, re
+import hashlib, json, re, subprocess
 from lxml import html
 from playwright.async_api import expect
 
@@ -210,6 +210,30 @@ def hash256(data):
     return hashlib.sha256(data).hexdigest()
 
 
+# 29 December: verified caption removals, image labels and heading placement.
+# Pin both complete files. The existing archival checks still apply to the
+# pre-layout version, and the published bytes are checked against the new hash.
+PRESENTATION_BASE = "53bbbff3b36bb4104c54ba56bf521129b166c6fc"
+PRESENTATION = json.loads(
+    Path(__file__).with_name("approved-diary-presentation.json").read_text(encoding="utf-8")
+)
+
+
+def before_presentation(path, content):
+    revision = PRESENTATION.get(path)
+    if revision is None:
+        return content
+    if hash256(content) != revision["after"]:
+        raise ValueError("Unexpected diary presentation change " + path)
+    previous = subprocess.check_output(
+        ["git", "show", f"{PRESENTATION_BASE}:website/public/{path}"],
+        cwd=Path(__file__).resolve().parent,
+    )
+    if hash256(previous) != revision["before"]:
+        raise ValueError("Incorrect diary presentation reference " + path)
+    return previous
+
+
 async def measure(browser, page, root, origin, manifest, baseline):
     baseline_bytes = (baseline / "PUBLIC-SHA256.json").read_bytes()
     pinned = "bcc781a9818c30ec804b6c4d428b587e0c3927bf14b09c06e4493f476eba98e0"
@@ -248,6 +272,7 @@ async def measure(browser, page, root, origin, manifest, baseline):
         checked = hash256(content)
         article = content
         if not original:
+            article = before_presentation(path, content)
             found = SUBSCRIBE_BLOCK.search(article)
             if found:
                 if hash256(found.group(0)) not in SUBSCRIBE_APPROVED:
