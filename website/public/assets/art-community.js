@@ -40,14 +40,12 @@ const work=document.querySelector('[data-selected-art]');
 const credit = node => {
  const label = t('Innsatt','Inmate','服刑人员');
  node.textContent = node.textContent.replace(/^Innsatt /,label+' ');
- if(chinese) node.textContent = node.textContent.replace(/ · (KI-assistert illustrasjon|AI-assisted illustration)/,' · 人工智能辅助插画');
 };
 if(en || chinese) document.querySelectorAll('.ac-credit,.ac-artist').forEach(credit);
 if(chinese && work){
  const labels = [
   ['.ac-breadcrumb a:last-child','画廊'],
   ['.ac-enlarge-label','查看细节 →'],
-  ['.ac-medium','人工智能辅助插画'],
   ['.ac-text-link','在三维画廊中查看 →'],
   ['[data-art-share]','分享'],
   ['[data-art-copy]','复制链接'],

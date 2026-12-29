@@ -55,7 +55,6 @@
     start.type = 'button';start.className='reader-start';start.textContent=english?'Begin reading ↓':'Begynn å lese ↓';
     start.addEventListener('click',()=>article.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'}));
     hero.appendChild(start);
-    const credit=document.createElement('p');credit.className='visual-credit';credit.textContent=english?'AI-created allegory. Not a documentary photograph.':'KI-skapt allegori. Ikke dokumentarfoto.';hero.appendChild(credit);
   }
   let queued = false;
   const updateProgress = () => {
