@@ -3092,8 +3092,8 @@
     "sha256": "64ad9de3f201726dd54abeb8d52a98b660142108bcae579feba8f0f6d103e4a7"
   },
   "boken/index.html": {
-    "bytes": 477,
-    "sha256": "414269e281cba6a4f0aff7f6e9222d449028d5ba5d8f873b9daf5c0ff29d572d"
+    "bytes": 534,
+    "sha256": "4a7686d2cd2a20ea2b6c98408113e71db1ab7453fe9cd990372d6f5d1f0c3215"
   },
   "book-art-data.js": {
     "bytes": 24306,
@@ -3164,8 +3164,8 @@
     "sha256": "4b421764dc1020dce46063ac3e5e9879bcb0ae6961f735fd24548f76c7da58f6"
   },
   "dagbok/hit-men-ikke-lenger/Mottakerstatus.html": {
-    "bytes": 83229,
-    "sha256": "d6b3d25e1224e12e40dac33b233ae6cb50a67aef1f6a3de7413053f74b980021"
+    "bytes": 83286,
+    "sha256": "f29148c9b3e088ce703e66a9314ba96be4979fde798d648846d5d0783604dbcf"
   },
   "dagbok/hit-men-ikke-lenger/index.html": {
     "bytes": 2261643,
@@ -3876,8 +3876,8 @@
     "sha256": "8925392e56c6282061680f43366814d0eaeafc12996eb2a12899a1d559ea9aa8"
   },
   "en/boken/index.html": {
-    "bytes": 491,
-    "sha256": "afd19f8c26b876e8303c028727246cf67d47a6c231756e2d26967033e3514ac8"
+    "bytes": 548,
+    "sha256": "c700425a4360cce3109b281090b280932969060ddbaebca88d5a18c8e6524630"
   },
   "en/collaborate/index.html": {
     "bytes": 5641,
@@ -4856,8 +4856,8 @@
     "sha256": "088f423f09136bc96b5a7cc7232d671a1ad06a5ff1cf90cd1e24a8d9809d471c"
   },
   "norge-bak-muren/index.html": {
-    "bytes": 109686,
-    "sha256": "81068a4b54a4f4085ff1e6c0af36b7b1c75e7f28c965533ed053bca99ac66ef0"
+    "bytes": 109743,
+    "sha256": "9234c642d4894e9bcff582a6033823ac46ed9c41ef5f87890416e42f5470a8b2"
   },
   "norge-bak-muren/lykke-til.m4a": {
     "bytes": 452667,
