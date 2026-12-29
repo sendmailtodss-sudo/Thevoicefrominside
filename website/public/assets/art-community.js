@@ -10,6 +10,17 @@ const language=document.getElementById('language-select');
 language?.addEventListener('change',()=>{if(!['no','en'].includes(language.value))return;const path=language.value==='en'?language.dataset.enPath:language.dataset.noPath;if(!path)return;const next=new URL(path,location.origin);next.search=location.search;next.searchParams.delete('lang');next.hash=location.hash;location.assign(next.href);});
 const params=new URL(location.href).searchParams,requested=params.get('art');
 const cards=[...document.querySelectorAll('[data-art-id]')];
+if(chinese){
+ for(const card of cards){
+  const link=card.querySelector('a');
+  const title=card.querySelector('h3[data-gallery-zh]');
+  if(!title)continue;
+  const url=new URL(link.href);
+  url.searchParams.set('lang','zh-Hans');
+  link.href=url.href;
+  card.querySelector('img').alt=title.dataset.galleryZh;
+ }
+}
 if(requested&&cards.length){const match=cards.find(card=>card.dataset.artId===requested);if(match){const next=new URL(match.querySelector('a').href);const lang=params.get('lang');if(allowedLang.has(lang))next.searchParams.set('lang',lang);location.replace(next.href);return;}}
 const search=document.getElementById('art-search'),filters=[...document.querySelectorAll('[data-art-filter]')];
 /* Preserve this tab's gallery context; search text never enters share URLs. */
@@ -142,7 +153,16 @@ if(cards.length&&search){
  search.addEventListener('input',()=>{cancelPending();lastVisibleGallery=null;languageDeparture=null;userGalleryView=null;selectedArt=null;update();save()});
  for(const button of filters)button.addEventListener('click',()=>{cancelPending();lastVisibleGallery=null;languageDeparture=null;userGalleryView=null;category=button.dataset.artFilter;selectedArt=null;filters.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));update();save()});
  document.querySelector('[data-art-reset]')?.addEventListener('click',()=>{cancelPending();lastVisibleGallery=null;languageDeparture=null;userGalleryView=null;search.value='';category='all';selectedArt=null;filters.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.artFilter==='all')));update();search.focus();save()});
- for(const card of cards)card.querySelector('a')?.addEventListener('click',()=>{selectedArt=card.dataset.artId;save()});
+ for(const card of cards)card.querySelector('a')?.addEventListener('click',event=>{
+  selectedArt=card.dataset.artId;
+  save();
+  const link=event.currentTarget;
+  const url=new URL(link.href);
+  if(url.pathname===galleryPath&&url.searchParams.get('motiv')===selectedArt){
+   url.searchParams.set('gallery-return','1');
+   link.href=url.href;
+  }
+ });
  addEventListener('sfi-before-language-change',event=>{
   const locale=event.detail?.locale;if(!['no','en','zh-Hans','yue-Hant'].includes(locale))return;
   cancelPending();rememberViewport();languageDeparture=userGalleryView||headerGalleryView||lastVisibleGallery;

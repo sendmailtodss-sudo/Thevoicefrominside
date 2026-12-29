@@ -22,7 +22,7 @@ const editorial = [
     image: '/assets/journey/finished/music-send-keys-ece802c057c8ad9c.webp',
     links: ['/musikk/', '/en/music/'], audio: '/assets/romlyd/tro.wav',
   },
-  art('gjenbruk', ['Gjenbruk', 'Reuse'], 'gjenbruk-c38d5fda603e9bb4f7d6e6bfd6c946aaf7a6db749ae47aadf1e6f38ac39bd797.webp'),
+  art('gjenbruk', ['Gjenbruk', 'Reuse'], 'gjenbruk-16872400f1db5e2c943824b4540506faf285e00bbc1e056b30cc09573a1b36e9.png'),
   {
     ...art('fem-minutter-i-skolegangen', ['Fem minutter i skolegangen', 'Five minutes in the school corridor'], ''),
     image: '/design-assets/new-works/fem-minutter-i-skolegangen.webp',

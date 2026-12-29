@@ -21,24 +21,34 @@ door.addEventListener('scroll', () => requestAnimationFrame(roll), { passive: tr
 new ResizeObserver(size).observe(door);
 
 // Karusellen: verkene kommer rett mot deg på midtlinjen, stopper, svinger ut og går tilbake i en oval bue.
-const WORKS = [
-  { image: 'verk-gjenbruk.webp', title: 'GJENBRUK', key: 'gjenbruk' },
-  { image: 'verk-under-overflaten.webp', title: 'UNDER OVERFLATEN', key: 'under-overflaten' },
-  { image: 'verk-gjenbruk2.webp', title: 'GJENBRUK II', key: 'gjenbruk-ii' },
-];
+import { WORKS } from './verk.mjs';
 const COUNT = 9, belt = document.querySelector('#belt'), cap = document.querySelector('#cap'), hall = belt.parentElement;
+const wrap = (i, size) => ((i % size) + size) % size;
 let current = 0;
+function arrow(dir) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'art-arrow';
+  button.dataset[dir < 0 ? 'prev' : 'next'] = '';
+  button.addEventListener('click', () => step(dir));
+  hall.insertBefore(button, cap);
+  return button;
+}
+const prev = arrow(-1), next = arrow(1);
+cap.querySelector('[data-title]').setAttribute('aria-live', 'polite');
 function caption() {
-  const work = WORKS[current % WORKS.length], k = column();
+  const work = WORKS[wrap(current, WORKS.length)], k = column();
   const page = (k === 0 ? '/en/creative-community/?' : k === 1 ? '/kunstfellesskap/?lang=zh-Hans&' : '/kunstfellesskap/?') + 'motiv=' + work.key;
-  cap.querySelector('[data-title]').textContent = translate(work.title, k);
+  cap.querySelector('[data-title]').textContent = work.titles[k + 1];
+  prev.setAttribute('aria-label', ['Forrige bilde', 'Previous artwork', '上一幅作品'][k + 1]);
+  next.setAttribute('aria-label', ['Neste bilde', 'Next artwork', '下一幅作品'][k + 1]);
   cap.querySelector('small').textContent = translate('Innsatt 260146', k);
   cap.querySelector('.name').href = cap.querySelector('[data-work]').href = page;
   cap.querySelector('[data-share]').href = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent('https://thevoicefrominside.dev' + page);
 }
 const cards = Array.from({ length: COUNT }, (_, i) => {
   const card = document.createElement('div'), image = new Image(675, 900);
-  card.className = 'art'; image.alt = ''; image.src = '/assets/front/v4/' + WORKS[i % WORKS.length].image;
+  card.className = 'art'; image.alt = ''; image.decoding = 'async';
   card.append(image); return card;
 });
 belt.append(...cards);
@@ -61,6 +71,13 @@ let offset = 0, held = false, clock = 0, last = 0;
 const draw = now => {
   const w0 = belt.clientWidth, h0 = belt.clientHeight;
   cards.forEach((card, i) => {
+    // Recycle each slot at the back of the oval, keeping nine frames on screen.
+    const index = current + wrap(i - current + 4, COUNT) - 4;
+    const work = WORKS[wrap(index, WORKS.length)];
+    if (card.dataset.workKey !== work.key) {
+      card.dataset.workKey = work.key;
+      card.firstChild.src = work.image;
+    }
     const [x, z, f] = at(FRONT + (offset - i) / COUNT), s = NEAR / z;
     const bob = still || held ? 0 : Math.sin(now / 900 + i) * .4 * s;
     const w = WIDTH / 100 * w0, h = w * 4 / 3 + 3.2 / 100 * w0;
@@ -70,20 +87,60 @@ const draw = now => {
     card.style.opacity = Math.min(1, .2 + .88 * s) * (f > FRONT + .002 ? .55 : 1);
   });
 };
-hall.addEventListener('pointerenter', event => { if (event.pointerType === 'mouse') held = true; });
-hall.addEventListener('pointerleave', event => { if (event.pointerType === 'mouse') held = false; });
-hall.addEventListener('focusin', () => { held = true; });
-hall.addEventListener('focusout', () => { held = hall.classList.contains('on'); });
-// På telefon: trykk på verket for å stoppe og se valgene, trykk en gang til for å gå videre.
-hall.addEventListener('click', event => { if (!event.target.closest('a') && matchMedia('(hover: none)').matches) held = hall.classList.toggle('on'); });
+
 const STEP = 7, MOVE = 2.2, ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+let hover = false, keyboard = false;
+function settle() {
+  held = still || hover || keyboard || hall.classList.contains('on');
+  offset = current;
+  clock = current * STEP;
+  hall.dataset.paused = 'true';
+  draw(0);
+}
+function step(delta) {
+  current = wrap(current + delta, WORKS.length * COUNT);
+  settle();
+  caption();
+}
+hall.addEventListener('pointerenter', e => {
+  if (e.pointerType === 'mouse') { hover = true; settle(); }
+});
+hall.addEventListener('pointerleave', e => {
+  if (e.pointerType === 'mouse') { hover = false; settle(); }
+});
+hall.addEventListener('focusin', e => {
+  if (e.target.matches(':focus-visible')) { keyboard = true; settle(); }
+});
+hall.addEventListener('focusout', e => {
+  if (!hall.contains(e.relatedTarget)) { keyboard = false; settle(); }
+});
+hall.addEventListener('keydown', e => {
+  if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+  e.preventDefault();
+  keyboard = true;
+  step(e.key === 'ArrowLeft' ? -1 : 1);
+});
+hall.addEventListener('click', e => {
+  if (e.target.closest('a,button') || !matchMedia('(hover: none)').matches) return;
+  hall.classList.toggle('on');
+  keyboard = false;
+  settle();
+});
 const loop = now => {
   const passed = Math.min(.05, (now - last) / 1000); last = now;
-  if (!held) { clock += passed; const k = Math.floor(clock / STEP), phase = clock - k * STEP; offset = k + (phase < MOVE ? ease(phase / MOVE) : 1); }
-  const next = Math.round(offset) % COUNT;
-  if (next !== current) { current = next; caption(); }
-  draw(now); requestAnimationFrame(loop);
+  if (!held) {
+    clock += passed;
+    const k = Math.floor(clock / STEP), phase = clock - k * STEP;
+    const moving = phase > STEP - MOVE;
+    offset = k + (moving ? ease((phase - STEP + MOVE) / MOVE) : 0);
+    if (moving === (hall.dataset.paused === 'true')) hall.dataset.paused = String(!moving);
+    if (Math.round(offset) !== current) { current = Math.round(offset); caption(); }
+    draw(now);
+  }
+  requestAnimationFrame(loop);
 };
-if (still) { draw(0); new ResizeObserver(() => draw(0)).observe(belt); } else requestAnimationFrame(loop);
-
 startLanguage(caption);
+caption();
+settle();
+new ResizeObserver(() => draw(0)).observe(belt);
+if (!still) requestAnimationFrame(loop);

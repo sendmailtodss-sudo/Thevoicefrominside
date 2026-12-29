@@ -6,8 +6,8 @@ from urllib.parse import unquote, urlsplit
 from playwright.async_api import expect
 
 # The standalone front-page film is distinct from the interactive journey.
-FRONT_FILM = "/assets/journey/filmreisen-71e89242e838f5d7.mp4"
-FRONT_FILM_SHA256 = "71e89242e838f5d7773b57d08f6f2258b469388d2a3c51db4c108d49685b947d"
+FRONT_FILM = "/assets/journey/filmreisen-80a9b130ec67dc2b.mp4"
+FRONT_FILM_SHA256 = "80a9b130ec67dc2b71f1ac0835c14b61148bbf2484e82f2b83b5a942ef7b5a50"
 
 
 async def opening_artwork(page, manifest):

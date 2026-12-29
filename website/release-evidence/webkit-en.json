@@ -4,7 +4,7 @@
   "engine": "webkit",
   "synthetic": false,
   "file_overrides": false,
-  "manifest_sha256": "5983bfad92cd6487818cbc68d14f92fbef86d26b9d3b4a837721feffdb679d8e",
+  "manifest_sha256": "f997414f947511fa6461b04548d84a474874d9648f9aee77c932e9f713a8b82a",
   "entry": "/en/filmreisen/",
   "browser_version": "26.5",
   "geometry": [
@@ -97,7 +97,7 @@
       ],
       "runtime_evidence": "presented-frame+seeked-estimate",
       "reference_decode": "independent HTMLVideoElement from original HTTP source",
-      "reference_media_time": 0.010416,
+      "reference_media_time": 0,
       "source_dimensions": [
         1280,
         720
@@ -172,7 +172,7 @@
       "rootProgress": 0.0008277060250442536,
       "rootHeight": 15983,
       "actualTop": 0,
-      "settle_ms": 84
+      "settle_ms": 101
     },
     {
       "hero_width": 390,
@@ -184,7 +184,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 75
+      "settle_ms": 98
     }
   ],
   "viewport_resize_preserved": true,
@@ -210,7 +210,7 @@
       "rootProgress": 0.0008129831881212419,
       "rootHeight": 8539,
       "actualTop": 0,
-      "settle_ms": 97
+      "settle_ms": 244
     },
     {
       "hero_width": 390,
@@ -222,7 +222,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 43
+      "settle_ms": 56
     }
   ],
   "orientation_preserved": true,
@@ -778,21 +778,21 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 250.55511474609375,
-        "painted_height": 334.0683898925781,
+        "painted_width": 250.56243896484375,
+        "painted_height": 334.078125,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
-      "source_sha256": "862124c3e7b72f6b3a988e01159f6508b5f24a4cba94091a4ff9f0d42e558ca0",
+      "source_sha256": "fd71f422dd6284f32fee0a9a93451212c75a82298931d587f692618259b92e09",
       "screenshot": "home-webkit-en-1440.jpg",
-      "screenshot_sha256": "e5f2ef064687564de895a0305c918f590adcdaed747af8b14812ece782e744dc",
+      "screenshot_sha256": "10e0b19b18b7f58893a2373bedcb6c898bc8d651dd7c600a4f02393b764052b1",
       "physical_iPhone": false,
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
       "share_platform_count": 1,
       "carousel_paused": true,
-      "choice_film": "/assets/journey/filmreisen-71e89242e838f5d7.mp4",
+      "choice_film": "/assets/journey/filmreisen-80a9b130ec67dc2b.mp4",
       "diamond_input": [
         "Enter",
         "Escape",
@@ -843,23 +843,23 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 135.71658325195312,
-        "painted_height": 180.9503173828125,
+        "painted_width": 135.71875,
+        "painted_height": 180.953125,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
-      "source_sha256": "862124c3e7b72f6b3a988e01159f6508b5f24a4cba94091a4ff9f0d42e558ca0",
+      "source_sha256": "fd71f422dd6284f32fee0a9a93451212c75a82298931d587f692618259b92e09",
       "screenshot": "home-webkit-en-390.jpg",
       "screenshot_sha256": "dd27142261ac1a5bfeef5c1b332e0d8933de3f63dd9938391ed3ea8ca86fbcf2",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-webkit-en-390.jpg",
-      "gallery_screenshot_sha256": "90f4b0d1d9128c1df4d1bad368e8f3bc06cf76c08332ca414371c35b135b686d",
+      "gallery_screenshot_sha256": "ad893193bab1bceed834d5e4ca76a0959b7498a559dc8b561392075af3c97055",
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
       "share_platform_count": 1,
       "carousel_paused": true,
-      "choice_film": "/assets/journey/filmreisen-71e89242e838f5d7.mp4",
+      "choice_film": "/assets/journey/filmreisen-80a9b130ec67dc2b.mp4",
       "diamond_input": [
         "Enter",
         "Escape",
@@ -909,23 +909,23 @@
       "opening_art": {
         "width": 675,
         "height": 900,
-        "painted_width": 111.37326049804688,
-        "painted_height": 148.4976806640625,
+        "painted_width": 111.375,
+        "painted_height": 148.5,
         "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
-      "source_sha256": "862124c3e7b72f6b3a988e01159f6508b5f24a4cba94091a4ff9f0d42e558ca0",
+      "source_sha256": "fd71f422dd6284f32fee0a9a93451212c75a82298931d587f692618259b92e09",
       "screenshot": "home-webkit-en-320.jpg",
       "screenshot_sha256": "a3dea8fb3ae29225c30c01a294ea6619129dc73585fc91dbfce793307cc9bcc9",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-webkit-en-320.jpg",
-      "gallery_screenshot_sha256": "a07f200591fba13d31e462b4661df77fbd75ff107ba5e04786d0d93e21a4299b",
+      "gallery_screenshot_sha256": "e587e6d96b1f63c124a926a5d9e59f09372ca00b45eb8547bb6e3e1bf6572459",
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
       "share_platform_count": 1,
       "carousel_paused": true,
-      "choice_film": "/assets/journey/filmreisen-71e89242e838f5d7.mp4",
+      "choice_film": "/assets/journey/filmreisen-80a9b130ec67dc2b.mp4",
       "diamond_input": [
         "Enter",
         "Escape",
@@ -933,5 +933,5 @@
       ]
     }
   },
-  "at": "2026-12-29T07:51:37.265302+00:00"
+  "at": "2026-12-29T11:55:55.900978+00:00"
 }
