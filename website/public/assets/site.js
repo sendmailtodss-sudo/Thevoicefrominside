@@ -47,6 +47,63 @@
     } catch { /* No session count if session storage is unavailable. */ }
   }
   const selector = document.getElementById('language-select');
+  function compactDiaryTools(tools) {
+    const language = tools.querySelector('.ppt-language');
+    const subscription = tools.querySelector('.ppt-subscribe');
+    const share = tools.querySelector('.ppt-share');
+    const social = tools.querySelector('.ppt-social');
+    if (!language || !subscription || !share || !social) return;
+
+    const bar = document.createElement('div');
+    bar.className = 'ppt-bar';
+    const panels = [];
+    function addPanel(id, label, ...content) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = label;
+      button.setAttribute('aria-controls', id);
+      button.setAttribute('aria-expanded', 'false');
+      const panel = document.createElement('div');
+      panel.id = id;
+      panel.hidden = true;
+      panel.append(...content);
+      panels.push({button, panel});
+      bar.append(button);
+      tools.append(panel);
+      button.addEventListener('click', () => {
+        const opening = panel.hidden;
+        for (const item of panels) {
+          const active = opening && item.panel === panel;
+          item.panel.hidden = !active;
+          item.button.setAttribute('aria-expanded', String(active));
+        }
+        if (opening) panel.querySelector('select, a, button')?.focus({preventScroll:true});
+      });
+    }
+    // Some articles include an extra preview card before or after the share buttons.
+    const children = Array.from(tools.children);
+    const sharing = children.slice(children.indexOf(subscription) + 1)
+      .filter(node => node !== social);
+    const zh = parameters.get('lang') === 'zh-Hans';
+    // This block already includes a Chinese version alongside the original.
+    if (zh && subscription.querySelector('[lang="zh-Hans"]')) subscription.translate = false;
+    addPanel('ppt-languages', zh ? '语言' : text('Språk', 'Language'), language, language.nextElementSibling);
+    addPanel('ppt-email', zh ? '订阅通讯' : text('Nyhetsbrev', 'Newsletter'), subscription);
+    addPanel('ppt-sharing', zh ? '分享' : text('Del', 'Share'), ...sharing);
+    bar.append(social);
+    tools.prepend(bar);
+    tools.classList.add('ppt-compact');
+    tools.addEventListener('keydown', event => {
+      if (event.key !== 'Escape') return;
+      const active = panels.find(item => !item.panel.hidden);
+      if (active) {
+        active.button.click();
+        active.button.focus();
+      }
+    });
+  }
+  const diaryTools = document.querySelector('.sfi-editorial-reading .ppt-tools');
+  if (diaryTools && /^\/(en\/)?dagbok\/[^/]+\//.test(location.pathname)) compactDiaryTools(diaryTools);
   if(selector && translatedLanguage) selector.value=translatedLanguage;
   selector?.addEventListener('change', () => {
     const lang = selector.value;
