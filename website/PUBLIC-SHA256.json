@@ -1124,12 +1124,12 @@
     "sha256": "0460a60937e4b8b98217167c353606cc61b63426985f830cb8cb50c9318e3747"
   },
   "assets/innsending.css": {
-    "bytes": 1009,
-    "sha256": "32eb31d0146387980a510a2805e413c4972b1356c80233381ef81f4e15561432"
+    "bytes": 1280,
+    "sha256": "c9e466a695166a52891d0950b121998cda2cd946d355b055eeeac4d2c5e17253"
   },
   "assets/innsending.js": {
-    "bytes": 5832,
-    "sha256": "db0aa2b67815b8c547d9158ad0e75b3dda559974b3be5efbb7c4abff96b84f78"
+    "bytes": 9854,
+    "sha256": "266e434892d554dbed5cae764e076e2af87118e38649d00861b53ebacb4ea280"
   },
   "assets/journey/ai.mp4": {
     "bytes": 770016,
@@ -3088,8 +3088,8 @@
     "sha256": "067950505734e3a94d71080800f02d703f61aaa184631c243a9f7fb3c1ae4556"
   },
   "bidrag/index.html": {
-    "bytes": 23392,
-    "sha256": "64ad9de3f201726dd54abeb8d52a98b660142108bcae579feba8f0f6d103e4a7"
+    "bytes": 23434,
+    "sha256": "a1c16761b60c304232a04f2f611d4bfb94dfdd4fd6f43637cd7191f15c732a9b"
   },
   "boken/index.html": {
     "bytes": 534,
@@ -3872,8 +3872,8 @@
     "sha256": "27fa443e58851db43f0f6429988b368644dfe2f6bfd126eda1d5306abbebe0c5"
   },
   "en/bidrag/index.html": {
-    "bytes": 23498,
-    "sha256": "8925392e56c6282061680f43366814d0eaeafc12996eb2a12899a1d559ea9aa8"
+    "bytes": 23546,
+    "sha256": "c29031dfd8dce04a6143c32e9af6f5b2e5a1b51681af996d19a92cf1cac65fd7"
   },
   "en/boken/index.html": {
     "bytes": 548,
@@ -4260,8 +4260,8 @@
     "sha256": "5f750e21b0fe06b75ad565c83bba3425183a6cd23746dfb0585dfa54cfc7d439"
   },
   "i18n/zh-Hans-public-complete.js": {
-    "bytes": 642161,
-    "sha256": "b94de09f4052d3f04d8b68c27a192d9392124f63b31927dcc23ff0b9b85f0a1b"
+    "bytes": 642388,
+    "sha256": "1f4b9a9a85b441d6df6c04169520b446c0dd0fa1a931498f6f34c8f169f29077"
   },
   "i18n/zh-Hans.js": {
     "bytes": 140187,
