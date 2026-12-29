@@ -1,7 +1,7 @@
 name: Release acceptance for the front page
 on:
   push:
-    branches: ['website/forside-20261221']
+    branches: ['website/qa-35']
     paths: ['website/public/**', 'website/PUBLIC-SHA256.json', 'website-tools/qa/**', '.github/workflows/release-acceptance.yml']
 permissions:
   contents: read
