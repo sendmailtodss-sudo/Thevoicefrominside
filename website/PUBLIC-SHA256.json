@@ -44,8 +44,8 @@
     "sha256": "339aeeda3c541cb1bc6b49a94bc5bd36659e9df4c8f24c683f60f92f8bf5c0c2"
   },
   "assets/art-community.js": {
-    "bytes": 17105,
-    "sha256": "5d5101aabd1497b4c0e6f3dad04c26a9c69f8374546435a8bdca7e39ac6bb16f"
+    "bytes": 17651,
+    "sha256": "37ba8e1f6dd64671e8c94528c999b44931b04f889e13626d85a91fef53557dc6"
   },
   "assets/community.css": {
     "bytes": 9638,
@@ -267,6 +267,38 @@
     "bytes": 1826020,
     "sha256": "58501a1aa30863a96371a973dc384e8055f47bf6b7978f9d790cafc4e1fc7e35"
   },
+  "assets/front/v4/film-m01.jpg": {
+    "bytes": 456562,
+    "sha256": "22a13b29402386f15235e2a81f699cf7d962b61e3b49a58c9148488ebfed2cd9"
+  },
+  "assets/front/v4/film-m02.jpg": {
+    "bytes": 408792,
+    "sha256": "af867c91be78f6f7c280bd079324f58235b144081e2fa797ceeb2a166a931799"
+  },
+  "assets/front/v4/film-m03.jpg": {
+    "bytes": 204441,
+    "sha256": "222d09970c8ad528f737a86ab4459bf13b4089ac27e2bf06c22976e6db59be57"
+  },
+  "assets/front/v4/film-m04.jpg": {
+    "bytes": 464421,
+    "sha256": "391f35b878164559fffe6ae627846432efd1da588377d90c276ba944875333cc"
+  },
+  "assets/front/v4/film-m05.jpg": {
+    "bytes": 383833,
+    "sha256": "b9748ccd4d86236854eab576c17bfd17601f65820f695ac51bdaa86ea6a7fc19"
+  },
+  "assets/front/v4/film-m06.jpg": {
+    "bytes": 332726,
+    "sha256": "a2f42bdde41018774009ec744fbfc7c01481e4ceb9d15c3f5e0d777bf4050b18"
+  },
+  "assets/front/v4/film-m07.jpg": {
+    "bytes": 356452,
+    "sha256": "11582b166cd193e4019cad945e69c5c456ad9fdf7438569d0cc28fde3120d53b"
+  },
+  "assets/front/v4/film-m08.jpg": {
+    "bytes": 321848,
+    "sha256": "8ea07664f1da55970e1638a80f78f9f82aef82286e6a71df7262c76e4405644d"
+  },
   "assets/front/v4/filmknapp.webp": {
     "bytes": 34524,
     "sha256": "ffa4406d4438b61ea97fca3c5d4997dc06e04b98e605e8b15044e91bbc0cf05b"
@@ -296,12 +328,12 @@
     "sha256": "088f423f09136bc96b5a7cc7232d671a1ad06a5ff1cf90cd1e24a8d9809d471c"
   },
   "assets/front/v4/forside.css": {
-    "bytes": 60329,
-    "sha256": "7582352a9ff45295ed71abcf66e7098e42ad9e764d9fbd603b5a23c069912a6d"
+    "bytes": 61659,
+    "sha256": "70fd3a7696c180b5499301a8ca15213e15eda45fede135979244b76d49116173"
   },
   "assets/front/v4/forside.mjs": {
-    "bytes": 5590,
-    "sha256": "ce0c87c7089175cca746859446a9a372957542ca6bb77c3aa60e0529601abd57"
+    "bytes": 7006,
+    "sha256": "bcfdabd119cf7ddd5294c72d3a6366e912dfaf747f003a7081e4281dfcb7e6f8"
   },
   "assets/front/v4/galleri.webp": {
     "bytes": 525410,
@@ -427,13 +459,13 @@
     "bytes": 220634,
     "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
   },
-  "assets/front/v4/verk-gjenbruk2.webp": {
-    "bytes": 216356,
-    "sha256": "9bbbcb165e54e005b621d66eb34368c5279d3bd5746e4e6e1b4e2e9ca98f0718"
-  },
   "assets/front/v4/verk-under-overflaten.webp": {
     "bytes": 172790,
     "sha256": "83da15f8f60f642e17f809df56908c8a60652d665cbb1f23ff71a0bdb32917d1"
+  },
+  "assets/front/v4/verk.mjs": {
+    "bytes": 8020,
+    "sha256": "0aa7b32e8b9db1e254522d7d0f7c6b6ee43b75e2ff4457823b6ddd4c1900a3b7"
   },
   "assets/front/verk-gjenbruk.webp": {
     "bytes": 43896,
@@ -464,8 +496,8 @@
     "sha256": "8eff69880c3566f760d87eb24c862adbaf6abf4bcf53e70166be00694e786f55"
   },
   "assets/gallery-sections.js": {
-    "bytes": 3715,
-    "sha256": "60e2664095bbd6e4f609d9f6c9e7bdca65ab1bc3fdc848fe5af6f9b8f0b35525"
+    "bytes": 3682,
+    "sha256": "63dfcc55a01767ee97536fffa2090249a4b9c2107fcc48b198d9e95c3876b3c4"
   },
   "assets/garments/bergen-lar.webp": {
     "bytes": 170284,
@@ -660,8 +692,8 @@
     "sha256": "58375baa4fc125475bf88e4ececaa3008835822c4f09a32ef80eaaf2be8926f5"
   },
   "assets/home-experience/gallery-catalog.json": {
-    "bytes": 3903,
-    "sha256": "f8e4c339beaabd7d824bb60ee1ab5249404cb2c9a481d1729e46e0c075537a24"
+    "bytes": 3902,
+    "sha256": "a91de19f8f4480be00fbbe6cb1f22fabb1c76a1b94b4e64cc5d440850a92df51"
   },
   "assets/home-experience/gallery-model.mjs": {
     "bytes": 2563,
@@ -672,8 +704,8 @@
     "sha256": "eed3ee05672a4af9fbd365c80ba797c08fb1210dfdb7a9ce546bb398e715f068"
   },
   "assets/home-experience/gallery.mjs": {
-    "bytes": 29402,
-    "sha256": "234f5db793bf68557cc38e13e2a0df093dc9f4126375b5eb6dc00ef975b07919"
+    "bytes": 29401,
+    "sha256": "3d9f641ae030bc2067c48c4af698907aa7cda84dd45090d16f1ccb18518f7676"
   },
   "assets/home-experience/gate-feed.mjs": {
     "bytes": 3669,
@@ -3583,14 +3615,6 @@
     "bytes": 258164,
     "sha256": "7e42b41b32639af6d33916ba8e119cb731596289d33b451dc0ae1651d60079b2"
   },
-  "design-assets/book-r7/page-328.jpeg": {
-    "bytes": 1156144,
-    "sha256": "4ef5de37d4645a8694a0b9aa01b3b7984c00ce5db0ccad4111e1cb6ceb17be84"
-  },
-  "design-assets/book-r7/page-328.webp": {
-    "bytes": 327188,
-    "sha256": "2c234f73d959b4c0152711c48cf4af7f533a768bd7a094b75df2e3f1f58c1950"
-  },
   "design-assets/book-r7/page-332.jpeg": {
     "bytes": 589738,
     "sha256": "977604463e564b0ab17442fa93eb39563331b66ba40fbbf788063a84984818b4"
@@ -3992,8 +4016,8 @@
     "sha256": "e1c03a53fc3f01c01836dbf5f0ae54d23cbe3152b69fc9b1b71d847102a80ba9"
   },
   "en/creative-community/index.html": {
-    "bytes": 26881,
-    "sha256": "a613be95755be9bee6f306bc429e9e2567adc04381602ec72cce9a08c0b5654e"
+    "bytes": 32807,
+    "sha256": "8e112eaf215e693b90512c12689197c05193751a5210738771afbc5ce5b08840"
   },
   "en/custody-support/index.html": {
     "bytes": 2992,
@@ -4420,8 +4444,8 @@
     "sha256": "2568531706a0eb7fef21bac09cc8bf6398305631357e82088011eb4a410da58b"
   },
   "kunstfellesskap/index.html": {
-    "bytes": 26557,
-    "sha256": "f5536bb2345f6769dce2572accfcfa4ed7feb82fd3c876f2a3b0dae384002e0d"
+    "bytes": 32447,
+    "sha256": "9b89990e875b792f68a675c79f238ececc3ba7d17fe6eea5388a97b00b12ab45"
   },
   "kunstfellesskap/verk/book-page-12/index.html": {
     "bytes": 4892,

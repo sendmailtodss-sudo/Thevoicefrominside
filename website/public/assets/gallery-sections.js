@@ -10,34 +10,33 @@
     for (const node of document.querySelectorAll('[data-gallery-zh]')) node.textContent = node.dataset.galleryZh;
   }
   // Show the exact edition from the carousel inside the existing gallery.
-  const editions = new Map([
-    ['gjenbruk', ['book-r8/page-354.webp', 'Gjenbruk', 'Reuse', '再利用']],
-    ['under-overflaten', ['book-r7/page-326.webp', 'Under overflaten', 'Below the Surface', '表面之下']],
-    ['gjenbruk-ii', ['book-r7/page-328.webp', 'Gjenbruk II', 'Reuse II', '再利用 II']]
-  ]);
   const url = new URL(location.href);
-  const edition = editions.get(url.searchParams.get('motiv'));
-  if (edition) {
+  const key = url.searchParams.get('motiv');
+  if (key) import('./front/v4/verk.mjs').then(({WORKS}) => {
+    const edition = WORKS.find(work => work.key === key);
+    if (!edition) return;
     const lang = chinese ? 2 : location.pathname.startsWith('/en/') ? 1 : 0;
     const viewer = document.createElement('dialog');
     viewer.className = 'edition';
     viewer.translate = false;
     viewer.setAttribute('aria-labelledby', 'edition-title');
     viewer.innerHTML = '<div><strong id="edition-title"></strong><button autofocus></button></div><a target="_blank" rel="noopener"><img></a>';
-    const title = edition[lang + 1];
+    const title = edition.titles[lang];
     viewer.querySelector('strong').textContent = title + ' · ' + ['Innsatt', 'Inmate', '服刑人员'][lang] + ' 260146';
     viewer.querySelector('img').alt = title;
-    viewer.querySelector('a').href = viewer.querySelector('img').src = '/design-assets/' + edition[0];
+    viewer.querySelector('a').href = viewer.querySelector('img').src = edition.full || edition.image;
     viewer.querySelector('button').textContent = ['Lukk', 'Close', '关闭'][lang] + ' ×';
     viewer.querySelector('button').onclick = () => viewer.close();
     viewer.onclose = () => {
-      url.searchParams.delete('motiv');
-      history.replaceState(null, '', url);
-      nav.querySelector('a').focus();
+      const returning = new URL(location.href);
+      returning.searchParams.delete('motiv');
+      history.replaceState(history.state, '', returning);
+      const card = document.querySelector('[data-art-id="' + CSS.escape(key) + '"] a');
+      (card || nav.querySelector('a')).focus();
     };
     document.body.append(viewer);
     viewer.showModal();
-  }
+  });
   const filters = document.querySelector('.art-options');
   const showFilters = () => {
     if (document.querySelector('#art-search').value || document.querySelector('[data-art-filter]:not([data-art-filter="all"])[aria-pressed="true"]')) filters.open = true;
