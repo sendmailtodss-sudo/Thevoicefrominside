@@ -83,7 +83,7 @@
     // Some articles include an extra preview card before or after the share buttons.
     const children = Array.from(tools.children);
     const sharing = children.slice(children.indexOf(subscription) + 1)
-      .filter(node => node !== social);
+      .filter(node => node !== social && node.id !== 'share-status');
     const zh = parameters.get('lang') === 'zh-Hans';
     // This block already includes a Chinese version alongside the original.
     if (zh && subscription.querySelector('[lang="zh-Hans"]')) subscription.translate = false;
