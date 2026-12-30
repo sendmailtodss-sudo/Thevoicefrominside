@@ -1,5 +1,5 @@
 // Kortene i porten og «Følg oss» på tre språk.
-// Ingen oppdiktede tall og ingen knapper uten virkning: «Les» åpner innlegget, «Del» åpner Facebook.
+// «Les» åpner nettartikkelen. «Del» deler nettartikkelen på Facebook.
 import { language } from './sprak.mjs';
 
 const TEXT = {
@@ -9,8 +9,17 @@ const TEXT = {
 };
 
 // Daniel 28.12: alle innleggene er fra Bergen fengsel.
-// Til innlegget er delt, går «Liker» og «Kommenter» til dagbokens Facebook-side. data-fb på kortet gir lenken til selve innlegget.
 const PAGE = 'https://www.facebook.com/profile.php?id=61598232475500';
+const READ = { no: 'Les', en: 'Read', zh: '阅读' };
+
+// Legg bare til likes når antallet er bekreftet for dette innlegget.
+const facebookPosts = {
+  '/dagbok/lar-bak-murene/': { id: 'pfbid02f3HRJd7j6XEnwN7j6nJ8rQP125pbYSdscdBqbRoKBfWhroDHFMRDNagwPuAvb7gol' },
+  '/dagbok/skoleplassen/': { id: 'pfbid0K99oJ3ydWzobbEi5RG1z14ARh8PPxiB37k6nBnzEsmi2rEnaPtMLhz6vuxT4GHF1l' },
+  '/dagbok/treningsbeltet/': { id: 'pfbid0349wtcaF3mDmzzWuJAC7KmVQDEcBUSv5W5cV9V978VCp4pXLyF77EQtTsX4Kf5ZESl' },
+  '/dagbok/nar-dorene-til-kunnskapen-stenges/': { id: 'pfbid0ChevyQ4cB7aiyntqYZJuVmdvtJARg6oYdZjxiACj85U6iiw5jXPDbX3H5F9DxWMhl' },
+  '/dagbok/trening/': { id: 'pfbid0k1ASiYn1PY3mBq6kd9iAtq3LG4xK5sXFMAGVHC7enETGeYmbqZnMstXCEzuLVcFQl' },
+};
 
 const cards = [...document.querySelectorAll('.door .post')].map(post => {
   const title = post.querySelector('.tt');
@@ -18,12 +27,25 @@ const cards = [...document.querySelectorAll('.door .post')].map(post => {
   row.className = 'handling';
   row.innerHTML = '<span></span><a data-liker target="_blank" rel="noopener noreferrer"></a><a data-kommenter target="_blank" rel="noopener noreferrer"></a><a data-del target="_blank" rel="noopener noreferrer"></a>';
   post.append(row);
+  const facebook = facebookPosts[title.dataset.no];
+  let article = title;
+  if (facebook) {
+    // Språkbytte skal bare oppdatere nettartikkelen, ikke Facebook-lenken.
+    article = title.cloneNode(false);
+    article.removeAttribute('class');
+    row.firstElementChild.after(article);
+    for (const key of ['no', 'en', 'zh']) delete title.dataset[key];
+    post.dataset.fb = 'https://www.facebook.com/permalink.php?story_fbid=' + facebook.id + '&id=61598232475500';
+    title.href = post.dataset.fb;
+    title.target = '_blank';
+    title.rel = 'noopener noreferrer';
+  }
   let place = null;
   if (post.querySelector('.meta time')) {
     place = document.createElement('span');
     post.querySelector('.meta time').after(place);
   }
-  return { post, title, row, place };
+  return { post, article, facebook, row, place };
 });
 
 // Én «Del»-plate på hver side nederst
@@ -67,11 +89,15 @@ document.querySelector('.half.gallery').append(crest);
 
 const update = () => {
   const text = TEXT[language()];
-  for (const { post, title, row, place } of cards) {
-    const [note, like, comment, share] = row.children;
-    const url = new URL(title.getAttribute('href'), 'https://thevoicefrominside.dev/').href;
-    note.textContent = post.dataset.fb ? '' : text.ikke;
+  for (const { post, article, facebook, row, place } of cards) {
+    const [note, like, comment, share] = row.querySelectorAll('span, [data-liker], [data-kommenter], [data-del]');
+    const url = 'https://thevoicefrominside.dev' + article.pathname + article.search;
+    if (facebook) article.textContent = READ[language()];
+    note.textContent = post.dataset.fb ? 'Facebook' : text.ikke;
     like.textContent = text.liker;
+    if (Number.isSafeInteger(facebook?.likes) && facebook.likes >= 0) {
+      like.textContent += ' ' + facebook.likes.toLocaleString(document.documentElement.lang);
+    }
     comment.textContent = text.kommenter;
     like.href = comment.href = post.dataset.fb || PAGE;
     share.textContent = text.del;
