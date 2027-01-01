@@ -4,9 +4,9 @@
   "engine": "chromium",
   "synthetic": false,
   "file_overrides": false,
-  "manifest_sha256": "ddd43547ffe144219036f10a3aa091753140a38ed446eded691620ea85c98e6b",
+  "manifest_sha256": "16e67f3a5fffb011b79c57a09e5f297e392c295a4152f72fc75d46eee90a1d1c",
   "entry": "/en/filmreisen/",
-  "browser_version": "161.0.8219.4",
+  "browser_version": "159.0.4402.78",
   "geometry": [
     {
       "hero_width": 390,
@@ -77,8 +77,8 @@
       "ffmpeg_pts": 0.0,
       "pts_matches": true,
       "ffmpeg_pixels": {
-        "rgb_mae": 2.4836998456790123,
-        "luma_correlation": 0.99726744905286
+        "rgb_mae": 2.5517698688271606,
+        "luma_correlation": 0.9972395223747406
       },
       "picture_matches": true
     },
@@ -90,7 +90,7 @@
       "source": "/assets/journey/cuts/c7-route-a84adfa1167f.mp4",
       "reference_seek": 0.010416666666666666,
       "reference_mae": 0,
-      "nonblack_ratio": 0.9997829861111112,
+      "nonblack_ratio": 0.9998553240740741,
       "dimensions": [
         390,
         844
@@ -116,8 +116,8 @@
       "ffmpeg_pts": 0.0,
       "pts_matches": true,
       "ffmpeg_pixels": {
-        "rgb_mae": 2.097463348765432,
-        "luma_correlation": 0.9988395684966986
+        "rgb_mae": 2.175419560185185,
+        "luma_correlation": 0.9988488266992256
       },
       "picture_matches": true
     }
@@ -172,7 +172,7 @@
       "rootProgress": 0.0008277060250442536,
       "rootHeight": 15983,
       "actualTop": 0,
-      "settle_ms": 40.3
+      "settle_ms": 358.6
     },
     {
       "hero_width": 390,
@@ -184,7 +184,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 59.9
+      "settle_ms": 51.5
     }
   ],
   "viewport_resize_preserved": true,
@@ -210,7 +210,7 @@
       "rootProgress": 0.0008129831881212419,
       "rootHeight": 8539,
       "actualTop": 0,
-      "settle_ms": 59.3
+      "settle_ms": 58.1
     },
     {
       "hero_width": 390,
@@ -222,7 +222,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 35.8
+      "settle_ms": 71.8
     }
   ],
   "orientation_preserved": true,
@@ -265,8 +265,8 @@
     "ffmpeg_pts": 0.291667,
     "pts_matches": true,
     "ffmpeg_pixels": {
-      "rgb_mae": 0.3608940972222222,
-      "luma_correlation": 0.9999478019833116
+      "rgb_mae": 0.32091531635802467,
+      "luma_correlation": 0.9999524734246743
     },
     "picture_matches": true
   },
@@ -287,7 +287,7 @@
     "source": "/assets/journey/cuts/gate-hero-0464eb2fe0a5.mp4",
     "reference_seek": 1.1354166666666667,
     "reference_mae": 0,
-    "nonblack_ratio": 0.9983362268518519,
+    "nonblack_ratio": 0.9992042824074074,
     "dimensions": [
       390,
       844
@@ -313,11 +313,11 @@
     "ffmpeg_pts": 1.125,
     "pts_matches": true,
     "ffmpeg_pixels": {
-      "rgb_mae": 0.4276138117283951,
-      "luma_correlation": 0.9994050207982229
+      "rgb_mae": 0.3719618055555556,
+      "luma_correlation": 0.9994545570136595
     },
     "picture_matches": true,
-    "png_sha256": "61378619ce0e178e8382fc296fa76c07efb9da075bca6e158e0a6a41a025978b",
+    "png_sha256": "9b6c58030995dff7b31c2af3397cb6a1316f8e175c533d8e7a5066afc739d6a8",
     "scrollY": 368
   },
   "reverse_changed_picture": true,
@@ -335,8 +335,8 @@
       1200,
       760
     ],
-    "forward_png_data_url_sha256": "ce32baa3bc7f8db17ee12f964da74224fd56a9dee7a6ba9abcb959d3f6066b96",
-    "backward_png_data_url_sha256": "097c317d4818ac33644af5ccb79958d4a82dfaba317f0ea64b3243baf9257a49",
+    "forward_png_data_url_sha256": "b3bb8ffa64a64d60e4e389627959bd6d9982db8a384953607515132dfd4a469a",
+    "backward_png_data_url_sha256": "461af0aca4ca8e7515e40deb1b33907d236b5e9ae423feb41b94520f5fa9b451",
     "hold_same_png": true
   },
   "new_entry": {},
@@ -386,7 +386,7 @@
       "src": "/assets/journey/cuts/c7-window-566dc59bc271.mp4",
       "duration": 16.041667,
       "expected_duration": 16.041666666666668,
-      "ready_state": 4,
+      "ready_state": 3,
       "width": 1280,
       "height": 720,
       "media_error": null
@@ -780,13 +780,13 @@
         "height": 900,
         "painted_width": 250.56243896484375,
         "painted_height": 334.078125,
-        "sampled_colors": 255,
+        "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
       "source_sha256": "89c68e1bf6833ca223f1fb795890cde6789e6f6b656b7c68ca0a574a37a8c383",
       "screenshot": "home-chromium-en-1440.jpg",
-      "screenshot_sha256": "64bd5c7f87394d9db68560aa462219a3e926d034d5fcfd81c3a99e9ca472b9ef",
+      "screenshot_sha256": "5ff83580e09a7c9ead4e03b5b99f6a5ab3062ba1f057c93242eabc005d15b8a1",
       "physical_iPhone": false,
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
@@ -844,16 +844,16 @@
         "height": 900,
         "painted_width": 135.71875,
         "painted_height": 180.95306396484375,
-        "sampled_colors": 255,
+        "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
       "source_sha256": "89c68e1bf6833ca223f1fb795890cde6789e6f6b656b7c68ca0a574a37a8c383",
       "screenshot": "home-chromium-en-390.jpg",
-      "screenshot_sha256": "e2c7539f82d9984a9a02f520de0003257320eb0ae1291d8e1579ae21c49a8592",
+      "screenshot_sha256": "eb3613e2fe33c43658d2fb7690b363babf86a207042169ce27efd6a21631c32d",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-chromium-en-390.jpg",
-      "gallery_screenshot_sha256": "b2e72e4d8765b43cab3be82740043eef25482f9d54e9125aadf4ade1528e67dc",
+      "gallery_screenshot_sha256": "42800c7024d2f1c6bbf82d6aff538e26d606f26d4b7f745b33c38419dc50b786",
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
       "share_platform_count": 1,
@@ -909,17 +909,17 @@
         "width": 675,
         "height": 900,
         "painted_width": 111.375,
-        "painted_height": 148.5,
-        "sampled_colors": 255,
+        "painted_height": 148.49993896484375,
+        "sampled_colors": 256,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
       "source_sha256": "89c68e1bf6833ca223f1fb795890cde6789e6f6b656b7c68ca0a574a37a8c383",
       "screenshot": "home-chromium-en-320.jpg",
-      "screenshot_sha256": "10067b137391b823bd4baa1448e07441bdde53669a399357aa1864c895f2de95",
+      "screenshot_sha256": "ac0b3511583ca1f1521865166303b2e7866ccbdc97e7fb27d9c0040661536548",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-chromium-en-320.jpg",
-      "gallery_screenshot_sha256": "b944197e99b41381aa1b66e6022c295e99447aa8044a86c57a1dddb3a4ea5250",
+      "gallery_screenshot_sha256": "36c0a095de2c78a9bb559741d32586c5ada7276e18585fcae92857fecb9fd2d8",
       "gallery_work": "/en/creative-community/?motiv=gjenbruk",
       "gallery_title": "REUSE",
       "share_platform_count": 1,
@@ -932,5 +932,5 @@
       ]
     }
   },
-  "at": "2027-01-01T03:53:24.200534+00:00"
+  "at": "2027-01-01T09:34:16.355972+00:00"
 }
