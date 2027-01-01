@@ -4,7 +4,7 @@
   "engine": "chromium",
   "synthetic": false,
   "file_overrides": false,
-  "manifest_sha256": "f997414f947511fa6461b04548d84a474874d9648f9aee77c932e9f713a8b82a",
+  "manifest_sha256": "ab4ae0c75bcd90076269dffaf43352c77fe6bb9aa744aeee39875b48c3f88191",
   "entry": "/filmreisen/",
   "browser_version": "161.0.8219.4",
   "geometry": [
@@ -56,7 +56,7 @@
         390,
         844
       ],
-      "runtime_evidence": "video-frame-callback+seeked",
+      "runtime_evidence": "video-frame-callback",
       "reference_decode": "independent HTMLVideoElement from original HTTP source",
       "reference_media_time": 0,
       "source_dimensions": [
@@ -126,10 +126,10 @@
   "loaded_files": {
     "assets/journey/journey.css": "66d7981ba90861605cd89dbe59d66201f9ba5ce1e1abb5bcecde413a64d0e839",
     "assets/journey/hero.css": "d9819f72db6cfb5b2368bc84a2a86e012bfd43f3728a57d65102170721fcc9f6",
-    "assets/journey/journey.js": "01ecbca4434a5378f3cd1f5a344902ad2cb8de3768ed3702f7e5eef3c467f53a",
     "assets/journey/hero.js": "513646cae2e65aa637b06bdec2e8e11da1ce047c760196f10ad995e47bb83837",
-    "assets/journey/timeline.mjs": "c1c9b862290c19164f13a9fc78dbd51fe65abd195ec6324b6cf53ed58c5f4a7c",
-    "assets/journey/frame-runtime.mjs": "b5828e5cb1300771ba311176b6741b7de9ac644337b0f005149bc52a5422e6ed"
+    "assets/journey/journey.js": "01ecbca4434a5378f3cd1f5a344902ad2cb8de3768ed3702f7e5eef3c467f53a",
+    "assets/journey/frame-runtime.mjs": "b5828e5cb1300771ba311176b6741b7de9ac644337b0f005149bc52a5422e6ed",
+    "assets/journey/timeline.mjs": "c1c9b862290c19164f13a9fc78dbd51fe65abd195ec6324b6cf53ed58c5f4a7c"
   },
   "environment": "Headless Linux, 390 x 844 mobile viewport, touch emulation and DPR 1. No physical device.",
   "unavailable_backend": [
@@ -172,7 +172,7 @@
       "rootProgress": 0.0008277060250442536,
       "rootHeight": 15983,
       "actualTop": 0,
-      "settle_ms": 41.8
+      "settle_ms": 32.9
     },
     {
       "hero_width": 390,
@@ -184,7 +184,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 30.6
+      "settle_ms": 28.8
     }
   ],
   "viewport_resize_preserved": true,
@@ -210,7 +210,7 @@
       "rootProgress": 0.0008129831881212419,
       "rootHeight": 8539,
       "actualTop": 0,
-      "settle_ms": 69.2
+      "settle_ms": 53.8
     },
     {
       "hero_width": 390,
@@ -222,7 +222,7 @@
       "rootProgress": 0.0008293166997448256,
       "rootHeight": 18479,
       "actualTop": 0,
-      "settle_ms": 43.7
+      "settle_ms": 33
     }
   ],
   "orientation_preserved": true,
@@ -784,15 +784,15 @@
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
-      "source_sha256": "15a29fc1a537904bec8208a72490c9c3443e7358611cf3bd160d80cdcd1d57ab",
+      "source_sha256": "6052af358beb37a8f737a9ad4ae4c030ad64d4608dccfed76b6709ad37bdafd4",
       "screenshot": "home-chromium-nb-1440.jpg",
-      "screenshot_sha256": "25e03501326c98909e62c9aff7a47e3bb26abdf7a4a596b9cf71f7d93dc64984",
+      "screenshot_sha256": "a233b958f1150817c34ec22bf1c32a7cf7cba9c9aadcd51d158b3a9b12459d81",
       "physical_iPhone": false,
       "gallery_work": "/kunstfellesskap/?motiv=gjenbruk",
       "gallery_title": "GJENBRUK",
       "share_platform_count": 1,
       "carousel_paused": true,
-      "choice_film": "/assets/journey/filmreisen-80a9b130ec67dc2b.mp4",
+      "choice_film": "/assets/journey/filmreisen-c92e399949df5748.mp4",
       "diamond_input": [
         "Enter",
         "Escape",
@@ -843,22 +843,22 @@
         "width": 675,
         "height": 900,
         "painted_width": 135.71875,
-        "painted_height": 180.95306396484375,
+        "painted_height": 180.953125,
         "sampled_colors": 255,
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
-      "source_sha256": "15a29fc1a537904bec8208a72490c9c3443e7358611cf3bd160d80cdcd1d57ab",
+      "source_sha256": "6052af358beb37a8f737a9ad4ae4c030ad64d4608dccfed76b6709ad37bdafd4",
       "screenshot": "home-chromium-nb-390.jpg",
       "screenshot_sha256": "5da9fe0d64e68182f97f29fc025cc7cb17c02ec5783e2106407feb798d5c353e",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-chromium-nb-390.jpg",
-      "gallery_screenshot_sha256": "24f659ba144b810de6fd1c72fdc98f8ecd79e73ab7a1af02a0f59622ad2f2764",
+      "gallery_screenshot_sha256": "60a2b9624ca7f84c50f38ecab190e45ab2cab335db14319c4af62ebfeeb52407",
       "gallery_work": "/kunstfellesskap/?motiv=gjenbruk",
       "gallery_title": "GJENBRUK",
       "share_platform_count": 1,
       "carousel_paused": true,
-      "choice_film": "/assets/journey/filmreisen-80a9b130ec67dc2b.mp4",
+      "choice_film": "/assets/journey/filmreisen-c92e399949df5748.mp4",
       "diamond_input": [
         "Enter",
         "Escape",
@@ -914,17 +914,17 @@
         "path": "/assets/front/v4/verk-gjenbruk.webp",
         "sha256": "bd86a5972ca57b8bfdd36ece12bc1dea8b7e8c216793cb6927a288a915d337c1"
       },
-      "source_sha256": "15a29fc1a537904bec8208a72490c9c3443e7358611cf3bd160d80cdcd1d57ab",
+      "source_sha256": "6052af358beb37a8f737a9ad4ae4c030ad64d4608dccfed76b6709ad37bdafd4",
       "screenshot": "home-chromium-nb-320.jpg",
       "screenshot_sha256": "d06bada3346c63490d05f055dd8e0bdc188136b23da967815adf2907a04ae100",
       "physical_iPhone": false,
       "gallery_screenshot": "gallery-chromium-nb-320.jpg",
-      "gallery_screenshot_sha256": "bf6fb7ed80da98f76879c89d52049b48effd0110e0670e44d77be80de27a9170",
+      "gallery_screenshot_sha256": "49b2c2f2186bf3240fb10a0e4d19caae617faae0aefed0cb182bca0e68de40bf",
       "gallery_work": "/kunstfellesskap/?motiv=gjenbruk",
       "gallery_title": "GJENBRUK",
       "share_platform_count": 1,
       "carousel_paused": true,
-      "choice_film": "/assets/journey/filmreisen-80a9b130ec67dc2b.mp4",
+      "choice_film": "/assets/journey/filmreisen-c92e399949df5748.mp4",
       "diamond_input": [
         "Enter",
         "Escape",
@@ -932,5 +932,5 @@
       ]
     }
   },
-  "at": "2026-12-29T11:54:37.230057+00:00"
+  "at": "2027-01-01T03:19:26.000361+00:00"
 }

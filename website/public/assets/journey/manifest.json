@@ -515,8 +515,8 @@
   },
   "filmEditions": {
     "frontPage": {
-      "id": "film-80a9b130ec67dc2b",
-      "src": "/assets/journey/filmreisen-80a9b130ec67dc2b.mp4",
+      "id": "film-c92e399949df5748",
+      "src": "/assets/journey/filmreisen-c92e399949df5748.mp4",
       "duration": 338,
       "status": "published",
       "chapters": [
@@ -540,7 +540,7 @@
         },
         {
           "start": 40.291667,
-          "end": 51,
+          "end": 58.666667,
           "title": {
             "no": "Mot C7",
             "en": "Towards C7",
@@ -548,7 +548,7 @@
           }
         },
         {
-          "start": 51,
+          "start": 58.666667,
           "end": 76.166667,
           "title": {
             "no": "Fjellene på papiret",
