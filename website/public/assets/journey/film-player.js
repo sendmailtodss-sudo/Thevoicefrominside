@@ -52,8 +52,8 @@
     const memory = wholeFilm ? memoryLabels[language] : null;
     const source = new URL(opener.href).pathname;
     const editionId = source.match(/filmreisen-([a-f0-9]+)\.mp4$/)?.[1];
-    const positionKey = 'sfi:full-film:' + (editionId === '80a9b130ec67dc2b' ? 'd4a40e4b22ca3eac' : editionId || source);
-    const editionDuration = editionId === '80a9b130ec67dc2b' ? 338 : 163.5;
+    const positionKey = 'sfi:full-film:' + (editionId === 'c92e399949df5748' ? 'd4a40e4b22ca3eac' : editionId || source);
+    const editionDuration = editionId === 'c92e399949df5748' ? 338 : 163.5;
     if (wholeFilm) document.dispatchEvent(new Event('sfi-full-film-open'));
     let point = memory ? readPosition(positionKey, editionDuration) : 0;
     let lastWritten = point;
